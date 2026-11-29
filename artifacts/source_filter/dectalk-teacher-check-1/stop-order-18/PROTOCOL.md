@@ -1,0 +1,3 @@
+# Does the acoustic filter underfit this vowel contrast?
+
+On the existing stop-consonant corpus, change the per-bin autoregressive filter order from 10 to 18. Prespecify one order to avoid selecting the best of a sweep on eight words. Use the same recordings, rate split, donors, time bins, splice point, excitation, normalization, stability requirement and nearest-template evaluator. Primary diagnostic: do synthesized whole “ee” donors match their own word more often than the archived 0/8? Separately compare the mixture with its own whole-donor controls under each order. Measure synthesis fuel. This follow-up reuses the corpus where the whole-donor problem was discovered; gains need independent testing.

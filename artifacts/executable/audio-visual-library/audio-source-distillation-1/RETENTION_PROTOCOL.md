@@ -1,0 +1,3 @@
+# Retention after audio-source distillation
+
+Test both final adapters on the same eighteen historical requests already evaluated with the frozen base. Include every family and all three original sampling seeds per family. Use the stored prompts, token prefixes, task specifications, verifiers and per-task library settings. Run after the visual comparison for both seeds, independently of its sign or size. Compare paired wins and losses per family. These eighteen requests cover six distinct task families. This estimates interference on this diagnostic set only. Keep any accepted retention outputs in a study-local library.

@@ -1,0 +1,218 @@
+[
+  {
+    "width": 3,
+    "seed": 92000,
+    "expected": {
+      "A": 3,
+      "B": 3,
+      "C": 4,
+      "D": 5
+    },
+    "counts": {
+      "A": 3,
+      "B": 3,
+      "C": 4,
+      "D": 5
+    },
+    "passed": true,
+    "trial": "./artifacts/executable/audio-visual-library/source-width-1/visual-3/92000"
+  },
+  {
+    "width": 3,
+    "seed": 92001,
+    "expected": {
+      "A": 4,
+      "B": 3,
+      "C": 5,
+      "D": 3
+    },
+    "counts": {
+      "A": 4,
+      "B": 3,
+      "C": 5,
+      "D": 3
+    },
+    "passed": true,
+    "trial": "./artifacts/executable/audio-visual-library/source-width-1/visual-3/92001"
+  },
+  {
+    "width": 3,
+    "seed": 92002,
+    "expected": {
+      "A": 5,
+      "B": 4,
+      "C": 3,
+      "D": 3
+    },
+    "counts": {
+      "A": 5,
+      "B": 4,
+      "C": 3,
+      "D": 3
+    },
+    "passed": false,
+    "trial": "./artifacts/executable/audio-visual-library/source-width-1/visual-3/92002"
+  },
+  {
+    "width": 3,
+    "seed": 92009,
+    "expected": {
+      "A": 5,
+      "B": 3,
+      "C": 3,
+      "D": 4
+    },
+    "counts": {
+      "A": 5,
+      "B": 3,
+      "C": 4,
+      "D": 4
+    },
+    "passed": false,
+    "trial": "./artifacts/executable/audio-visual-library/source-width-1/visual-3/92009"
+  },
+  {
+    "width": 4,
+    "seed": 92000,
+    "expected": {
+      "A": 3,
+      "B": 3,
+      "C": 4,
+      "D": 5
+    },
+    "counts": {
+      "A": 3,
+      "B": 3,
+      "C": 4,
+      "D": 5
+    },
+    "passed": true,
+    "trial": "./artifacts/executable/audio-visual-library/two-stage-1/direct/92000"
+  },
+  {
+    "width": 4,
+    "seed": 92001,
+    "expected": {
+      "A": 4,
+      "B": 3,
+      "C": 5,
+      "D": 3
+    },
+    "counts": {
+      "A": 4,
+      "B": 3,
+      "C": 5,
+      "D": 3
+    },
+    "passed": true,
+    "trial": "./artifacts/executable/audio-visual-library/two-stage-1/direct/92001"
+  },
+  {
+    "width": 4,
+    "seed": 92002,
+    "expected": {
+      "A": 5,
+      "B": 4,
+      "C": 3,
+      "D": 3
+    },
+    "counts": {
+      "A": 5,
+      "B": 4,
+      "C": 4,
+      "D": 4
+    },
+    "passed": false,
+    "trial": "./artifacts/executable/audio-visual-library/two-stage-1/direct/92002"
+  },
+  {
+    "width": 4,
+    "seed": 92009,
+    "expected": {
+      "A": 5,
+      "B": 3,
+      "C": 3,
+      "D": 4
+    },
+    "counts": {
+      "A": 5,
+      "B": 3,
+      "C": 3,
+      "D": 4
+    },
+    "passed": true,
+    "trial": "./artifacts/executable/audio-visual-library/two-stage-1/direct/92009"
+  },
+  {
+    "width": 5,
+    "seed": 92000,
+    "expected": {
+      "A": 3,
+      "B": 3,
+      "C": 4,
+      "D": 5
+    },
+    "counts": {
+      "A": 3,
+      "B": 3,
+      "C": 4,
+      "D": 5
+    },
+    "passed": true,
+    "trial": "./artifacts/executable/audio-visual-library/source-width-1/visual-5/92000"
+  },
+  {
+    "width": 5,
+    "seed": 92001,
+    "expected": {
+      "A": 4,
+      "B": 3,
+      "C": 5,
+      "D": 3
+    },
+    "counts": {
+      "A": 4,
+      "B": 3,
+      "C": 5,
+      "D": 3
+    },
+    "passed": true,
+    "trial": "./artifacts/executable/audio-visual-library/source-width-1/visual-5/92001"
+  },
+  {
+    "width": 5,
+    "seed": 92002,
+    "expected": {
+      "A": 5,
+      "B": 4,
+      "C": 3,
+      "D": 3
+    },
+    "counts": {
+      "A": 5,
+      "B": 4,
+      "C": 3,
+      "D": 3
+    },
+    "passed": true,
+    "trial": "./artifacts/executable/audio-visual-library/source-width-1/visual-5/92002"
+  },
+  {
+    "width": 5,
+    "seed": 92009,
+    "expected": {
+      "A": 5,
+      "B": 3,
+      "C": 3,
+      "D": 4
+    },
+    "counts": {
+      "A": 5,
+      "B": 3,
+      "C": 4,
+      "D": 4
+    },
+    "passed": false,
+    "trial": "./artifacts/executable/audio-visual-library/source-width-1/visual-5/92009"
+  }
+]

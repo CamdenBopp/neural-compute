@@ -1,0 +1,5 @@
+# Fresh audio versus visual tasks with identical computational requirements
+
+Use the eight already reserved visual requests from the width-curriculum comparison. Produce an audio counterpart for each by changing the renderer description and linked output backend. Keep codebook, task rule, requested timings, two development messages, four sealed messages, system prompt and other user prompt lines identical. Give no reference source or repeated reminder in either modality. The original training requests contained a repeated reminder. A score change from the earlier audio validation therefore cannot uniquely be attributed to new codebooks.
+
+Run only after the reserved visual evaluations finish. Use the same frozen base and both seeds of each final fixed-width and mixed-width training condition. Use the same greedy budget, sampler, case scoring and independent verifier. Report paired wins/losses within each codebook, modality and width. The primary contrast is the trained-minus-base change on audio versus that change on its matched visual counterpart, for each seed separately. A small cohort limits precision. Media generation still uses supplied linked renderers.

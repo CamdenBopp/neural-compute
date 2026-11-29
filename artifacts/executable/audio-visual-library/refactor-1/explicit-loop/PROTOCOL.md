@@ -1,0 +1,3 @@
+# Supplemental experimenter-written loop
+
+Inspection of the generated audio source showed that it still unrolls four pulse calls per label despite the refactoring instruction. To test whether a variable-length loop is a useful scaffold, supply an experimenter-written equivalent audio example with a codeword table, three duration constants, and one loop. Use the same two diagnostic and two fresh targets, frozen model, settings, evaluation and original-source comparison. Register before scoring this arm. This arm changes code length, representation, naming and loop structure together. Credit its scaffolding to the experimenter. Require byte-identical PCM on the original six acceptance messages.

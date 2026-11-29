@@ -1,0 +1,5 @@
+# Does changing one entry disturb the rest of the generated controller?
+
+For each of four paired specifications, construct a new message containing only the other three symbols. Repeat those symbols to cover each one's reachable incoming states. Construct a second message by inserting two occurrences of the edited symbol. Use the same two messages for both specifications and all checkpoints. The first message should generate identical frames under the original and edited specifications. The second should acquire exactly two signal pulses. 
+
+Calibrate against reference executables first. Then run both messages on each available model executable, including programs that failed the original development checks. Count missing executables explicitly. Report whole-message decoding and exact frame equality on the unaffected message separately. These are additional diagnostic probes, designed after the original-specification results were available and while the edited-specification evaluations were in progress. They do not change the primary evaluation.

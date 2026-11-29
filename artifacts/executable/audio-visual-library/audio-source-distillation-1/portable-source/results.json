@@ -1,0 +1,1226 @@
+[
+  {
+    "seed": 102000,
+    "source_sha256": "8b7bb515ebcf18b23ac78932dc50198efcf0f5ca1a435485a84740c87c4fb588",
+    "compiled": true,
+    "checks": [
+      {
+        "message": "ADDD",
+        "label": "development-0",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 16,
+        "within_one_sample": true
+      },
+      {
+        "message": "BABBCADAADCBACCCDACCABDACDBBBDACDCAABCB",
+        "label": "development-1",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 156,
+        "within_one_sample": true
+      },
+      {
+        "message": "C",
+        "label": "sealed-0",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 4,
+        "within_one_sample": true
+      },
+      {
+        "message": "BA",
+        "label": "sealed-1",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 8,
+        "within_one_sample": true
+      },
+      {
+        "message": "DDCDCDABA",
+        "label": "sealed-2",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 36,
+        "within_one_sample": true
+      },
+      {
+        "message": "DDDACABBBABBDDAAD",
+        "label": "sealed-3",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 68,
+        "within_one_sample": true
+      },
+      {
+        "message": "DDD",
+        "label": "stress-0",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 12,
+        "within_one_sample": true
+      },
+      {
+        "message": "BABBB",
+        "label": "stress-1",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 20,
+        "within_one_sample": true
+      },
+      {
+        "message": "BCDDDDDADDA",
+        "label": "stress-2",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 44,
+        "within_one_sample": true
+      },
+      {
+        "message": "ABBDAACBDDDDCDD",
+        "label": "stress-3",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 60,
+        "within_one_sample": true
+      },
+      {
+        "message": "DCCBCDADACBABCDBDDCCBACBDDDBDCCDAACCBCB",
+        "label": "stress-4",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 156,
+        "within_one_sample": true
+      }
+    ]
+  },
+  {
+    "seed": 102002,
+    "source_sha256": "a0bd3e4627f5cd7004768d422cb96bf58e4fd5b8c4db7a385c22b010920853a9",
+    "compiled": true,
+    "checks": [
+      {
+        "message": "CAAD",
+        "label": "development-0",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 16,
+        "within_one_sample": true
+      },
+      {
+        "message": "CBDDCBCBCDCBBBACAAACACCAAAACABBACCAADAC",
+        "label": "development-1",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 156,
+        "within_one_sample": true
+      },
+      {
+        "message": "A",
+        "label": "sealed-0",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 4,
+        "within_one_sample": true
+      },
+      {
+        "message": "DB",
+        "label": "sealed-1",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 8,
+        "within_one_sample": true
+      },
+      {
+        "message": "CCCAABCDA",
+        "label": "sealed-2",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 36,
+        "within_one_sample": true
+      },
+      {
+        "message": "ACACACCABACDDAADA",
+        "label": "sealed-3",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 68,
+        "within_one_sample": true
+      },
+      {
+        "message": "CAC",
+        "label": "stress-0",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 12,
+        "within_one_sample": true
+      },
+      {
+        "message": "ABDDC",
+        "label": "stress-1",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 20,
+        "within_one_sample": true
+      },
+      {
+        "message": "DBACCBADDAB",
+        "label": "stress-2",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 44,
+        "within_one_sample": true
+      },
+      {
+        "message": "CBDCADCDBAABCDC",
+        "label": "stress-3",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 60,
+        "within_one_sample": true
+      },
+      {
+        "message": "AABDADAAACBABAABCDCDCACCACDDBDBBCAADBCA",
+        "label": "stress-4",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 156,
+        "within_one_sample": true
+      }
+    ]
+  },
+  {
+    "seed": 102003,
+    "source_sha256": "f346c03207abe4bb81c58a2b1930fee25df3676181abe41d208ae17f0aa00e18",
+    "compiled": true,
+    "checks": [
+      {
+        "message": "BDAC",
+        "label": "development-0",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 16,
+        "within_one_sample": true
+      },
+      {
+        "message": "ACDBDDCAABACBCDCDAAADAABDBCBACAACDBBAACB",
+        "label": "development-1",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 160,
+        "within_one_sample": true
+      },
+      {
+        "message": "B",
+        "label": "sealed-0",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 4,
+        "within_one_sample": true
+      },
+      {
+        "message": "AA",
+        "label": "sealed-1",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 8,
+        "within_one_sample": true
+      },
+      {
+        "message": "BABDCCBCD",
+        "label": "sealed-2",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 36,
+        "within_one_sample": true
+      },
+      {
+        "message": "CCBAABACBABBACDDC",
+        "label": "sealed-3",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 68,
+        "within_one_sample": true
+      },
+      {
+        "message": "BCC",
+        "label": "stress-0",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 12,
+        "within_one_sample": true
+      },
+      {
+        "message": "CDCAC",
+        "label": "stress-1",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 20,
+        "within_one_sample": true
+      },
+      {
+        "message": "DCCAACBDDAA",
+        "label": "stress-2",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 44,
+        "within_one_sample": true
+      },
+      {
+        "message": "DDCCBCABBBDBBBB",
+        "label": "stress-3",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 60,
+        "within_one_sample": true
+      },
+      {
+        "message": "BCBCDBBCBDCCDCBBBAAABBADAADBBADBBCADDABB",
+        "label": "stress-4",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 160,
+        "within_one_sample": true
+      }
+    ]
+  },
+  {
+    "seed": 102004,
+    "source_sha256": "bb7ea57cf015223634cb0c1ed5f034fd61c0f424af2f835a5b11c0b19df2c114",
+    "compiled": true,
+    "checks": [
+      {
+        "message": "CDCC",
+        "label": "development-0",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 16,
+        "within_one_sample": true
+      },
+      {
+        "message": "DBACBADBDBADBBBABDDABCCBBCDCBDAA",
+        "label": "development-1",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 128,
+        "within_one_sample": true
+      },
+      {
+        "message": "A",
+        "label": "sealed-0",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 4,
+        "within_one_sample": true
+      },
+      {
+        "message": "AC",
+        "label": "sealed-1",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 8,
+        "within_one_sample": true
+      },
+      {
+        "message": "ADDBDDACD",
+        "label": "sealed-2",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 36,
+        "within_one_sample": true
+      },
+      {
+        "message": "CBCBDBBDBBDABDDAC",
+        "label": "sealed-3",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 68,
+        "within_one_sample": true
+      },
+      {
+        "message": "ADD",
+        "label": "stress-0",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 12,
+        "within_one_sample": true
+      },
+      {
+        "message": "ABAAA",
+        "label": "stress-1",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 20,
+        "within_one_sample": true
+      },
+      {
+        "message": "DADABBCCACC",
+        "label": "stress-2",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 44,
+        "within_one_sample": true
+      },
+      {
+        "message": "ACBBBBDCCBADAAD",
+        "label": "stress-3",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 60,
+        "within_one_sample": true
+      },
+      {
+        "message": "AABDDADABBCBCABDADDBABBACABADDAA",
+        "label": "stress-4",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 128,
+        "within_one_sample": true
+      }
+    ]
+  },
+  {
+    "seed": 102006,
+    "source_sha256": "ad7dfc7e50bcc8061ffc3fbcf05ea04dfe968f3499f07079a38bd057f74e8291",
+    "compiled": true,
+    "checks": [
+      {
+        "message": "ACDB",
+        "label": "development-0",
+        "audio": false,
+        "visual": false,
+        "max_time_error_ms": null,
+        "same_bits": false,
+        "events": 0,
+        "within_one_sample": false
+      },
+      {
+        "message": "CCBDACBCADCDABCBCBADBDAAABADBCC",
+        "label": "development-1",
+        "audio": false,
+        "visual": false,
+        "max_time_error_ms": null,
+        "same_bits": false,
+        "events": 0,
+        "within_one_sample": false
+      }
+    ]
+  },
+  {
+    "seed": 102007,
+    "source_sha256": "7a7c40c3c92c7d00e58c48df998b7b1ea6d3257e610b016de24bb92fad236b31",
+    "compiled": true,
+    "checks": [
+      {
+        "message": "DCBA",
+        "label": "development-0",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 16,
+        "within_one_sample": true
+      },
+      {
+        "message": "BBCBCCDBCDBCBABAADDBCDCBDDDBBB",
+        "label": "development-1",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 120,
+        "within_one_sample": true
+      },
+      {
+        "message": "D",
+        "label": "sealed-0",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 4,
+        "within_one_sample": true
+      },
+      {
+        "message": "CB",
+        "label": "sealed-1",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 8,
+        "within_one_sample": true
+      },
+      {
+        "message": "DDDACDBCD",
+        "label": "sealed-2",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 36,
+        "within_one_sample": true
+      },
+      {
+        "message": "CCADBDCDBCABCDBAD",
+        "label": "sealed-3",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 68,
+        "within_one_sample": true
+      },
+      {
+        "message": "DBA",
+        "label": "stress-0",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 12,
+        "within_one_sample": true
+      },
+      {
+        "message": "CCBBA",
+        "label": "stress-1",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 20,
+        "within_one_sample": true
+      },
+      {
+        "message": "ADBACDADDCD",
+        "label": "stress-2",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 44,
+        "within_one_sample": true
+      },
+      {
+        "message": "ABABCBABDAACCCA",
+        "label": "stress-3",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 60,
+        "within_one_sample": true
+      },
+      {
+        "message": "DBBCCCDBBDDBADCDCADBBDCBDBAACC",
+        "label": "stress-4",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 120,
+        "within_one_sample": true
+      }
+    ]
+  },
+  {
+    "seed": 102008,
+    "source_sha256": "6efe1b7a8c5f5c0bcf9a70cf71076b0f8ac6ac3795b564d0625fd77646b7631c",
+    "compiled": true,
+    "checks": [
+      {
+        "message": "BAAD",
+        "label": "development-0",
+        "audio": false,
+        "visual": false,
+        "max_time_error_ms": null,
+        "same_bits": false,
+        "events": 0,
+        "within_one_sample": false
+      },
+      {
+        "message": "CCBBABAAADBAACADABACDDDACDDABCDAA",
+        "label": "development-1",
+        "audio": false,
+        "visual": false,
+        "max_time_error_ms": null,
+        "same_bits": false,
+        "events": 0,
+        "within_one_sample": false
+      }
+    ]
+  },
+  {
+    "seed": 102009,
+    "source_sha256": "e85ebfb5b365c3ab3fa57fb5adbff15921cb809d572eafd5372edf9566558a29",
+    "compiled": true,
+    "checks": [
+      {
+        "message": "DDCA",
+        "label": "development-0",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 16,
+        "within_one_sample": true
+      },
+      {
+        "message": "AAADCDDDADCABBCDACCDDABACBCADCBDBBAABCDAB",
+        "label": "development-1",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 164,
+        "within_one_sample": true
+      },
+      {
+        "message": "A",
+        "label": "sealed-0",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 4,
+        "within_one_sample": true
+      },
+      {
+        "message": "BD",
+        "label": "sealed-1",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 8,
+        "within_one_sample": true
+      },
+      {
+        "message": "BACCCAACA",
+        "label": "sealed-2",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 36,
+        "within_one_sample": true
+      },
+      {
+        "message": "CDBCBCCDCAADCCAAA",
+        "label": "sealed-3",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 68,
+        "within_one_sample": true
+      },
+      {
+        "message": "DAD",
+        "label": "stress-0",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 12,
+        "within_one_sample": true
+      },
+      {
+        "message": "BACAD",
+        "label": "stress-1",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 20,
+        "within_one_sample": true
+      },
+      {
+        "message": "ACBDDBDBDDD",
+        "label": "stress-2",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 44,
+        "within_one_sample": true
+      },
+      {
+        "message": "BDBBBBAABDDCBAD",
+        "label": "stress-3",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 60,
+        "within_one_sample": true
+      },
+      {
+        "message": "ABAABACCCBAADBBDBDDACBAADABBBDCACAABCCADA",
+        "label": "stress-4",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 164,
+        "within_one_sample": true
+      }
+    ]
+  },
+  {
+    "seed": 102010,
+    "source_sha256": "f3df392df5707f3778a156bd1636dc54ffe7b898cc6f66e6e52b861924871ea1",
+    "compiled": true,
+    "checks": [
+      {
+        "message": "CCBA",
+        "label": "development-0",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 16,
+        "within_one_sample": true
+      },
+      {
+        "message": "DDBBDDCDDADBCDDABABBCBCCACACCDDAABBAD",
+        "label": "development-1",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 148,
+        "within_one_sample": true
+      },
+      {
+        "message": "C",
+        "label": "sealed-0",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 4,
+        "within_one_sample": true
+      },
+      {
+        "message": "CC",
+        "label": "sealed-1",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 8,
+        "within_one_sample": true
+      },
+      {
+        "message": "CDDCDDCAB",
+        "label": "sealed-2",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 36,
+        "within_one_sample": true
+      },
+      {
+        "message": "DAACBDBCBCCDCCACA",
+        "label": "sealed-3",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 68,
+        "within_one_sample": true
+      },
+      {
+        "message": "AAD",
+        "label": "stress-0",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 12,
+        "within_one_sample": true
+      },
+      {
+        "message": "AADCC",
+        "label": "stress-1",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 20,
+        "within_one_sample": true
+      },
+      {
+        "message": "DDBAAACBDCC",
+        "label": "stress-2",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 44,
+        "within_one_sample": true
+      },
+      {
+        "message": "CACCADCACDBABAC",
+        "label": "stress-3",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 60,
+        "within_one_sample": true
+      },
+      {
+        "message": "CCCDBABBADADBCDCBDDDBCCBAABCACBBCBADC",
+        "label": "stress-4",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 148,
+        "within_one_sample": true
+      }
+    ]
+  },
+  {
+    "seed": 102011,
+    "source_sha256": "3ae7be882fa016c4a09b9bde6293b3f15378730f577b49e4642719564c5f9674",
+    "compiled": true,
+    "checks": [
+      {
+        "message": "BACA",
+        "label": "development-0",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 16,
+        "within_one_sample": true
+      },
+      {
+        "message": "DCCABACACACBAABBCADBCDCDAADCADADCADDBBB",
+        "label": "development-1",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 156,
+        "within_one_sample": true
+      },
+      {
+        "message": "A",
+        "label": "sealed-0",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 4,
+        "within_one_sample": true
+      },
+      {
+        "message": "AC",
+        "label": "sealed-1",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 8,
+        "within_one_sample": true
+      },
+      {
+        "message": "DBDBAADAD",
+        "label": "sealed-2",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 36,
+        "within_one_sample": true
+      },
+      {
+        "message": "CDDBBBAABAABABDDB",
+        "label": "sealed-3",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 68,
+        "within_one_sample": true
+      },
+      {
+        "message": "ACC",
+        "label": "stress-0",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 12,
+        "within_one_sample": true
+      },
+      {
+        "message": "ABDAC",
+        "label": "stress-1",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 20,
+        "within_one_sample": true
+      },
+      {
+        "message": "CBCDACABADB",
+        "label": "stress-2",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 44,
+        "within_one_sample": true
+      },
+      {
+        "message": "CDCBBCCCAAADCAD",
+        "label": "stress-3",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 60,
+        "within_one_sample": true
+      },
+      {
+        "message": "CDBCCCBABBDBDDDCACBAABDBCAADDBCDCCAACCD",
+        "label": "stress-4",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 156,
+        "within_one_sample": true
+      }
+    ]
+  },
+  {
+    "seed": 102012,
+    "source_sha256": "2fc3aee14ec47d2867b79954858f453c6fa2c80527ac4e776caf30debb23d286",
+    "compiled": true,
+    "checks": [
+      {
+        "message": "ABDB",
+        "label": "development-0",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 16,
+        "within_one_sample": true
+      },
+      {
+        "message": "ADBCCDBBBBBACBDCCAABBCDADACBADDCCDC",
+        "label": "development-1",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 140,
+        "within_one_sample": true
+      },
+      {
+        "message": "D",
+        "label": "sealed-0",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 4,
+        "within_one_sample": true
+      },
+      {
+        "message": "CD",
+        "label": "sealed-1",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 8,
+        "within_one_sample": true
+      },
+      {
+        "message": "CBAAABDDC",
+        "label": "sealed-2",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 36,
+        "within_one_sample": true
+      },
+      {
+        "message": "CABDABDCAACCDAAAB",
+        "label": "sealed-3",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 68,
+        "within_one_sample": true
+      },
+      {
+        "message": "BAB",
+        "label": "stress-0",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 12,
+        "within_one_sample": true
+      },
+      {
+        "message": "DDBBD",
+        "label": "stress-1",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 20,
+        "within_one_sample": true
+      },
+      {
+        "message": "ADDACBDDDDA",
+        "label": "stress-2",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 44,
+        "within_one_sample": true
+      },
+      {
+        "message": "BBCBBACBCBDACDC",
+        "label": "stress-3",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 60,
+        "within_one_sample": true
+      },
+      {
+        "message": "ADCABBADAABBADCCADACBDBDBADCBBADBDD",
+        "label": "stress-4",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 140,
+        "within_one_sample": true
+      }
+    ]
+  },
+  {
+    "seed": 102013,
+    "source_sha256": "c06b636b2efbbcdd70cd292fbb832c6fbd3f96de8ab746f8e9bf02b2a4f190f4",
+    "compiled": true,
+    "checks": [
+      {
+        "message": "ADBB",
+        "label": "development-0",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 16,
+        "within_one_sample": true
+      },
+      {
+        "message": "CDDBDACDADBBDACDDDAAABAABBDABBCBBD",
+        "label": "development-1",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 136,
+        "within_one_sample": true
+      },
+      {
+        "message": "B",
+        "label": "sealed-0",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 4,
+        "within_one_sample": true
+      },
+      {
+        "message": "AB",
+        "label": "sealed-1",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 8,
+        "within_one_sample": true
+      },
+      {
+        "message": "BACBCADAD",
+        "label": "sealed-2",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 36,
+        "within_one_sample": true
+      },
+      {
+        "message": "BBBADAAACADABDCBA",
+        "label": "sealed-3",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 68,
+        "within_one_sample": true
+      },
+      {
+        "message": "BAD",
+        "label": "stress-0",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 12,
+        "within_one_sample": true
+      },
+      {
+        "message": "DCBBC",
+        "label": "stress-1",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 20,
+        "within_one_sample": true
+      },
+      {
+        "message": "ADBACDBCCCB",
+        "label": "stress-2",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 44,
+        "within_one_sample": true
+      },
+      {
+        "message": "BCACBDACBACBACB",
+        "label": "stress-3",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 60,
+        "within_one_sample": true
+      },
+      {
+        "message": "DCCDADBAAACDABABBDABBDDDDAABDBDBCA",
+        "label": "stress-4",
+        "audio": true,
+        "visual": true,
+        "max_time_error_ms": 0.0,
+        "same_bits": true,
+        "events": 136,
+        "within_one_sample": true
+      }
+    ]
+  }
+]

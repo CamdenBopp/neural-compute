@@ -1,0 +1,902 @@
+[
+  {
+    "seed": 102000,
+    "split": "train",
+    "qualified": true,
+    "conditions": {
+      "audio": {
+        "original": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/train/102000/attempt-0/program.wasm",
+          "module_sha256": "a3c9aaad919310c81e96a4d495d9c982db523e97d3fecdb10869e70e01fcc987",
+          "core_bytes": 10651,
+          "module_bytes": 34312,
+          "body_offset": 5227,
+          "body_bytes": 2558,
+          "body_sha256": "9746c37c52f66a3921aab7487788759840ccfe91517b6496abff7204a65098fc",
+          "instructions": 1077,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/train/102000/attempt-0/candidate.c",
+          "source_sha256": "8b7bb515ebcf18b23ac78932dc50198efcf0f5ca1a435485a84740c87c4fb588",
+          "backend_sha256": "7bcd5d7298beba119eb0784516e1fac5f6c0ab82c4f6911c0c8de75346a49103"
+        },
+        "noinline": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102000/audio/recompiled/program.wasm",
+          "module_sha256": "1b5c47489177cd5b60c99a18b18b3ec835dc17e0913c30548a3998e315949f5f",
+          "core_bytes": 8794,
+          "module_bytes": 25471,
+          "body_offset": 5547,
+          "body_bytes": 381,
+          "body_sha256": "671ee7525084c0946a8f833aa835cd33473af934047456893ed9e47481584fa5",
+          "instructions": 150,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102000/audio/recompiled/candidate.c",
+          "source_sha256": "8b7bb515ebcf18b23ac78932dc50198efcf0f5ca1a435485a84740c87c4fb588",
+          "backend_sha256": "5740063dd3b60f04e456352e5b606b3dcebc38d5f872f04f8363bb32f8963efc"
+        },
+        "probe": {
+          "message": "ADDD",
+          "passed": true,
+          "media_matches": true,
+          "media_files": 3
+        }
+      },
+      "visual": {
+        "original": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/portable-source/102000/program.wasm",
+          "module_sha256": "459dafce775e58b91136743c6d5186ca99b81614ceaf41d7b1636109c6d5cbe4",
+          "core_bytes": 2222,
+          "module_bytes": 11747,
+          "body_offset": 1794,
+          "body_bytes": 412,
+          "body_sha256": "b97bc64a349420d795427865181a7d2c0596cdf90ad1fd9d74344b133b02bb75",
+          "instructions": 149,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/portable-source/102000/candidate.c",
+          "source_sha256": "8b7bb515ebcf18b23ac78932dc50198efcf0f5ca1a435485a84740c87c4fb588",
+          "backend_sha256": "e0f34428db328988ba6b17ab47fe027bbd6de0f878805f52e1a5a1401874007e"
+        },
+        "noinline": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102000/visual/recompiled/program.wasm",
+          "module_sha256": "c40debb08cf4acc71e4dbbbd39c360477627af2f08dd68aa2a58ea6220fcc53d",
+          "core_bytes": 2256,
+          "module_bytes": 10544,
+          "body_offset": 1859,
+          "body_bytes": 381,
+          "body_sha256": "7f80e47f569b9cbcfb15bec57baff1d50dba3d06ca8e84b969fee1abb422fa12",
+          "instructions": 150,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102000/visual/recompiled/candidate.c",
+          "source_sha256": "8b7bb515ebcf18b23ac78932dc50198efcf0f5ca1a435485a84740c87c4fb588",
+          "backend_sha256": "88088b35a1301ec0adf422cb09d45d23ba25c0315c1f3a6fec59bf89310511e2"
+        },
+        "probe": {
+          "message": "ADDD",
+          "passed": true,
+          "media_matches": true,
+          "media_files": 35
+        }
+      }
+    }
+  },
+  {
+    "seed": 102002,
+    "split": "train",
+    "qualified": true,
+    "conditions": {
+      "audio": {
+        "original": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/train/102002/attempt-0/program.wasm",
+          "module_sha256": "24f89e9975340e21909f31077b31ad4a421ff4bd0c9ea9817dec82aa576f7677",
+          "core_bytes": 10659,
+          "module_bytes": 34355,
+          "body_offset": 5227,
+          "body_bytes": 2566,
+          "body_sha256": "491ae533cbf125645105f7afba78e2547140ace0faf29f5da1be55b2739e748f",
+          "instructions": 1081,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/train/102002/attempt-0/candidate.c",
+          "source_sha256": "a0bd3e4627f5cd7004768d422cb96bf58e4fd5b8c4db7a385c22b010920853a9",
+          "backend_sha256": "7bcd5d7298beba119eb0784516e1fac5f6c0ab82c4f6911c0c8de75346a49103"
+        },
+        "noinline": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102002/audio/recompiled/program.wasm",
+          "module_sha256": "53e6e8741f190d45a3d1701ef367c837f9cdc3460c877374766c947080b902f1",
+          "core_bytes": 8799,
+          "module_bytes": 25484,
+          "body_offset": 5547,
+          "body_bytes": 386,
+          "body_sha256": "20cddb50fbd44f73dc9603200f0e8afb9a8647e1ad8499f80bfeee7741ebfa5f",
+          "instructions": 152,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102002/audio/recompiled/candidate.c",
+          "source_sha256": "a0bd3e4627f5cd7004768d422cb96bf58e4fd5b8c4db7a385c22b010920853a9",
+          "backend_sha256": "5740063dd3b60f04e456352e5b606b3dcebc38d5f872f04f8363bb32f8963efc"
+        },
+        "probe": {
+          "message": "CAAD",
+          "passed": true,
+          "media_matches": true,
+          "media_files": 3
+        }
+      },
+      "visual": {
+        "original": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/portable-source/102002/program.wasm",
+          "module_sha256": "2bc7cd2c6dbd56445e2a6ebc852f0e5319428d0893d374b1e9b7900d516a9824",
+          "core_bytes": 2183,
+          "module_bytes": 11297,
+          "body_offset": 1794,
+          "body_bytes": 373,
+          "body_sha256": "f20b7c3b258a20ee580776236b56261d02bdf18253e0d82fd9aa27d067cf6b91",
+          "instructions": 141,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/portable-source/102002/candidate.c",
+          "source_sha256": "a0bd3e4627f5cd7004768d422cb96bf58e4fd5b8c4db7a385c22b010920853a9",
+          "backend_sha256": "e0f34428db328988ba6b17ab47fe027bbd6de0f878805f52e1a5a1401874007e"
+        },
+        "noinline": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102002/visual/recompiled/program.wasm",
+          "module_sha256": "9ff944208bf20ff79554e8acd6ac1edc6f9c80ad2392349340530b7862e75d5a",
+          "core_bytes": 2261,
+          "module_bytes": 10557,
+          "body_offset": 1859,
+          "body_bytes": 386,
+          "body_sha256": "ea2cbeae72b382e48c987219588e0e052a18052c7b612f17f42266c1b5de9864",
+          "instructions": 152,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102002/visual/recompiled/candidate.c",
+          "source_sha256": "a0bd3e4627f5cd7004768d422cb96bf58e4fd5b8c4db7a385c22b010920853a9",
+          "backend_sha256": "88088b35a1301ec0adf422cb09d45d23ba25c0315c1f3a6fec59bf89310511e2"
+        },
+        "probe": {
+          "message": "CAAD",
+          "passed": true,
+          "media_matches": true,
+          "media_files": 35
+        }
+      }
+    }
+  },
+  {
+    "seed": 102003,
+    "split": "train",
+    "qualified": true,
+    "conditions": {
+      "audio": {
+        "original": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/train/102003/attempt-0/program.wasm",
+          "module_sha256": "5692ec546cc1d0ce79470055bb266f11a4293a4bd0df362cec65acc103720075",
+          "core_bytes": 10677,
+          "module_bytes": 34680,
+          "body_offset": 5227,
+          "body_bytes": 2584,
+          "body_sha256": "5026ea870adf25bd9dad43fe26061a02b99527fb9c9dbcca78d2e83823c26897",
+          "instructions": 1088,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/train/102003/attempt-0/candidate.c",
+          "source_sha256": "f346c03207abe4bb81c58a2b1930fee25df3676181abe41d208ae17f0aa00e18",
+          "backend_sha256": "7bcd5d7298beba119eb0784516e1fac5f6c0ab82c4f6911c0c8de75346a49103"
+        },
+        "noinline": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102003/audio/recompiled/program.wasm",
+          "module_sha256": "07cbfcf7b71939ef12afaf77394f2c1bf2bb33c886f32f81574f15091166830c",
+          "core_bytes": 8802,
+          "module_bytes": 25492,
+          "body_offset": 5547,
+          "body_bytes": 389,
+          "body_sha256": "9edb5403cbbb0bacc34aeb6de5d5ab90ce47345b3d8e2e8cbc8457727aa19710",
+          "instructions": 154,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102003/audio/recompiled/candidate.c",
+          "source_sha256": "f346c03207abe4bb81c58a2b1930fee25df3676181abe41d208ae17f0aa00e18",
+          "backend_sha256": "5740063dd3b60f04e456352e5b606b3dcebc38d5f872f04f8363bb32f8963efc"
+        },
+        "probe": {
+          "message": "BDAC",
+          "passed": true,
+          "media_matches": true,
+          "media_files": 3
+        }
+      },
+      "visual": {
+        "original": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/portable-source/102003/program.wasm",
+          "module_sha256": "a7fb8074b4a69bb5b83d28ae51397eec42ac848b2e11dc0bd8d7b599418ed535",
+          "core_bytes": 2186,
+          "module_bytes": 11336,
+          "body_offset": 1794,
+          "body_bytes": 376,
+          "body_sha256": "b5db1bdbafffcd17dcc104ff0d9c6c2780ab3d179037055da17fcf2be3686ccc",
+          "instructions": 143,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/portable-source/102003/candidate.c",
+          "source_sha256": "f346c03207abe4bb81c58a2b1930fee25df3676181abe41d208ae17f0aa00e18",
+          "backend_sha256": "e0f34428db328988ba6b17ab47fe027bbd6de0f878805f52e1a5a1401874007e"
+        },
+        "noinline": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102003/visual/recompiled/program.wasm",
+          "module_sha256": "96cfe3d714098c7796db99ae73609e4717b3326d2828a81a76d84973bb59dae5",
+          "core_bytes": 2264,
+          "module_bytes": 10565,
+          "body_offset": 1859,
+          "body_bytes": 389,
+          "body_sha256": "a51fa0b9a44539ded0dd9fe0c1978b8de1774a8f0f8185d7a4ba3123a3f0f629",
+          "instructions": 154,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102003/visual/recompiled/candidate.c",
+          "source_sha256": "f346c03207abe4bb81c58a2b1930fee25df3676181abe41d208ae17f0aa00e18",
+          "backend_sha256": "88088b35a1301ec0adf422cb09d45d23ba25c0315c1f3a6fec59bf89310511e2"
+        },
+        "probe": {
+          "message": "BDAC",
+          "passed": true,
+          "media_matches": true,
+          "media_files": 35
+        }
+      }
+    }
+  },
+  {
+    "seed": 102004,
+    "split": "train",
+    "qualified": true,
+    "conditions": {
+      "audio": {
+        "original": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/train/102004/attempt-0/program.wasm",
+          "module_sha256": "bedbfbd89693b0233c64f63a81691c6cad84db8255e7110c66a59b79f0fb1771",
+          "core_bytes": 10662,
+          "module_bytes": 34393,
+          "body_offset": 5227,
+          "body_bytes": 2569,
+          "body_sha256": "373ee0497880bb25c7612a52c401cbf84367811ba6027df358c69a72882d3374",
+          "instructions": 1083,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/train/102004/attempt-0/candidate.c",
+          "source_sha256": "bb7ea57cf015223634cb0c1ed5f034fd61c0f424af2f835a5b11c0b19df2c114",
+          "backend_sha256": "7bcd5d7298beba119eb0784516e1fac5f6c0ab82c4f6911c0c8de75346a49103"
+        },
+        "noinline": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102004/audio/recompiled/program.wasm",
+          "module_sha256": "8a7e097cda0e7fb80351d0cbe1aafaab2dd75a492c4a45da915f42d50d69d0a6",
+          "core_bytes": 8675,
+          "module_bytes": 25004,
+          "body_offset": 5547,
+          "body_bytes": 262,
+          "body_sha256": "a40df5a8428823598a5f7d06e10a9e45a89c07097eafa73dfd52303beaabe2fe",
+          "instructions": 115,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102004/audio/recompiled/candidate.c",
+          "source_sha256": "bb7ea57cf015223634cb0c1ed5f034fd61c0f424af2f835a5b11c0b19df2c114",
+          "backend_sha256": "5740063dd3b60f04e456352e5b606b3dcebc38d5f872f04f8363bb32f8963efc"
+        },
+        "probe": {
+          "message": "CDCC",
+          "passed": true,
+          "media_matches": true,
+          "media_files": 3
+        }
+      },
+      "visual": {
+        "original": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/portable-source/102004/program.wasm",
+          "module_sha256": "ab46d8d4fae026823b4463b3bebe66293bf9e43e35556a9e9eec4606330e61a8",
+          "core_bytes": 2107,
+          "module_bytes": 10252,
+          "body_offset": 1794,
+          "body_bytes": 297,
+          "body_sha256": "d3ef776ba317a0824c10ca9e6708e0c8a340544e5b4167855538615f80cde72b",
+          "instructions": 120,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/portable-source/102004/candidate.c",
+          "source_sha256": "bb7ea57cf015223634cb0c1ed5f034fd61c0f424af2f835a5b11c0b19df2c114",
+          "backend_sha256": "e0f34428db328988ba6b17ab47fe027bbd6de0f878805f52e1a5a1401874007e"
+        },
+        "noinline": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102004/visual/recompiled/program.wasm",
+          "module_sha256": "341d70e9236b73854c7d18eaecee8f1687c1caf4b9b27ca71aa628aed1d4f7d5",
+          "core_bytes": 2137,
+          "module_bytes": 10077,
+          "body_offset": 1859,
+          "body_bytes": 262,
+          "body_sha256": "d8c665492c054c7fd1c16d54764d07f0b3c26f19a8561e1488f44661b4f17a4b",
+          "instructions": 115,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102004/visual/recompiled/candidate.c",
+          "source_sha256": "bb7ea57cf015223634cb0c1ed5f034fd61c0f424af2f835a5b11c0b19df2c114",
+          "backend_sha256": "88088b35a1301ec0adf422cb09d45d23ba25c0315c1f3a6fec59bf89310511e2"
+        },
+        "probe": {
+          "message": "CDCC",
+          "passed": true,
+          "media_matches": true,
+          "media_files": 35
+        }
+      }
+    }
+  },
+  {
+    "seed": 102006,
+    "split": "train",
+    "qualified": false,
+    "conditions": {
+      "audio": {
+        "original": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/train/102006/attempt-0/program.wasm",
+          "module_sha256": "236b48d08f59e381bc602abf3a0c70f996a11bd83a650b99b8d3f6561936422f",
+          "core_bytes": 10520,
+          "module_bytes": 32383,
+          "body_offset": 5227,
+          "body_bytes": 2427,
+          "body_sha256": "13f493de9cf7a15652b660b43647a5b515c548b12e5889bc683ea90f3abe3f34",
+          "instructions": 1013,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/train/102006/attempt-0/candidate.c",
+          "source_sha256": "ad7dfc7e50bcc8061ffc3fbcf05ea04dfe968f3499f07079a38bd057f74e8291",
+          "backend_sha256": "7bcd5d7298beba119eb0784516e1fac5f6c0ab82c4f6911c0c8de75346a49103"
+        },
+        "noinline": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102006/audio/recompiled/program.wasm",
+          "module_sha256": "cc004eaeaf9bea3ee562444faf6b576e48135a070be9b6e62bf595c24c693209",
+          "core_bytes": 8700,
+          "module_bytes": 24909,
+          "body_offset": 5547,
+          "body_bytes": 220,
+          "body_sha256": "c48fbc710763829817859862882b03fa060a63268260adf911778bdcd9b8923f",
+          "instructions": 84,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102006/audio/recompiled/candidate.c",
+          "source_sha256": "ad7dfc7e50bcc8061ffc3fbcf05ea04dfe968f3499f07079a38bd057f74e8291",
+          "backend_sha256": "5740063dd3b60f04e456352e5b606b3dcebc38d5f872f04f8363bb32f8963efc"
+        },
+        "probe": {
+          "message": "ACDB",
+          "passed": false,
+          "media_matches": true,
+          "media_files": 3
+        }
+      },
+      "visual": {
+        "original": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/portable-source/102006/program.wasm",
+          "module_sha256": "81cf85096a421a547aebdc13edc5aa73529830712e92d628970eefa947b4f5ff",
+          "core_bytes": 2141,
+          "module_bytes": 10156,
+          "body_offset": 1794,
+          "body_bytes": 264,
+          "body_sha256": "ce9e3f9927ab42d2aecf423e94c609a321b84ac4a240b87256c63a0b759dab06",
+          "instructions": 94,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/portable-source/102006/candidate.c",
+          "source_sha256": "ad7dfc7e50bcc8061ffc3fbcf05ea04dfe968f3499f07079a38bd057f74e8291",
+          "backend_sha256": "e0f34428db328988ba6b17ab47fe027bbd6de0f878805f52e1a5a1401874007e"
+        },
+        "noinline": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102006/visual/recompiled/program.wasm",
+          "module_sha256": "0ff6549b19b2705d95f2012dc807061dd351ae411209a8fb9463edbc1a6fff3d",
+          "core_bytes": 2162,
+          "module_bytes": 9982,
+          "body_offset": 1859,
+          "body_bytes": 220,
+          "body_sha256": "9f6b507c505838b93561f5b287268aff448b11aa7fa8dca00904f28f557498ca",
+          "instructions": 84,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102006/visual/recompiled/candidate.c",
+          "source_sha256": "ad7dfc7e50bcc8061ffc3fbcf05ea04dfe968f3499f07079a38bd057f74e8291",
+          "backend_sha256": "88088b35a1301ec0adf422cb09d45d23ba25c0315c1f3a6fec59bf89310511e2"
+        },
+        "probe": {
+          "message": "ACDB",
+          "passed": false,
+          "media_matches": true,
+          "media_files": 35
+        }
+      }
+    }
+  },
+  {
+    "seed": 102007,
+    "split": "train",
+    "qualified": true,
+    "conditions": {
+      "audio": {
+        "original": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/train/102007/attempt-0/program.wasm",
+          "module_sha256": "49956a6b7603231c2e37a30489219b1e3a2573c6b172972f6fc6d83f0bc0f5a7",
+          "core_bytes": 10666,
+          "module_bytes": 34663,
+          "body_offset": 5227,
+          "body_bytes": 2573,
+          "body_sha256": "667d220b1a06537fcdf02a43bdf86bc2c19509abe1a00322bec32d007826223f",
+          "instructions": 1082,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/train/102007/attempt-0/candidate.c",
+          "source_sha256": "7a7c40c3c92c7d00e58c48df998b7b1ea6d3257e610b016de24bb92fad236b31",
+          "backend_sha256": "7bcd5d7298beba119eb0784516e1fac5f6c0ab82c4f6911c0c8de75346a49103"
+        },
+        "noinline": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102007/audio/recompiled/program.wasm",
+          "module_sha256": "c8c210b0103cc932833d3116147eee28d42b2c2f03ee5b70d6f8c2144d94e59f",
+          "core_bytes": 8814,
+          "module_bytes": 25479,
+          "body_offset": 5547,
+          "body_bytes": 401,
+          "body_sha256": "4a3c9d87e2649f2f4581682a4fa335b264b31222a3aed7a23f58cc59239cbae2",
+          "instructions": 152,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102007/audio/recompiled/candidate.c",
+          "source_sha256": "7a7c40c3c92c7d00e58c48df998b7b1ea6d3257e610b016de24bb92fad236b31",
+          "backend_sha256": "5740063dd3b60f04e456352e5b606b3dcebc38d5f872f04f8363bb32f8963efc"
+        },
+        "probe": {
+          "message": "DCBA",
+          "passed": true,
+          "media_matches": true,
+          "media_files": 3
+        }
+      },
+      "visual": {
+        "original": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/portable-source/102007/program.wasm",
+          "module_sha256": "6cf03d6e5fd3e525a31a02fffac11ab619af7772b6c8ca64384836f1486fe028",
+          "core_bytes": 2180,
+          "module_bytes": 11247,
+          "body_offset": 1794,
+          "body_bytes": 370,
+          "body_sha256": "81754011d343f3060ddc8c7825b5ea883fe621e96bf57b64a7750ca6b2f4b1e9",
+          "instructions": 135,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/portable-source/102007/candidate.c",
+          "source_sha256": "7a7c40c3c92c7d00e58c48df998b7b1ea6d3257e610b016de24bb92fad236b31",
+          "backend_sha256": "e0f34428db328988ba6b17ab47fe027bbd6de0f878805f52e1a5a1401874007e"
+        },
+        "noinline": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102007/visual/recompiled/program.wasm",
+          "module_sha256": "e0f7fb83f7202e558224f173395f3470069797f9c877b9849ae8a19091efc085",
+          "core_bytes": 2276,
+          "module_bytes": 10552,
+          "body_offset": 1859,
+          "body_bytes": 401,
+          "body_sha256": "af40db9c4b241e328f61b78c695cda15cbbf000034b041f9959479d53f8d469a",
+          "instructions": 152,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102007/visual/recompiled/candidate.c",
+          "source_sha256": "7a7c40c3c92c7d00e58c48df998b7b1ea6d3257e610b016de24bb92fad236b31",
+          "backend_sha256": "88088b35a1301ec0adf422cb09d45d23ba25c0315c1f3a6fec59bf89310511e2"
+        },
+        "probe": {
+          "message": "DCBA",
+          "passed": true,
+          "media_matches": true,
+          "media_files": 35
+        }
+      }
+    }
+  },
+  {
+    "seed": 102008,
+    "split": "train",
+    "qualified": false,
+    "conditions": {
+      "audio": {
+        "original": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/train/102008/attempt-0/program.wasm",
+          "module_sha256": "25bbc292dbe87fddde2343b6f7f6f7c1024bfddcc31901612a92d181fbd49028",
+          "core_bytes": 10604,
+          "module_bytes": 33627,
+          "body_offset": 5227,
+          "body_bytes": 2511,
+          "body_sha256": "c6997aef53e73286d638e92f43d6dbeea6b7bc2525e204c5de8f3677979b7f34",
+          "instructions": 1048,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/train/102008/attempt-0/candidate.c",
+          "source_sha256": "6efe1b7a8c5f5c0bcf9a70cf71076b0f8ac6ac3795b564d0625fd77646b7631c",
+          "backend_sha256": "7bcd5d7298beba119eb0784516e1fac5f6c0ab82c4f6911c0c8de75346a49103"
+        },
+        "noinline": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102008/audio/recompiled/program.wasm",
+          "module_sha256": "07dad000aa0c67c4e058d1cc7a9cc943bab08e593be2bf0de2723f296f049fe7",
+          "core_bytes": 8698,
+          "module_bytes": 25024,
+          "body_offset": 5547,
+          "body_bytes": 285,
+          "body_sha256": "1f3edc03ae199485f04a0db257ed4be94e7207d2d28def36d512d1bfa8475464",
+          "instructions": 125,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102008/audio/recompiled/candidate.c",
+          "source_sha256": "6efe1b7a8c5f5c0bcf9a70cf71076b0f8ac6ac3795b564d0625fd77646b7631c",
+          "backend_sha256": "5740063dd3b60f04e456352e5b606b3dcebc38d5f872f04f8363bb32f8963efc"
+        },
+        "probe": {
+          "message": "BAAD",
+          "passed": false,
+          "media_matches": true,
+          "media_files": 3
+        }
+      },
+      "visual": {
+        "original": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/portable-source/102008/program.wasm",
+          "module_sha256": "dbb0e97eb625403d5ec89bbe2f472b6f8f663b06cd4e809c40055da519a1d120",
+          "core_bytes": 2130,
+          "module_bytes": 10263,
+          "body_offset": 1794,
+          "body_bytes": 320,
+          "body_sha256": "f2ac4533a02eaacbd0fbdbd20992c1255f8da1300f131c8cd00630a689520e28",
+          "instructions": 130,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/portable-source/102008/candidate.c",
+          "source_sha256": "6efe1b7a8c5f5c0bcf9a70cf71076b0f8ac6ac3795b564d0625fd77646b7631c",
+          "backend_sha256": "e0f34428db328988ba6b17ab47fe027bbd6de0f878805f52e1a5a1401874007e"
+        },
+        "noinline": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102008/visual/recompiled/program.wasm",
+          "module_sha256": "3e43e40dc100b6e0be1b00e38f95aac3a340f05aeecc01e778de6712f4ad4256",
+          "core_bytes": 2160,
+          "module_bytes": 10097,
+          "body_offset": 1859,
+          "body_bytes": 285,
+          "body_sha256": "1a178b26b5f952a8239e2af14df9e00a6c6e5c464aa2e32b161b74775a67d20b",
+          "instructions": 125,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102008/visual/recompiled/candidate.c",
+          "source_sha256": "6efe1b7a8c5f5c0bcf9a70cf71076b0f8ac6ac3795b564d0625fd77646b7631c",
+          "backend_sha256": "88088b35a1301ec0adf422cb09d45d23ba25c0315c1f3a6fec59bf89310511e2"
+        },
+        "probe": {
+          "message": "BAAD",
+          "passed": false,
+          "media_matches": true,
+          "media_files": 35
+        }
+      }
+    }
+  },
+  {
+    "seed": 102009,
+    "split": "train",
+    "qualified": true,
+    "conditions": {
+      "audio": {
+        "original": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/train/102009/attempt-0/program.wasm",
+          "module_sha256": "246e28cdef54020ba60e77fdd50532e652dfe2251a405bb71bde92351521b94d",
+          "core_bytes": 10658,
+          "module_bytes": 34761,
+          "body_offset": 5227,
+          "body_bytes": 2565,
+          "body_sha256": "6b27f3d606dbd2341ed4cb147e7dab04f3c67769daa9b61bda7003edaf096cf8",
+          "instructions": 1081,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/train/102009/attempt-0/candidate.c",
+          "source_sha256": "e85ebfb5b365c3ab3fa57fb5adbff15921cb809d572eafd5372edf9566558a29",
+          "backend_sha256": "7bcd5d7298beba119eb0784516e1fac5f6c0ab82c4f6911c0c8de75346a49103"
+        },
+        "noinline": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102009/audio/recompiled/program.wasm",
+          "module_sha256": "dfe51ab1127139ed89bf2fc289d86d7de09520ac2a698506e5e36e33897cc963",
+          "core_bytes": 8802,
+          "module_bytes": 25483,
+          "body_offset": 5547,
+          "body_bytes": 389,
+          "body_sha256": "09b141f4d523357a0b4a2228f78c7fb79670812059bd4289dec0c43eae847649",
+          "instructions": 154,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102009/audio/recompiled/candidate.c",
+          "source_sha256": "e85ebfb5b365c3ab3fa57fb5adbff15921cb809d572eafd5372edf9566558a29",
+          "backend_sha256": "5740063dd3b60f04e456352e5b606b3dcebc38d5f872f04f8363bb32f8963efc"
+        },
+        "probe": {
+          "message": "DDCA",
+          "passed": true,
+          "media_matches": true,
+          "media_files": 3
+        }
+      },
+      "visual": {
+        "original": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/portable-source/102009/program.wasm",
+          "module_sha256": "536b6e3d3cd699a40ee70849690291a071ef8e3f3121b3ee6f8760a1ac7bfc30",
+          "core_bytes": 2180,
+          "module_bytes": 11288,
+          "body_offset": 1794,
+          "body_bytes": 370,
+          "body_sha256": "0bafd97652d6a79a7835a3d1b54473383e1a81a9de3f2de7f049d1b08e8f9266",
+          "instructions": 140,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/portable-source/102009/candidate.c",
+          "source_sha256": "e85ebfb5b365c3ab3fa57fb5adbff15921cb809d572eafd5372edf9566558a29",
+          "backend_sha256": "e0f34428db328988ba6b17ab47fe027bbd6de0f878805f52e1a5a1401874007e"
+        },
+        "noinline": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102009/visual/recompiled/program.wasm",
+          "module_sha256": "a09857a8114bded2ad95df39c61e7711752a3b6bd53fedb46042159595ca6555",
+          "core_bytes": 2264,
+          "module_bytes": 10556,
+          "body_offset": 1859,
+          "body_bytes": 389,
+          "body_sha256": "0f4c60debebdcc2993a47e98bbddc23aec8c5030e0b01d6d4c5f8e905a81fe57",
+          "instructions": 154,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102009/visual/recompiled/candidate.c",
+          "source_sha256": "e85ebfb5b365c3ab3fa57fb5adbff15921cb809d572eafd5372edf9566558a29",
+          "backend_sha256": "88088b35a1301ec0adf422cb09d45d23ba25c0315c1f3a6fec59bf89310511e2"
+        },
+        "probe": {
+          "message": "DDCA",
+          "passed": true,
+          "media_matches": true,
+          "media_files": 35
+        }
+      }
+    }
+  },
+  {
+    "seed": 102010,
+    "split": "valid",
+    "qualified": true,
+    "conditions": {
+      "audio": {
+        "original": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/valid/102010/attempt-0/program.wasm",
+          "module_sha256": "e4fe414239cff1b84dd531ca1739aee2ea5ded3e294648a8ef7cc3c7182488d9",
+          "core_bytes": 10638,
+          "module_bytes": 34691,
+          "body_offset": 5227,
+          "body_bytes": 2545,
+          "body_sha256": "eeb23d338aefc4b030dde4c8ed8b0d6941d4414f2bc721e22945a53aae6f5319",
+          "instructions": 1072,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/valid/102010/attempt-0/candidate.c",
+          "source_sha256": "f3df392df5707f3778a156bd1636dc54ffe7b898cc6f66e6e52b861924871ea1",
+          "backend_sha256": "7bcd5d7298beba119eb0784516e1fac5f6c0ab82c4f6911c0c8de75346a49103"
+        },
+        "noinline": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102010/audio/recompiled/program.wasm",
+          "module_sha256": "78dbc6bb39d0204d940ecf640868e5bbf5b975c5093dec4e2da759284f976a71",
+          "core_bytes": 8798,
+          "module_bytes": 25512,
+          "body_offset": 5547,
+          "body_bytes": 385,
+          "body_sha256": "0b625a0100f30f90e60a52e063427630d554a56812dec1ae6627ba0c1599159d",
+          "instructions": 152,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102010/audio/recompiled/candidate.c",
+          "source_sha256": "f3df392df5707f3778a156bd1636dc54ffe7b898cc6f66e6e52b861924871ea1",
+          "backend_sha256": "5740063dd3b60f04e456352e5b606b3dcebc38d5f872f04f8363bb32f8963efc"
+        },
+        "probe": {
+          "message": "CCBA",
+          "passed": true,
+          "media_matches": true,
+          "media_files": 3
+        }
+      },
+      "visual": {
+        "original": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/portable-source/102010/program.wasm",
+          "module_sha256": "a27f88681f5846e47cff4d5262817b9ac2b261e02844aedc3e35b2906ed6bb0a",
+          "core_bytes": 2172,
+          "module_bytes": 11190,
+          "body_offset": 1794,
+          "body_bytes": 362,
+          "body_sha256": "99aa4f3deb5a4f7371ce5cad84105c2c9dcb6d7da2dc53931be0948116544e34",
+          "instructions": 136,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/portable-source/102010/candidate.c",
+          "source_sha256": "f3df392df5707f3778a156bd1636dc54ffe7b898cc6f66e6e52b861924871ea1",
+          "backend_sha256": "e0f34428db328988ba6b17ab47fe027bbd6de0f878805f52e1a5a1401874007e"
+        },
+        "noinline": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102010/visual/recompiled/program.wasm",
+          "module_sha256": "6f870f69009799921f1974993722d13872fcc101e823acc96f660f39034a915b",
+          "core_bytes": 2260,
+          "module_bytes": 10585,
+          "body_offset": 1859,
+          "body_bytes": 385,
+          "body_sha256": "83637ef5cf91cd115daf18c5e9087cc1294ba424e7070d5df8a3fed31175fc3f",
+          "instructions": 152,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102010/visual/recompiled/candidate.c",
+          "source_sha256": "f3df392df5707f3778a156bd1636dc54ffe7b898cc6f66e6e52b861924871ea1",
+          "backend_sha256": "88088b35a1301ec0adf422cb09d45d23ba25c0315c1f3a6fec59bf89310511e2"
+        },
+        "probe": {
+          "message": "CCBA",
+          "passed": true,
+          "media_matches": true,
+          "media_files": 35
+        }
+      }
+    }
+  },
+  {
+    "seed": 102011,
+    "split": "valid",
+    "qualified": true,
+    "conditions": {
+      "audio": {
+        "original": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/valid/102011/attempt-0/program.wasm",
+          "module_sha256": "016aaabbccdc9563f7e85639b5b7538ae6b4ef1f96d7fcf1615a434d70c41c67",
+          "core_bytes": 10659,
+          "module_bytes": 34361,
+          "body_offset": 5227,
+          "body_bytes": 2566,
+          "body_sha256": "2e17316efaf08b11bb6579a82ae60d9db356cce4fa077f392ef3867f251abde6",
+          "instructions": 1081,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/valid/102011/attempt-0/candidate.c",
+          "source_sha256": "3ae7be882fa016c4a09b9bde6293b3f15378730f577b49e4642719564c5f9674",
+          "backend_sha256": "7bcd5d7298beba119eb0784516e1fac5f6c0ab82c4f6911c0c8de75346a49103"
+        },
+        "noinline": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102011/audio/recompiled/program.wasm",
+          "module_sha256": "9b577724b7621593e2b676cb2edc8ce2a954a684a951253c44760c90fa29bca1",
+          "core_bytes": 8799,
+          "module_bytes": 25495,
+          "body_offset": 5547,
+          "body_bytes": 386,
+          "body_sha256": "5516dfb5ab194ffa34cb182688266c2d54fec77648dc1ec0662f0a9003de7739",
+          "instructions": 152,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102011/audio/recompiled/candidate.c",
+          "source_sha256": "3ae7be882fa016c4a09b9bde6293b3f15378730f577b49e4642719564c5f9674",
+          "backend_sha256": "5740063dd3b60f04e456352e5b606b3dcebc38d5f872f04f8363bb32f8963efc"
+        },
+        "probe": {
+          "message": "BACA",
+          "passed": true,
+          "media_matches": true,
+          "media_files": 3
+        }
+      },
+      "visual": {
+        "original": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/portable-source/102011/program.wasm",
+          "module_sha256": "3a38fb2a58febbce3602a8cc7a0b21d94119cb7ef48aa5cab9047f831e096fde",
+          "core_bytes": 2227,
+          "module_bytes": 11795,
+          "body_offset": 1794,
+          "body_bytes": 417,
+          "body_sha256": "2506d2afe6082511b4c22f6d1863beaaa19006760ef398511d41744b2242d806",
+          "instructions": 151,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/portable-source/102011/candidate.c",
+          "source_sha256": "3ae7be882fa016c4a09b9bde6293b3f15378730f577b49e4642719564c5f9674",
+          "backend_sha256": "e0f34428db328988ba6b17ab47fe027bbd6de0f878805f52e1a5a1401874007e"
+        },
+        "noinline": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102011/visual/recompiled/program.wasm",
+          "module_sha256": "7ed1b170c166849511df2458977f78032c2473fe2480921b8b02f428589fee13",
+          "core_bytes": 2261,
+          "module_bytes": 10568,
+          "body_offset": 1859,
+          "body_bytes": 386,
+          "body_sha256": "6d6166d2b903a1cb90998a0e122de20f2349b55c204faa3c19ccc15d9a575035",
+          "instructions": 152,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102011/visual/recompiled/candidate.c",
+          "source_sha256": "3ae7be882fa016c4a09b9bde6293b3f15378730f577b49e4642719564c5f9674",
+          "backend_sha256": "88088b35a1301ec0adf422cb09d45d23ba25c0315c1f3a6fec59bf89310511e2"
+        },
+        "probe": {
+          "message": "BACA",
+          "passed": true,
+          "media_matches": true,
+          "media_files": 35
+        }
+      }
+    }
+  },
+  {
+    "seed": 102012,
+    "split": "valid",
+    "qualified": true,
+    "conditions": {
+      "audio": {
+        "original": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/valid/102012/attempt-0/program.wasm",
+          "module_sha256": "145a3a12768df7ba2481fcb624d73addc7ae8594036d50bad280bec7c7f4bb02",
+          "core_bytes": 10620,
+          "module_bytes": 34366,
+          "body_offset": 5227,
+          "body_bytes": 2527,
+          "body_sha256": "04bc737f40b278762ae286bbe4c6aecf5d812f5a9c3af4616e540c9a1ffeef3a",
+          "instructions": 1065,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/valid/102012/attempt-0/candidate.c",
+          "source_sha256": "2fc3aee14ec47d2867b79954858f453c6fa2c80527ac4e776caf30debb23d286",
+          "backend_sha256": "7bcd5d7298beba119eb0784516e1fac5f6c0ab82c4f6911c0c8de75346a49103"
+        },
+        "noinline": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102012/audio/recompiled/program.wasm",
+          "module_sha256": "2b04d8690774d14d0c3a9c426a353442fe6c3de0f6807de17d71c54b764f70d8",
+          "core_bytes": 8650,
+          "module_bytes": 24955,
+          "body_offset": 5547,
+          "body_bytes": 237,
+          "body_sha256": "183860b7bb5647c308a094410a2b2ccf41447ad648f26f8d570b611fc03b95a5",
+          "instructions": 103,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102012/audio/recompiled/candidate.c",
+          "source_sha256": "2fc3aee14ec47d2867b79954858f453c6fa2c80527ac4e776caf30debb23d286",
+          "backend_sha256": "5740063dd3b60f04e456352e5b606b3dcebc38d5f872f04f8363bb32f8963efc"
+        },
+        "probe": {
+          "message": "ABDB",
+          "passed": true,
+          "media_matches": true,
+          "media_files": 3
+        }
+      },
+      "visual": {
+        "original": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/portable-source/102012/program.wasm",
+          "module_sha256": "cf259e5227d620799c733e571de4943f2484789dad7ca7b41c0220dd934d8dc4",
+          "core_bytes": 2082,
+          "module_bytes": 10204,
+          "body_offset": 1794,
+          "body_bytes": 272,
+          "body_sha256": "ca9ba1597c9db1021abe7c0a7da9082772eefbe43bd0e546b094311661dc4a66",
+          "instructions": 108,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/portable-source/102012/candidate.c",
+          "source_sha256": "2fc3aee14ec47d2867b79954858f453c6fa2c80527ac4e776caf30debb23d286",
+          "backend_sha256": "e0f34428db328988ba6b17ab47fe027bbd6de0f878805f52e1a5a1401874007e"
+        },
+        "noinline": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102012/visual/recompiled/program.wasm",
+          "module_sha256": "0004f98ac9d387ca8a14de1a7de5623930412c698e3e235fe9ad3db28ac46c15",
+          "core_bytes": 2112,
+          "module_bytes": 10028,
+          "body_offset": 1859,
+          "body_bytes": 237,
+          "body_sha256": "42c20714ccedd7fed2ffa3565ac11919c79106c3f4eba2a4eac1ce370b055b86",
+          "instructions": 103,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102012/visual/recompiled/candidate.c",
+          "source_sha256": "2fc3aee14ec47d2867b79954858f453c6fa2c80527ac4e776caf30debb23d286",
+          "backend_sha256": "88088b35a1301ec0adf422cb09d45d23ba25c0315c1f3a6fec59bf89310511e2"
+        },
+        "probe": {
+          "message": "ABDB",
+          "passed": true,
+          "media_matches": true,
+          "media_files": 35
+        }
+      }
+    }
+  },
+  {
+    "seed": 102013,
+    "split": "valid",
+    "qualified": true,
+    "conditions": {
+      "audio": {
+        "original": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/valid/102013/attempt-0/program.wasm",
+          "module_sha256": "31df1245e7e0df80559437318ae8d6fc4a5c3da96374f1cb7ae39976147d6437",
+          "core_bytes": 10658,
+          "module_bytes": 34761,
+          "body_offset": 5227,
+          "body_bytes": 2565,
+          "body_sha256": "d11b765441c3394bdd43c0cf5733873dd5fcbed48cf82fcc87f5a41f7ad1a0c3",
+          "instructions": 1081,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/valid/102013/attempt-0/candidate.c",
+          "source_sha256": "c06b636b2efbbcdd70cd292fbb832c6fbd3f96de8ab746f8e9bf02b2a4f190f4",
+          "backend_sha256": "7bcd5d7298beba119eb0784516e1fac5f6c0ab82c4f6911c0c8de75346a49103"
+        },
+        "noinline": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102013/audio/recompiled/program.wasm",
+          "module_sha256": "53c8ad358cda5a85b761af7a5a220f5560defa4af34173cb870b53fa379a6135",
+          "core_bytes": 8798,
+          "module_bytes": 25486,
+          "body_offset": 5547,
+          "body_bytes": 385,
+          "body_sha256": "f0202c0382308899fb027780527e5793b3fd02fa6940d273884214e675e82ea4",
+          "instructions": 152,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102013/audio/recompiled/candidate.c",
+          "source_sha256": "c06b636b2efbbcdd70cd292fbb832c6fbd3f96de8ab746f8e9bf02b2a4f190f4",
+          "backend_sha256": "5740063dd3b60f04e456352e5b606b3dcebc38d5f872f04f8363bb32f8963efc"
+        },
+        "probe": {
+          "message": "ADBB",
+          "passed": true,
+          "media_matches": true,
+          "media_files": 3
+        }
+      },
+      "visual": {
+        "original": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/portable-source/102013/program.wasm",
+          "module_sha256": "6bc4155f8b136c11f1b349894d6cd4c6001edc6dfb3c7efb37bbc130c9a96919",
+          "core_bytes": 2174,
+          "module_bytes": 11293,
+          "body_offset": 1794,
+          "body_bytes": 364,
+          "body_sha256": "64915d5703f41a87e7e830482af83d09f4ea140e98791fdecf534acc9c0cc33b",
+          "instructions": 137,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/portable-source/102013/candidate.c",
+          "source_sha256": "c06b636b2efbbcdd70cd292fbb832c6fbd3f96de8ab746f8e9bf02b2a4f190f4",
+          "backend_sha256": "e0f34428db328988ba6b17ab47fe027bbd6de0f878805f52e1a5a1401874007e"
+        },
+        "noinline": {
+          "module": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102013/visual/recompiled/program.wasm",
+          "module_sha256": "751ab12a73019a31c9479c9487c7bab5be9d25d0b095cd2be513374232720504",
+          "core_bytes": 2260,
+          "module_bytes": 10559,
+          "body_offset": 1859,
+          "body_bytes": 385,
+          "body_sha256": "de1f791a52c9efebf28d207c84e677c5f0b04ab241e49a223c65ed98d9dad020",
+          "instructions": 152,
+          "source": "./artifacts/executable/audio-visual-library/audio-source-distillation-1/wasm-alignment/102013/visual/recompiled/candidate.c",
+          "source_sha256": "c06b636b2efbbcdd70cd292fbb832c6fbd3f96de8ab746f8e9bf02b2a4f190f4",
+          "backend_sha256": "88088b35a1301ec0adf422cb09d45d23ba25c0315c1f3a6fec59bf89310511e2"
+        },
+        "probe": {
+          "message": "ADBB",
+          "passed": true,
+          "media_matches": true,
+          "media_files": 35
+        }
+      }
+    }
+  }
+]

@@ -1,0 +1,169 @@
+{
+  "scope": "Shared core, bounded native controller benchmark and adaptive controller study",
+  "components": [
+    {
+      "name": "independent_mlp",
+      "learned": [
+        "all function-approximation weights"
+      ],
+      "constrained": [
+        "one tanh MLP per externally assigned operation"
+      ],
+      "external": [
+        "operation ID and dispatch selection"
+      ]
+    },
+    {
+      "name": "shared_mlp",
+      "learned": [
+        "one shared nonlinear mapping conditioned on operation code"
+      ],
+      "constrained": [
+        "tanh/linear architecture and one-hot conditioning"
+      ],
+      "external": [
+        "operation identity is supplied"
+      ]
+    },
+    {
+      "name": "soft_moe",
+      "learned": [
+        "expert weights and soft gate weights jointly from numeric errors"
+      ],
+      "constrained": [
+        "four interchangeable MLP experts; gate sees the operation code"
+      ],
+      "external": [
+        "operation identity and number of experts"
+      ]
+    },
+    {
+      "name": "native_routed",
+      "learned": [
+        "soft mapping from operation code to candidate functions"
+      ],
+      "constrained": [
+        "exact native addition, multiplication, sine and exponential candidate bank"
+      ],
+      "external": [
+        "the mathematical operations already exist; code is supplied"
+      ]
+    },
+    {
+      "name": "parameterized_routed",
+      "learned": [
+        "linear coefficients, product gain, periodic frequency/amplitude/phase, exponential rate/bias and gate"
+      ],
+      "constrained": [
+        "functional families are provided; periodic/exponential parameters initialize near the target family"
+      ],
+      "external": [
+        "operation identity"
+      ]
+    },
+    {
+      "name": "native_oracle",
+      "learned": [],
+      "constrained": [
+        "exact provided mathematical functions"
+      ],
+      "external": [
+        "exact operation-code routing"
+      ]
+    },
+    {
+      "name": "training_and_evaluation",
+      "learned": [],
+      "constrained": [
+        "balanced single-operation training; disjoint evaluation RNG"
+      ],
+      "external": [
+        "analytic labels, loss, optimizer, data generation, reference computation, metrics and file I/O"
+      ]
+    },
+    {
+      "name": "composition_benchmark",
+      "learned": [
+        "the reused operator weights only"
+      ],
+      "constrained": [
+        "all normalized operations preserve [-1,1] mathematically"
+      ],
+      "external": [
+        "entire expression structure and operation codes are supplied; graph interpretation is software"
+      ]
+    },
+    {
+      "name": "posthoc_hard_routing",
+      "learned": [
+        "the existing gate weights, unchanged from the soft-routing training run"
+      ],
+      "constrained": [
+        "argmax instead of a soft mixture at inference"
+      ],
+      "external": [
+        "candidate bank and operation code; no new training or learned termination"
+      ]
+    },
+    {
+      "name": "operation_transfer",
+      "learned": [
+        "all adaptable core weights; no target labels during other-operation pretraining"
+      ],
+      "constrained": [
+        "same architecture and adaptation rule within each warm/fresh/target-only comparison"
+      ],
+      "external": [
+        "target identity, data curriculum, optimizer-moment reset, label budgets and checkpoints"
+      ]
+    },
+    {
+      "name": "dataset_separation_audit",
+      "learned": [],
+      "constrained": [
+        "bitwise float32 coordinate comparison against fixed evaluation sets"
+      ],
+      "external": [
+        "replay of deterministic training RNG streams; this is a validity check, not a learned capability"
+      ]
+    },
+    {
+      "name": "adaptive_controller",
+      "learned": [
+        "point/register encodings",
+        "operation choice",
+        "autoregressive operand pointers",
+        "STOP and output pointer",
+        "UNDO policy",
+        "GRU memory or matched-capacity state-only policy"
+      ],
+      "constrained": [
+        "four supplied native operations",
+        "ten register slots including two inputs",
+        "append/pop working memory",
+        "valid-action masks",
+        "bounded 24-action rollout"
+      ],
+      "external": [
+        "canonical training programs and teacher labels",
+        "legal corruption generation and semantic filters",
+        "numerical targets/residual features",
+        "native execution and register storage",
+        "evaluation-only supplied-length/oracle-stop controls",
+        "independent query metrics"
+      ]
+    },
+    {
+      "name": "retrospective_rollout_state_audit",
+      "learned": [],
+      "constrained": [
+        "reuse original native environment and task-source hashes; primary learned-STOP records only"
+      ],
+      "external": [
+        "reconstruct original support/query coordinates and replay stored actions",
+        "canonical supervisor labels and training-state exclusion checks for audit only",
+        "held-out labels are excluded from training and inference feedback"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,533 @@
+[
+  {
+    "seed": 92002,
+    "parent": "direct",
+    "condition": "parent",
+    "development": [
+      {
+        "message": "DBBC",
+        "passed": false,
+        "segments": 28,
+        "edits": 4
+      },
+      {
+        "message": "DADBDCDCAADCDCCADBBACCCDACBC",
+        "passed": false,
+        "segments": 200,
+        "edits": 36
+      }
+    ],
+    "fresh": [
+      {
+        "message": "BDB",
+        "passed": false,
+        "segments": 22,
+        "edits": 2
+      },
+      {
+        "message": "DCAAD",
+        "passed": false,
+        "segments": 38,
+        "edits": 6
+      },
+      {
+        "message": "DBBDDBDB",
+        "passed": false,
+        "segments": 56,
+        "edits": 8
+      },
+      {
+        "message": "DDADBDBADBC",
+        "passed": false,
+        "segments": 80,
+        "edits": 12
+      },
+      {
+        "message": "CDDADBAABABBBAC",
+        "passed": false,
+        "segments": 120,
+        "edits": 10
+      },
+      {
+        "message": "BADBACADBCBAACBDBBBAACAADBCD",
+        "passed": false,
+        "segments": 222,
+        "edits": 20
+      }
+    ],
+    "compiled": true,
+    "module_sha256": "785a0c64bbade7cc3e872ca16aefbf75e9af971416129f687ed6e4a1f5d82e83"
+  },
+  {
+    "seed": 92002,
+    "parent": "direct",
+    "condition": "control",
+    "development": [
+      {
+        "message": "DBBC",
+        "passed": false,
+        "segments": 28,
+        "edits": 4
+      },
+      {
+        "message": "DADBDCDCAADCDCCADBBACCCDACBC",
+        "passed": false,
+        "segments": 200,
+        "edits": 36
+      }
+    ],
+    "fresh": [
+      {
+        "message": "BDB",
+        "passed": false,
+        "segments": 22,
+        "edits": 2
+      },
+      {
+        "message": "DCAAD",
+        "passed": false,
+        "segments": 38,
+        "edits": 6
+      },
+      {
+        "message": "DBBDDBDB",
+        "passed": false,
+        "segments": 56,
+        "edits": 8
+      },
+      {
+        "message": "DDADBDBADBC",
+        "passed": false,
+        "segments": 80,
+        "edits": 12
+      },
+      {
+        "message": "CDDADBAABABBBAC",
+        "passed": false,
+        "segments": 120,
+        "edits": 10
+      },
+      {
+        "message": "BADBACADBCBAACBDBBBAACAADBCD",
+        "passed": false,
+        "segments": 222,
+        "edits": 20
+      }
+    ],
+    "compiled": true,
+    "module_sha256": "86bb5e87469530d3525091409556ead8529a88c71209772d1e1232a060644af2"
+  },
+  {
+    "seed": 92002,
+    "parent": "direct",
+    "condition": "feedback",
+    "development": [
+      {
+        "message": "DBBC",
+        "passed": false,
+        "segments": 28,
+        "edits": 8
+      },
+      {
+        "message": "DADBDCDCAADCDCCADBBACCCDACBC",
+        "passed": false,
+        "segments": 200,
+        "edits": 99
+      }
+    ],
+    "fresh": [
+      {
+        "message": "BDB",
+        "passed": false,
+        "segments": 22,
+        "edits": 7
+      },
+      {
+        "message": "DCAAD",
+        "passed": false,
+        "segments": 38,
+        "edits": 6
+      },
+      {
+        "message": "DBBDDBDB",
+        "passed": false,
+        "segments": 56,
+        "edits": 17
+      },
+      {
+        "message": "DDADBDBADBC",
+        "passed": false,
+        "segments": 80,
+        "edits": 22
+      },
+      {
+        "message": "CDDADBAABABBBAC",
+        "passed": false,
+        "segments": 120,
+        "edits": 38
+      },
+      {
+        "message": "BADBACADBCBAACBDBBBAACAADBCD",
+        "passed": false,
+        "segments": 222,
+        "edits": 52
+      }
+    ],
+    "compiled": true,
+    "module_sha256": "75adb5a8ddb455c1e3fa108752284b104b7c3bf46cb423c7c28d26a03855bcf3"
+  },
+  {
+    "seed": 92002,
+    "parent": "note",
+    "condition": "parent",
+    "development": [
+      {
+        "message": "DBBC",
+        "passed": false,
+        "segments": 28,
+        "edits": 4
+      },
+      {
+        "message": "DADBDCDCAADCDCCADBBACCCDACBC",
+        "passed": false,
+        "segments": 200,
+        "edits": 36
+      }
+    ],
+    "fresh": [
+      {
+        "message": "BDB",
+        "passed": false,
+        "segments": 22,
+        "edits": 2
+      },
+      {
+        "message": "DCAAD",
+        "passed": false,
+        "segments": 38,
+        "edits": 6
+      },
+      {
+        "message": "DBBDDBDB",
+        "passed": false,
+        "segments": 56,
+        "edits": 8
+      },
+      {
+        "message": "DDADBDBADBC",
+        "passed": false,
+        "segments": 80,
+        "edits": 12
+      },
+      {
+        "message": "CDDADBAABABBBAC",
+        "passed": false,
+        "segments": 120,
+        "edits": 10
+      },
+      {
+        "message": "BADBACADBCBAACBDBBBAACAADBCD",
+        "passed": false,
+        "segments": 222,
+        "edits": 20
+      }
+    ],
+    "compiled": true,
+    "module_sha256": "12c153e83f2c4db45932e286f61a5f067a52459ca8ccc5ba720aa17dea5f087e"
+  },
+  {
+    "seed": 92002,
+    "parent": "note",
+    "condition": "control",
+    "development": [
+      {
+        "message": "DBBC",
+        "passed": false,
+        "segments": 28,
+        "edits": 4
+      },
+      {
+        "message": "DADBDCDCAADCDCCADBBACCCDACBC",
+        "passed": false,
+        "segments": 200,
+        "edits": 36
+      }
+    ],
+    "fresh": [
+      {
+        "message": "BDB",
+        "passed": false,
+        "segments": 22,
+        "edits": 2
+      },
+      {
+        "message": "DCAAD",
+        "passed": false,
+        "segments": 38,
+        "edits": 6
+      },
+      {
+        "message": "DBBDDBDB",
+        "passed": false,
+        "segments": 56,
+        "edits": 8
+      },
+      {
+        "message": "DDADBDBADBC",
+        "passed": false,
+        "segments": 80,
+        "edits": 12
+      },
+      {
+        "message": "CDDADBAABABBBAC",
+        "passed": false,
+        "segments": 120,
+        "edits": 10
+      },
+      {
+        "message": "BADBACADBCBAACBDBBBAACAADBCD",
+        "passed": false,
+        "segments": 222,
+        "edits": 20
+      }
+    ],
+    "compiled": true,
+    "module_sha256": "ecab82f77d415eb48cdcf8329b0584588d06c8bef1c3687f6430cf3edaff15f3"
+  },
+  {
+    "seed": 92002,
+    "parent": "note",
+    "condition": "feedback",
+    "development": [
+      {
+        "message": "DBBC",
+        "passed": false,
+        "segments": 28,
+        "edits": 4
+      },
+      {
+        "message": "DADBDCDCAADCDCCADBBACCCDACBC",
+        "passed": false,
+        "segments": 200,
+        "edits": 36
+      }
+    ],
+    "fresh": [
+      {
+        "message": "BDB",
+        "passed": false,
+        "segments": 22,
+        "edits": 2
+      },
+      {
+        "message": "DCAAD",
+        "passed": false,
+        "segments": 38,
+        "edits": 6
+      },
+      {
+        "message": "DBBDDBDB",
+        "passed": false,
+        "segments": 56,
+        "edits": 8
+      },
+      {
+        "message": "DDADBDBADBC",
+        "passed": false,
+        "segments": 80,
+        "edits": 12
+      },
+      {
+        "message": "CDDADBAABABBBAC",
+        "passed": false,
+        "segments": 120,
+        "edits": 10
+      },
+      {
+        "message": "BADBACADBCBAACBDBBBAACAADBCD",
+        "passed": false,
+        "segments": 222,
+        "edits": 20
+      }
+    ],
+    "compiled": true,
+    "module_sha256": "04b4f31876c352cfe354d1b25943633e300c95b45029cb562dc73386c3ba495d"
+  },
+  {
+    "seed": 92009,
+    "parent": "note",
+    "condition": "parent",
+    "development": [
+      {
+        "message": "DAAC",
+        "passed": false,
+        "segments": 34,
+        "edits": 4
+      },
+      {
+        "message": "CBCBBDAADBDADDDBBDDABDAADBACDDDA",
+        "passed": false,
+        "segments": 250,
+        "edits": 16
+      }
+    ],
+    "fresh": [
+      {
+        "message": "AAA",
+        "passed": false,
+        "segments": 30,
+        "edits": 6
+      },
+      {
+        "message": "ACCDD",
+        "passed": false,
+        "segments": 38,
+        "edits": 2
+      },
+      {
+        "message": "ABCDDCAD",
+        "passed": false,
+        "segments": 62,
+        "edits": 4
+      },
+      {
+        "message": "DADACDABAAA",
+        "passed": false,
+        "segments": 96,
+        "edits": 12
+      },
+      {
+        "message": "ADDCCDDBDCAACCC",
+        "passed": false,
+        "segments": 112,
+        "edits": 6
+      },
+      {
+        "message": "ABACDCDCADCDBBAACABBBABDDAACADAB",
+        "passed": false,
+        "segments": 250,
+        "edits": 22
+      }
+    ],
+    "compiled": true,
+    "module_sha256": "66f299329c924fd54d935d42269f6afa5b86fb662bd258a0b57bbba425d18ad0"
+  },
+  {
+    "seed": 92009,
+    "parent": "note",
+    "condition": "control",
+    "development": [
+      {
+        "message": "DAAC",
+        "passed": false,
+        "segments": 34,
+        "edits": 4
+      },
+      {
+        "message": "CBCBBDAADBDADDDBBDDABDAADBACDDDA",
+        "passed": false,
+        "segments": 250,
+        "edits": 16
+      }
+    ],
+    "fresh": [
+      {
+        "message": "AAA",
+        "passed": false,
+        "segments": 30,
+        "edits": 6
+      },
+      {
+        "message": "ACCDD",
+        "passed": false,
+        "segments": 38,
+        "edits": 2
+      },
+      {
+        "message": "ABCDDCAD",
+        "passed": false,
+        "segments": 62,
+        "edits": 4
+      },
+      {
+        "message": "DADACDABAAA",
+        "passed": false,
+        "segments": 96,
+        "edits": 12
+      },
+      {
+        "message": "ADDCCDDBDCAACCC",
+        "passed": false,
+        "segments": 112,
+        "edits": 6
+      },
+      {
+        "message": "ABACDCDCADCDBBAACABBBABDDAACADAB",
+        "passed": false,
+        "segments": 250,
+        "edits": 22
+      }
+    ],
+    "compiled": true,
+    "module_sha256": "33b8da83f8212d88816389f064f6d31151b18894a835d969816d441cf7110a0d"
+  },
+  {
+    "seed": 92009,
+    "parent": "note",
+    "condition": "feedback",
+    "development": [
+      {
+        "message": "DAAC",
+        "passed": true,
+        "segments": 34,
+        "edits": 0
+      },
+      {
+        "message": "CBCBBDAADBDADDDBBDDABDAADBACDDDA",
+        "passed": true,
+        "segments": 250,
+        "edits": 0
+      }
+    ],
+    "fresh": [
+      {
+        "message": "AAA",
+        "passed": true,
+        "segments": 30,
+        "edits": 0
+      },
+      {
+        "message": "ACCDD",
+        "passed": true,
+        "segments": 38,
+        "edits": 0
+      },
+      {
+        "message": "ABCDDCAD",
+        "passed": true,
+        "segments": 62,
+        "edits": 0
+      },
+      {
+        "message": "DADACDABAAA",
+        "passed": true,
+        "segments": 96,
+        "edits": 0
+      },
+      {
+        "message": "ADDCCDDBDCAACCC",
+        "passed": true,
+        "segments": 112,
+        "edits": 0
+      },
+      {
+        "message": "ABACDCDCADCDBBAACABBBABDDAACADAB",
+        "passed": true,
+        "segments": 250,
+        "edits": 0
+      }
+    ],
+    "compiled": true,
+    "module_sha256": "f975c140724fea6ad8852d138a8bbcc7e400070f0035dfcea82407f801f14727"
+  }
+]

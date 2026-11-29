@@ -1,0 +1,78 @@
+[
+  {
+    "arm": "control",
+    "parent": "direct",
+    "seed": 92002,
+    "passed": false,
+    "checks": [
+      false,
+      false
+    ],
+    "extra": []
+  },
+  {
+    "arm": "control",
+    "parent": "note",
+    "seed": 92002,
+    "passed": false,
+    "checks": [
+      false,
+      false
+    ],
+    "extra": []
+  },
+  {
+    "arm": "control",
+    "parent": "note",
+    "seed": 92009,
+    "passed": false,
+    "checks": [
+      false,
+      false
+    ],
+    "extra": []
+  },
+  {
+    "arm": "feedback",
+    "parent": "direct",
+    "seed": 92002,
+    "passed": false,
+    "checks": [
+      false,
+      false
+    ],
+    "extra": []
+  },
+  {
+    "arm": "feedback",
+    "parent": "note",
+    "seed": 92002,
+    "passed": false,
+    "checks": [
+      false,
+      false
+    ],
+    "extra": []
+  },
+  {
+    "arm": "feedback",
+    "parent": "note",
+    "seed": 92009,
+    "passed": true,
+    "checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "extra": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  }
+]

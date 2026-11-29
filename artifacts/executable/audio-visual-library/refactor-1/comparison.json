@@ -1,0 +1,86 @@
+[
+  {
+    "arm": "original",
+    "seed": 62000,
+    "fresh": false,
+    "passed": false,
+    "trial": "./artifacts/executable/audio-visual-library/variable-selection-1/selected/62000"
+  },
+  {
+    "arm": "original",
+    "seed": 62001,
+    "fresh": false,
+    "passed": false,
+    "trial": "./artifacts/executable/audio-visual-library/variable-selection-1/selected/62001"
+  },
+  {
+    "arm": "original",
+    "seed": 72000,
+    "fresh": true,
+    "passed": true,
+    "trial": "./artifacts/executable/audio-visual-library/refactor-1/original/72000"
+  },
+  {
+    "arm": "original",
+    "seed": 72001,
+    "fresh": true,
+    "passed": true,
+    "trial": "./artifacts/executable/audio-visual-library/refactor-1/original/72001"
+  },
+  {
+    "arm": "timing",
+    "seed": 62000,
+    "fresh": false,
+    "passed": false,
+    "trial": "./artifacts/executable/audio-visual-library/refactor-1/timing/62000"
+  },
+  {
+    "arm": "timing",
+    "seed": 62001,
+    "fresh": false,
+    "passed": false,
+    "trial": "./artifacts/executable/audio-visual-library/refactor-1/timing/62001"
+  },
+  {
+    "arm": "timing",
+    "seed": 72000,
+    "fresh": true,
+    "passed": false,
+    "trial": "./artifacts/executable/audio-visual-library/refactor-1/timing/72000"
+  },
+  {
+    "arm": "timing",
+    "seed": 72001,
+    "fresh": true,
+    "passed": false,
+    "trial": "./artifacts/executable/audio-visual-library/refactor-1/timing/72001"
+  },
+  {
+    "arm": "refactor",
+    "seed": 62000,
+    "fresh": false,
+    "passed": false,
+    "trial": "./artifacts/executable/audio-visual-library/refactor-1/refactor/62000"
+  },
+  {
+    "arm": "refactor",
+    "seed": 62001,
+    "fresh": false,
+    "passed": false,
+    "trial": "./artifacts/executable/audio-visual-library/refactor-1/refactor/62001"
+  },
+  {
+    "arm": "refactor",
+    "seed": 72000,
+    "fresh": true,
+    "passed": true,
+    "trial": "./artifacts/executable/audio-visual-library/refactor-1/refactor/72000"
+  },
+  {
+    "arm": "refactor",
+    "seed": 72001,
+    "fresh": true,
+    "passed": false,
+    "trial": "./artifacts/executable/audio-visual-library/refactor-1/refactor/72001"
+  }
+]

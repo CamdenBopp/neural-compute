@@ -1,0 +1,7 @@
+# Audio acquisition without a previous program
+
+The frozen base model produced zero accepted controllers on twelve fresh four-bit audio codebooks. All eight training slots and four validation slots remain empty after the first-proposal pass. Each request supplied the pulse interface, current specification and its encoding paragraph repeated at the end. No controller source, adapter, or repair transcript was shown.
+
+Eleven programs failed compilation. In every one the compiler diagnosed a call violating the pulse function’s positive signal-and-gap duration contract. Many programs treated silence as a separate pulse with zero signal duration; some also emitted signal pulses with zero following gap. The interface combines each signal and its following silence in one call. The remaining program compiled and ran, but the independent PCM decoder recovered words outside the codebook on both development messages. No candidate qualified for sealed evaluation or publication.
+
+These results measure first-proposal controller generation with a supplied renderer under this prompt. They do not establish inability to synthesize audio, absence of useful pretrained knowledge, or lack of transfer after adaptation. The separate follow-up uses actual compiler or development feedback, keeping the original pass/fail record and task split. [Audited outcomes](audit.json) · [Registered protocol](PROTOCOL.md) · [Feedback follow-up](../base-audio-repair-1/PROTOCOL.md).

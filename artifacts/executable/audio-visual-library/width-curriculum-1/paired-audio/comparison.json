@@ -1,0 +1,203 @@
+{
+  "base": {
+    "all": {
+      "tasks": 8,
+      "audio": 1,
+      "visual": 0,
+      "audio_only": [
+        222012
+      ],
+      "visual_only": []
+    },
+    "neutral-four": {
+      "tasks": 4,
+      "audio": 0,
+      "visual": 0,
+      "audio_only": [],
+      "visual_only": []
+    },
+    "neutral-variable": {
+      "tasks": 4,
+      "audio": 1,
+      "visual": 0,
+      "audio_only": [
+        222012
+      ],
+      "visual_only": []
+    }
+  },
+  "fixed-7101": {
+    "all": {
+      "tasks": 8,
+      "audio": 5,
+      "visual": 1,
+      "audio_only": [
+        221000,
+        221001,
+        222001,
+        222012
+      ],
+      "visual_only": [],
+      "audio_gain": 4,
+      "visual_gain": 1,
+      "paired_gain_difference": 3
+    },
+    "neutral-four": {
+      "tasks": 4,
+      "audio": 3,
+      "visual": 1,
+      "audio_only": [
+        221000,
+        221001
+      ],
+      "visual_only": [],
+      "audio_gain": 3,
+      "visual_gain": 1,
+      "paired_gain_difference": 2
+    },
+    "neutral-variable": {
+      "tasks": 4,
+      "audio": 2,
+      "visual": 0,
+      "audio_only": [
+        222001,
+        222012
+      ],
+      "visual_only": [],
+      "audio_gain": 1,
+      "visual_gain": 0,
+      "paired_gain_difference": 1
+    }
+  },
+  "fixed-7102": {
+    "all": {
+      "tasks": 8,
+      "audio": 5,
+      "visual": 1,
+      "audio_only": [
+        221000,
+        221001,
+        222001,
+        222012
+      ],
+      "visual_only": [],
+      "audio_gain": 4,
+      "visual_gain": 1,
+      "paired_gain_difference": 3
+    },
+    "neutral-four": {
+      "tasks": 4,
+      "audio": 3,
+      "visual": 1,
+      "audio_only": [
+        221000,
+        221001
+      ],
+      "visual_only": [],
+      "audio_gain": 3,
+      "visual_gain": 1,
+      "paired_gain_difference": 2
+    },
+    "neutral-variable": {
+      "tasks": 4,
+      "audio": 2,
+      "visual": 0,
+      "audio_only": [
+        222001,
+        222012
+      ],
+      "visual_only": [],
+      "audio_gain": 1,
+      "visual_gain": 0,
+      "paired_gain_difference": 1
+    }
+  },
+  "mixed-7101": {
+    "all": {
+      "tasks": 8,
+      "audio": 5,
+      "visual": 1,
+      "audio_only": [
+        221000,
+        221001,
+        222001,
+        222012
+      ],
+      "visual_only": [],
+      "audio_gain": 4,
+      "visual_gain": 1,
+      "paired_gain_difference": 3
+    },
+    "neutral-four": {
+      "tasks": 4,
+      "audio": 3,
+      "visual": 1,
+      "audio_only": [
+        221000,
+        221001
+      ],
+      "visual_only": [],
+      "audio_gain": 3,
+      "visual_gain": 1,
+      "paired_gain_difference": 2
+    },
+    "neutral-variable": {
+      "tasks": 4,
+      "audio": 2,
+      "visual": 0,
+      "audio_only": [
+        222001,
+        222012
+      ],
+      "visual_only": [],
+      "audio_gain": 1,
+      "visual_gain": 0,
+      "paired_gain_difference": 1
+    }
+  },
+  "mixed-7102": {
+    "all": {
+      "tasks": 8,
+      "audio": 5,
+      "visual": 3,
+      "audio_only": [
+        221000,
+        221001,
+        222012
+      ],
+      "visual_only": [
+        222000
+      ],
+      "audio_gain": 4,
+      "visual_gain": 3,
+      "paired_gain_difference": 1
+    },
+    "neutral-four": {
+      "tasks": 4,
+      "audio": 3,
+      "visual": 1,
+      "audio_only": [
+        221000,
+        221001
+      ],
+      "visual_only": [],
+      "audio_gain": 3,
+      "visual_gain": 1,
+      "paired_gain_difference": 2
+    },
+    "neutral-variable": {
+      "tasks": 4,
+      "audio": 2,
+      "visual": 2,
+      "audio_only": [
+        222012
+      ],
+      "visual_only": [
+        222000
+      ],
+      "audio_gain": 1,
+      "visual_gain": 2,
+      "paired_gain_difference": -1
+    }
+  }
+}

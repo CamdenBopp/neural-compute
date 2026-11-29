@@ -1,0 +1,116 @@
+{
+  "phase": "unified_neural_computational_core",
+  "objective": "Investigate architectural generalization, shared computation and adaptive inference under the existing Apple Silicon memory budget.",
+  "baseline_policy": "Phase-one source, checkpoints, metrics and failed trials are archived. Phase-two runs use new timestamped directories and do not overwrite legacy artifacts.",
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "evaluation_seed": 1701,
+  "memory_target_bytes": 2147483648,
+  "requirements": [
+    {
+      "id": 1,
+      "area": "shared_computational_weights",
+      "experiments": [
+        "independent MLPs versus shared conditioned MLP versus learned soft mixture of experts",
+        "matched label schedules and approximately matched parameter budgets",
+        "per-operation error, gradient alignment, retention and held-out-operation adaptation"
+      ],
+      "status": "in_progress"
+    },
+    {
+      "id": 2,
+      "area": "structured_layers",
+      "experiments": [
+        "linear and bilinear arithmetic, periodic and gated operator banks",
+        "learned parameterized mathematical families versus exact native functions",
+        "recurrent cells and end-to-end accuracy/latency/memory"
+      ],
+      "status": "in_progress"
+    },
+    {
+      "id": 3,
+      "area": "revising_controller",
+      "experiments": [
+        "propose/evaluate/revise actions with persistent computational state",
+        "learned stopping rather than supplied program length",
+        "progressive removal of supplied topology",
+        "greedy, fixed-budget, adaptive and exhaustive controls"
+      ],
+      "status": "in_progress"
+    },
+    {
+      "id": 4,
+      "area": "generalization",
+      "experiments": [
+        "unseen full expression structures and operation combinations",
+        "disjoint numerical ranges",
+        "held-out computation lengths",
+        "separate interpolation, range extrapolation and structural extrapolation"
+      ],
+      "status": "in_progress"
+    },
+    {
+      "id": 5,
+      "area": "machine_code_representations",
+      "experiments": [
+        "raw bytes, decoded tokens, normalized semantics, compiler IR, data-flow graphs and numerical-only controls",
+        "group semantic identities across optimization levels",
+        "train/test source functions and builds without leakage"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": 6,
+      "area": "source_filter_speech",
+      "experiments": [
+        "separate excitation pitch and tract resonance",
+        "learned formant/filter parameters",
+        "unvoiced sources, consonant-like segments and transitions",
+        "stock macOS speech only as teacher"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": 7,
+      "area": "cross_modal_transfer",
+      "experiments": [
+        "controlled one-modality pretraining and another-modality adaptation",
+        "matched target examples and total-budget baselines",
+        "separate coordinate overlap from useful representation transfer"
+      ],
+      "status": "planned"
+    },
+    {
+      "id": 8,
+      "area": "learned_explicit_audit",
+      "experiments": [
+        "component inventory with learned, constrained and externally implemented roles",
+        "per-run provenance, budgets, independent test sets and negative results"
+      ],
+      "status": "in_progress"
+    }
+  ],
+  "interpretation_rules": [
+    "A known deterministic function does not need to be approximated if native math is more accurate or efficient.",
+    "A supplied operation code or graph is not learned planning.",
+    "Exact native mathematical layers are architectural priors, not learned algorithm discovery.",
+    "Operational success and scientific support for a hypothesis are distinct.",
+    "Task-time fitting/search is distinguished from feed-forward generalization.",
+    "No result is labeled complete while a required comparison or independent evaluation is missing."
+  ],
+  "controller_study": {
+    "prerequisite_audit": "artifacts/phase2/controller_benchmark_audit/20261124T115321359925Z/metrics.json",
+    "steps": 2000,
+    "seeds": [
+      101,
+      202,
+      303
+    ],
+    "model_parameters": 67687,
+    "primary_stop": "learned STOP only; no software success fallback",
+    "scope": "Fixed-budget trace-imitation study; H2 on-policy and H3 subgoal comparisons deferred"
+  }
+}

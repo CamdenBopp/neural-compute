@@ -1,0 +1,5 @@
+# Within-word spectral reference for consonant identification
+
+The original four words shared a vowel, and the raw spectral profiles matched poorly across speakers. Compare the existing 12-bin by 16-band distance with exactly one adjustment: subtract each word's mean last-four-bin profile from all of that word's bins before computing the same mean squared distance. All input has the same bandwidth. This measures changes relative to the late vowel and may amplify noise or lose useful information.
+
+Use “see, she, fee, tea” as the exploratory word set. Freeze the rule before generating a second set, “sigh, shy, fie, tie”, with the same four consonants and a different vowel. For each set, use separate Samantha and DECtalk recordings at rate 150 as queries and recordings from the other engine at rates 110 and 190 as references. Also score the same-engine comparisons. All choices are fixed across words and engines. Report every direction and both word sets. Rates reuse the words. This is a test of closed-set acoustic matching, with no human judgments and no training.

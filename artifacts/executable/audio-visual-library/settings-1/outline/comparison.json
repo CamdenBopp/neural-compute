@@ -1,0 +1,258 @@
+[
+  {
+    "arm": "request",
+    "seed": 62000,
+    "exact": true,
+    "passed": true,
+    "checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "fields": {
+      "words": true,
+      "signal_ms": true,
+      "bit_gap_ms": true,
+      "symbol_gap_ms": true
+    }
+  },
+  {
+    "arm": "request",
+    "seed": 62001,
+    "exact": true,
+    "passed": true,
+    "checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "fields": {
+      "words": true,
+      "signal_ms": true,
+      "bit_gap_ms": true,
+      "symbol_gap_ms": true
+    }
+  },
+  {
+    "arm": "request",
+    "seed": 72000,
+    "exact": true,
+    "passed": true,
+    "checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "fields": {
+      "words": true,
+      "signal_ms": true,
+      "bit_gap_ms": true,
+      "symbol_gap_ms": true
+    }
+  },
+  {
+    "arm": "request",
+    "seed": 72001,
+    "exact": true,
+    "passed": true,
+    "checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "fields": {
+      "words": true,
+      "signal_ms": true,
+      "bit_gap_ms": true,
+      "symbol_gap_ms": true
+    }
+  },
+  {
+    "arm": "request",
+    "seed": 82000,
+    "exact": true,
+    "passed": true,
+    "checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "fields": {
+      "words": true,
+      "signal_ms": true,
+      "bit_gap_ms": true,
+      "symbol_gap_ms": true
+    }
+  },
+  {
+    "arm": "request",
+    "seed": 82001,
+    "exact": true,
+    "passed": true,
+    "checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "fields": {
+      "words": true,
+      "signal_ms": true,
+      "bit_gap_ms": true,
+      "symbol_gap_ms": true
+    }
+  },
+  {
+    "arm": "request",
+    "seed": 82002,
+    "exact": true,
+    "passed": true,
+    "checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "fields": {
+      "words": true,
+      "signal_ms": true,
+      "bit_gap_ms": true,
+      "symbol_gap_ms": true
+    }
+  },
+  {
+    "arm": "request",
+    "seed": 82003,
+    "exact": true,
+    "passed": true,
+    "checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "fields": {
+      "words": true,
+      "signal_ms": true,
+      "bit_gap_ms": true,
+      "symbol_gap_ms": true
+    }
+  },
+  {
+    "arm": "reference",
+    "seed": 62000,
+    "exact": false,
+    "passed": false,
+    "checks": [],
+    "error": "Bad settings fields"
+  },
+  {
+    "arm": "reference",
+    "seed": 62001,
+    "exact": false,
+    "passed": false,
+    "checks": [],
+    "error": "Bad settings fields"
+  },
+  {
+    "arm": "reference",
+    "seed": 72000,
+    "exact": true,
+    "passed": true,
+    "checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "fields": {
+      "words": true,
+      "signal_ms": true,
+      "bit_gap_ms": true,
+      "symbol_gap_ms": true
+    }
+  },
+  {
+    "arm": "reference",
+    "seed": 72001,
+    "exact": false,
+    "passed": false,
+    "checks": [],
+    "error": "Bad settings fields"
+  },
+  {
+    "arm": "reference",
+    "seed": 82000,
+    "exact": false,
+    "passed": false,
+    "checks": [
+      false,
+      false
+    ],
+    "fields": {
+      "words": true,
+      "signal_ms": true,
+      "bit_gap_ms": false,
+      "symbol_gap_ms": true
+    }
+  },
+  {
+    "arm": "reference",
+    "seed": 82001,
+    "exact": false,
+    "passed": false,
+    "checks": [],
+    "error": "Bad settings fields"
+  },
+  {
+    "arm": "reference",
+    "seed": 82002,
+    "exact": true,
+    "passed": true,
+    "checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "fields": {
+      "words": true,
+      "signal_ms": true,
+      "bit_gap_ms": true,
+      "symbol_gap_ms": true
+    }
+  },
+  {
+    "arm": "reference",
+    "seed": 82003,
+    "exact": false,
+    "passed": false,
+    "checks": [],
+    "error": "Bad settings fields"
+  }
+]

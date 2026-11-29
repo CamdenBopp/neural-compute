@@ -1,0 +1,5 @@
+# Choose a controller using development executions on the requested device
+
+Replay the second mixed-width checkpoint on all eight matched tasks in both device directions. Try its archived proposal for the requested device first. If compilation or either development message fails, use its archived proposal for the other device and compile the unchanged source against the requested backend. Keep the first candidate passing both development messages. Write that selection to disk before running the four sealed messages and four new randomized probes. Treat exhausted proposals as a failed task. Count proposals and generated tokens actually consumed by this policy. Archive output on the requested device.
+
+Individual first-attempt outcomes on this cohort had been seen before this policy was tried. Use the result as a retrospective software selection diagnostic. The user supplies the two device-equivalent prompts through the harness. This does not test autonomous recognition of the analogy. A second independent proposal in the original modality at the same budget is a needed comparator.

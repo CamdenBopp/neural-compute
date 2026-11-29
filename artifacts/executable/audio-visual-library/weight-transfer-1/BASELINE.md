@@ -1,0 +1,7 @@
+# Unmodified-model visual baseline
+
+All sixteen reserved visual generation calls completed before any training. The same eight requests were tested both alone and with the prior verified audio controller. On fixed-width words, both conditions solved 2/4, but the successful codebooks were disjoint. On variable-width words the model solved 0/4 without a reference and 3/4 with the audio source. Total successes were 2/8 and 5/8; all five source-assisted successes were on tasks the no-source condition missed, and both unaided successes were lost with a source. An accepted program passed both development and all four sealed messages. The audit rechecked all available frames, finish markers, prompts, hashes, token records, sizes, fuel and sampler settings.
+
+The reference can help substantially on a specific request and interfere on another. This is a paired frozen-model library baseline, with four codebooks per width. It supplies no evidence yet for learning in model weights. Future adapted arms use the same requests and acceptance messages. [Audited cases and costs](base-audit.json) · [Prospective plan](PROTOCOL.md).
+
+The repair driver initially failed while constructing chat records because the original and replacement chat were both supplied under the same key. The failure preceded generation. The duplicate-key construction was corrected, the failed log and original driver retained, and the follow-up relaunched. No baseline trials or model proposals were repeated.

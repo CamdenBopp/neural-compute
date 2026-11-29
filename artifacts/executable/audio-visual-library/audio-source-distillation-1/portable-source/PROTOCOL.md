@@ -1,0 +1,3 @@
+# Can the exact audio controller drive a visual renderer?
+
+Recompile each of the twelve first-proposal controllers with the archived visual renderer. Preserve its source bytes, message, timing and codebook. Repeat every message already executed in audio, including failures and stress cases. Re-decode the archived PCM and freshly rendered frames independently. Compare acceptance, selector bits, decoded raw bits, symbol boundaries and pulse timestamps, allowing one PCM sample of timing error. This tests portability under a shared interface. It requires neither neural selection of a routine nor a change to the encoding algorithm and cannot establish learning in weights.

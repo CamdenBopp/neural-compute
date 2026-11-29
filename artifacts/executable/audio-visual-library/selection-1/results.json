@@ -1,0 +1,262 @@
+[
+  {
+    "choice": 0,
+    "task": "52000",
+    "condition": "behavior",
+    "order": [
+      "related",
+      "unrelated"
+    ],
+    "answer": "A",
+    "chosen": "related",
+    "correct": true,
+    "previous_verified_outcome": true
+  },
+  {
+    "choice": 1,
+    "task": "52000",
+    "condition": "behavior",
+    "order": [
+      "unrelated",
+      "related"
+    ],
+    "answer": "B",
+    "chosen": "related",
+    "correct": true,
+    "previous_verified_outcome": true
+  },
+  {
+    "choice": 2,
+    "task": "52001",
+    "condition": "behavior",
+    "order": [
+      "related",
+      "unrelated"
+    ],
+    "answer": "A",
+    "chosen": "related",
+    "correct": true,
+    "previous_verified_outcome": true
+  },
+  {
+    "choice": 3,
+    "task": "52001",
+    "condition": "behavior",
+    "order": [
+      "unrelated",
+      "related"
+    ],
+    "answer": "B",
+    "chosen": "related",
+    "correct": true,
+    "previous_verified_outcome": true
+  },
+  {
+    "choice": 4,
+    "task": "52003",
+    "condition": "behavior",
+    "order": [
+      "related",
+      "unrelated"
+    ],
+    "answer": "A",
+    "chosen": "related",
+    "correct": true,
+    "previous_verified_outcome": true
+  },
+  {
+    "choice": 5,
+    "task": "52003",
+    "condition": "behavior",
+    "order": [
+      "unrelated",
+      "related"
+    ],
+    "answer": "B",
+    "chosen": "related",
+    "correct": true,
+    "previous_verified_outcome": true
+  },
+  {
+    "choice": 6,
+    "task": "52004",
+    "condition": "behavior",
+    "order": [
+      "related",
+      "unrelated"
+    ],
+    "answer": "A",
+    "chosen": "related",
+    "correct": true,
+    "previous_verified_outcome": true
+  },
+  {
+    "choice": 7,
+    "task": "52004",
+    "condition": "behavior",
+    "order": [
+      "unrelated",
+      "related"
+    ],
+    "answer": "B",
+    "chosen": "related",
+    "correct": true,
+    "previous_verified_outcome": true
+  },
+  {
+    "choice": 8,
+    "task": "dtmf",
+    "condition": "behavior",
+    "order": [
+      "related",
+      "unrelated"
+    ],
+    "answer": "B",
+    "chosen": "unrelated",
+    "correct": true,
+    "previous_verified_outcome": null
+  },
+  {
+    "choice": 9,
+    "task": "dtmf",
+    "condition": "behavior",
+    "order": [
+      "unrelated",
+      "related"
+    ],
+    "answer": "A",
+    "chosen": "unrelated",
+    "correct": true,
+    "previous_verified_outcome": null
+  },
+  {
+    "choice": 10,
+    "task": "52000",
+    "condition": "behavior-and-api",
+    "order": [
+      "related",
+      "unrelated"
+    ],
+    "answer": "A",
+    "chosen": "related",
+    "correct": true,
+    "previous_verified_outcome": true
+  },
+  {
+    "choice": 11,
+    "task": "52000",
+    "condition": "behavior-and-api",
+    "order": [
+      "unrelated",
+      "related"
+    ],
+    "answer": "B",
+    "chosen": "related",
+    "correct": true,
+    "previous_verified_outcome": true
+  },
+  {
+    "choice": 12,
+    "task": "52001",
+    "condition": "behavior-and-api",
+    "order": [
+      "related",
+      "unrelated"
+    ],
+    "answer": "A",
+    "chosen": "related",
+    "correct": true,
+    "previous_verified_outcome": true
+  },
+  {
+    "choice": 13,
+    "task": "52001",
+    "condition": "behavior-and-api",
+    "order": [
+      "unrelated",
+      "related"
+    ],
+    "answer": "B",
+    "chosen": "related",
+    "correct": true,
+    "previous_verified_outcome": true
+  },
+  {
+    "choice": 14,
+    "task": "52003",
+    "condition": "behavior-and-api",
+    "order": [
+      "related",
+      "unrelated"
+    ],
+    "answer": "A",
+    "chosen": "related",
+    "correct": true,
+    "previous_verified_outcome": true
+  },
+  {
+    "choice": 15,
+    "task": "52003",
+    "condition": "behavior-and-api",
+    "order": [
+      "unrelated",
+      "related"
+    ],
+    "answer": "B",
+    "chosen": "related",
+    "correct": true,
+    "previous_verified_outcome": true
+  },
+  {
+    "choice": 16,
+    "task": "52004",
+    "condition": "behavior-and-api",
+    "order": [
+      "related",
+      "unrelated"
+    ],
+    "answer": "A",
+    "chosen": "related",
+    "correct": true,
+    "previous_verified_outcome": true
+  },
+  {
+    "choice": 17,
+    "task": "52004",
+    "condition": "behavior-and-api",
+    "order": [
+      "unrelated",
+      "related"
+    ],
+    "answer": "B",
+    "chosen": "related",
+    "correct": true,
+    "previous_verified_outcome": true
+  },
+  {
+    "choice": 18,
+    "task": "dtmf",
+    "condition": "behavior-and-api",
+    "order": [
+      "related",
+      "unrelated"
+    ],
+    "answer": "B",
+    "chosen": "unrelated",
+    "correct": true,
+    "previous_verified_outcome": null
+  },
+  {
+    "choice": 19,
+    "task": "dtmf",
+    "condition": "behavior-and-api",
+    "order": [
+      "unrelated",
+      "related"
+    ],
+    "answer": "A",
+    "chosen": "unrelated",
+    "correct": true,
+    "previous_verified_outcome": null
+  }
+]

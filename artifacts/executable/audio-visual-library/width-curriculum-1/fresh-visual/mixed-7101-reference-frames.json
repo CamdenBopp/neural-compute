@@ -1,0 +1,178 @@
+[
+  {
+    "seed": 221000,
+    "accepted": false,
+    "checks": [
+      {
+        "message": "BBAC",
+        "strict": false,
+        "first_difference": {
+          "frame": 2,
+          "kind": "pixels",
+          "expected_ms": 82,
+          "actual_ms": 82
+        }
+      },
+      {
+        "message": "ACDDCDACBCDBBCDBADDCDDCCBCABDBBCBDCAD",
+        "strict": false,
+        "first_difference": {
+          "frame": 6,
+          "kind": "time+pixels",
+          "expected_ms": 246,
+          "actual_ms": 314
+        }
+      }
+    ]
+  },
+  {
+    "seed": 221001,
+    "accepted": false,
+    "checks": [
+      {
+        "message": "CCDB",
+        "strict": false,
+        "first_difference": {
+          "frame": 8,
+          "kind": "time",
+          "expected_ms": 396,
+          "actual_ms": 328
+        }
+      },
+      {
+        "message": "CBCABCCDDAABABDCCCADDDCDDDBAABADAADDB",
+        "strict": false,
+        "first_difference": {
+          "frame": 8,
+          "kind": "time",
+          "expected_ms": 396,
+          "actual_ms": 328
+        }
+      }
+    ]
+  },
+  {
+    "seed": 221002,
+    "accepted": true,
+    "checks": [
+      {
+        "message": "BDDD",
+        "strict": true,
+        "first_difference": null
+      },
+      {
+        "message": "CBDACBBBDACCCBADBDBABDAACCCDBCDBAACAB",
+        "strict": true,
+        "first_difference": null
+      },
+      {
+        "message": "B",
+        "strict": true,
+        "first_difference": null
+      },
+      {
+        "message": "DA",
+        "strict": true,
+        "first_difference": null
+      },
+      {
+        "message": "ACBCCBBBA",
+        "strict": true,
+        "first_difference": null
+      },
+      {
+        "message": "DAACADABAACBAADAB",
+        "strict": true,
+        "first_difference": null
+      }
+    ]
+  },
+  {
+    "seed": 221011,
+    "accepted": false,
+    "checks": []
+  },
+  {
+    "seed": 222000,
+    "accepted": false,
+    "checks": []
+  },
+  {
+    "seed": 222001,
+    "accepted": false,
+    "checks": [
+      {
+        "message": "BDBC",
+        "strict": false,
+        "first_difference": {
+          "frame": 10,
+          "kind": "time",
+          "expected_ms": 590,
+          "actual_ms": 510
+        }
+      },
+      {
+        "message": "CDABBBAAABDCDDCBDCDAADDBB",
+        "strict": false,
+        "first_difference": {
+          "frame": 20,
+          "kind": "time",
+          "expected_ms": 1260,
+          "actual_ms": 1180
+        }
+      }
+    ]
+  },
+  {
+    "seed": 222007,
+    "accepted": false,
+    "checks": [
+      {
+        "message": "DACA",
+        "strict": false,
+        "first_difference": {
+          "frame": 14,
+          "kind": "time",
+          "expected_ms": 682,
+          "actual_ms": 628
+        }
+      },
+      {
+        "message": "AAABCBDCBADBBCDACABCDBDCCCACBABA",
+        "strict": false,
+        "first_difference": {
+          "frame": 8,
+          "kind": "time",
+          "expected_ms": 382,
+          "actual_ms": 328
+        }
+      }
+    ]
+  },
+  {
+    "seed": 222012,
+    "accepted": false,
+    "checks": [
+      {
+        "message": "ACAC",
+        "strict": false,
+        "first_difference": {
+          "frame": 10,
+          "kind": "time",
+          "expected_ms": 464,
+          "actual_ms": 410
+        }
+      },
+      {
+        "message": "ACADCBACCBADBBACDACBBBAABACDAACA",
+        "strict": false,
+        "first_difference": {
+          "frame": 10,
+          "kind": "time",
+          "expected_ms": 464,
+          "actual_ms": 410
+        }
+      }
+    ]
+  }
+]

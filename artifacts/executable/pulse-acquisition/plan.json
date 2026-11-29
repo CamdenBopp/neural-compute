@@ -1,0 +1,33 @@
+{
+  "registered_utc": "2026-11-24T16:53:01.565084+00:00",
+  "objective": "Test hierarchical function composition into a reusable pulse and explicit finish operation, after segment-level encoder failure.",
+  "model_manifest": "artifacts/executable/model-qwen3-4b.json",
+  "seeds": [
+    4101,
+    4102,
+    4103
+  ],
+  "primary_seed": 4101,
+  "attempts": 3,
+  "dependency": "artifacts/executable/components/0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+  "signature": "int nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms); int nc_finish_sequence(int end_ms);",
+  "cases": {
+    "development": [
+      "P 0 0 73 29",
+      "F 0 123 0 0"
+    ],
+    "sealed": [
+      "P 1 17 53 83",
+      "P 0 14900 53 47",
+      "F 0 0 0 0",
+      "F 0 15000 0 0"
+    ]
+  },
+  "constraints": [
+    "No implementation or manual fixes are supplied. Calls must use existing verified segment routines.",
+    "Trusted driver only passes arguments and serializes numeric return values.",
+    "First dev success invokes sealed once; sealed failure ends the trial.",
+    "Only primary seed 4101 may drive the primary encoder follow-up; secondary results cannot silently replace it.",
+    "Library growth is external memory, not weight-level learning or autonomous abstraction discovery."
+  ]
+}

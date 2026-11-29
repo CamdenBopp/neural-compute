@@ -1,0 +1,26 @@
+{
+  "success": false,
+  "queries": 2,
+  "total_new_repair_tokens": 1281,
+  "initial_inherited_proposal_tokens": 802,
+  "details": [
+    {
+      "attempt": 0,
+      "tokens": 491,
+      "truncated": false,
+      "edits_applied": true,
+      "compiled": false,
+      "error": null,
+      "development_passed": false
+    },
+    {
+      "attempt": 1,
+      "tokens": 790,
+      "truncated": false,
+      "edits_applied": false,
+      "compiled": false,
+      "error": "Edit 3: search is not unique",
+      "development_passed": false
+    }
+  ]
+}

@@ -1,0 +1,154 @@
+[
+  {
+    "seed": 222000,
+    "label": "A",
+    "original": "001",
+    "updated": "0010",
+    "checks": [
+      {
+        "message": "BDCA",
+        "extra_bits": 1,
+        "extra_ms": 90
+      },
+      {
+        "message": "BABABDCDADCDADCBBADACBCAADBA",
+        "extra_bits": 9,
+        "extra_ms": 810
+      },
+      {
+        "message": "D",
+        "extra_bits": 0,
+        "extra_ms": 0
+      },
+      {
+        "message": "CB",
+        "extra_bits": 0,
+        "extra_ms": 0
+      },
+      {
+        "message": "BBBBCACDD",
+        "extra_bits": 1,
+        "extra_ms": 90
+      },
+      {
+        "message": "BBBCCDDCCBCBBDDAD",
+        "extra_bits": 1,
+        "extra_ms": 90
+      }
+    ]
+  },
+  {
+    "seed": 222001,
+    "label": "D",
+    "original": "010",
+    "updated": "0100",
+    "checks": [
+      {
+        "message": "BDBC",
+        "extra_bits": 1,
+        "extra_ms": 102
+      },
+      {
+        "message": "CDABBBAAABDCDDCBDCDAADDBB",
+        "extra_bits": 8,
+        "extra_ms": 816
+      },
+      {
+        "message": "C",
+        "extra_bits": 0,
+        "extra_ms": 0
+      },
+      {
+        "message": "BB",
+        "extra_bits": 0,
+        "extra_ms": 0
+      },
+      {
+        "message": "CBCDCCAAA",
+        "extra_bits": 1,
+        "extra_ms": 102
+      },
+      {
+        "message": "ACBACDADCDCACCCDD",
+        "extra_bits": 5,
+        "extra_ms": 510
+      }
+    ]
+  },
+  {
+    "seed": 222007,
+    "label": "C",
+    "original": "001",
+    "updated": "0010",
+    "checks": [
+      {
+        "message": "DACA",
+        "extra_bits": 1,
+        "extra_ms": 82
+      },
+      {
+        "message": "AAABCBDCBADBBCDACABCDBDCCCACBABA",
+        "extra_bits": 9,
+        "extra_ms": 738
+      },
+      {
+        "message": "A",
+        "extra_bits": 0,
+        "extra_ms": 0
+      },
+      {
+        "message": "CC",
+        "extra_bits": 2,
+        "extra_ms": 164
+      },
+      {
+        "message": "BAABABADB",
+        "extra_bits": 0,
+        "extra_ms": 0
+      },
+      {
+        "message": "DADACBACBAAADBADD",
+        "extra_bits": 2,
+        "extra_ms": 164
+      }
+    ]
+  },
+  {
+    "seed": 222012,
+    "label": "D",
+    "original": "111",
+    "updated": "1110",
+    "checks": [
+      {
+        "message": "ACAC",
+        "extra_bits": 0,
+        "extra_ms": 0
+      },
+      {
+        "message": "ACADCBACCBADBBACDACBBBAABACDAACA",
+        "extra_bits": 4,
+        "extra_ms": 328
+      },
+      {
+        "message": "D",
+        "extra_bits": 1,
+        "extra_ms": 82
+      },
+      {
+        "message": "DC",
+        "extra_bits": 1,
+        "extra_ms": 82
+      },
+      {
+        "message": "AABDADBAD",
+        "extra_bits": 3,
+        "extra_ms": 246
+      },
+      {
+        "message": "DBBACADCBCABDCADB",
+        "extra_bits": 4,
+        "extra_ms": 328
+      }
+    ]
+  }
+]

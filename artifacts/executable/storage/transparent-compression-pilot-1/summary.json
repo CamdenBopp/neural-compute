@@ -1,0 +1,15 @@
+{
+  "verified": true,
+  "selected": 20,
+  "replaced": 20,
+  "logical_bytes": 24352214,
+  "reported_block_reduction_bytes": 22716416,
+  "free_bytes_before": 149393408,
+  "free_bytes_after": 171900928,
+  "baseline_after": {
+    "manifest": "./baseline_archives/20261124T104540711816Z.manifest.json",
+    "manifest_sha256": "b41978be37bde311cec7f857dbedf8dfaf95d3ca0a610802cca460f8e2a3c5c2",
+    "verified_files": 703
+  },
+  "scope": "Physical filesystem compression only; all committed contents and recorded metadata reverified. Free-space observations include external activity, snapshots, shared blocks and delayed reclamation; reported per-file block reduction is not an exact physical savings guarantee."
+}

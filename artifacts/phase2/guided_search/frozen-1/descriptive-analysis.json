@@ -1,0 +1,382 @@
+{
+  "uniform": {
+    "groups": {
+      "iid/64": {
+        "cases": 330,
+        "successes": 33,
+        "support_matches": 33,
+        "native_calls": 19680,
+        "neural_encodes": 0,
+        "balanced_no_shortcut_cases": 0,
+        "balanced_no_shortcut_successes": 0
+      },
+      "iid/256": {
+        "cases": 330,
+        "successes": 84,
+        "support_matches": 84,
+        "native_calls": 70668,
+        "neural_encodes": 0,
+        "balanced_no_shortcut_cases": 0,
+        "balanced_no_shortcut_successes": 0
+      },
+      "combinations/64": {
+        "cases": 174,
+        "successes": 3,
+        "support_matches": 3,
+        "native_calls": 11082,
+        "neural_encodes": 0,
+        "balanced_no_shortcut_cases": 0,
+        "balanced_no_shortcut_successes": 0
+      },
+      "combinations/256": {
+        "cases": 174,
+        "successes": 18,
+        "support_matches": 18,
+        "native_calls": 42189,
+        "neural_encodes": 0,
+        "balanced_no_shortcut_cases": 0,
+        "balanced_no_shortcut_successes": 0
+      },
+      "balanced/64": {
+        "cases": 42,
+        "successes": 3,
+        "support_matches": 3,
+        "native_calls": 2616,
+        "neural_encodes": 0,
+        "balanced_no_shortcut_cases": 27,
+        "balanced_no_shortcut_successes": 0
+      },
+      "balanced/256": {
+        "cases": 42,
+        "successes": 6,
+        "support_matches": 6,
+        "native_calls": 9618,
+        "neural_encodes": 0,
+        "balanced_no_shortcut_cases": 27,
+        "balanced_no_shortcut_successes": 0
+      },
+      "long_4/64": {
+        "cases": 48,
+        "successes": 0,
+        "support_matches": 0,
+        "native_calls": 3072,
+        "neural_encodes": 0,
+        "balanced_no_shortcut_cases": 0,
+        "balanced_no_shortcut_successes": 0
+      },
+      "long_4/256": {
+        "cases": 48,
+        "successes": 0,
+        "support_matches": 0,
+        "native_calls": 12288,
+        "neural_encodes": 0,
+        "balanced_no_shortcut_cases": 0,
+        "balanced_no_shortcut_successes": 0
+      },
+      "long_6/64": {
+        "cases": 48,
+        "successes": 0,
+        "support_matches": 0,
+        "native_calls": 3072,
+        "neural_encodes": 0,
+        "balanced_no_shortcut_cases": 0,
+        "balanced_no_shortcut_successes": 0
+      },
+      "long_6/256": {
+        "cases": 48,
+        "successes": 0,
+        "support_matches": 0,
+        "native_calls": 12288,
+        "neural_encodes": 0,
+        "balanced_no_shortcut_cases": 0,
+        "balanced_no_shortcut_successes": 0
+      }
+    },
+    "summed_search_seconds": 2.0228336011059582
+  },
+  "residual": {
+    "groups": {
+      "iid/64": {
+        "cases": 330,
+        "successes": 65,
+        "support_matches": 65,
+        "native_calls": 18754,
+        "neural_encodes": 0,
+        "balanced_no_shortcut_cases": 0,
+        "balanced_no_shortcut_successes": 0
+      },
+      "iid/256": {
+        "cases": 330,
+        "successes": 129,
+        "support_matches": 129,
+        "native_calls": 63441,
+        "neural_encodes": 0,
+        "balanced_no_shortcut_cases": 0,
+        "balanced_no_shortcut_successes": 0
+      },
+      "combinations/64": {
+        "cases": 174,
+        "successes": 14,
+        "support_matches": 14,
+        "native_calls": 10790,
+        "neural_encodes": 0,
+        "balanced_no_shortcut_cases": 0,
+        "balanced_no_shortcut_successes": 0
+      },
+      "combinations/256": {
+        "cases": 174,
+        "successes": 17,
+        "support_matches": 17,
+        "native_calls": 41212,
+        "neural_encodes": 0,
+        "balanced_no_shortcut_cases": 0,
+        "balanced_no_shortcut_successes": 0
+      },
+      "balanced/64": {
+        "cases": 42,
+        "successes": 1,
+        "support_matches": 1,
+        "native_calls": 2666,
+        "neural_encodes": 0,
+        "balanced_no_shortcut_cases": 27,
+        "balanced_no_shortcut_successes": 0
+      },
+      "balanced/256": {
+        "cases": 42,
+        "successes": 3,
+        "support_matches": 3,
+        "native_calls": 10347,
+        "neural_encodes": 0,
+        "balanced_no_shortcut_cases": 27,
+        "balanced_no_shortcut_successes": 1
+      },
+      "long_4/64": {
+        "cases": 48,
+        "successes": 0,
+        "support_matches": 0,
+        "native_calls": 3072,
+        "neural_encodes": 0,
+        "balanced_no_shortcut_cases": 0,
+        "balanced_no_shortcut_successes": 0
+      },
+      "long_4/256": {
+        "cases": 48,
+        "successes": 0,
+        "support_matches": 0,
+        "native_calls": 12288,
+        "neural_encodes": 0,
+        "balanced_no_shortcut_cases": 0,
+        "balanced_no_shortcut_successes": 0
+      },
+      "long_6/64": {
+        "cases": 48,
+        "successes": 0,
+        "support_matches": 0,
+        "native_calls": 3072,
+        "neural_encodes": 0,
+        "balanced_no_shortcut_cases": 0,
+        "balanced_no_shortcut_successes": 0
+      },
+      "long_6/256": {
+        "cases": 48,
+        "successes": 0,
+        "support_matches": 0,
+        "native_calls": 12288,
+        "neural_encodes": 0,
+        "balanced_no_shortcut_cases": 0,
+        "balanced_no_shortcut_successes": 0
+      }
+    },
+    "summed_search_seconds": 1.916081070434302
+  },
+  "recurrent": {
+    "groups": {
+      "iid/64": {
+        "cases": 330,
+        "successes": 161,
+        "support_matches": 161,
+        "native_calls": 14982,
+        "neural_encodes": 1115,
+        "balanced_no_shortcut_cases": 0,
+        "balanced_no_shortcut_successes": 0
+      },
+      "iid/256": {
+        "cases": 330,
+        "successes": 290,
+        "support_matches": 290,
+        "native_calls": 30944,
+        "neural_encodes": 1857,
+        "balanced_no_shortcut_cases": 0,
+        "balanced_no_shortcut_successes": 0
+      },
+      "combinations/64": {
+        "cases": 174,
+        "successes": 14,
+        "support_matches": 14,
+        "native_calls": 10735,
+        "neural_encodes": 683,
+        "balanced_no_shortcut_cases": 0,
+        "balanced_no_shortcut_successes": 0
+      },
+      "combinations/256": {
+        "cases": 174,
+        "successes": 49,
+        "support_matches": 49,
+        "native_calls": 38097,
+        "neural_encodes": 1827,
+        "balanced_no_shortcut_cases": 0,
+        "balanced_no_shortcut_successes": 0
+      },
+      "balanced/64": {
+        "cases": 42,
+        "successes": 6,
+        "support_matches": 6,
+        "native_calls": 2430,
+        "neural_encodes": 157,
+        "balanced_no_shortcut_cases": 27,
+        "balanced_no_shortcut_successes": 0
+      },
+      "balanced/256": {
+        "cases": 42,
+        "successes": 12,
+        "support_matches": 12,
+        "native_calls": 8974,
+        "neural_encodes": 430,
+        "balanced_no_shortcut_cases": 27,
+        "balanced_no_shortcut_successes": 0
+      },
+      "long_4/64": {
+        "cases": 48,
+        "successes": 0,
+        "support_matches": 0,
+        "native_calls": 3072,
+        "neural_encodes": 192,
+        "balanced_no_shortcut_cases": 0,
+        "balanced_no_shortcut_successes": 0
+      },
+      "long_4/256": {
+        "cases": 48,
+        "successes": 0,
+        "support_matches": 0,
+        "native_calls": 12288,
+        "neural_encodes": 572,
+        "balanced_no_shortcut_cases": 0,
+        "balanced_no_shortcut_successes": 0
+      },
+      "long_6/64": {
+        "cases": 48,
+        "successes": 0,
+        "support_matches": 0,
+        "native_calls": 3072,
+        "neural_encodes": 192,
+        "balanced_no_shortcut_cases": 0,
+        "balanced_no_shortcut_successes": 0
+      },
+      "long_6/256": {
+        "cases": 48,
+        "successes": 0,
+        "support_matches": 0,
+        "native_calls": 12288,
+        "neural_encodes": 573,
+        "balanced_no_shortcut_cases": 0,
+        "balanced_no_shortcut_successes": 0
+      }
+    },
+    "summed_search_seconds": 16.87458513211459
+  },
+  "state_only": {
+    "groups": {
+      "iid/64": {
+        "cases": 330,
+        "successes": 138,
+        "support_matches": 138,
+        "native_calls": 15727,
+        "neural_encodes": 1134,
+        "balanced_no_shortcut_cases": 0,
+        "balanced_no_shortcut_successes": 0
+      },
+      "iid/256": {
+        "cases": 330,
+        "successes": 281,
+        "support_matches": 281,
+        "native_calls": 35602,
+        "neural_encodes": 2044,
+        "balanced_no_shortcut_cases": 0,
+        "balanced_no_shortcut_successes": 0
+      },
+      "combinations/64": {
+        "cases": 174,
+        "successes": 12,
+        "support_matches": 12,
+        "native_calls": 10848,
+        "neural_encodes": 687,
+        "balanced_no_shortcut_cases": 0,
+        "balanced_no_shortcut_successes": 0
+      },
+      "combinations/256": {
+        "cases": 174,
+        "successes": 45,
+        "support_matches": 45,
+        "native_calls": 38712,
+        "neural_encodes": 1852,
+        "balanced_no_shortcut_cases": 0,
+        "balanced_no_shortcut_successes": 0
+      },
+      "balanced/64": {
+        "cases": 42,
+        "successes": 6,
+        "support_matches": 6,
+        "native_calls": 2502,
+        "neural_encodes": 160,
+        "balanced_no_shortcut_cases": 27,
+        "balanced_no_shortcut_successes": 0
+      },
+      "balanced/256": {
+        "cases": 42,
+        "successes": 12,
+        "support_matches": 12,
+        "native_calls": 8877,
+        "neural_encodes": 427,
+        "balanced_no_shortcut_cases": 27,
+        "balanced_no_shortcut_successes": 0
+      },
+      "long_4/64": {
+        "cases": 48,
+        "successes": 0,
+        "support_matches": 0,
+        "native_calls": 3072,
+        "neural_encodes": 192,
+        "balanced_no_shortcut_cases": 0,
+        "balanced_no_shortcut_successes": 0
+      },
+      "long_4/256": {
+        "cases": 48,
+        "successes": 0,
+        "support_matches": 0,
+        "native_calls": 12288,
+        "neural_encodes": 571,
+        "balanced_no_shortcut_cases": 0,
+        "balanced_no_shortcut_successes": 0
+      },
+      "long_6/64": {
+        "cases": 48,
+        "successes": 0,
+        "support_matches": 0,
+        "native_calls": 3072,
+        "neural_encodes": 192,
+        "balanced_no_shortcut_cases": 0,
+        "balanced_no_shortcut_successes": 0
+      },
+      "long_6/256": {
+        "cases": 48,
+        "successes": 0,
+        "support_matches": 0,
+        "native_calls": 12288,
+        "neural_encodes": 576,
+        "balanced_no_shortcut_cases": 0,
+        "balanced_no_shortcut_successes": 0
+      }
+    },
+    "summed_search_seconds": 17.067457288037986
+  }
+}

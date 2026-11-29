@@ -1,0 +1,201 @@
+{
+  "complete": true,
+  "rows": [
+    {
+      "case": "opaque-basic",
+      "success": false,
+      "proposals": 3,
+      "compiled": 3,
+      "tokens": 1326,
+      "details": [
+        {
+          "attempt": 0,
+          "tokens": 442,
+          "truncated": false,
+          "compiled": true,
+          "error": null,
+          "development_passed": false,
+          "development_errors": [
+            "Expected exactly one observed finish call; Execution failed: error while executing at wasm backtrace:\n    0:   0x1b14 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+            "Expected exactly one observed finish call; Execution failed: error while executing at wasm backtrace:\n    0:   0x1b14 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n"
+          ]
+        },
+        {
+          "attempt": 1,
+          "tokens": 442,
+          "truncated": false,
+          "compiled": true,
+          "error": null,
+          "development_passed": false,
+          "development_errors": [
+            "Expected exactly one observed finish call; Execution failed: error while executing at wasm backtrace:\n    0:   0x1b14 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+            "Expected exactly one observed finish call; Execution failed: error while executing at wasm backtrace:\n    0:   0x1b14 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n"
+          ]
+        },
+        {
+          "attempt": 2,
+          "tokens": 442,
+          "truncated": false,
+          "compiled": true,
+          "error": null,
+          "development_passed": false,
+          "development_errors": [
+            "Expected exactly one observed finish call; Execution failed: error while executing at wasm backtrace:\n    0:   0x1b14 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+            "Expected exactly one observed finish call; Execution failed: error while executing at wasm backtrace:\n    0:   0x1b14 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n"
+          ]
+        }
+      ],
+      "stress": {
+        "controllers": [],
+        "scope": "Finite fresh messages, including every supported single character, lowercase, punctuation, collapsed whitespace and length-12 combinations. Not all messages or a proof. No stress feedback is supplied to neural generation or repair.",
+        "original_successful_controllers": 0,
+        "audited": 0
+      }
+    },
+    {
+      "case": "visible-basic",
+      "success": false,
+      "proposals": 3,
+      "compiled": 0,
+      "tokens": 2053,
+      "details": [
+        {
+          "attempt": 0,
+          "tokens": 565,
+          "truncated": false,
+          "compiled": false,
+          "error": "Constrained output requires the documented top-level component interface; remove candidate references to output_cursor",
+          "development_passed": false,
+          "development_errors": []
+        },
+        {
+          "attempt": 1,
+          "tokens": 550,
+          "truncated": false,
+          "compiled": false,
+          "error": null,
+          "development_passed": false,
+          "development_errors": []
+        },
+        {
+          "attempt": 2,
+          "tokens": 938,
+          "truncated": false,
+          "compiled": false,
+          "error": null,
+          "development_passed": false,
+          "development_errors": []
+        }
+      ],
+      "stress": {
+        "controllers": [],
+        "scope": "Finite fresh messages, including every supported single character, lowercase, punctuation, collapsed whitespace and length-12 combinations. Not all messages or a proof. No stress feedback is supplied to neural generation or repair.",
+        "original_successful_controllers": 0,
+        "audited": 0
+      }
+    },
+    {
+      "case": "opaque-diagnose",
+      "success": false,
+      "proposals": 3,
+      "compiled": 3,
+      "tokens": 1900,
+      "details": [
+        {
+          "attempt": 0,
+          "tokens": 682,
+          "truncated": false,
+          "compiled": true,
+          "error": null,
+          "development_passed": false,
+          "development_errors": [
+            "Expected exactly one observed finish call; Execution failed: error while executing at wasm backtrace:\n    0:    0x49a - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+            "Expected exactly one observed finish call; Execution failed: error while executing at wasm backtrace:\n    0:    0x49a - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n"
+          ]
+        },
+        {
+          "attempt": 1,
+          "tokens": 609,
+          "truncated": false,
+          "compiled": true,
+          "error": null,
+          "development_passed": false,
+          "development_errors": [
+            "Expected exactly one observed finish call; Execution failed: error while executing at wasm backtrace:\n    0:    0x49a - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+            "Expected exactly one observed finish call; Execution failed: error while executing at wasm backtrace:\n    0:    0x49a - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n"
+          ]
+        },
+        {
+          "attempt": 2,
+          "tokens": 609,
+          "truncated": false,
+          "compiled": true,
+          "error": null,
+          "development_passed": false,
+          "development_errors": [
+            "Expected exactly one observed finish call; Execution failed: error while executing at wasm backtrace:\n    0:    0x49a - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+            "Expected exactly one observed finish call; Execution failed: error while executing at wasm backtrace:\n    0:    0x49a - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n"
+          ]
+        }
+      ],
+      "stress": {
+        "controllers": [],
+        "scope": "Finite fresh messages, including every supported single character, lowercase, punctuation, collapsed whitespace and length-12 combinations. Not all messages or a proof. No stress feedback is supplied to neural generation or repair.",
+        "original_successful_controllers": 0,
+        "audited": 0
+      }
+    },
+    {
+      "case": "visible-diagnose",
+      "success": false,
+      "proposals": 3,
+      "compiled": 3,
+      "tokens": 2262,
+      "details": [
+        {
+          "attempt": 0,
+          "tokens": 736,
+          "truncated": false,
+          "compiled": true,
+          "error": null,
+          "development_passed": false,
+          "development_errors": [
+            "Expected exactly one observed finish call; Execution failed: error while executing at wasm backtrace:\n    0:   0x1aae - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+            "Expected exactly one observed finish call; Execution failed: error while executing at wasm backtrace:\n    0:   0x1aae - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n"
+          ]
+        },
+        {
+          "attempt": 1,
+          "tokens": 763,
+          "truncated": false,
+          "compiled": true,
+          "error": null,
+          "development_passed": false,
+          "development_errors": [
+            "Expected exactly one observed finish call; Execution failed: error while executing at wasm backtrace:\n    0:   0x1aae - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+            "Expected exactly one observed finish call; Execution failed: error while executing at wasm backtrace:\n    0:   0x1aae - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n"
+          ]
+        },
+        {
+          "attempt": 2,
+          "tokens": 763,
+          "truncated": false,
+          "compiled": true,
+          "error": null,
+          "development_passed": false,
+          "development_errors": [
+            "Expected exactly one observed finish call; Execution failed: error while executing at wasm backtrace:\n    0:   0x1aae - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+            "Expected exactly one observed finish call; Execution failed: error while executing at wasm backtrace:\n    0:   0x1aae - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n"
+          ]
+        }
+      ],
+      "stress": {
+        "controllers": [],
+        "scope": "Finite fresh messages, including every supported single character, lowercase, punctuation, collapsed whitespace and length-12 combinations. Not all messages or a proof. No stress feedback is supplied to neural generation or repair.",
+        "original_successful_controllers": 0,
+        "audited": 0
+      }
+    }
+  ],
+  "scope": "Four conditions on one observed task; no pooled generalization or architectural superiority claim."
+}

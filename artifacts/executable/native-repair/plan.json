@@ -1,0 +1,15 @@
+{
+  "registered_utc": "2026-11-24T17:42:22.386025+00:00",
+  "objective": "Bounded symbolic local-repair feasibility baseline and possible off-policy teacher data, not neural-model success.",
+  "parent": "artifacts/executable/runs/20261124T171249159501Z/617-invented-visual",
+  "source_sha256": "4879f8b22f08640e02f6ae76f7c80f6ade02c0b9a5022dddcee84c85f5ced68e",
+  "maximum_candidates": 32,
+  "grammar": "Gap argument at the first pulse site: either public gap constant, or either orientation of a conditional on bit-loop positions 0,1,2. Independently keep/delete each of the two pulse assignment statements. Strip comments without changing other tokens.",
+  "candidate_count": 18,
+  "constraints": [
+    "Grammar fixed before scoring, using source structure and public task constants only.",
+    "Stop on first dev success, test sealed once; no retry on sealed failure.",
+    "Original neural failures remain unchanged; all mutations are explicitly native-search actions and off-policy for neural RL.",
+    "No change to task semantics, devices, dependencies or numerical acceptance. A hand-selected local grammar is not a general program-synthesis benchmark."
+  ]
+}

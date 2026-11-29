@@ -1,0 +1,338 @@
+[
+  {
+    "actor": "base",
+    "seed": 222000,
+    "control": "legal",
+    "original": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "messages": [
+      "AABCBDCD",
+      "DCDCBABA"
+    ],
+    "checks": [
+      false,
+      false
+    ]
+  },
+  {
+    "actor": "base",
+    "seed": 222000,
+    "control": "boundary",
+    "original": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "messages": [
+      "AABCBDCD",
+      "DCDCBABA"
+    ],
+    "checks": [
+      false,
+      false
+    ]
+  },
+  {
+    "actor": "fixed-7101",
+    "seed": 222000,
+    "control": "legal",
+    "original": [
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "messages": [
+      "AABCBDCD",
+      "DCDCBABA"
+    ],
+    "checks": [
+      false,
+      false
+    ]
+  },
+  {
+    "actor": "fixed-7101",
+    "seed": 222000,
+    "control": "boundary",
+    "original": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "messages": [
+      "AABCBDCD",
+      "DCDCBABA"
+    ],
+    "checks": [
+      true,
+      true
+    ]
+  },
+  {
+    "actor": "fixed-7101",
+    "seed": 222001,
+    "control": "legal",
+    "original": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "messages": [
+      "AABCDBCD",
+      "DDCBACBA"
+    ],
+    "checks": [
+      false,
+      false
+    ]
+  },
+  {
+    "actor": "fixed-7101",
+    "seed": 222001,
+    "control": "boundary",
+    "original": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "messages": [
+      "AABCDBCD",
+      "DDCBACBA"
+    ],
+    "checks": [
+      true,
+      true
+    ]
+  },
+  {
+    "actor": "fixed-7101",
+    "seed": 222007,
+    "control": "legal",
+    "original": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "messages": [
+      "ABABCCDD",
+      "DDCCBABA"
+    ],
+    "checks": [
+      false,
+      false
+    ]
+  },
+  {
+    "actor": "fixed-7101",
+    "seed": 222007,
+    "control": "boundary",
+    "original": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "messages": [
+      "ABABCCDD",
+      "DDCCBABA"
+    ],
+    "checks": [
+      true,
+      true
+    ]
+  },
+  {
+    "actor": "fixed-7102",
+    "seed": 222000,
+    "control": "legal",
+    "original": [
+      false,
+      false,
+      true,
+      false,
+      false,
+      false
+    ],
+    "messages": [
+      "AABCBDCD",
+      "DCDCBABA"
+    ],
+    "checks": [
+      false,
+      false
+    ]
+  },
+  {
+    "actor": "fixed-7102",
+    "seed": 222000,
+    "control": "boundary",
+    "original": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "messages": [
+      "AABCBDCD",
+      "DCDCBABA"
+    ],
+    "checks": [
+      true,
+      true
+    ]
+  },
+  {
+    "actor": "fixed-7102",
+    "seed": 222001,
+    "control": "legal",
+    "original": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "messages": [
+      "AABCDBCD",
+      "DDCBACBA"
+    ],
+    "checks": [
+      false,
+      false
+    ]
+  },
+  {
+    "actor": "fixed-7102",
+    "seed": 222001,
+    "control": "boundary",
+    "original": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "messages": [
+      "AABCDBCD",
+      "DDCBACBA"
+    ],
+    "checks": [
+      true,
+      true
+    ]
+  },
+  {
+    "actor": "fixed-7102",
+    "seed": 222007,
+    "control": "legal",
+    "original": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "messages": [
+      "ABABCCDD",
+      "DDCCBABA"
+    ],
+    "checks": [
+      false,
+      false
+    ]
+  },
+  {
+    "actor": "fixed-7102",
+    "seed": 222007,
+    "control": "boundary",
+    "original": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "messages": [
+      "ABABCCDD",
+      "DDCCBABA"
+    ],
+    "checks": [
+      true,
+      true
+    ]
+  },
+  {
+    "actor": "fixed-7102",
+    "seed": 222012,
+    "control": "legal",
+    "original": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "messages": [
+      "ABCDABCD",
+      "DCBADCBA"
+    ],
+    "checks": [
+      false,
+      false
+    ]
+  },
+  {
+    "actor": "fixed-7102",
+    "seed": 222012,
+    "control": "boundary",
+    "original": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "messages": [
+      "ABCDABCD",
+      "DCBADCBA"
+    ],
+    "checks": [
+      true,
+      true
+    ]
+  }
+]

@@ -1,0 +1,131 @@
+{
+  "run": "artifacts/executable/runs/20261124T150828165635Z",
+  "trials": [
+    {
+      "task": "77-invented-visual",
+      "seed": 77,
+      "kind": "invented",
+      "modality": "visual",
+      "evaluation_profile": "short",
+      "post_trial_stress_audits": [],
+      "initialization": "fresh",
+      "parent_trial": null,
+      "proposal_format": "program",
+      "feedback_detail": "media",
+      "generation_seed": 77,
+      "components": [],
+      "success": false,
+      "pass_at_one": false,
+      "attempts": 3,
+      "attempt_outcomes": [
+        {
+          "attempt": 0,
+          "stage": "extraction_or_harness_failure",
+          "hit_token_cap": true,
+          "finish_reason": "length",
+          "generated_tokens": 3600
+        },
+        {
+          "attempt": 1,
+          "stage": "compilation_failure",
+          "hit_token_cap": false,
+          "finish_reason": "stop",
+          "generated_tokens": 1010
+        },
+        {
+          "attempt": 2,
+          "stage": "compilation_failure",
+          "hit_token_cap": false,
+          "finish_reason": "stop",
+          "generated_tokens": 967
+        }
+      ],
+      "truncated_candidates": 1,
+      "prompt_tokens": 11420,
+      "generated_tokens": 5577,
+      "generation_seconds": 277.71439149882644,
+      "peak_mlx_bytes": 3664837818,
+      "fuel_all_executions": 0,
+      "worker_seconds_all_executions": 0.0,
+      "compile_seconds_where_recorded": 0.6744206668809056,
+      "sources": [
+        {
+          "bytes": 3250,
+          "sha256": "257c6ca07ea2f49096a1e9e02c44b978e07d47072ac46925294fd3bfc8dcf1eb"
+        },
+        {
+          "bytes": 3063,
+          "sha256": "a8b9681a8b921b785b82c3dc28c1482d71eae0b94c44870646f8c0309bc87972"
+        }
+      ],
+      "wasm_bytes_final": null
+    },
+    {
+      "task": "88-invented-visual",
+      "seed": 88,
+      "kind": "invented",
+      "modality": "visual",
+      "evaluation_profile": "short",
+      "post_trial_stress_audits": [],
+      "initialization": "fresh",
+      "parent_trial": null,
+      "proposal_format": "program",
+      "feedback_detail": "media",
+      "generation_seed": 88,
+      "components": [],
+      "success": false,
+      "pass_at_one": false,
+      "attempts": 3,
+      "attempt_outcomes": [
+        {
+          "attempt": 0,
+          "stage": "compilation_failure",
+          "hit_token_cap": false,
+          "finish_reason": "stop",
+          "generated_tokens": 1225
+        },
+        {
+          "attempt": 1,
+          "stage": "compilation_failure",
+          "hit_token_cap": false,
+          "finish_reason": "stop",
+          "generated_tokens": 1233
+        },
+        {
+          "attempt": 2,
+          "stage": "runtime_failure",
+          "hit_token_cap": false,
+          "finish_reason": "stop",
+          "generated_tokens": 1451
+        }
+      ],
+      "truncated_candidates": 0,
+      "prompt_tokens": 9982,
+      "generated_tokens": 3909,
+      "generation_seconds": 97.87462054053321,
+      "peak_mlx_bytes": 3664837818,
+      "fuel_all_executions": 69522,
+      "worker_seconds_all_executions": 0.3057177080772817,
+      "compile_seconds_where_recorded": 0.8034845008514822,
+      "sources": [
+        {
+          "bytes": 4167,
+          "sha256": "0d912c7f39b7e2c94e5705d84dcbbc6bbfe3bbdd99d6d7f2aa5bbc37c8244642"
+        },
+        {
+          "bytes": 4126,
+          "sha256": "a2faf92796541462f067abf0a1aad844ba48be3fa8b8916a54be50ba1246b4ec"
+        },
+        {
+          "bytes": 4786,
+          "sha256": "89a77c1b6f83e4161c87b6049ea3723d85003f1761a3f00c67ee25b18e4bacf7"
+        }
+      ],
+      "wasm_bytes_final": 8495
+    }
+  ],
+  "completed_trials": 2,
+  "pass_at_one": 0.0,
+  "repair_or_first_success": 0.0,
+  "caution": "Exploratory per-condition counts. No transfer/internalization claim from this aggregate. Historical freestanding compiler timing was not recorded."
+}

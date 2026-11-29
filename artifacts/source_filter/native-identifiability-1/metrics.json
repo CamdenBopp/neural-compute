@@ -1,0 +1,2077 @@
+{
+  "complete": true,
+  "rows": [
+    {
+      "case": {
+        "id": "noise-0-101",
+        "kind": "noise",
+        "pitch": null,
+        "seed": 101,
+        "formants": [
+          500,
+          1500,
+          2500
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 4.0
+      },
+      "samples": 64000,
+      "wav_scale": 0.0034296749811624947,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 1185.391974141275,
+        "estimated_centers_hz": [
+          501.85757010467387,
+          1499.79995836454,
+          2501.6903703984744
+        ],
+        "estimated_bandwidths_hz": [
+          71.84467272335782,
+          95.00235650111628,
+          143.96276898399248
+        ],
+        "pole_radii": [
+          0.9859923643250743,
+          0.9815192338460142,
+          0.9721287508325799
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 1.8575701046738686,
+        "max_bandwidth_error_hz": 4.997643498883718,
+        "broadband_predeclared_pass": true
+      },
+      "samples_sha256": "9d7e7e4b8903c720c3f62d213ddbedb6299d23cc780814d791b87a8449cd2dd5"
+    },
+    {
+      "case": {
+        "id": "periodic-0-90-101",
+        "kind": "periodic",
+        "pitch": 90,
+        "seed": 101,
+        "formants": [
+          500,
+          1500,
+          2500
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 2.0
+      },
+      "samples": 32000,
+      "wav_scale": 0.00021186451967853022,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 1126.9407657126417,
+        "estimated_centers_hz": [
+          504.1146782388784,
+          1502.7194813688166,
+          2500.8437629016744
+        ],
+        "estimated_bandwidths_hz": [
+          81.03823815010733,
+          102.7022617195847,
+          139.61470090351156
+        ],
+        "pole_radii": [
+          0.9842141033900605,
+          0.9800364227538229,
+          0.9729590515513795
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 4.114678238878412,
+        "max_bandwidth_error_hz": 11.038238150107333,
+        "broadband_predeclared_pass": null
+      },
+      "samples_sha256": "3674826e0ceb3aa7e1f3046ed457ddc611b0ff21bfedeae99a8d87bd104d2e1e"
+    },
+    {
+      "case": {
+        "id": "periodic-0-140-101",
+        "kind": "periodic",
+        "pitch": 140,
+        "seed": 101,
+        "formants": [
+          500,
+          1500,
+          2500
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 2.0
+      },
+      "samples": 32000,
+      "wav_scale": 0.00019550422323261213,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 1023.5973546571969,
+        "estimated_centers_hz": [
+          510.30522210043574,
+          1510.018697362529,
+          2504.4258937204017
+        ],
+        "estimated_bandwidths_hz": [
+          99.33620422411414,
+          106.89858875754156,
+          136.02866658841003
+        ],
+        "pole_radii": [
+          0.9806843662904035,
+          0.9792292573703619,
+          0.9736443690162383
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 10.305222100435742,
+        "max_bandwidth_error_hz": 29.33620422411414,
+        "broadband_predeclared_pass": null
+      },
+      "samples_sha256": "3239d1fed6645204047d6eab2ac1ee8dfaf8d05a9050acde47a3f239796ea610"
+    },
+    {
+      "case": {
+        "id": "periodic-0-220-101",
+        "kind": "periodic",
+        "pitch": 220,
+        "seed": 101,
+        "formants": [
+          500,
+          1500,
+          2500
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 2.0
+      },
+      "samples": 32000,
+      "wav_scale": 0.00019926933008278686,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 1113.527813999429,
+        "estimated_centers_hz": [
+          475.74722804260506,
+          1526.0568205608276,
+          2488.583854779993
+        ],
+        "estimated_bandwidths_hz": [
+          100.70526052780401,
+          89.47948358922899,
+          176.905700398412
+        ],
+        "pole_radii": [
+          0.9804207804476731,
+          0.9825841839318046,
+          0.9658609946064356
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 26.056820560827646,
+        "max_bandwidth_error_hz": 36.905700398411994,
+        "broadband_predeclared_pass": null
+      },
+      "samples_sha256": "29b3442116edd903ebb134cc7a235bfda8ac052e4ebbe124080825fcbd9d7ecc"
+    },
+    {
+      "case": {
+        "id": "periodic-0-300-101",
+        "kind": "periodic",
+        "pitch": 300,
+        "seed": 101,
+        "formants": [
+          500,
+          1500,
+          2500
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 2.0
+      },
+      "samples": 32000,
+      "wav_scale": 0.00021634510021785003,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 1003.6943538554644,
+        "estimated_centers_hz": [
+          551.5453798555492,
+          1502.0067685674542,
+          2479.790261811789
+        ],
+        "estimated_bandwidths_hz": [
+          145.38534533118047,
+          51.03505852144526,
+          190.5495661389696
+        ],
+        "pole_radii": [
+          0.9718572515986201,
+          0.9900293297245918,
+          0.9632769479270421
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 51.545379855549186,
+        "max_bandwidth_error_hz": 75.38534533118047,
+        "broadband_predeclared_pass": null
+      },
+      "samples_sha256": "45224a81264f73c3fd776b7e7c426fef603d6960cab400fa1f31cd6d10e1fc48"
+    },
+    {
+      "case": {
+        "id": "noise-0-202",
+        "kind": "noise",
+        "pitch": null,
+        "seed": 202,
+        "formants": [
+          500,
+          1500,
+          2500
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 4.0
+      },
+      "samples": 64000,
+      "wav_scale": 0.002931715198667819,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 1201.688663023851,
+        "estimated_centers_hz": [
+          501.42218070524194,
+          1496.9978467383473,
+          2496.8140516599888
+        ],
+        "estimated_bandwidths_hz": [
+          69.47772198392919,
+          101.18909941772493,
+          136.01821332306707
+        ],
+        "pole_radii": [
+          0.986450710471489,
+          0.98032764338403,
+          0.9736463674173691
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 3.1859483400112367,
+        "max_bandwidth_error_hz": 3.981786676932927,
+        "broadband_predeclared_pass": true
+      },
+      "samples_sha256": "ede771c59446a17f5d9da0f2fae3a7b01d69504bdb916e5d2d88974ff2cfcfd3"
+    },
+    {
+      "case": {
+        "id": "periodic-0-90-202",
+        "kind": "periodic",
+        "pitch": 90,
+        "seed": 202,
+        "formants": [
+          500,
+          1500,
+          2500
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 2.0
+      },
+      "samples": 32000,
+      "wav_scale": 0.00021191584010669942,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 1126.8499251080416,
+        "estimated_centers_hz": [
+          504.1148034042134,
+          1502.7169778059222,
+          2500.844199090628
+        ],
+        "estimated_bandwidths_hz": [
+          81.0273183561704,
+          102.69854413263086,
+          139.61330283611548
+        ],
+        "pole_radii": [
+          0.9842162136423624,
+          0.9800371381282322,
+          0.9729593186382997
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 4.114803404213376,
+        "max_bandwidth_error_hz": 11.027318356170397,
+        "broadband_predeclared_pass": null
+      },
+      "samples_sha256": "b626a6c4e1f14c66d4852c3e2d52991d3310e5cbac1da9fdc4b136251e7dac39"
+    },
+    {
+      "case": {
+        "id": "periodic-0-140-202",
+        "kind": "periodic",
+        "pitch": 140,
+        "seed": 202,
+        "formants": [
+          500,
+          1500,
+          2500
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 2.0
+      },
+      "samples": 32000,
+      "wav_scale": 0.0001954981680044459,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 1023.407216668111,
+        "estimated_centers_hz": [
+          510.29568443127795,
+          1510.023182932548,
+          2504.431689917023
+        ],
+        "estimated_bandwidths_hz": [
+          99.34067056563372,
+          106.90098111675105,
+          136.0576722682731
+        ],
+        "pole_radii": [
+          0.9806835062657914,
+          0.9792287973886579,
+          0.9736388238820637
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 10.295684431277948,
+        "max_bandwidth_error_hz": 29.340670565633715,
+        "broadband_predeclared_pass": null
+      },
+      "samples_sha256": "725bfeb751fa713c997d2bc5231f6ffb99b3d0d43134ce8b16bb0316ee140c74"
+    },
+    {
+      "case": {
+        "id": "periodic-0-220-202",
+        "kind": "periodic",
+        "pitch": 220,
+        "seed": 202,
+        "formants": [
+          500,
+          1500,
+          2500
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 2.0
+      },
+      "samples": 32000,
+      "wav_scale": 0.0001992858006294055,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 1113.2633499407127,
+        "estimated_centers_hz": [
+          475.6928339642706,
+          1526.1176586937354,
+          2488.552337262499
+        ],
+        "estimated_bandwidths_hz": [
+          100.75518064941659,
+          89.44212372254853,
+          177.01574846334768
+        ],
+        "pole_radii": [
+          0.9804111706132685,
+          0.9825913917955778,
+          0.9658401246166647
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 26.117658693735393,
+        "max_bandwidth_error_hz": 37.01574846334768,
+        "broadband_predeclared_pass": null
+      },
+      "samples_sha256": "aad33a459a11dba5abf5972292db7cc21d926a5ed789f3bc9454c5eb127eba79"
+    },
+    {
+      "case": {
+        "id": "periodic-0-300-202",
+        "kind": "periodic",
+        "pitch": 300,
+        "seed": 202,
+        "formants": [
+          500,
+          1500,
+          2500
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 2.0
+      },
+      "samples": 32000,
+      "wav_scale": 0.0002163837499189768,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 1003.5063890864891,
+        "estimated_centers_hz": [
+          551.6523197262148,
+          1502.0134142129668,
+          2479.7663629159324
+        ],
+        "estimated_bandwidths_hz": [
+          145.57820485586473,
+          50.926165031073495,
+          190.65889642513628
+        ],
+        "pole_radii": [
+          0.9718204501224958,
+          0.9900504979529638,
+          0.9632562695294816
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 51.65231972621484,
+        "max_bandwidth_error_hz": 75.57820485586473,
+        "broadband_predeclared_pass": null
+      },
+      "samples_sha256": "1a2651d6d4271ca5c6926a86d63d30502fbe9edc85f567f9319cbe9c8d0fd51e"
+    },
+    {
+      "case": {
+        "id": "noise-0-303",
+        "kind": "noise",
+        "pitch": null,
+        "seed": 303,
+        "formants": [
+          500,
+          1500,
+          2500
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 4.0
+      },
+      "samples": 64000,
+      "wav_scale": 0.0031506326188372037,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 1160.4636508333706,
+        "estimated_centers_hz": [
+          500.70351197284066,
+          1499.0964651333068,
+          2497.9379618840076
+        ],
+        "estimated_bandwidths_hz": [
+          75.79243021684992,
+          99.6913210605942,
+          136.8046560547283
+        ],
+        "pole_radii": [
+          0.9852283779743444,
+          0.98061598846826,
+          0.9734960308222352
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 2.0620381159924364,
+        "max_bandwidth_error_hz": 5.792430216849922,
+        "broadband_predeclared_pass": true
+      },
+      "samples_sha256": "7265aa7558d68b77becf886cbbe718fae1212f0a8e21d2d7e255400c1f9aca96"
+    },
+    {
+      "case": {
+        "id": "periodic-0-90-303",
+        "kind": "periodic",
+        "pitch": 90,
+        "seed": 303,
+        "formants": [
+          500,
+          1500,
+          2500
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 2.0
+      },
+      "samples": 32000,
+      "wav_scale": 0.00021191802794191477,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 1126.884946581507,
+        "estimated_centers_hz": [
+          504.1123257614079,
+          1502.7171043674782,
+          2500.844341864062
+        ],
+        "estimated_bandwidths_hz": [
+          81.02390744043933,
+          102.69757731716503,
+          139.61311742194115
+        ],
+        "pole_radii": [
+          0.9842168728034182,
+          0.9800373241723973,
+          0.9729593540598456
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 4.112325761407874,
+        "max_bandwidth_error_hz": 11.02390744043933,
+        "broadband_predeclared_pass": null
+      },
+      "samples_sha256": "8de87a5f3fe47c2d918342deaf89e5fb54e9f0428a5c166a8a4c288a8cfb8ca7"
+    },
+    {
+      "case": {
+        "id": "periodic-0-140-303",
+        "kind": "periodic",
+        "pitch": 140,
+        "seed": 303,
+        "formants": [
+          500,
+          1500,
+          2500
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 2.0
+      },
+      "samples": 32000,
+      "wav_scale": 0.00019545157104974446,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 1023.2946265271577,
+        "estimated_centers_hz": [
+          510.31602911922994,
+          1510.0244447091666,
+          2504.4295435704194
+        ],
+        "estimated_bandwidths_hz": [
+          99.3184761733924,
+          106.92607430060474,
+          136.05675030958972
+        ],
+        "pole_radii": [
+          0.9806877799552787,
+          0.9792239727058604,
+          0.9736390001361812
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 10.316029119229938,
+        "max_bandwidth_error_hz": 29.318476173392398,
+        "broadband_predeclared_pass": null
+      },
+      "samples_sha256": "ffc5532e477b1e5f7787cc0b6a5cba12f487330d0b2391f33c11ba7205011726"
+    },
+    {
+      "case": {
+        "id": "periodic-0-220-303",
+        "kind": "periodic",
+        "pitch": 220,
+        "seed": 303,
+        "formants": [
+          500,
+          1500,
+          2500
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 2.0
+      },
+      "samples": 32000,
+      "wav_scale": 0.00019925880205477222,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 1113.632744753086,
+        "estimated_centers_hz": [
+          475.7034916998949,
+          1526.113010519377,
+          2488.5463624014787
+        ],
+        "estimated_bandwidths_hz": [
+          100.78731893373735,
+          89.45867471101998,
+          176.9998226645991
+        ],
+        "pole_radii": [
+          0.9804049839075407,
+          0.9825881985959085,
+          0.9658431448259335
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 26.113010519376985,
+        "max_bandwidth_error_hz": 36.999822664599094,
+        "broadband_predeclared_pass": null
+      },
+      "samples_sha256": "36f8cfef6ba82c7cdef8fe2a7dcf2dac0dabc12520e160ca1b76b5c6acb088ad"
+    },
+    {
+      "case": {
+        "id": "periodic-0-300-303",
+        "kind": "periodic",
+        "pitch": 300,
+        "seed": 303,
+        "formants": [
+          500,
+          1500,
+          2500
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 2.0
+      },
+      "samples": 32000,
+      "wav_scale": 0.00021647954009533686,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 1003.7714463092279,
+        "estimated_centers_hz": [
+          551.6043580951857,
+          1502.0070727110412,
+          2479.7678839104988
+        ],
+        "estimated_bandwidths_hz": [
+          145.53488607964033,
+          50.969370022580065,
+          190.64415736799654
+        ],
+        "pole_radii": [
+          0.9718287160948769,
+          0.9900420991127582,
+          0.9632590572040004
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 51.60435809518572,
+        "max_bandwidth_error_hz": 75.53488607964033,
+        "broadband_predeclared_pass": null
+      },
+      "samples_sha256": "7d372a0a9639b552118c50900927a5cb885468615630abcad0931ddb2ae03e4a"
+    },
+    {
+      "case": {
+        "id": "noise-1-101",
+        "kind": "noise",
+        "pitch": null,
+        "seed": 101,
+        "formants": [
+          700,
+          1100,
+          2700
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 4.0
+      },
+      "samples": 64000,
+      "wav_scale": 0.005470188180675256,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 2137.0108369167733,
+        "estimated_centers_hz": [
+          699.7146485804994,
+          1102.3075401915046,
+          2700.6896010087753
+        ],
+        "estimated_bandwidths_hz": [
+          68.10789533598125,
+          101.62848616647993,
+          137.7648543736343
+        ],
+        "pole_radii": [
+          0.9867160667066046,
+          0.9802430708467119,
+          0.9733125105362415
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 2.307540191504586,
+        "max_bandwidth_error_hz": 2.235145626365693,
+        "broadband_predeclared_pass": true
+      },
+      "samples_sha256": "cb3bc1c3fabfbab083941bfd8f2d80219dad587f704023371b7be54780747f01"
+    },
+    {
+      "case": {
+        "id": "periodic-1-90-101",
+        "kind": "periodic",
+        "pitch": 90,
+        "seed": 101,
+        "formants": [
+          700,
+          1100,
+          2700
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 2.0
+      },
+      "samples": 32000,
+      "wav_scale": 0.0003626050627907885,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 2171.968991206843,
+        "estimated_centers_hz": [
+          707.6294370222015,
+          1098.266203635769,
+          2700.618909800672
+        ],
+        "estimated_bandwidths_hz": [
+          68.13162872839007,
+          101.11763858464309,
+          136.5311951961403
+        ],
+        "pole_radii": [
+          0.9867114685802859,
+          0.9803413987535249,
+          0.9735483030377543
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 7.6294370222015,
+        "max_bandwidth_error_hz": 3.4688048038597117,
+        "broadband_predeclared_pass": null
+      },
+      "samples_sha256": "3570a1dffa6621f6aff5a5c90144e6e61288ea2cc3f6afefa4d4dabfe0896699"
+    },
+    {
+      "case": {
+        "id": "periodic-1-140-101",
+        "kind": "periodic",
+        "pitch": 140,
+        "seed": 101,
+        "formants": [
+          700,
+          1100,
+          2700
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 2.0
+      },
+      "samples": 32000,
+      "wav_scale": 0.00041691535476048847,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 2451.9863801886654,
+        "estimated_centers_hz": [
+          701.06003326173,
+          1115.3143174345905,
+          2698.1437095912574
+        ],
+        "estimated_bandwidths_hz": [
+          41.435141941508135,
+          87.81907303690097,
+          142.16104668104722
+        ],
+        "pole_radii": [
+          0.9918972347205073,
+          0.9829045790871376,
+          0.9724727190804078
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 15.31431743459052,
+        "max_bandwidth_error_hz": 28.564858058491865,
+        "broadband_predeclared_pass": null
+      },
+      "samples_sha256": "c2d43634ee16fec0b0a4463081c0382e37e856ee7a8f5b50dcbf9cf81b306e1f"
+    },
+    {
+      "case": {
+        "id": "periodic-1-220-101",
+        "kind": "periodic",
+        "pitch": 220,
+        "seed": 101,
+        "formants": [
+          700,
+          1100,
+          2700
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 2.0
+      },
+      "samples": 32000,
+      "wav_scale": 0.0004040042084469775,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 2176.5764413853412,
+        "estimated_centers_hz": [
+          672.596210950919,
+          1105.352177782436,
+          2687.661139077015
+        ],
+        "estimated_bandwidths_hz": [
+          68.00579810706601,
+          54.57089795790866,
+          144.36074149928305
+        ],
+        "pole_radii": [
+          0.9867358473492819,
+          0.9893422300574164,
+          0.9720527899871927
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 27.403789049080956,
+        "max_bandwidth_error_hz": 45.42910204209134,
+        "broadband_predeclared_pass": null
+      },
+      "samples_sha256": "c53da8fb2fa31a60470bb754f783b119c962599050b78259546d63efec003910"
+    },
+    {
+      "case": {
+        "id": "periodic-1-300-101",
+        "kind": "periodic",
+        "pitch": 300,
+        "seed": 101,
+        "formants": [
+          700,
+          1100,
+          2700
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 2.0
+      },
+      "samples": 32000,
+      "wav_scale": 0.0002682875214238818,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 1449.5093827186113,
+        "estimated_centers_hz": [
+          668.0549287830421,
+          1135.9617249103026,
+          2700.1477977550494
+        ],
+        "estimated_bandwidths_hz": [
+          130.1278100207369,
+          140.42595413345103,
+          85.47705985383608
+        ],
+        "pole_radii": [
+          0.974773116831141,
+          0.9728040820260061,
+          0.9833566748569378
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 35.961724910302564,
+        "max_bandwidth_error_hz": 60.12781002073689,
+        "broadband_predeclared_pass": null
+      },
+      "samples_sha256": "d1b8b9bfc81c34188d6909330b381a098faaeac37bc034c4c3e619b2e508be6f"
+    },
+    {
+      "case": {
+        "id": "noise-1-202",
+        "kind": "noise",
+        "pitch": null,
+        "seed": 202,
+        "formants": [
+          700,
+          1100,
+          2700
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 4.0
+      },
+      "samples": 64000,
+      "wav_scale": 0.005395547608975685,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 2156.0787202358224,
+        "estimated_centers_hz": [
+          700.6687281407867,
+          1098.174673271457,
+          2699.3138193168165
+        ],
+        "estimated_bandwidths_hz": [
+          71.00790931236584,
+          97.37675564352743,
+          141.2670681485428
+        ],
+        "pole_radii": [
+          0.9861543743171369,
+          0.9810617442748033,
+          0.9726434344111535
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 1.8253267285429047,
+        "max_bandwidth_error_hz": 2.6232443564725685,
+        "broadband_predeclared_pass": true
+      },
+      "samples_sha256": "4dfcbe19ce748d56c849e149d85c33d1748bc7970dd54e6226fb359dd6dfd270"
+    },
+    {
+      "case": {
+        "id": "periodic-1-90-202",
+        "kind": "periodic",
+        "pitch": 90,
+        "seed": 202,
+        "formants": [
+          700,
+          1100,
+          2700
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 2.0
+      },
+      "samples": 32000,
+      "wav_scale": 0.00036266060250169795,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 2171.8343466854676,
+        "estimated_centers_hz": [
+          707.6288540565481,
+          1098.2643657656768,
+          2700.619216254828
+        ],
+        "estimated_bandwidths_hz": [
+          68.12688007366859,
+          101.11494870502025,
+          136.53065812627653
+        ],
+        "pole_radii": [
+          0.9867123885867132,
+          0.9803419165274699,
+          0.9735484057017589
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 7.628854056548107,
+        "max_bandwidth_error_hz": 3.469341873723465,
+        "broadband_predeclared_pass": null
+      },
+      "samples_sha256": "63f2b4749286a5940861a4f7183a6f9b53d1e9dd09a79503059290b53ad54231"
+    },
+    {
+      "case": {
+        "id": "periodic-1-140-202",
+        "kind": "periodic",
+        "pitch": 140,
+        "seed": 202,
+        "formants": [
+          700,
+          1100,
+          2700
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 2.0
+      },
+      "samples": 32000,
+      "wav_scale": 0.0004169148901093629,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 2452.0772537232797,
+        "estimated_centers_hz": [
+          701.0666264111086,
+          1115.3162233813375,
+          2698.1543066269996
+        ],
+        "estimated_bandwidths_hz": [
+          41.44800911806738,
+          87.8240469934353,
+          142.19919983767733
+        ],
+        "pole_radii": [
+          0.99189472873081,
+          0.9829036191494953,
+          0.9724654339695369
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 15.316223381337522,
+        "max_bandwidth_error_hz": 28.551990881932618,
+        "broadband_predeclared_pass": null
+      },
+      "samples_sha256": "7fe8e5455734b8669de69f6041f3ab79543a8b7e45f35cf72bc3c1cae24ebdc9"
+    },
+    {
+      "case": {
+        "id": "periodic-1-220-202",
+        "kind": "periodic",
+        "pitch": 220,
+        "seed": 202,
+        "formants": [
+          700,
+          1100,
+          2700
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 2.0
+      },
+      "samples": 32000,
+      "wav_scale": 0.00040397918056801177,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 2175.8214232498326,
+        "estimated_centers_hz": [
+          672.5153003301104,
+          1105.373052821023,
+          2687.638163819353
+        ],
+        "estimated_bandwidths_hz": [
+          68.00506647746437,
+          54.451298716048925,
+          144.3909724189376
+        ],
+        "pole_radii": [
+          0.9867359890989648,
+          0.9893654633072942,
+          0.9720470200669329
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 27.48469966988955,
+        "max_bandwidth_error_hz": 45.548701283951075,
+        "broadband_predeclared_pass": null
+      },
+      "samples_sha256": "8acf5bd9452b326cbdf3d9a20d465f8c64bb8ea432b17c905d7b064f5cb9d415"
+    },
+    {
+      "case": {
+        "id": "periodic-1-300-202",
+        "kind": "periodic",
+        "pitch": 300,
+        "seed": 202,
+        "formants": [
+          700,
+          1100,
+          2700
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 2.0
+      },
+      "samples": 32000,
+      "wav_scale": 0.0002686146811688706,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 1449.0566675487598,
+        "estimated_centers_hz": [
+          668.0030393447477,
+          1136.0254154955533,
+          2700.153619311502
+        ],
+        "estimated_bandwidths_hz": [
+          130.2031568709471,
+          140.4908795032767,
+          85.37520714042354
+        ],
+        "pole_radii": [
+          0.9747586958329406,
+          0.9727916807338701,
+          0.983376340941674
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 36.02541549555326,
+        "max_bandwidth_error_hz": 60.20315687094711,
+        "broadband_predeclared_pass": null
+      },
+      "samples_sha256": "0657449d940ce954aa194a6b6616d9bc2161279e4f7fdb176bd749dbaffb8c4e"
+    },
+    {
+      "case": {
+        "id": "noise-1-303",
+        "kind": "noise",
+        "pitch": null,
+        "seed": 303,
+        "formants": [
+          700,
+          1100,
+          2700
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 4.0
+      },
+      "samples": 64000,
+      "wav_scale": 0.005437606819715746,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 2159.239425204909,
+        "estimated_centers_hz": [
+          701.7877629241744,
+          1101.2190338096636,
+          2698.7040225506776
+        ],
+        "estimated_bandwidths_hz": [
+          70.10698905349481,
+          99.90102860392703,
+          144.6595258521536
+        ],
+        "pole_radii": [
+          0.9863288358007392,
+          0.980575611475369,
+          0.971995765045215
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 1.7877629241744444,
+        "max_bandwidth_error_hz": 4.6595258521535925,
+        "broadband_predeclared_pass": true
+      },
+      "samples_sha256": "c92e6e26dc7267395f18bf7596dfcdbe0a2dfe24cd835600aab50ec0ff774bc8"
+    },
+    {
+      "case": {
+        "id": "periodic-1-90-303",
+        "kind": "periodic",
+        "pitch": 90,
+        "seed": 303,
+        "formants": [
+          700,
+          1100,
+          2700
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 2.0
+      },
+      "samples": 32000,
+      "wav_scale": 0.00036266241741780695,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 2171.830442075275,
+        "estimated_centers_hz": [
+          707.6293587015772,
+          1098.2650479119156,
+          2700.6194880494927
+        ],
+        "estimated_bandwidths_hz": [
+          68.12658450112632,
+          101.11081332914135,
+          136.53059113256163
+        ],
+        "pole_radii": [
+          0.9867124458510942,
+          0.9803427125449942,
+          0.973548418507995
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 7.629358701577189,
+        "max_bandwidth_error_hz": 3.469408867438375,
+        "broadband_predeclared_pass": null
+      },
+      "samples_sha256": "fefa33abf8b9f2f8962375c4241268e1595f511f52aaaf3f759a51a32aadf345"
+    },
+    {
+      "case": {
+        "id": "periodic-1-140-303",
+        "kind": "periodic",
+        "pitch": 140,
+        "seed": 303,
+        "formants": [
+          700,
+          1100,
+          2700
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 2.0
+      },
+      "samples": 32000,
+      "wav_scale": 0.0004168499627676653,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 2451.611052247025,
+        "estimated_centers_hz": [
+          701.0453591414828,
+          1115.3249821930176,
+          2698.150680665739
+        ],
+        "estimated_bandwidths_hz": [
+          41.44513405688285,
+          87.8169817636344,
+          142.20760673269766
+        ],
+        "pole_radii": [
+          0.9918952886723486,
+          0.9829049826880351,
+          0.9724638287319167
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 15.324982193017604,
+        "max_bandwidth_error_hz": 28.55486594311715,
+        "broadband_predeclared_pass": null
+      },
+      "samples_sha256": "50063a6812ca326d351e496b9650a25f43c3f5d6960cc12c0a0bd4e8163a8d59"
+    },
+    {
+      "case": {
+        "id": "periodic-1-220-303",
+        "kind": "periodic",
+        "pitch": 220,
+        "seed": 303,
+        "formants": [
+          700,
+          1100,
+          2700
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 2.0
+      },
+      "samples": 32000,
+      "wav_scale": 0.00040400925630195024,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 2175.6881399158,
+        "estimated_centers_hz": [
+          672.5391868112313,
+          1105.3597442946184,
+          2687.634799917907
+        ],
+        "estimated_bandwidths_hz": [
+          68.01539993759164,
+          54.478991947694205,
+          144.39577159311645
+        ],
+        "pole_radii": [
+          0.9867339870431266,
+          0.9893600835944626,
+          0.9720461040922483
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 27.460813188768725,
+        "max_bandwidth_error_hz": 45.521008052305795,
+        "broadband_predeclared_pass": null
+      },
+      "samples_sha256": "c7284ccd09cc7499ff9e92d448ac318d40f7904fb3b39d5500d4c8991cb6ace7"
+    },
+    {
+      "case": {
+        "id": "periodic-1-300-303",
+        "kind": "periodic",
+        "pitch": 300,
+        "seed": 303,
+        "formants": [
+          700,
+          1100,
+          2700
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 2.0
+      },
+      "samples": 32000,
+      "wav_scale": 0.0002686064757291566,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 1449.1389344286608,
+        "estimated_centers_hz": [
+          668.0131394321701,
+          1136.0343253784213,
+          2700.1423002373454
+        ],
+        "estimated_bandwidths_hz": [
+          130.24246451981998,
+          140.4886711812503,
+          85.3525224152346
+        ],
+        "pole_radii": [
+          0.9747511726365299,
+          0.9727921025393682,
+          0.9833807210427761
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 36.03432537842127,
+        "max_bandwidth_error_hz": 60.242464519819976,
+        "broadband_predeclared_pass": null
+      },
+      "samples_sha256": "d45b16d7bbcba0143b6045d148142e4233717c5d3cfeb9abca92a2ca2b7c1325"
+    },
+    {
+      "case": {
+        "id": "noise-2-101",
+        "kind": "noise",
+        "pitch": null,
+        "seed": 101,
+        "formants": [
+          350,
+          1800,
+          3000
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 4.0
+      },
+      "samples": 64000,
+      "wav_scale": 0.0017929752565782168,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 664.1481095677076,
+        "estimated_centers_hz": [
+          349.58102646496957,
+          1798.7697607005189,
+          3000.573463046916
+        ],
+        "estimated_bandwidths_hz": [
+          75.53604428077863,
+          96.9292870788554,
+          144.7101256601426
+        ],
+        "pole_radii": [
+          0.9852779768615197,
+          0.9811479443889175,
+          0.9719861080731708
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 1.230239299481127,
+        "max_bandwidth_error_hz": 5.536044280778626,
+        "broadband_predeclared_pass": true
+      },
+      "samples_sha256": "56b89fb6b24b1f40466bb1f8293a27a41fb95ecc66b6325c335e426cf96926e2"
+    },
+    {
+      "case": {
+        "id": "periodic-2-90-101",
+        "kind": "periodic",
+        "pitch": 90,
+        "seed": 101,
+        "formants": [
+          350,
+          1800,
+          3000
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 2.0
+      },
+      "samples": 32000,
+      "wav_scale": 0.00010964234314127564,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 704.2260938419639,
+        "estimated_centers_hz": [
+          357.0067862834916,
+          1801.3186384230157,
+          3000.4846610070667
+        ],
+        "estimated_bandwidths_hz": [
+          59.723502517737025,
+          92.65718149954292,
+          139.1041622408937
+        ],
+        "pole_radii": [
+          0.9883418072617282,
+          0.9819713020426734,
+          0.9730565897783999
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 7.006786283491579,
+        "max_bandwidth_error_hz": 10.276497482262975,
+        "broadband_predeclared_pass": null
+      },
+      "samples_sha256": "bd21752f794ceb51b7ce669b51f2b7da0c975eeeff8e18009d8a2b54e2802c93"
+    },
+    {
+      "case": {
+        "id": "periodic-2-140-101",
+        "kind": "periodic",
+        "pitch": 140,
+        "seed": 101,
+        "formants": [
+          350,
+          1800,
+          3000
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 2.0
+      },
+      "samples": 32000,
+      "wav_scale": 9.348928128069734e-05,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 571.8245205599386,
+        "estimated_centers_hz": [
+          354.6852171020305,
+          1808.6866264659195,
+          2998.084317589594
+        ],
+        "estimated_bandwidths_hz": [
+          106.00878725613282,
+          89.65516390820406,
+          154.86397512414825
+        ],
+        "pole_radii": [
+          0.9794003555322355,
+          0.982550290520634,
+          0.9700501862609597
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 8.686626465919517,
+        "max_bandwidth_error_hz": 36.00878725613282,
+        "broadband_predeclared_pass": null
+      },
+      "samples_sha256": "a394f0673b36f514fe5dc1a40a0d052824e3d16f9a8d814d3419863da94fe912"
+    },
+    {
+      "case": {
+        "id": "periodic-2-220-101",
+        "kind": "periodic",
+        "pitch": 220,
+        "seed": 101,
+        "formants": [
+          350,
+          1800,
+          3000
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 2.0
+      },
+      "samples": 32000,
+      "wav_scale": 7.693910369787542e-05,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 507.85218644888096,
+        "estimated_centers_hz": [
+          378.1928978645549,
+          1777.2884908363355,
+          3016.3220596527553
+        ],
+        "estimated_bandwidths_hz": [
+          141.03187127520405,
+          90.61754785941234,
+          166.96084282044558
+        ],
+        "pole_radii": [
+          0.9726883528983887,
+          0.9823646417754192,
+          0.9677488432459833
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 28.19289786455488,
+        "max_bandwidth_error_hz": 71.03187127520405,
+        "broadband_predeclared_pass": null
+      },
+      "samples_sha256": "8fd158fcb3270a1fdbe30f018e969efe5880be4b25b77ec182376b7e1827f2c1"
+    },
+    {
+      "case": {
+        "id": "periodic-2-300-101",
+        "kind": "periodic",
+        "pitch": 300,
+        "seed": 101,
+        "formants": [
+          350,
+          1800,
+          3000
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 2.0
+      },
+      "samples": 32000,
+      "wav_scale": 0.00015020349917217767,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 576.9687621664112,
+        "estimated_centers_hz": [
+          320.5282213544708,
+          1801.0803002753728,
+          3005.554406829112
+        ],
+        "estimated_bandwidths_hz": [
+          68.94668359627933,
+          42.584752710514536,
+          79.05753963620279
+        ],
+        "pole_radii": [
+          0.9865535722048213,
+          0.9916733634426633,
+          0.9845969477937523
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 29.471778645529184,
+        "max_bandwidth_error_hz": 60.94246036379721,
+        "broadband_predeclared_pass": null
+      },
+      "samples_sha256": "01f6ca466e6f0e76f9c3522a72338e224ed56b08541b40e81e9e7b46165132b6"
+    },
+    {
+      "case": {
+        "id": "noise-2-202",
+        "kind": "noise",
+        "pitch": null,
+        "seed": 202,
+        "formants": [
+          350,
+          1800,
+          3000
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 4.0
+      },
+      "samples": 64000,
+      "wav_scale": 0.0017409695803774063,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 690.5656466040722,
+        "estimated_centers_hz": [
+          349.31184344044925,
+          1798.1101961717177,
+          2998.3523867159433
+        ],
+        "estimated_bandwidths_hz": [
+          69.29614077582818,
+          101.83454358625359,
+          141.5898203413603
+        ],
+        "pole_radii": [
+          0.9864858814072434,
+          0.9802034117203698,
+          0.9725817977663058
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 1.8898038282823109,
+        "max_bandwidth_error_hz": 1.834543586253588,
+        "broadband_predeclared_pass": true
+      },
+      "samples_sha256": "2db170180b4fd10e305d40c786f62ad80970e15a1b5aa9c80acc0ea168a57889"
+    },
+    {
+      "case": {
+        "id": "periodic-2-90-202",
+        "kind": "periodic",
+        "pitch": 90,
+        "seed": 202,
+        "formants": [
+          350,
+          1800,
+          3000
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 2.0
+      },
+      "samples": 32000,
+      "wav_scale": 0.00010961897539365608,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 704.2977869587879,
+        "estimated_centers_hz": [
+          356.9995994828158,
+          1801.319978245488,
+          3000.4837936741264
+        ],
+        "estimated_bandwidths_hz": [
+          59.72758936474917,
+          92.65857384954614,
+          139.10531628222913
+        ],
+        "pole_radii": [
+          0.988341014166635,
+          0.981971033584243,
+          0.9730563692881937
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 6.999599482815825,
+        "max_bandwidth_error_hz": 10.272410635250829,
+        "broadband_predeclared_pass": null
+      },
+      "samples_sha256": "454bb1340b88eb56b1475885b1cf2e5ea834d1a69ab7430e3ca27e860373a274"
+    },
+    {
+      "case": {
+        "id": "periodic-2-140-202",
+        "kind": "periodic",
+        "pitch": 140,
+        "seed": 202,
+        "formants": [
+          350,
+          1800,
+          3000
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 2.0
+      },
+      "samples": 32000,
+      "wav_scale": 9.345876925377124e-05,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 571.8232153908446,
+        "estimated_centers_hz": [
+          354.6893323578025,
+          1808.6884133823905,
+          2998.098623948169
+        ],
+        "estimated_bandwidths_hz": [
+          105.99737543025081,
+          89.67005295503324,
+          154.89993991953165
+        ],
+        "pole_radii": [
+          0.9794025500837035,
+          0.9825474180808084,
+          0.9700433361098192
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 8.688413382390536,
+        "max_bandwidth_error_hz": 35.99737543025081,
+        "broadband_predeclared_pass": null
+      },
+      "samples_sha256": "4c60b91197b35c48db21ae198e44216d05ee10f83b3ef92c95f434964158d658"
+    },
+    {
+      "case": {
+        "id": "periodic-2-220-202",
+        "kind": "periodic",
+        "pitch": 220,
+        "seed": 202,
+        "formants": [
+          350,
+          1800,
+          3000
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 2.0
+      },
+      "samples": 32000,
+      "wav_scale": 7.694703888886832e-05,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 507.7626312121897,
+        "estimated_centers_hz": [
+          378.27266034184845,
+          1777.2200293858086,
+          3016.350303918138
+        ],
+        "estimated_bandwidths_hz": [
+          141.22849260243817,
+          90.58343721544247,
+          167.0281741655124
+        ],
+        "pole_radii": [
+          0.9726508015232374,
+          0.9823712212919953,
+          0.9677360492275969
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 28.27266034184845,
+        "max_bandwidth_error_hz": 71.22849260243817,
+        "broadband_predeclared_pass": null
+      },
+      "samples_sha256": "b89afee4cc47f58189946b331c21bf9ef84942600226209ca703b9e85b0aaa24"
+    },
+    {
+      "case": {
+        "id": "periodic-2-300-202",
+        "kind": "periodic",
+        "pitch": 300,
+        "seed": 202,
+        "formants": [
+          350,
+          1800,
+          3000
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 2.0
+      },
+      "samples": 32000,
+      "wav_scale": 0.00015002135317785086,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 576.9429004627793,
+        "estimated_centers_hz": [
+          320.4881157793202,
+          1801.0810435157018,
+          3005.5757772708134
+        ],
+        "estimated_bandwidths_hz": [
+          68.96740139184533,
+          42.505073954220975,
+          78.96415253936986
+        ],
+        "pole_radii": [
+          0.9865495589824596,
+          0.9916888781819501,
+          0.9846150020345861
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 29.511884220679804,
+        "max_bandwidth_error_hz": 61.03584746063014,
+        "broadband_predeclared_pass": null
+      },
+      "samples_sha256": "0cf337827edca303b0a12efdcdbed1bc30c31836841e4ada2aff4f54543b9126"
+    },
+    {
+      "case": {
+        "id": "noise-2-303",
+        "kind": "noise",
+        "pitch": null,
+        "seed": 303,
+        "formants": [
+          350,
+          1800,
+          3000
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 4.0
+      },
+      "samples": 64000,
+      "wav_scale": 0.0018417018890622841,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 663.7700504545118,
+        "estimated_centers_hz": [
+          348.98635637764863,
+          1799.4640626719968,
+          2999.668817389148
+        ],
+        "estimated_bandwidths_hz": [
+          73.4903933734578,
+          99.14003025660557,
+          136.98915466876034
+        ],
+        "pole_radii": [
+          0.9856738056810759,
+          0.9807221416738837,
+          0.9734607653814227
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 1.013643622351367,
+        "max_bandwidth_error_hz": 3.490393373457806,
+        "broadband_predeclared_pass": true
+      },
+      "samples_sha256": "4db0bb907da39a26e1508497c935a14621a4498f41288688d07ecaecfce7d749"
+    },
+    {
+      "case": {
+        "id": "periodic-2-90-303",
+        "kind": "periodic",
+        "pitch": 90,
+        "seed": 303,
+        "formants": [
+          350,
+          1800,
+          3000
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 2.0
+      },
+      "samples": 32000,
+      "wav_scale": 0.00010961489061169585,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 704.2762948677877,
+        "estimated_centers_hz": [
+          357.00336512822065,
+          1801.3211189265742,
+          3000.4840648872555
+        ],
+        "estimated_bandwidths_hz": [
+          59.72314282126579,
+          92.66025197754276,
+          139.10529690465842
+        ],
+        "pole_radii": [
+          0.9883418770645933,
+          0.981970710025173,
+          0.9730563729904563
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 7.003365128220651,
+        "max_bandwidth_error_hz": 10.276857178734211,
+        "broadband_predeclared_pass": null
+      },
+      "samples_sha256": "5820119aa805ae733cd8a8e7385fa54e421682130d5219c2588641b441ddc600"
+    },
+    {
+      "case": {
+        "id": "periodic-2-140-303",
+        "kind": "periodic",
+        "pitch": 140,
+        "seed": 303,
+        "formants": [
+          350,
+          1800,
+          3000
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 2.0
+      },
+      "samples": 32000,
+      "wav_scale": 9.349497521739514e-05,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 571.863474630921,
+        "estimated_centers_hz": [
+          354.69663133509414,
+          1808.6857024461915,
+          2998.104633805357
+        ],
+        "estimated_bandwidths_hz": [
+          106.04503862285799,
+          89.64998175431361,
+          154.9019391244116
+        ],
+        "pole_radii": [
+          0.9793933842448516,
+          0.982551290279364,
+          0.9700429553262112
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 8.685702446191499,
+        "max_bandwidth_error_hz": 36.04503862285799,
+        "broadband_predeclared_pass": null
+      },
+      "samples_sha256": "ee8ce6605c7409a305fec8cabff896e7a874c50478a13f6f18d828a2763f8b2a"
+    },
+    {
+      "case": {
+        "id": "periodic-2-220-303",
+        "kind": "periodic",
+        "pitch": 220,
+        "seed": 303,
+        "formants": [
+          350,
+          1800,
+          3000
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 2.0
+      },
+      "samples": 32000,
+      "wav_scale": 7.692718207420027e-05,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 507.739460703746,
+        "estimated_centers_hz": [
+          378.23537007867213,
+          1777.216856405268,
+          3016.357497944071
+        ],
+        "estimated_bandwidths_hz": [
+          141.2060804919097,
+          90.58793556697113,
+          167.03904051729185
+        ],
+        "pole_radii": [
+          0.972655081787176,
+          0.9823703536137269,
+          0.9677339844650851
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 28.235370078672133,
+        "max_bandwidth_error_hz": 71.20608049190969,
+        "broadband_predeclared_pass": null
+      },
+      "samples_sha256": "9b931ece88debe4f1abda5cfed45eaf1bb4d9ae775d871f939f55cd88ed49803"
+    },
+    {
+      "case": {
+        "id": "periodic-2-300-303",
+        "kind": "periodic",
+        "pitch": 300,
+        "seed": 303,
+        "formants": [
+          350,
+          1800,
+          3000
+        ],
+        "bandwidths": [
+          70,
+          100,
+          140
+        ],
+        "seconds": 2.0
+      },
+      "samples": 32000,
+      "wav_scale": 0.00015013374499236044,
+      "fit": {
+        "valid_three_stable_pairs": true,
+        "matrix_rank": 6,
+        "condition_number": 576.9859592695832,
+        "estimated_centers_hz": [
+          320.48114636960617,
+          1801.0875802471462,
+          3005.5668366869363
+        ],
+        "estimated_bandwidths_hz": [
+          68.98461745444112,
+          42.50497269811341,
+          78.92993339426245
+        ],
+        "pole_radii": [
+          0.9865462240895235,
+          0.9916888978983022,
+          0.9846216175997714
+        ],
+        "scope": "Native linear parameter fit assuming a sixth-order all-pole output. Periodic input violates the white-innovation assumption; invalid or biased estimates remain results.",
+        "max_center_error_hz": 29.518853630393835,
+        "max_bandwidth_error_hz": 61.07006660573755,
+        "broadband_predeclared_pass": null
+      },
+      "samples_sha256": "784b4552eede4bcf7088cca222f123ef29347209eb6cf6f41ebb854eb410967a"
+    }
+  ],
+  "scope": "Native DSP and identifiability control only. Exact supplied source, coefficients, arithmetic, fit and WAV encoding; no neural weights, human vowel labels, teacher speech, speech intelligibility or cross-modal-learning claim.",
+  "limitations": "Synthetic stationary three-resonator signals, known filter order and native initialization. Pitch independence of coefficients is architecturally supplied. Broadband innovation matches the fit assumption; periodic excitation does not. No neural predictor or existing learned-cycle comparison yet. Concurrent controller training precludes throughput claims."
+}

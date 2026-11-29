@@ -1,0 +1,135 @@
+{
+  "run": "artifacts/executable/runs/20261124T124213844934Z",
+  "trials": [
+    {
+      "task": "11-dtmf",
+      "seed": 11,
+      "kind": "dtmf",
+      "modality": "audio",
+      "evaluation_profile": "short",
+      "post_trial_stress_audits": [],
+      "initialization": "fresh",
+      "parent_trial": null,
+      "proposal_format": "program",
+      "feedback_detail": "none",
+      "generation_seed": 11,
+      "components": [],
+      "success": false,
+      "pass_at_one": false,
+      "attempts": 3,
+      "attempt_outcomes": [
+        {
+          "attempt": 0,
+          "stage": "development_verification_failure",
+          "hit_token_cap": false,
+          "finish_reason": null,
+          "generated_tokens": 2338
+        },
+        {
+          "attempt": 1,
+          "stage": "development_verification_failure",
+          "hit_token_cap": false,
+          "finish_reason": null,
+          "generated_tokens": 1696
+        },
+        {
+          "attempt": 2,
+          "stage": "development_verification_failure",
+          "hit_token_cap": false,
+          "finish_reason": null,
+          "generated_tokens": 2125
+        }
+      ],
+      "truncated_candidates": 0,
+      "prompt_tokens": 8245,
+      "generated_tokens": 6159,
+      "generation_seconds": 133.8490012907423,
+      "peak_mlx_bytes": 3470589534,
+      "fuel_all_executions": 2695131,
+      "worker_seconds_all_executions": 0.6406139582395554,
+      "compile_seconds_where_recorded": 1.4339635837823153,
+      "sources": [
+        {
+          "bytes": 5910,
+          "sha256": "cf236751e7a6f107b9988d41afff121761374115189ddaa1b01750a861dbe24d"
+        },
+        {
+          "bytes": 4893,
+          "sha256": "95d51d3c5db7d35939b85c78e487f56f718f028797824a6663239f726e93abfd"
+        },
+        {
+          "bytes": 4776,
+          "sha256": "ac1e0e9f2e824a4522a126ffe113c6b2eb4aeaf74370b6c2948258489f0538a9"
+        }
+      ],
+      "wasm_bytes_final": 44532
+    },
+    {
+      "task": "11-morse",
+      "seed": 11,
+      "kind": "morse",
+      "modality": "audio",
+      "evaluation_profile": "short",
+      "post_trial_stress_audits": [],
+      "initialization": "fresh",
+      "parent_trial": null,
+      "proposal_format": "program",
+      "feedback_detail": "none",
+      "generation_seed": 11,
+      "components": [],
+      "success": false,
+      "pass_at_one": false,
+      "attempts": 3,
+      "attempt_outcomes": [
+        {
+          "attempt": 0,
+          "stage": "development_verification_failure",
+          "hit_token_cap": false,
+          "finish_reason": null,
+          "generated_tokens": 2535
+        },
+        {
+          "attempt": 1,
+          "stage": "development_verification_failure",
+          "hit_token_cap": false,
+          "finish_reason": null,
+          "generated_tokens": 2939
+        },
+        {
+          "attempt": 2,
+          "stage": "development_verification_failure",
+          "hit_token_cap": false,
+          "finish_reason": null,
+          "generated_tokens": 2652
+        }
+      ],
+      "truncated_candidates": 0,
+      "prompt_tokens": 21262,
+      "generated_tokens": 8126,
+      "generation_seconds": 247.89929550001398,
+      "peak_mlx_bytes": 4747460188,
+      "fuel_all_executions": 106790,
+      "worker_seconds_all_executions": 0.5934206657111645,
+      "compile_seconds_where_recorded": 1.6581928748637438,
+      "sources": [
+        {
+          "bytes": 8785,
+          "sha256": "e62cb40ef6324a9900359f8e11ca604adb2520a7bbb00a78140b81a6fcb9f1db"
+        },
+        {
+          "bytes": 8682,
+          "sha256": "5a3e820c92403446123281fa9dd824aa9af29b2ff653ac02a5ffff9c869551ef"
+        },
+        {
+          "bytes": 7820,
+          "sha256": "ee92d71d07371f1f4d32f221ac310a6db1df63f63a2f28289343010693995242"
+        }
+      ],
+      "wasm_bytes_final": 23634
+    }
+  ],
+  "completed_trials": 2,
+  "pass_at_one": 0.0,
+  "repair_or_first_success": 0.0,
+  "caution": "Exploratory per-condition counts. No transfer/internalization claim from this aggregate. Historical freestanding compiler timing was not recorded."
+}

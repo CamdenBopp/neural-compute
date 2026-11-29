@@ -1,0 +1,31 @@
+{
+  "state": "complete",
+  "completed": [
+    {
+      "variant": "single",
+      "seed": 7101,
+      "reused": true,
+      "adapter": "artifacts/executable/repair-distillation/template-control-1/adapter"
+    },
+    {
+      "variant": "single",
+      "seed": 7102,
+      "reused": true,
+      "adapter": "artifacts/executable/request-diversity/pilot-1/adapters/single-7102"
+    },
+    {
+      "variant": "mixed",
+      "seed": 7101,
+      "reused": false,
+      "adapter": "artifacts/executable/request-diversity/order-control-1/adapters/mixed-7101",
+      "adapter_sha256": "ceb437cb872a6d797c22f3e79d4a641e8faa75eeb578621d6f85a39e12e980a1"
+    },
+    {
+      "variant": "mixed",
+      "seed": 7102,
+      "reused": false,
+      "adapter": "artifacts/executable/request-diversity/order-control-1/adapters/mixed-7102",
+      "adapter_sha256": "3fc6dfb247712f4a96cd43ba825413a5329564079fe8283f6ca2db467a3fda70"
+    }
+  ]
+}

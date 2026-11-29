@@ -1,0 +1,78 @@
+{
+  "run": "artifacts/executable/runs/20261124T133225798875Z",
+  "trials": [
+    {
+      "task": "11-invented-audio",
+      "seed": 11,
+      "kind": "invented",
+      "modality": "audio",
+      "evaluation_profile": "short",
+      "post_trial_stress_audits": [],
+      "initialization": "fresh",
+      "parent_trial": null,
+      "proposal_format": "program",
+      "feedback_detail": "media",
+      "generation_seed": 11,
+      "components": [],
+      "success": false,
+      "pass_at_one": false,
+      "attempts": 5,
+      "attempt_outcomes": [
+        {
+          "attempt": 0,
+          "stage": "runtime_failure",
+          "hit_token_cap": false,
+          "finish_reason": "stop",
+          "generated_tokens": 3543
+        },
+        {
+          "attempt": 1,
+          "stage": "extraction_or_harness_failure",
+          "hit_token_cap": true,
+          "finish_reason": "length",
+          "generated_tokens": 3600
+        },
+        {
+          "attempt": 2,
+          "stage": "extraction_or_harness_failure",
+          "hit_token_cap": true,
+          "finish_reason": "length",
+          "generated_tokens": 3600
+        },
+        {
+          "attempt": 3,
+          "stage": "extraction_or_harness_failure",
+          "hit_token_cap": true,
+          "finish_reason": "length",
+          "generated_tokens": 3600
+        },
+        {
+          "attempt": 4,
+          "stage": "extraction_or_harness_failure",
+          "hit_token_cap": true,
+          "finish_reason": "length",
+          "generated_tokens": 3600
+        }
+      ],
+      "truncated_candidates": 4,
+      "prompt_tokens": 22849,
+      "generated_tokens": 17943,
+      "generation_seconds": 438.5270393746905,
+      "peak_mlx_bytes": 3914834398,
+      "fuel_all_executions": 32994,
+      "worker_seconds_all_executions": 0.21223195875063539,
+      "compile_seconds_where_recorded": 0.6878345836885273,
+      "sources": [
+        {
+          "bytes": 6882,
+          "sha256": "84204b948a0127a826691aba791364104f37016544e0c8299dc6c34119c76ee2"
+        }
+      ],
+      "wasm_bytes_final": null
+    }
+  ],
+  "completed_trials": 1,
+  "pass_at_one": 0.0,
+  "repair_or_first_success": 0.0,
+  "caution": "Exploratory per-condition counts. No transfer/internalization claim from this aggregate. Historical freestanding compiler timing was not recorded."
+}

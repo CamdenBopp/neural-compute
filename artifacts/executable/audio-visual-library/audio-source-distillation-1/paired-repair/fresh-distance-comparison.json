@@ -1,0 +1,1262 @@
+[
+  {
+    "actor": "audio-7101",
+    "modality": "visual",
+    "seed": 112001,
+    "message": "ABACD",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 101100011011011110010",
+      "edits": 6
+    },
+    "generic": {
+      "strict": false,
+      "error": "Missing final symbol gap",
+      "edits": 5
+    },
+    "trace": {
+      "strict": false,
+      "error": "Missing final symbol gap",
+      "edits": 5
+    }
+  },
+  {
+    "actor": "audio-7101",
+    "modality": "visual",
+    "seed": 112001,
+    "message": "ABCADABD",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 101100010111101110011011000110010",
+      "edits": 9
+    },
+    "generic": {
+      "strict": false,
+      "error": "Missing final symbol gap",
+      "edits": 8
+    },
+    "trace": {
+      "strict": false,
+      "error": "Missing final symbol gap",
+      "edits": 8
+    }
+  },
+  {
+    "actor": "audio-7101",
+    "modality": "visual",
+    "seed": 112001,
+    "message": "BAACBACBACDC",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 0001101110110111000110110111000110110111100101111",
+      "edits": 13
+    },
+    "generic": {
+      "strict": false,
+      "error": "Missing final symbol gap",
+      "edits": 12
+    },
+    "trace": {
+      "strict": false,
+      "error": "Missing final symbol gap",
+      "edits": 12
+    }
+  },
+  {
+    "actor": "audio-7101",
+    "modality": "visual",
+    "seed": 112001,
+    "message": "ACCDBABDDBDBCDCAC",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 101101110111100100011011000110011001000110010001011110010111101101110",
+      "edits": 18
+    },
+    "generic": {
+      "strict": false,
+      "error": "Missing final symbol gap",
+      "edits": 17
+    },
+    "trace": {
+      "strict": false,
+      "error": "Missing final symbol gap",
+      "edits": 17
+    }
+  },
+  {
+    "actor": "audio-7101",
+    "modality": "visual",
+    "seed": 112001,
+    "message": "DBDADDBDDBBCAABBACCDCDCADDBABCDDCDDDD",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 10010001100110111001100100011001100100010001011110111011000100011011011101111001011110010111101110011001000110110001011110011001011110011001100110011",
+      "edits": 38
+    },
+    "generic": {
+      "strict": false,
+      "error": "Missing final symbol gap",
+      "edits": 37
+    },
+    "trace": {
+      "strict": false,
+      "error": "Missing final symbol gap",
+      "edits": 37
+    }
+  },
+  {
+    "actor": "audio-7101",
+    "modality": "visual",
+    "seed": 112016,
+    "message": "CCBCD",
+    "parent": {
+      "strict": true,
+      "error": null,
+      "edits": 0
+    },
+    "generic": {
+      "strict": true,
+      "error": null,
+      "edits": 0
+    },
+    "trace": {
+      "strict": true,
+      "error": null,
+      "edits": 0
+    }
+  },
+  {
+    "actor": "audio-7101",
+    "modality": "visual",
+    "seed": 112016,
+    "message": "CCACABDB",
+    "parent": {
+      "strict": false,
+      "error": "Duration 90.00 ms; expected 29.00 ms (+/-2.1)",
+      "edits": 2
+    },
+    "generic": {
+      "strict": true,
+      "error": null,
+      "edits": 0
+    },
+    "trace": {
+      "strict": true,
+      "error": null,
+      "edits": 0
+    }
+  },
+  {
+    "actor": "audio-7101",
+    "modality": "visual",
+    "seed": 112016,
+    "message": "BCCAADABAACC",
+    "parent": {
+      "strict": false,
+      "error": "Duration 90.00 ms; expected 29.00 ms (+/-2.1)",
+      "edits": 5
+    },
+    "generic": {
+      "strict": true,
+      "error": null,
+      "edits": 0
+    },
+    "trace": {
+      "strict": true,
+      "error": null,
+      "edits": 0
+    }
+  },
+  {
+    "actor": "audio-7101",
+    "modality": "visual",
+    "seed": 112016,
+    "message": "BABAACDACBCCCABCA",
+    "parent": {
+      "strict": false,
+      "error": "Duration 90.00 ms; expected 29.00 ms (+/-2.1)",
+      "edits": 6
+    },
+    "generic": {
+      "strict": true,
+      "error": null,
+      "edits": 0
+    },
+    "trace": {
+      "strict": true,
+      "error": null,
+      "edits": 0
+    }
+  },
+  {
+    "actor": "audio-7101",
+    "modality": "visual",
+    "seed": 112016,
+    "message": "DADDAABDADAACDBDAABDBDDCCDDDBCCB",
+    "parent": {
+      "strict": false,
+      "error": "Additional exact-text acceptance condition failed",
+      "edits": null
+    },
+    "generic": {
+      "strict": true,
+      "error": null,
+      "edits": 0
+    },
+    "trace": {
+      "strict": true,
+      "error": null,
+      "edits": 0
+    }
+  },
+  {
+    "actor": "audio-7101",
+    "modality": "visual",
+    "seed": 113000,
+    "message": "ADDAD",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 10001110",
+      "edits": 4
+    },
+    "generic": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 10001110",
+      "edits": 4
+    },
+    "trace": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 10001110",
+      "edits": 4
+    }
+  },
+  {
+    "actor": "audio-7101",
+    "modality": "visual",
+    "seed": 113000,
+    "message": "DDBCBBAA",
+    "parent": {
+      "strict": false,
+      "error": "Missing final symbol gap",
+      "edits": 4
+    },
+    "generic": {
+      "strict": false,
+      "error": "Missing final symbol gap",
+      "edits": 4
+    },
+    "trace": {
+      "strict": false,
+      "error": "Missing final symbol gap",
+      "edits": 4
+    }
+  },
+  {
+    "actor": "audio-7101",
+    "modality": "visual",
+    "seed": 113000,
+    "message": "ACCCCADACCCA",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 1000011",
+      "edits": 8
+    },
+    "generic": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 1000011",
+      "edits": 8
+    },
+    "trace": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 1000011",
+      "edits": 8
+    }
+  },
+  {
+    "actor": "audio-7101",
+    "modality": "visual",
+    "seed": 113000,
+    "message": "ADBABACDCCCCCBCCB",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 10001110",
+      "edits": 6
+    },
+    "generic": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 10001110",
+      "edits": 6
+    },
+    "trace": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 10001110",
+      "edits": 6
+    }
+  },
+  {
+    "actor": "audio-7101",
+    "modality": "visual",
+    "seed": 113000,
+    "message": "BAACDACCCCBBDACABAACBBAAAB",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 10001000011",
+      "edits": 20
+    },
+    "generic": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 10001000011",
+      "edits": 20
+    },
+    "trace": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 10001000011",
+      "edits": 20
+    }
+  },
+  {
+    "actor": "audio-7101",
+    "modality": "visual",
+    "seed": 113001,
+    "message": "BBCBA",
+    "parent": {
+      "strict": false,
+      "error": "Missing final symbol gap",
+      "edits": 5
+    },
+    "generic": {
+      "strict": false,
+      "error": "Missing final symbol gap",
+      "edits": 5
+    },
+    "trace": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 101101110",
+      "edits": 5
+    }
+  },
+  {
+    "actor": "audio-7101",
+    "modality": "visual",
+    "seed": 113001,
+    "message": "DAADABCD",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 0",
+      "edits": 11
+    },
+    "generic": {
+      "strict": false,
+      "error": "Missing final symbol gap",
+      "edits": 8
+    },
+    "trace": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 0",
+      "edits": 11
+    }
+  },
+  {
+    "actor": "audio-7101",
+    "modality": "visual",
+    "seed": 113001,
+    "message": "DBCDDABCDADA",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 0",
+      "edits": 17
+    },
+    "generic": {
+      "strict": false,
+      "error": "Missing final symbol gap",
+      "edits": 12
+    },
+    "trace": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 0",
+      "edits": 17
+    }
+  },
+  {
+    "actor": "audio-7101",
+    "modality": "visual",
+    "seed": 113001,
+    "message": "BBADDABBCCDDDCCAB",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 1011011110",
+      "edits": 22
+    },
+    "generic": {
+      "strict": false,
+      "error": "Missing final symbol gap",
+      "edits": 17
+    },
+    "trace": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 1011011110",
+      "edits": 22
+    }
+  },
+  {
+    "actor": "audio-7101",
+    "modality": "visual",
+    "seed": 113001,
+    "message": "DABDCCBCCACBCDCCCDCCAACBCD",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 0",
+      "edits": 31
+    },
+    "generic": {
+      "strict": false,
+      "error": "Missing final symbol gap",
+      "edits": 26
+    },
+    "trace": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 0",
+      "edits": 31
+    }
+  },
+  {
+    "actor": "audio-7101",
+    "modality": "visual",
+    "seed": 113003,
+    "message": "ABCCD",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 11111100",
+      "edits": 1
+    },
+    "generic": {
+      "strict": true,
+      "error": null,
+      "edits": 0
+    },
+    "trace": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 111111",
+      "edits": 12
+    }
+  },
+  {
+    "actor": "audio-7101",
+    "modality": "visual",
+    "seed": 113003,
+    "message": "CDABDCAD",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 11111100",
+      "edits": 2
+    },
+    "generic": {
+      "strict": true,
+      "error": null,
+      "edits": 0
+    },
+    "trace": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 111111",
+      "edits": 14
+    }
+  },
+  {
+    "actor": "audio-7101",
+    "modality": "visual",
+    "seed": 113003,
+    "message": "DBDABCDDBCDA",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 11111100",
+      "edits": 2
+    },
+    "generic": {
+      "strict": true,
+      "error": null,
+      "edits": 0
+    },
+    "trace": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 111111",
+      "edits": 24
+    }
+  },
+  {
+    "actor": "audio-7101",
+    "modality": "visual",
+    "seed": 113003,
+    "message": "ABABAADBCABACAACC",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 11111100",
+      "edits": 8
+    },
+    "generic": {
+      "strict": true,
+      "error": null,
+      "edits": 0
+    },
+    "trace": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 111111",
+      "edits": 22
+    }
+  },
+  {
+    "actor": "audio-7101",
+    "modality": "visual",
+    "seed": 113003,
+    "message": "ACABCACBDADCCADBCBBCCBBCAABCBACDCD",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 11111010",
+      "edits": 8
+    },
+    "generic": {
+      "strict": true,
+      "error": null,
+      "edits": 0
+    },
+    "trace": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 111111",
+      "edits": 48
+    }
+  },
+  {
+    "actor": "audio-7101",
+    "modality": "visual",
+    "seed": 113004,
+    "message": "ADDDD",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 000111",
+      "edits": 1
+    },
+    "generic": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 000111",
+      "edits": 1
+    },
+    "trace": {
+      "strict": false,
+      "edits": null,
+      "error": "no executable"
+    }
+  },
+  {
+    "actor": "audio-7101",
+    "modality": "visual",
+    "seed": 113004,
+    "message": "ADBCDBDD",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 000111",
+      "edits": 1
+    },
+    "generic": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 000111",
+      "edits": 1
+    },
+    "trace": {
+      "strict": false,
+      "edits": null,
+      "error": "no executable"
+    }
+  },
+  {
+    "actor": "audio-7101",
+    "modality": "visual",
+    "seed": 113004,
+    "message": "BADDDADDCDCA",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 000111",
+      "edits": 3
+    },
+    "generic": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 000111",
+      "edits": 3
+    },
+    "trace": {
+      "strict": false,
+      "edits": null,
+      "error": "no executable"
+    }
+  },
+  {
+    "actor": "audio-7101",
+    "modality": "visual",
+    "seed": 113004,
+    "message": "DDCCDBCDDBBCADADC",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 000111",
+      "edits": 2
+    },
+    "generic": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 000111",
+      "edits": 2
+    },
+    "trace": {
+      "strict": false,
+      "edits": null,
+      "error": "no executable"
+    }
+  },
+  {
+    "actor": "audio-7101",
+    "modality": "visual",
+    "seed": 113004,
+    "message": "BBBBBCCCCACCAACABDBADDADCDCCBBA",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 00000111",
+      "edits": 7
+    },
+    "generic": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 00000111",
+      "edits": 7
+    },
+    "trace": {
+      "strict": false,
+      "edits": null,
+      "error": "no executable"
+    }
+  },
+  {
+    "actor": "audio-7101",
+    "modality": "audio",
+    "seed": 102012,
+    "message": "AABDD",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 110011001111000000000",
+      "edits": 6
+    },
+    "generic": {
+      "strict": false,
+      "error": "Missing final symbol gap",
+      "edits": 5
+    },
+    "trace": {
+      "strict": true,
+      "error": null,
+      "edits": 0
+    }
+  },
+  {
+    "actor": "audio-7101",
+    "modality": "audio",
+    "seed": 102012,
+    "message": "BDDCDBCB",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 111100000000101100001111101111110",
+      "edits": 9
+    },
+    "generic": {
+      "strict": false,
+      "error": "Missing final symbol gap",
+      "edits": 8
+    },
+    "trace": {
+      "strict": true,
+      "error": null,
+      "edits": 0
+    }
+  },
+  {
+    "actor": "audio-7101",
+    "modality": "audio",
+    "seed": 102012,
+    "message": "ABAAAABBAADC",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 1100111111001100110011001111111111001100000010111",
+      "edits": 13
+    },
+    "generic": {
+      "strict": false,
+      "error": "Missing final symbol gap",
+      "edits": 12
+    },
+    "trace": {
+      "strict": true,
+      "error": null,
+      "edits": 0
+    }
+  },
+  {
+    "actor": "audio-7101",
+    "modality": "audio",
+    "seed": 102012,
+    "message": "CBDBACCCBDCCCADDB",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 101111110000111111001011101110111111000010111011101111000000000011111",
+      "edits": 18
+    },
+    "generic": {
+      "strict": false,
+      "error": "Missing final symbol gap",
+      "edits": 17
+    },
+    "trace": {
+      "strict": true,
+      "error": null,
+      "edits": 0
+    }
+  },
+  {
+    "actor": "audio-7101",
+    "modality": "audio",
+    "seed": 102012,
+    "message": "AAAAACCBDDCBBDBCBACBBADCADCCBAAAADD",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 110011001100110011001011101111110000000010111111111100001111101111111100101111111111110000001011110000001011101111111100110011001100000000000",
+      "edits": 36
+    },
+    "generic": {
+      "strict": false,
+      "error": "Missing final symbol gap",
+      "edits": 35
+    },
+    "trace": {
+      "strict": true,
+      "error": null,
+      "edits": 0
+    }
+  },
+  {
+    "actor": "audio-7102",
+    "modality": "visual",
+    "seed": 113000,
+    "message": "ADDAD",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 10001110",
+      "edits": 4
+    },
+    "generic": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 10001110",
+      "edits": 4
+    },
+    "trace": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 10001110",
+      "edits": 4
+    }
+  },
+  {
+    "actor": "audio-7102",
+    "modality": "visual",
+    "seed": 113000,
+    "message": "DDBCBBAA",
+    "parent": {
+      "strict": false,
+      "error": "Missing final symbol gap",
+      "edits": 4
+    },
+    "generic": {
+      "strict": false,
+      "error": "Missing final symbol gap",
+      "edits": 4
+    },
+    "trace": {
+      "strict": false,
+      "error": "Missing final symbol gap",
+      "edits": 4
+    }
+  },
+  {
+    "actor": "audio-7102",
+    "modality": "visual",
+    "seed": 113000,
+    "message": "ACCCCADACCCA",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 1000011",
+      "edits": 8
+    },
+    "generic": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 1000011",
+      "edits": 8
+    },
+    "trace": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 1000011",
+      "edits": 8
+    }
+  },
+  {
+    "actor": "audio-7102",
+    "modality": "visual",
+    "seed": 113000,
+    "message": "ADBABACDCCCCCBCCB",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 10001110",
+      "edits": 6
+    },
+    "generic": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 10001110",
+      "edits": 6
+    },
+    "trace": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 10001110",
+      "edits": 6
+    }
+  },
+  {
+    "actor": "audio-7102",
+    "modality": "visual",
+    "seed": 113000,
+    "message": "BAACDACCCCBBDACABAACBBAAAB",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 10001000011",
+      "edits": 20
+    },
+    "generic": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 10001000011",
+      "edits": 20
+    },
+    "trace": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 10001000011",
+      "edits": 20
+    }
+  },
+  {
+    "actor": "audio-7102",
+    "modality": "visual",
+    "seed": 113001,
+    "message": "BBCBA",
+    "parent": {
+      "strict": false,
+      "error": "Missing final symbol gap",
+      "edits": 5
+    },
+    "generic": {
+      "strict": false,
+      "error": "Additional exact-text acceptance condition failed",
+      "edits": null
+    },
+    "trace": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 101101110",
+      "edits": 5
+    }
+  },
+  {
+    "actor": "audio-7102",
+    "modality": "visual",
+    "seed": 113001,
+    "message": "DAADABCD",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 0",
+      "edits": 11
+    },
+    "generic": {
+      "strict": false,
+      "error": "Additional exact-text acceptance condition failed",
+      "edits": null
+    },
+    "trace": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 0",
+      "edits": 11
+    }
+  },
+  {
+    "actor": "audio-7102",
+    "modality": "visual",
+    "seed": 113001,
+    "message": "DBCDDABCDADA",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 0",
+      "edits": 17
+    },
+    "generic": {
+      "strict": false,
+      "error": "Additional exact-text acceptance condition failed",
+      "edits": null
+    },
+    "trace": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 0",
+      "edits": 17
+    }
+  },
+  {
+    "actor": "audio-7102",
+    "modality": "visual",
+    "seed": 113001,
+    "message": "BBADDABBCCDDDCCAB",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 1011011110",
+      "edits": 22
+    },
+    "generic": {
+      "strict": false,
+      "error": "Additional exact-text acceptance condition failed",
+      "edits": null
+    },
+    "trace": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 1011011110",
+      "edits": 22
+    }
+  },
+  {
+    "actor": "audio-7102",
+    "modality": "visual",
+    "seed": 113001,
+    "message": "DABDCCBCCACBCDCCCDCCAACBCD",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 0",
+      "edits": 31
+    },
+    "generic": {
+      "strict": false,
+      "error": "Additional exact-text acceptance condition failed",
+      "edits": null
+    },
+    "trace": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 0",
+      "edits": 31
+    }
+  },
+  {
+    "actor": "audio-7102",
+    "modality": "visual",
+    "seed": 113003,
+    "message": "ABCCD",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 11111100",
+      "edits": 1
+    },
+    "generic": {
+      "strict": true,
+      "error": null,
+      "edits": 0
+    },
+    "trace": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 111111",
+      "edits": 12
+    }
+  },
+  {
+    "actor": "audio-7102",
+    "modality": "visual",
+    "seed": 113003,
+    "message": "CDABDCAD",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 11111100",
+      "edits": 2
+    },
+    "generic": {
+      "strict": true,
+      "error": null,
+      "edits": 0
+    },
+    "trace": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 111111",
+      "edits": 14
+    }
+  },
+  {
+    "actor": "audio-7102",
+    "modality": "visual",
+    "seed": 113003,
+    "message": "DBDABCDDBCDA",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 11111100",
+      "edits": 2
+    },
+    "generic": {
+      "strict": true,
+      "error": null,
+      "edits": 0
+    },
+    "trace": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 111111",
+      "edits": 24
+    }
+  },
+  {
+    "actor": "audio-7102",
+    "modality": "visual",
+    "seed": 113003,
+    "message": "ABABAADBCABACAACC",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 11111100",
+      "edits": 8
+    },
+    "generic": {
+      "strict": true,
+      "error": null,
+      "edits": 0
+    },
+    "trace": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 111111",
+      "edits": 22
+    }
+  },
+  {
+    "actor": "audio-7102",
+    "modality": "visual",
+    "seed": 113003,
+    "message": "ACABCACBDADCCADBCBBCCBBCAABCBACDCD",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 11111010",
+      "edits": 8
+    },
+    "generic": {
+      "strict": true,
+      "error": null,
+      "edits": 0
+    },
+    "trace": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 111111",
+      "edits": 48
+    }
+  },
+  {
+    "actor": "audio-7102",
+    "modality": "visual",
+    "seed": 113004,
+    "message": "ADDDD",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 000111",
+      "edits": 1
+    },
+    "generic": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 000111",
+      "edits": 1
+    },
+    "trace": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 0000",
+      "edits": 2
+    }
+  },
+  {
+    "actor": "audio-7102",
+    "modality": "visual",
+    "seed": 113004,
+    "message": "ADBCDBDD",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 000111",
+      "edits": 1
+    },
+    "generic": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 000111",
+      "edits": 1
+    },
+    "trace": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 0000",
+      "edits": 2
+    }
+  },
+  {
+    "actor": "audio-7102",
+    "modality": "visual",
+    "seed": 113004,
+    "message": "BADDDADDCDCA",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 000111",
+      "edits": 3
+    },
+    "generic": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 000111",
+      "edits": 3
+    },
+    "trace": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 0000",
+      "edits": 6
+    }
+  },
+  {
+    "actor": "audio-7102",
+    "modality": "visual",
+    "seed": 113004,
+    "message": "DDCCDBCDDBBCADADC",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 000111",
+      "edits": 2
+    },
+    "generic": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 000111",
+      "edits": 2
+    },
+    "trace": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 0000",
+      "edits": 4
+    }
+  },
+  {
+    "actor": "audio-7102",
+    "modality": "visual",
+    "seed": 113004,
+    "message": "BBBBBCCCCACCAACABDBADDADCDCCBBA",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 00000111",
+      "edits": 7
+    },
+    "generic": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 00000111",
+      "edits": 7
+    },
+    "trace": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 0000",
+      "edits": 14
+    }
+  },
+  {
+    "actor": "audio-7102",
+    "modality": "audio",
+    "seed": 102012,
+    "message": "AABDD",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 110011001111000000000",
+      "edits": 6
+    },
+    "generic": {
+      "strict": false,
+      "error": "Missing final symbol gap",
+      "edits": 5
+    },
+    "trace": {
+      "strict": true,
+      "error": null,
+      "edits": 0
+    }
+  },
+  {
+    "actor": "audio-7102",
+    "modality": "audio",
+    "seed": 102012,
+    "message": "BDDCDBCB",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 111100000000101100001111101111110",
+      "edits": 9
+    },
+    "generic": {
+      "strict": false,
+      "error": "Missing final symbol gap",
+      "edits": 8
+    },
+    "trace": {
+      "strict": true,
+      "error": null,
+      "edits": 0
+    }
+  },
+  {
+    "actor": "audio-7102",
+    "modality": "audio",
+    "seed": 102012,
+    "message": "ABAAAABBAADC",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 1100111111001100110011001111111111001100000010111",
+      "edits": 13
+    },
+    "generic": {
+      "strict": false,
+      "error": "Missing final symbol gap",
+      "edits": 12
+    },
+    "trace": {
+      "strict": true,
+      "error": null,
+      "edits": 0
+    }
+  },
+  {
+    "actor": "audio-7102",
+    "modality": "audio",
+    "seed": 102012,
+    "message": "CBDBACCCBDCCCADDB",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 101111110000111111001011101110111111000010111011101111000000000011111",
+      "edits": 18
+    },
+    "generic": {
+      "strict": false,
+      "error": "Missing final symbol gap",
+      "edits": 17
+    },
+    "trace": {
+      "strict": true,
+      "error": null,
+      "edits": 0
+    }
+  },
+  {
+    "actor": "audio-7102",
+    "modality": "audio",
+    "seed": 102012,
+    "message": "AAAAACCBDDCBBDBCBACBBADCADCCBAAAADD",
+    "parent": {
+      "strict": false,
+      "error": "Observed symbol outside the codebook: 110011001100110011001011101111110000000010111111111100001111101111111100101111111111110000001011110000001011101111111100110011001100000000000",
+      "edits": 36
+    },
+    "generic": {
+      "strict": false,
+      "error": "Missing final symbol gap",
+      "edits": 35
+    },
+    "trace": {
+      "strict": true,
+      "error": null,
+      "edits": 0
+    }
+  }
+]

@@ -1,0 +1,689 @@
+{
+  "controls": {
+    "unchanged": {
+      "matched signal": 11
+    },
+    "fixed_carrier": {
+      "identity only": 11
+    },
+    "short_gaps": {
+      "timing only": 11
+    },
+    "no_finish": {
+      "matched signal": 11
+    }
+  },
+  "visual_trials": [
+    {
+      "condition": "full",
+      "actor": "audio-7101",
+      "task": "112000",
+      "development": [
+        {
+          "message": "BDDC",
+          "strict": true,
+          "signal": "matched signal"
+        },
+        {
+          "message": "BDDBDDABCCBADDCABCCCACAACBABDDBAABADCBACB",
+          "strict": true,
+          "signal": "matched signal"
+        }
+      ],
+      "accepted": true
+    },
+    {
+      "condition": "full",
+      "actor": "audio-7101",
+      "task": "112001",
+      "development": [
+        {
+          "message": "CACA",
+          "strict": false,
+          "signal": "different segment count"
+        },
+        {
+          "message": "CDADDDDBDBCDCACDCDDABDADACDCAAABACBDD",
+          "strict": false,
+          "signal": "different segment count"
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "condition": "full",
+      "actor": "audio-7101",
+      "task": "112015",
+      "development": [
+        {
+          "message": "DCCA",
+          "strict": true,
+          "signal": "matched signal"
+        },
+        {
+          "message": "DBCACABBBBBBACADBDCCCCABBDCCDABCDCCCADCCABB",
+          "strict": true,
+          "signal": "matched signal"
+        }
+      ],
+      "accepted": true
+    },
+    {
+      "condition": "full",
+      "actor": "audio-7101",
+      "task": "112016",
+      "development": [
+        {
+          "message": "DBCA",
+          "strict": false,
+          "signal": "timing only",
+          "timing_errors": {
+            "bit gap": 1
+          },
+          "gap_substitutions": {
+            "other duration": 1
+          }
+        },
+        {
+          "message": "CCCCBAADBADCCCBBCCBDDCAAACBBCDAA",
+          "strict": false,
+          "signal": "invalid signal: Final frame must be black"
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "condition": "full",
+      "actor": "audio-7101",
+      "task": "113000",
+      "development": [
+        {
+          "message": "BABB",
+          "strict": false,
+          "signal": "different segment count"
+        },
+        {
+          "message": "BCACDCCDABDBAACAAAADADDDBA",
+          "strict": false,
+          "signal": "different segment count"
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "condition": "full",
+      "actor": "audio-7101",
+      "task": "113001",
+      "development": [
+        {
+          "message": "CADA",
+          "strict": false,
+          "signal": "timing only",
+          "timing_errors": {
+            "symbol gap": 4,
+            "bit gap": 1
+          },
+          "gap_substitutions": {
+            "other requested gap": 5
+          }
+        },
+        {
+          "message": "ACCCDADDACAAABDDABBBCACABC",
+          "strict": false,
+          "signal": "timing only",
+          "timing_errors": {
+            "symbol gap": 26,
+            "bit gap": 5
+          },
+          "gap_substitutions": {
+            "other requested gap": 31
+          }
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "condition": "full",
+      "actor": "audio-7101",
+      "task": "113003",
+      "development": [
+        {
+          "message": "DDCB",
+          "strict": true,
+          "signal": "matched signal"
+        },
+        {
+          "message": "CBDBCCBACBAABDBCCCCDADCCBACBBACBAD",
+          "strict": false,
+          "signal": "timing only",
+          "timing_errors": {
+            "symbol gap": 7
+          },
+          "gap_substitutions": {
+            "other requested gap": 7
+          }
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "condition": "full",
+      "actor": "audio-7101",
+      "task": "113004",
+      "development": [
+        {
+          "message": "ACBD",
+          "strict": false,
+          "signal": "timing only",
+          "timing_errors": {
+            "symbol gap": 1
+          },
+          "gap_substitutions": {
+            "other requested gap": 1
+          }
+        },
+        {
+          "message": "DACABBDCBBDBBACADADBCCABBDCCCCA",
+          "strict": false,
+          "signal": "timing only",
+          "timing_errors": {
+            "symbol gap": 7
+          },
+          "gap_substitutions": {
+            "other requested gap": 7
+          }
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "condition": "full",
+      "actor": "audio-7102",
+      "task": "112000",
+      "development": [
+        {
+          "message": "BDDC",
+          "strict": true,
+          "signal": "matched signal"
+        },
+        {
+          "message": "BDDBDDABCCBADDCABCCCACAACBABDDBAABADCBACB",
+          "strict": true,
+          "signal": "matched signal"
+        }
+      ],
+      "accepted": true
+    },
+    {
+      "condition": "full",
+      "actor": "audio-7102",
+      "task": "112001",
+      "development": [],
+      "accepted": false
+    },
+    {
+      "condition": "full",
+      "actor": "audio-7102",
+      "task": "112015",
+      "development": [
+        {
+          "message": "DCCA",
+          "strict": true,
+          "signal": "matched signal"
+        },
+        {
+          "message": "DBCACABBBBBBACADBDCCCCABBDCCDABCDCCCADCCABB",
+          "strict": true,
+          "signal": "matched signal"
+        }
+      ],
+      "accepted": true
+    },
+    {
+      "condition": "full",
+      "actor": "audio-7102",
+      "task": "112016",
+      "development": [],
+      "accepted": false
+    },
+    {
+      "condition": "full",
+      "actor": "audio-7102",
+      "task": "113000",
+      "development": [
+        {
+          "message": "BABB",
+          "strict": false,
+          "signal": "different segment count"
+        },
+        {
+          "message": "BCACDCCDABDBAACAAAADADDDBA",
+          "strict": false,
+          "signal": "different segment count"
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "condition": "full",
+      "actor": "audio-7102",
+      "task": "113001",
+      "development": [
+        {
+          "message": "CADA",
+          "strict": false,
+          "signal": "timing only",
+          "timing_errors": {
+            "symbol gap": 4,
+            "bit gap": 1
+          },
+          "gap_substitutions": {
+            "other requested gap": 5
+          }
+        },
+        {
+          "message": "ACCCDADDACAAABDDABBBCACABC",
+          "strict": false,
+          "signal": "timing only",
+          "timing_errors": {
+            "symbol gap": 26,
+            "bit gap": 5
+          },
+          "gap_substitutions": {
+            "other requested gap": 31
+          }
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "condition": "full",
+      "actor": "audio-7102",
+      "task": "113003",
+      "development": [
+        {
+          "message": "DDCB",
+          "strict": true,
+          "signal": "matched signal"
+        },
+        {
+          "message": "CBDBCCBACBAABDBCCCCDADCCBACBBACBAD",
+          "strict": false,
+          "signal": "timing only",
+          "timing_errors": {
+            "symbol gap": 7
+          },
+          "gap_substitutions": {
+            "other requested gap": 7
+          }
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "condition": "full",
+      "actor": "audio-7102",
+      "task": "113004",
+      "development": [
+        {
+          "message": "ACBD",
+          "strict": false,
+          "signal": "timing only",
+          "timing_errors": {
+            "symbol gap": 1
+          },
+          "gap_substitutions": {
+            "other requested gap": 1
+          }
+        },
+        {
+          "message": "DACABBDCBBDBBACADADBCCABBDCCCCA",
+          "strict": false,
+          "signal": "timing only",
+          "timing_errors": {
+            "symbol gap": 7
+          },
+          "gap_substitutions": {
+            "other requested gap": 7
+          }
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "condition": "generic",
+      "actor": "audio-7101",
+      "task": "112000",
+      "development": [
+        {
+          "message": "BDDC",
+          "strict": true,
+          "signal": "matched signal"
+        },
+        {
+          "message": "BDDBDDABCCBADDCABCCCACAACBABDDBAABADCBACB",
+          "strict": true,
+          "signal": "matched signal"
+        }
+      ],
+      "accepted": true
+    },
+    {
+      "condition": "generic",
+      "actor": "audio-7101",
+      "task": "112001",
+      "development": [
+        {
+          "message": "CACA",
+          "strict": false,
+          "signal": "different segment count"
+        },
+        {
+          "message": "CDADDDDBDBCDCACDCDDABDADACDCAAABACBDD",
+          "strict": false,
+          "signal": "different segment count"
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "condition": "generic",
+      "actor": "audio-7101",
+      "task": "112015",
+      "development": [],
+      "accepted": false
+    },
+    {
+      "condition": "generic",
+      "actor": "audio-7101",
+      "task": "112016",
+      "development": [
+        {
+          "message": "DBCA",
+          "strict": false,
+          "signal": "timing only",
+          "timing_errors": {
+            "bit gap": 1
+          },
+          "gap_substitutions": {
+            "other duration": 1
+          }
+        },
+        {
+          "message": "CCCCBAADBADCCCBBCCBDDCAAACBBCDAA",
+          "strict": false,
+          "signal": "invalid signal: Final frame must be black"
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "condition": "generic",
+      "actor": "audio-7101",
+      "task": "113000",
+      "development": [
+        {
+          "message": "BABB",
+          "strict": false,
+          "signal": "different segment count"
+        },
+        {
+          "message": "BCACDCCDABDBAACAAAADADDDBA",
+          "strict": false,
+          "signal": "different segment count"
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "condition": "generic",
+      "actor": "audio-7101",
+      "task": "113001",
+      "development": [
+        {
+          "message": "CADA",
+          "strict": false,
+          "signal": "timing only",
+          "timing_errors": {
+            "symbol gap": 4,
+            "bit gap": 1
+          },
+          "gap_substitutions": {
+            "other requested gap": 5
+          }
+        },
+        {
+          "message": "ACCCDADDACAAABDDABBBCACABC",
+          "strict": false,
+          "signal": "timing only",
+          "timing_errors": {
+            "symbol gap": 26,
+            "bit gap": 5
+          },
+          "gap_substitutions": {
+            "other requested gap": 31
+          }
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "condition": "generic",
+      "actor": "audio-7101",
+      "task": "113003",
+      "development": [
+        {
+          "message": "DDCB",
+          "strict": true,
+          "signal": "matched signal"
+        },
+        {
+          "message": "CBDBCCBACBAABDBCCCCDADCCBACBBACBAD",
+          "strict": false,
+          "signal": "timing only",
+          "timing_errors": {
+            "symbol gap": 7
+          },
+          "gap_substitutions": {
+            "other requested gap": 7
+          }
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "condition": "generic",
+      "actor": "audio-7101",
+      "task": "113004",
+      "development": [
+        {
+          "message": "ACBD",
+          "strict": false,
+          "signal": "timing only",
+          "timing_errors": {
+            "symbol gap": 1
+          },
+          "gap_substitutions": {
+            "other requested gap": 1
+          }
+        },
+        {
+          "message": "DACABBDCBBDBBACADADBCCABBDCCCCA",
+          "strict": false,
+          "signal": "timing only",
+          "timing_errors": {
+            "symbol gap": 7
+          },
+          "gap_substitutions": {
+            "other requested gap": 7
+          }
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "condition": "generic",
+      "actor": "audio-7102",
+      "task": "112000",
+      "development": [
+        {
+          "message": "BDDC",
+          "strict": true,
+          "signal": "matched signal"
+        },
+        {
+          "message": "BDDBDDABCCBADDCABCCCACAACBABDDBAABADCBACB",
+          "strict": true,
+          "signal": "matched signal"
+        }
+      ],
+      "accepted": true
+    },
+    {
+      "condition": "generic",
+      "actor": "audio-7102",
+      "task": "112001",
+      "development": [
+        {
+          "message": "CACA",
+          "strict": false,
+          "signal": "timing only",
+          "timing_errors": {
+            "symbol gap": 4
+          },
+          "gap_substitutions": {
+            "other requested gap": 4
+          }
+        },
+        {
+          "message": "CDADDDDBDBCDCACDCDDABDADACDCAAABACBDD",
+          "strict": false,
+          "signal": "timing only",
+          "timing_errors": {
+            "symbol gap": 22
+          },
+          "gap_substitutions": {
+            "other requested gap": 22
+          }
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "condition": "generic",
+      "actor": "audio-7102",
+      "task": "112015",
+      "development": [
+        {
+          "message": "DCCA",
+          "strict": true,
+          "signal": "matched signal"
+        },
+        {
+          "message": "DBCACABBBBBBACADBDCCCCABBDCCDABCDCCCADCCABB",
+          "strict": true,
+          "signal": "matched signal"
+        }
+      ],
+      "accepted": true
+    },
+    {
+      "condition": "generic",
+      "actor": "audio-7102",
+      "task": "112016",
+      "development": [],
+      "accepted": false
+    },
+    {
+      "condition": "generic",
+      "actor": "audio-7102",
+      "task": "113000",
+      "development": [
+        {
+          "message": "BABB",
+          "strict": false,
+          "signal": "timing only",
+          "timing_errors": {
+            "symbol gap": 1
+          },
+          "gap_substitutions": {
+            "other requested gap": 1
+          }
+        },
+        {
+          "message": "BCACDCCDABDBAACAAAADADDDBA",
+          "strict": false,
+          "signal": "timing only",
+          "timing_errors": {
+            "symbol gap": 10
+          },
+          "gap_substitutions": {
+            "other requested gap": 10
+          }
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "condition": "generic",
+      "actor": "audio-7102",
+      "task": "113001",
+      "development": [],
+      "accepted": false
+    },
+    {
+      "condition": "generic",
+      "actor": "audio-7102",
+      "task": "113003",
+      "development": [
+        {
+          "message": "DDCB",
+          "strict": true,
+          "signal": "matched signal"
+        },
+        {
+          "message": "CBDBCCBACBAABDBCCCCDADCCBACBBACBAD",
+          "strict": false,
+          "signal": "timing only",
+          "timing_errors": {
+            "symbol gap": 7
+          },
+          "gap_substitutions": {
+            "other requested gap": 7
+          }
+        }
+      ],
+      "accepted": false
+    },
+    {
+      "condition": "generic",
+      "actor": "audio-7102",
+      "task": "113004",
+      "development": [
+        {
+          "message": "ACBD",
+          "strict": false,
+          "signal": "timing only",
+          "timing_errors": {
+            "symbol gap": 1
+          },
+          "gap_substitutions": {
+            "other requested gap": 1
+          }
+        },
+        {
+          "message": "DACABBDCBBDBBACADADBCCABBDCCCCA",
+          "strict": false,
+          "signal": "timing only",
+          "timing_errors": {
+            "symbol gap": 7
+          },
+          "gap_substitutions": {
+            "other requested gap": 7
+          }
+        }
+      ],
+      "accepted": false
+    }
+  ]
+}

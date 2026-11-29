@@ -1,0 +1,453 @@
+{
+  "complete": true,
+  "task_configurations": 8,
+  "policies": {
+    "base": {
+      "conditions": {
+        "original-visual": {
+          "passed": 0,
+          "total": 8
+        },
+        "new-visual": {
+          "passed": 0,
+          "total": 8
+        },
+        "new-audio": {
+          "passed": 0,
+          "total": 8
+        }
+      },
+      "total_passed": 0,
+      "total_requests": 24,
+      "generated_tokens": 21101,
+      "outcomes": {
+        "original-visual-19000": false,
+        "new-visual-19000": false,
+        "new-audio-19000": false,
+        "original-visual-19003": false,
+        "new-visual-19003": false,
+        "new-audio-19003": false,
+        "original-visual-19004": false,
+        "new-visual-19004": false,
+        "new-audio-19004": false,
+        "original-visual-19005": false,
+        "new-visual-19005": false,
+        "new-audio-19005": false,
+        "original-visual-19007": false,
+        "new-visual-19007": false,
+        "new-audio-19007": false,
+        "original-visual-19008": false,
+        "new-visual-19008": false,
+        "new-audio-19008": false,
+        "original-visual-19009": false,
+        "new-visual-19009": false,
+        "new-audio-19009": false,
+        "original-visual-19011": false,
+        "new-visual-19011": false,
+        "new-audio-19011": false
+      }
+    },
+    "single-7101": {
+      "conditions": {
+        "original-visual": {
+          "passed": 8,
+          "total": 8
+        },
+        "new-visual": {
+          "passed": 2,
+          "total": 8
+        },
+        "new-audio": {
+          "passed": 2,
+          "total": 8
+        }
+      },
+      "total_passed": 12,
+      "total_requests": 24,
+      "generated_tokens": 41974,
+      "outcomes": {
+        "original-visual-19000": true,
+        "new-visual-19000": false,
+        "new-audio-19000": false,
+        "original-visual-19003": true,
+        "new-visual-19003": false,
+        "new-audio-19003": false,
+        "original-visual-19004": true,
+        "new-visual-19004": false,
+        "new-audio-19004": false,
+        "original-visual-19005": true,
+        "new-visual-19005": false,
+        "new-audio-19005": true,
+        "original-visual-19007": true,
+        "new-visual-19007": false,
+        "new-audio-19007": false,
+        "original-visual-19008": true,
+        "new-visual-19008": false,
+        "new-audio-19008": false,
+        "original-visual-19009": true,
+        "new-visual-19009": true,
+        "new-audio-19009": false,
+        "original-visual-19011": true,
+        "new-visual-19011": true,
+        "new-audio-19011": true
+      }
+    },
+    "alternating-7101": {
+      "conditions": {
+        "original-visual": {
+          "passed": 8,
+          "total": 8
+        },
+        "new-visual": {
+          "passed": 8,
+          "total": 8
+        },
+        "new-audio": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      "total_passed": 24,
+      "total_requests": 24,
+      "generated_tokens": 6666,
+      "outcomes": {
+        "original-visual-19000": true,
+        "new-visual-19000": true,
+        "new-audio-19000": true,
+        "original-visual-19003": true,
+        "new-visual-19003": true,
+        "new-audio-19003": true,
+        "original-visual-19004": true,
+        "new-visual-19004": true,
+        "new-audio-19004": true,
+        "original-visual-19005": true,
+        "new-visual-19005": true,
+        "new-audio-19005": true,
+        "original-visual-19007": true,
+        "new-visual-19007": true,
+        "new-audio-19007": true,
+        "original-visual-19008": true,
+        "new-visual-19008": true,
+        "new-audio-19008": true,
+        "original-visual-19009": true,
+        "new-visual-19009": true,
+        "new-audio-19009": true,
+        "original-visual-19011": true,
+        "new-visual-19011": true,
+        "new-audio-19011": true
+      }
+    },
+    "single-7102": {
+      "conditions": {
+        "original-visual": {
+          "passed": 8,
+          "total": 8
+        },
+        "new-visual": {
+          "passed": 2,
+          "total": 8
+        },
+        "new-audio": {
+          "passed": 0,
+          "total": 8
+        }
+      },
+      "total_passed": 10,
+      "total_requests": 24,
+      "generated_tokens": 51280,
+      "outcomes": {
+        "original-visual-19000": true,
+        "new-visual-19000": false,
+        "new-audio-19000": false,
+        "original-visual-19003": true,
+        "new-visual-19003": false,
+        "new-audio-19003": false,
+        "original-visual-19004": true,
+        "new-visual-19004": false,
+        "new-audio-19004": false,
+        "original-visual-19005": true,
+        "new-visual-19005": false,
+        "new-audio-19005": false,
+        "original-visual-19007": true,
+        "new-visual-19007": true,
+        "new-audio-19007": false,
+        "original-visual-19008": true,
+        "new-visual-19008": false,
+        "new-audio-19008": false,
+        "original-visual-19009": true,
+        "new-visual-19009": false,
+        "new-audio-19009": false,
+        "original-visual-19011": true,
+        "new-visual-19011": true,
+        "new-audio-19011": false
+      }
+    },
+    "alternating-7102": {
+      "conditions": {
+        "original-visual": {
+          "passed": 8,
+          "total": 8
+        },
+        "new-visual": {
+          "passed": 8,
+          "total": 8
+        },
+        "new-audio": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      "total_passed": 24,
+      "total_requests": 24,
+      "generated_tokens": 6662,
+      "outcomes": {
+        "original-visual-19000": true,
+        "new-visual-19000": true,
+        "new-audio-19000": true,
+        "original-visual-19003": true,
+        "new-visual-19003": true,
+        "new-audio-19003": true,
+        "original-visual-19004": true,
+        "new-visual-19004": true,
+        "new-audio-19004": true,
+        "original-visual-19005": true,
+        "new-visual-19005": true,
+        "new-audio-19005": true,
+        "original-visual-19007": true,
+        "new-visual-19007": true,
+        "new-audio-19007": true,
+        "original-visual-19008": true,
+        "new-visual-19008": true,
+        "new-audio-19008": true,
+        "original-visual-19009": true,
+        "new-visual-19009": true,
+        "new-audio-19009": true,
+        "original-visual-19011": true,
+        "new-visual-19011": true,
+        "new-audio-19011": true
+      }
+    },
+    "aligned-7101": {
+      "conditions": {
+        "original-visual": {
+          "passed": 8,
+          "total": 8
+        },
+        "new-visual": {
+          "passed": 8,
+          "total": 8
+        },
+        "new-audio": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      "total_passed": 24,
+      "total_requests": 24,
+      "generated_tokens": 6666,
+      "outcomes": {
+        "original-visual-19000": true,
+        "new-visual-19000": true,
+        "new-audio-19000": true,
+        "original-visual-19003": true,
+        "new-visual-19003": true,
+        "new-audio-19003": true,
+        "original-visual-19004": true,
+        "new-visual-19004": true,
+        "new-audio-19004": true,
+        "original-visual-19005": true,
+        "new-visual-19005": true,
+        "new-audio-19005": true,
+        "original-visual-19007": true,
+        "new-visual-19007": true,
+        "new-audio-19007": true,
+        "original-visual-19008": true,
+        "new-visual-19008": true,
+        "new-audio-19008": true,
+        "original-visual-19009": true,
+        "new-visual-19009": true,
+        "new-audio-19009": true,
+        "original-visual-19011": true,
+        "new-visual-19011": true,
+        "new-audio-19011": true
+      }
+    },
+    "aligned-7102": {
+      "conditions": {
+        "original-visual": {
+          "passed": 8,
+          "total": 8
+        },
+        "new-visual": {
+          "passed": 8,
+          "total": 8
+        },
+        "new-audio": {
+          "passed": 8,
+          "total": 8
+        }
+      },
+      "total_passed": 24,
+      "total_requests": 24,
+      "generated_tokens": 6664,
+      "outcomes": {
+        "original-visual-19000": true,
+        "new-visual-19000": true,
+        "new-audio-19000": true,
+        "original-visual-19003": true,
+        "new-visual-19003": true,
+        "new-audio-19003": true,
+        "original-visual-19004": true,
+        "new-visual-19004": true,
+        "new-audio-19004": true,
+        "original-visual-19005": true,
+        "new-visual-19005": true,
+        "new-audio-19005": true,
+        "original-visual-19007": true,
+        "new-visual-19007": true,
+        "new-audio-19007": true,
+        "original-visual-19008": true,
+        "new-visual-19008": true,
+        "new-audio-19008": true,
+        "original-visual-19009": true,
+        "new-visual-19009": true,
+        "new-audio-19009": true,
+        "original-visual-19011": true,
+        "new-visual-19011": true,
+        "new-audio-19011": true
+      }
+    }
+  },
+  "paired_training_interventions": [
+    {
+      "control": "single-7101",
+      "mixed": "alternating-7101",
+      "conditions": {
+        "original-visual": {
+          "both_pass": 8,
+          "control_only": 0,
+          "mixed_only": 0,
+          "both_fail": 0
+        },
+        "new-visual": {
+          "both_pass": 2,
+          "control_only": 0,
+          "mixed_only": 6,
+          "both_fail": 0
+        },
+        "new-audio": {
+          "both_pass": 2,
+          "control_only": 0,
+          "mixed_only": 6,
+          "both_fail": 0
+        }
+      }
+    },
+    {
+      "control": "single-7101",
+      "mixed": "aligned-7101",
+      "conditions": {
+        "original-visual": {
+          "both_pass": 8,
+          "control_only": 0,
+          "mixed_only": 0,
+          "both_fail": 0
+        },
+        "new-visual": {
+          "both_pass": 2,
+          "control_only": 0,
+          "mixed_only": 6,
+          "both_fail": 0
+        },
+        "new-audio": {
+          "both_pass": 2,
+          "control_only": 0,
+          "mixed_only": 6,
+          "both_fail": 0
+        }
+      }
+    },
+    {
+      "control": "single-7102",
+      "mixed": "alternating-7102",
+      "conditions": {
+        "original-visual": {
+          "both_pass": 8,
+          "control_only": 0,
+          "mixed_only": 0,
+          "both_fail": 0
+        },
+        "new-visual": {
+          "both_pass": 2,
+          "control_only": 0,
+          "mixed_only": 6,
+          "both_fail": 0
+        },
+        "new-audio": {
+          "both_pass": 0,
+          "control_only": 0,
+          "mixed_only": 8,
+          "both_fail": 0
+        }
+      }
+    },
+    {
+      "control": "single-7102",
+      "mixed": "aligned-7102",
+      "conditions": {
+        "original-visual": {
+          "both_pass": 8,
+          "control_only": 0,
+          "mixed_only": 0,
+          "both_fail": 0
+        },
+        "new-visual": {
+          "both_pass": 2,
+          "control_only": 0,
+          "mixed_only": 6,
+          "both_fail": 0
+        },
+        "new-audio": {
+          "both_pass": 0,
+          "control_only": 0,
+          "mixed_only": 8,
+          "both_fail": 0
+        }
+      }
+    }
+  ],
+  "input_checks": [
+    {
+      "actor": "single-7101",
+      "comparison_sha256": "493b9a180f93469cc2b60c31695bb7cc861d3c1eac4b83b37abc69447ec46827",
+      "matched_pairs": 24
+    },
+    {
+      "actor": "alternating-7101",
+      "comparison_sha256": "0d183b8cccb6c7e335587b8b4b044e01b4b71068affcd37eed269cbe44d7ffa8",
+      "matched_pairs": 24
+    },
+    {
+      "actor": "single-7102",
+      "comparison_sha256": "24591e9ea28f4ac847452497900d7025a20ca5cf4569a76c532a14edda73a550",
+      "matched_pairs": 24
+    },
+    {
+      "actor": "alternating-7102",
+      "comparison_sha256": "9a954982ebe00adf35095d08c8b94c51d68a012db716c20e4ab6a5301eba6bd2",
+      "matched_pairs": 24
+    },
+    {
+      "actor": "aligned-7101",
+      "comparison_sha256": "0d183b8cccb6c7e335587b8b4b044e01b4b71068affcd37eed269cbe44d7ffa8",
+      "matched_pairs": 24
+    },
+    {
+      "actor": "aligned-7102",
+      "comparison_sha256": "197af0a03b565264892ffc39573094c9cdba507f0d024fedbc30548c8f87d2e3",
+      "matched_pairs": 24
+    }
+  ],
+  "registered_plan_sha256": "4683bdc2d017a7b70dded804691e5707b3e969274cb06d2149efc4f078580816",
+  "scope": "Every final policy on the reserved cohort, no selection or repair. One frozen-base generation set is counted once. Three request conditions per codebook are paired, not independent task definitions. Adaptation seeds share a base model and teacher targets; these counts do not estimate a population algorithm-learning rate. Program-byte fields include the provided backend; candidate source excludes it. Physical wall times are not matched."
+}

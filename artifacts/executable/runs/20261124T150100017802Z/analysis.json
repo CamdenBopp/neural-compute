@@ -1,0 +1,135 @@
+{
+  "run": "artifacts/executable/runs/20261124T150100017802Z",
+  "trials": [
+    {
+      "task": "77-invented-visual",
+      "seed": 77,
+      "kind": "invented",
+      "modality": "visual",
+      "evaluation_profile": "short",
+      "post_trial_stress_audits": [],
+      "initialization": "fresh",
+      "parent_trial": null,
+      "proposal_format": "program",
+      "feedback_detail": "media",
+      "generation_seed": 77,
+      "components": [],
+      "success": false,
+      "pass_at_one": false,
+      "attempts": 3,
+      "attempt_outcomes": [
+        {
+          "attempt": 0,
+          "stage": "development_verification_failure",
+          "hit_token_cap": false,
+          "finish_reason": "stop",
+          "generated_tokens": 2074
+        },
+        {
+          "attempt": 1,
+          "stage": "compilation_failure",
+          "hit_token_cap": false,
+          "finish_reason": "stop",
+          "generated_tokens": 772
+        },
+        {
+          "attempt": 2,
+          "stage": "compilation_failure",
+          "hit_token_cap": false,
+          "finish_reason": "stop",
+          "generated_tokens": 811
+        }
+      ],
+      "truncated_candidates": 0,
+      "prompt_tokens": 8926,
+      "generated_tokens": 3657,
+      "generation_seconds": 87.90503779333085,
+      "peak_mlx_bytes": 3602971842,
+      "fuel_all_executions": 52368,
+      "worker_seconds_all_executions": 0.23543408419936895,
+      "compile_seconds_where_recorded": 0.9914243747480214,
+      "sources": [
+        {
+          "bytes": 5770,
+          "sha256": "086439bcac8e69d21b6c0554ace98ca3eb8cc8f84cf52f32d173ce8b6f8c01b1"
+        },
+        {
+          "bytes": 2368,
+          "sha256": "4e8982211649fe7f61ff9f2a9579d2416499b0fad2fc8d090d3fb23ea607e551"
+        },
+        {
+          "bytes": 2336,
+          "sha256": "816d7c4214f7cc31d4b6b49e986fe1e7adb3d7fcdf176716045117b9a4b9e913"
+        }
+      ],
+      "wasm_bytes_final": null
+    },
+    {
+      "task": "88-invented-visual",
+      "seed": 88,
+      "kind": "invented",
+      "modality": "visual",
+      "evaluation_profile": "short",
+      "post_trial_stress_audits": [],
+      "initialization": "fresh",
+      "parent_trial": null,
+      "proposal_format": "program",
+      "feedback_detail": "media",
+      "generation_seed": 88,
+      "components": [],
+      "success": false,
+      "pass_at_one": false,
+      "attempts": 3,
+      "attempt_outcomes": [
+        {
+          "attempt": 0,
+          "stage": "runtime_failure",
+          "hit_token_cap": false,
+          "finish_reason": "stop",
+          "generated_tokens": 1490
+        },
+        {
+          "attempt": 1,
+          "stage": "runtime_failure",
+          "hit_token_cap": false,
+          "finish_reason": "stop",
+          "generated_tokens": 2925
+        },
+        {
+          "attempt": 2,
+          "stage": "runtime_failure",
+          "hit_token_cap": false,
+          "finish_reason": "stop",
+          "generated_tokens": 3375
+        }
+      ],
+      "truncated_candidates": 0,
+      "prompt_tokens": 13410,
+      "generated_tokens": 7790,
+      "generation_seconds": 200.98043554043397,
+      "peak_mlx_bytes": 4068338082,
+      "fuel_all_executions": 149036,
+      "worker_seconds_all_executions": 0.6046544588170946,
+      "compile_seconds_where_recorded": 1.5746297514997423,
+      "sources": [
+        {
+          "bytes": 4866,
+          "sha256": "b2599838817451240f85c3c0af1c8eff31535716910726a20376a89cec7ec077"
+        },
+        {
+          "bytes": 4624,
+          "sha256": "a0ca8a41654cfbc3d34b32de51cef509e6d3dc4572666861d0f435aed60e1b97"
+        },
+        {
+          "bytes": 3699,
+          "sha256": "9cd87f723ab23251c9334ff409bf765a7aefd088ac30ee1bcae3d4b4d49c6736"
+        }
+      ],
+      "wasm_bytes_final": 14153
+    }
+  ],
+  "completed_trials": 2,
+  "pass_at_one": 0.0,
+  "repair_or_first_success": 0.0,
+  "caution": "Exploratory per-condition counts. No transfer/internalization claim from this aggregate. Historical freestanding compiler timing was not recorded."
+}

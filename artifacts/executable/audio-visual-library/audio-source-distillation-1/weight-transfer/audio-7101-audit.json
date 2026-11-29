@@ -1,0 +1,284 @@
+{
+  "actor": "audio-7101",
+  "adapter": "55ea0656dc09083006f351954db146e55166c20d7c2a71e4f028b0da91153a09",
+  "summary": {
+    "none neutral-four": {
+      "tasks": 4,
+      "passed": 2,
+      "generated_tokens": 3262,
+      "fuel": 483654
+    },
+    "none neutral-variable": {
+      "tasks": 4,
+      "passed": 0,
+      "generated_tokens": 2976,
+      "fuel": 250462
+    },
+    "source neutral-four": {
+      "tasks": 4,
+      "passed": 2,
+      "generated_tokens": 3096,
+      "fuel": 480041
+    },
+    "source neutral-variable": {
+      "tasks": 4,
+      "passed": 3,
+      "generated_tokens": 2990,
+      "fuel": 531632
+    }
+  },
+  "rows": [
+    {
+      "context": "none",
+      "kind": "neutral-four",
+      "seed": 112000,
+      "passed": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "generated_tokens": 797,
+      "fuel": 170605,
+      "wasm_bytes": 11885,
+      "stage": "verified"
+    },
+    {
+      "context": "none",
+      "kind": "neutral-four",
+      "seed": 112001,
+      "passed": false,
+      "checks": [
+        false,
+        false
+      ],
+      "generated_tokens": 867,
+      "fuel": 73136,
+      "wasm_bytes": 12659,
+      "stage": "media"
+    },
+    {
+      "context": "none",
+      "kind": "neutral-four",
+      "seed": 112015,
+      "passed": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "generated_tokens": 806,
+      "fuel": 172476,
+      "wasm_bytes": 11790,
+      "stage": "verified"
+    },
+    {
+      "context": "none",
+      "kind": "neutral-four",
+      "seed": 112016,
+      "passed": false,
+      "checks": [
+        false,
+        false
+      ],
+      "generated_tokens": 792,
+      "fuel": 67437,
+      "wasm_bytes": 12505,
+      "stage": "media"
+    },
+    {
+      "context": "none",
+      "kind": "neutral-variable",
+      "seed": 113000,
+      "passed": false,
+      "checks": [
+        false,
+        false
+      ],
+      "generated_tokens": 733,
+      "fuel": 59236,
+      "wasm_bytes": 11527,
+      "stage": "media"
+    },
+    {
+      "context": "none",
+      "kind": "neutral-variable",
+      "seed": 113001,
+      "passed": false,
+      "checks": [
+        false,
+        false
+      ],
+      "generated_tokens": 799,
+      "fuel": 59669,
+      "wasm_bytes": 11103,
+      "stage": "media"
+    },
+    {
+      "context": "none",
+      "kind": "neutral-variable",
+      "seed": 113003,
+      "passed": false,
+      "checks": [
+        true,
+        false
+      ],
+      "generated_tokens": 722,
+      "fuel": 65812,
+      "wasm_bytes": 11713,
+      "stage": "media"
+    },
+    {
+      "context": "none",
+      "kind": "neutral-variable",
+      "seed": 113004,
+      "passed": false,
+      "checks": [
+        false,
+        false
+      ],
+      "generated_tokens": 722,
+      "fuel": 65745,
+      "wasm_bytes": 11023,
+      "stage": "media"
+    },
+    {
+      "context": "source",
+      "kind": "neutral-four",
+      "seed": 112000,
+      "passed": false,
+      "checks": [
+        true,
+        false
+      ],
+      "generated_tokens": 781,
+      "fuel": 76474,
+      "wasm_bytes": 11850,
+      "stage": "media"
+    },
+    {
+      "context": "source",
+      "kind": "neutral-four",
+      "seed": 112001,
+      "passed": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "generated_tokens": 737,
+      "fuel": 166783,
+      "wasm_bytes": 12524,
+      "stage": "verified"
+    },
+    {
+      "context": "source",
+      "kind": "neutral-four",
+      "seed": 112015,
+      "passed": false,
+      "checks": [
+        false,
+        false
+      ],
+      "generated_tokens": 797,
+      "fuel": 74874,
+      "wasm_bytes": 11793,
+      "stage": "media"
+    },
+    {
+      "context": "source",
+      "kind": "neutral-four",
+      "seed": 112016,
+      "passed": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "generated_tokens": 781,
+      "fuel": 161910,
+      "wasm_bytes": 11834,
+      "stage": "verified"
+    },
+    {
+      "context": "source",
+      "kind": "neutral-variable",
+      "seed": 113000,
+      "passed": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "generated_tokens": 759,
+      "fuel": 153740,
+      "wasm_bytes": 11695,
+      "stage": "verified"
+    },
+    {
+      "context": "source",
+      "kind": "neutral-variable",
+      "seed": 113001,
+      "passed": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "generated_tokens": 763,
+      "fuel": 152595,
+      "wasm_bytes": 11106,
+      "stage": "verified"
+    },
+    {
+      "context": "source",
+      "kind": "neutral-variable",
+      "seed": 113003,
+      "passed": false,
+      "checks": [
+        false,
+        false
+      ],
+      "generated_tokens": 759,
+      "fuel": 65736,
+      "wasm_bytes": 11706,
+      "stage": "media"
+    },
+    {
+      "context": "source",
+      "kind": "neutral-variable",
+      "seed": 113004,
+      "passed": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "generated_tokens": 709,
+      "fuel": 159561,
+      "wasm_bytes": 11016,
+      "stage": "verified"
+    }
+  ]
+}

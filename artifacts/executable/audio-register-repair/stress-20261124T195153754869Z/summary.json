@@ -1,0 +1,3075 @@
+{
+  "source_sha256": "1452d6e16bc2fb63a1c9e3d15e8230c8c573ce57057ad85ea2278d0b2c006c23",
+  "passed": 60,
+  "total": 60,
+  "expected": 60,
+  "scope": "Finite fresh duration/carrier/state probes for native-repaired backend; original acquisition results unchanged. Includes empty finish and 15-second resource boundary. Additional invalid-call checks require exact output/return prefix before rejection. No neural-model success or proof of whole-domain correctness.",
+  "tests": [
+    {
+      "carriers_hz": [
+        467,
+        1201
+      ],
+      "message": "5 1 0 127 109 1 236 73 17 1 326 61 17 0 404 53 11 1 468 107 23 598",
+      "execution": {
+        "ok": true,
+        "fuel_used": 568099,
+        "fuel_limit": 30000000,
+        "sample_rate": 8000,
+        "counts": {
+          "output_bytes": 19160,
+          "audio_samples": 4784,
+          "frames": 0,
+          "text_bytes": 24,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.055114957969635725,
+        "wall_seconds_including_worker": 0.26082800002768636
+      },
+      "verification": {
+        "passed": true,
+        "decoded": [
+          236,
+          326,
+          404,
+          468,
+          598,
+          598
+        ],
+        "evidence": [
+          {
+            "bit": 1,
+            "frequency_hz": 1201,
+            "amplitude": 0.24996334694051933,
+            "samples": 1016
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1201,
+            "amplitude": 0.24953680934404887,
+            "samples": 584
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1201,
+            "amplitude": 0.2495161471133054,
+            "samples": 488
+          },
+          {
+            "bit": 0,
+            "frequency_hz": 467,
+            "amplitude": 0.2494247834786078,
+            "samples": 424
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1201,
+            "amplitude": 0.2499902414918695,
+            "samples": 856
+          }
+        ],
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": false,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        467,
+        1201
+      ],
+      "message": "1 0 0 127 17 144",
+      "execution": {
+        "ok": true,
+        "fuel_used": 175578,
+        "fuel_limit": 30000000,
+        "sample_rate": 8000,
+        "counts": {
+          "output_bytes": 4616,
+          "audio_samples": 1152,
+          "frames": 0,
+          "text_bytes": 8,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.01874079229310155,
+        "wall_seconds_including_worker": 0.22422879096120596
+      },
+      "verification": {
+        "passed": true,
+        "decoded": [
+          144,
+          144
+        ],
+        "evidence": [
+          {
+            "bit": 0,
+            "frequency_hz": 467,
+            "amplitude": 0.25000332916776064,
+            "samples": 1016
+          }
+        ],
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": false,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        467,
+        1201
+      ],
+      "message": "5 1 0 53 11 1 64 53 83 0 200 61 23 0 284 127 23 0 434 73 17 524",
+      "execution": {
+        "ok": true,
+        "fuel_used": 497097,
+        "fuel_limit": 30000000,
+        "sample_rate": 8000,
+        "counts": {
+          "output_bytes": 16791,
+          "audio_samples": 4192,
+          "frames": 0,
+          "text_bytes": 23,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.0488340831361711,
+        "wall_seconds_including_worker": 0.25228874990716577
+      },
+      "verification": {
+        "passed": true,
+        "decoded": [
+          64,
+          200,
+          284,
+          434,
+          524,
+          524
+        ],
+        "evidence": [
+          {
+            "bit": 1,
+            "frequency_hz": 1201,
+            "amplitude": 0.24940300888470085,
+            "samples": 424
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1201,
+            "amplitude": 0.24940300888470085,
+            "samples": 424
+          },
+          {
+            "bit": 0,
+            "frequency_hz": 467,
+            "amplitude": 0.25010503219959945,
+            "samples": 488
+          },
+          {
+            "bit": 0,
+            "frequency_hz": 467,
+            "amplitude": 0.25000332916776064,
+            "samples": 1016
+          },
+          {
+            "bit": 0,
+            "frequency_hz": 467,
+            "amplitude": 0.2493676125042271,
+            "samples": 584
+          }
+        ],
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": false,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        467,
+        1201
+      ],
+      "message": "1 0 0 107 11 118",
+      "execution": {
+        "ok": true,
+        "fuel_used": 150064,
+        "fuel_limit": 30000000,
+        "sample_rate": 8000,
+        "counts": {
+          "output_bytes": 3784,
+          "audio_samples": 944,
+          "frames": 0,
+          "text_bytes": 8,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.01659020921215415,
+        "wall_seconds_including_worker": 0.21719983406364918
+      },
+      "verification": {
+        "passed": true,
+        "decoded": [
+          118,
+          118
+        ],
+        "evidence": [
+          {
+            "bit": 0,
+            "frequency_hz": 467,
+            "amplitude": 0.2501334398402622,
+            "samples": 856
+          }
+        ],
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": false,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        467,
+        1201
+      ],
+      "message": "5 0 0 127 17 1 144 107 11 1 262 127 23 1 412 61 23 1 496 37 109 642",
+      "execution": {
+        "ok": true,
+        "fuel_used": 615567,
+        "fuel_limit": 30000000,
+        "sample_rate": 8000,
+        "counts": {
+          "output_bytes": 20568,
+          "audio_samples": 5136,
+          "frames": 0,
+          "text_bytes": 24,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.05870079202577472,
+        "wall_seconds_including_worker": 0.25973933283239603
+      },
+      "verification": {
+        "passed": true,
+        "decoded": [
+          144,
+          262,
+          412,
+          496,
+          642,
+          642
+        ],
+        "evidence": [
+          {
+            "bit": 0,
+            "frequency_hz": 467,
+            "amplitude": 0.25000332916776064,
+            "samples": 1016
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1201,
+            "amplitude": 0.2499902414918695,
+            "samples": 856
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1201,
+            "amplitude": 0.24996334694051933,
+            "samples": 1016
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1201,
+            "amplitude": 0.2495161471133054,
+            "samples": 488
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1201,
+            "amplitude": 0.2500927765864114,
+            "samples": 296
+          }
+        ],
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": false,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        467,
+        1201
+      ],
+      "message": "5 0 0 107 23 0 130 127 109 0 366 61 11 1 438 107 11 0 556 107 11 674",
+      "execution": {
+        "ok": true,
+        "fuel_used": 671192,
+        "fuel_limit": 30000000,
+        "sample_rate": 8000,
+        "counts": {
+          "output_bytes": 21592,
+          "audio_samples": 5392,
+          "frames": 0,
+          "text_bytes": 24,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.06254841713234782,
+        "wall_seconds_including_worker": 0.2640440841205418
+      },
+      "verification": {
+        "passed": true,
+        "decoded": [
+          130,
+          366,
+          438,
+          556,
+          674,
+          674
+        ],
+        "evidence": [
+          {
+            "bit": 0,
+            "frequency_hz": 467,
+            "amplitude": 0.2501334398402622,
+            "samples": 856
+          },
+          {
+            "bit": 0,
+            "frequency_hz": 467,
+            "amplitude": 0.25000332916776064,
+            "samples": 1016
+          },
+          {
+            "bit": 0,
+            "frequency_hz": 467,
+            "amplitude": 0.25010503219959945,
+            "samples": 488
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1201,
+            "amplitude": 0.2499902414918695,
+            "samples": 856
+          },
+          {
+            "bit": 0,
+            "frequency_hz": 467,
+            "amplitude": 0.2501334398402622,
+            "samples": 856
+          }
+        ],
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": false,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        467,
+        1201
+      ],
+      "message": "3 1 0 37 11 1 48 73 83 1 204 107 83 394",
+      "execution": {
+        "ok": true,
+        "fuel_used": 318265,
+        "fuel_limit": 30000000,
+        "sample_rate": 8000,
+        "counts": {
+          "output_bytes": 12623,
+          "audio_samples": 3152,
+          "frames": 0,
+          "text_bytes": 15,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.0392045839689672,
+        "wall_seconds_including_worker": 0.23942374996840954
+      },
+      "verification": {
+        "passed": true,
+        "decoded": [
+          48,
+          204,
+          394,
+          394
+        ],
+        "evidence": [
+          {
+            "bit": 1,
+            "frequency_hz": 1201,
+            "amplitude": 0.2500927765864114,
+            "samples": 296
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1201,
+            "amplitude": 0.24953680934404887,
+            "samples": 584
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1201,
+            "amplitude": 0.2499902414918695,
+            "samples": 856
+          }
+        ],
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": false,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        467,
+        1201
+      ],
+      "message": "5 1 0 73 83 1 156 107 109 1 372 73 83 1 528 107 109 1 744 53 23 820",
+      "execution": {
+        "ok": true,
+        "fuel_used": 603164,
+        "fuel_limit": 30000000,
+        "sample_rate": 8000,
+        "counts": {
+          "output_bytes": 26264,
+          "audio_samples": 6560,
+          "frames": 0,
+          "text_bytes": 24,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.0742805004119873,
+        "wall_seconds_including_worker": 0.2860714579001069
+      },
+      "verification": {
+        "passed": true,
+        "decoded": [
+          156,
+          372,
+          528,
+          744,
+          820,
+          820
+        ],
+        "evidence": [
+          {
+            "bit": 1,
+            "frequency_hz": 1201,
+            "amplitude": 0.24953680934404887,
+            "samples": 584
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1201,
+            "amplitude": 0.2499902414918695,
+            "samples": 856
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1201,
+            "amplitude": 0.24953680934404887,
+            "samples": 584
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1201,
+            "amplitude": 0.2499902414918695,
+            "samples": 856
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1201,
+            "amplitude": 0.24940300888470085,
+            "samples": 424
+          }
+        ],
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": false,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        467,
+        1201
+      ],
+      "message": "1 1 0 12000 3000 15000",
+      "execution": {
+        "ok": true,
+        "fuel_used": 15210598,
+        "fuel_limit": 30000000,
+        "sample_rate": 8000,
+        "counts": {
+          "output_bytes": 480012,
+          "audio_samples": 120000,
+          "frames": 0,
+          "text_bytes": 12,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 1.2417104998603463,
+        "wall_seconds_including_worker": 1.4522060421295464
+      },
+      "verification": {
+        "passed": true,
+        "decoded": [
+          15000,
+          15000
+        ],
+        "evidence": [
+          {
+            "bit": 1,
+            "frequency_hz": 1201,
+            "amplitude": 0.24999968227051214,
+            "samples": 96000
+          }
+        ],
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": false,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        467,
+        1201
+      ],
+      "message": "0 0",
+      "execution": {
+        "ok": true,
+        "fuel_used": 17175,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 2,
+          "audio_samples": 0,
+          "frames": 0,
+          "text_bytes": 2,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.006597917061299086,
+        "wall_seconds_including_worker": 0.20832670899108052
+      },
+      "verification": {
+        "passed": true,
+        "decoded": [
+          0
+        ],
+        "evidence": [],
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": false,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        467,
+        1201
+      ],
+      "message": "1 2 0 53 17 70",
+      "execution": {
+        "ok": false,
+        "stage": "execution",
+        "error": "error while executing at wasm backtrace:\n    0:   0x2579 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "error_type": "Trap",
+        "fuel_used": 17703,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 0,
+          "audio_samples": 0,
+          "frames": 0,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.006569999735802412,
+        "wall_seconds_including_worker": 0.22014575032517314
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "rejected invalid contract arguments",
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": true,
+        "passed": true,
+        "expected_samples": 0,
+        "expected_returns": [],
+        "observed_samples": 0,
+        "observed_returns": []
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        467,
+        1201
+      ],
+      "message": "1 0 0 0 17 17",
+      "execution": {
+        "ok": false,
+        "stage": "execution",
+        "error": "error while executing at wasm backtrace:\n    0:   0x2579 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "error_type": "Trap",
+        "fuel_used": 17652,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 0,
+          "audio_samples": 0,
+          "frames": 0,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.006694999989122152,
+        "wall_seconds_including_worker": 0.22218408295884728
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "rejected invalid contract arguments",
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": true,
+        "passed": true,
+        "expected_samples": 0,
+        "expected_returns": [],
+        "observed_samples": 0,
+        "observed_returns": []
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        467,
+        1201
+      ],
+      "message": "1 1 0 53 0 53",
+      "execution": {
+        "ok": false,
+        "stage": "execution",
+        "error": "error while executing at wasm backtrace:\n    0:   0x2579 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "error_type": "Trap",
+        "fuel_used": 17656,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 0,
+          "audio_samples": 0,
+          "frames": 0,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.006183749996125698,
+        "wall_seconds_including_worker": 0.23959595896303654
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "rejected invalid contract arguments",
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": true,
+        "passed": true,
+        "expected_samples": 0,
+        "expected_returns": [],
+        "observed_samples": 0,
+        "observed_returns": []
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        467,
+        1201
+      ],
+      "message": "1 1 1 53 17 71",
+      "execution": {
+        "ok": false,
+        "stage": "execution",
+        "error": "error while executing at wasm backtrace:\n    0:   0x2579 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "error_type": "Trap",
+        "fuel_used": 17681,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 0,
+          "audio_samples": 0,
+          "frames": 0,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.006201499607414007,
+        "wall_seconds_including_worker": 0.2136264997534454
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "rejected invalid contract arguments",
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": true,
+        "passed": true,
+        "expected_samples": 0,
+        "expected_returns": [],
+        "observed_samples": 0,
+        "observed_returns": []
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        467,
+        1201
+      ],
+      "message": "1 0 0 53 17 71",
+      "execution": {
+        "ok": false,
+        "stage": "execution",
+        "error": "error while executing at wasm backtrace:\n    0:   0x2579 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "error_type": "Trap",
+        "fuel_used": 84917,
+        "fuel_limit": 30000000,
+        "sample_rate": 8000,
+        "counts": {
+          "output_bytes": 2243,
+          "audio_samples": 560,
+          "frames": 0,
+          "text_bytes": 3,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.012652999721467495,
+        "wall_seconds_including_worker": 0.21345699997618794
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "rejected invalid contract arguments",
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": true,
+        "passed": true,
+        "expected_samples": 560,
+        "expected_returns": [
+          70
+        ],
+        "observed_samples": 560,
+        "observed_returns": [
+          70
+        ]
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        467,
+        1201
+      ],
+      "message": "1 0 0 53 17 70 1",
+      "execution": {
+        "ok": false,
+        "stage": "execution",
+        "error": "error while executing at wasm backtrace:\n    0:   0x2579 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "error_type": "Trap",
+        "fuel_used": 85326,
+        "fuel_limit": 30000000,
+        "sample_rate": 8000,
+        "counts": {
+          "output_bytes": 2246,
+          "audio_samples": 560,
+          "frames": 0,
+          "text_bytes": 6,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.012502375058829784,
+        "wall_seconds_including_worker": 0.21319100027903914
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "rejected invalid contract arguments",
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": true,
+        "passed": true,
+        "expected_samples": 560,
+        "expected_returns": [
+          70,
+          70
+        ],
+        "observed_samples": 560,
+        "observed_returns": [
+          70,
+          70
+        ]
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        467,
+        1201
+      ],
+      "message": "1 1 0 61 23 84 2",
+      "execution": {
+        "ok": false,
+        "stage": "execution",
+        "error": "error while executing at wasm backtrace:\n    0:   0x2579 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "error_type": "Trap",
+        "fuel_used": 96838,
+        "fuel_limit": 30000000,
+        "sample_rate": 8000,
+        "counts": {
+          "output_bytes": 2694,
+          "audio_samples": 672,
+          "frames": 0,
+          "text_bytes": 6,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.013983250129967928,
+        "wall_seconds_including_worker": 0.22753779171034694
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "rejected invalid contract arguments",
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": true,
+        "passed": true,
+        "expected_samples": 672,
+        "expected_returns": [
+          84,
+          84
+        ],
+        "observed_samples": 672,
+        "observed_returns": [
+          84,
+          84
+        ]
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        467,
+        1201
+      ],
+      "message": "1 1 0 14950 100 15050",
+      "execution": {
+        "ok": false,
+        "stage": "execution",
+        "error": "error while executing at wasm backtrace:\n    0:   0x2579 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "error_type": "Trap",
+        "fuel_used": 17831,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 0,
+          "audio_samples": 0,
+          "frames": 0,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.0060876659117639065,
+        "wall_seconds_including_worker": 0.21132741728797555
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "rejected invalid contract arguments",
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": true,
+        "passed": true,
+        "expected_samples": 0,
+        "expected_returns": [],
+        "observed_samples": 0,
+        "observed_returns": []
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        467,
+        1201
+      ],
+      "message": "1 0 -1 53 17 69",
+      "execution": {
+        "ok": false,
+        "stage": "execution",
+        "error": "error while executing at wasm backtrace:\n    0:   0x2579 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "error_type": "Trap",
+        "fuel_used": 17702,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 0,
+          "audio_samples": 0,
+          "frames": 0,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.005927958060055971,
+        "wall_seconds_including_worker": 0.20640358328819275
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "rejected invalid contract arguments",
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": true,
+        "passed": true,
+        "expected_samples": 0,
+        "expected_returns": [],
+        "observed_samples": 0,
+        "observed_returns": []
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        467,
+        1201
+      ],
+      "message": "1 0 0 53 -1 52",
+      "execution": {
+        "ok": false,
+        "stage": "execution",
+        "error": "error while executing at wasm backtrace:\n    0:   0x2579 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "error_type": "Trap",
+        "fuel_used": 17677,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 0,
+          "audio_samples": 0,
+          "frames": 0,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.006103167310357094,
+        "wall_seconds_including_worker": 0.20758241694420576
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "rejected invalid contract arguments",
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": true,
+        "passed": true,
+        "expected_samples": 0,
+        "expected_returns": [],
+        "observed_samples": 0,
+        "observed_returns": []
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        359,
+        1133
+      ],
+      "message": "5 1 0 127 109 1 236 73 17 1 326 61 17 0 404 53 11 1 468 107 23 598",
+      "execution": {
+        "ok": true,
+        "fuel_used": 567814,
+        "fuel_limit": 30000000,
+        "sample_rate": 8000,
+        "counts": {
+          "output_bytes": 19160,
+          "audio_samples": 4784,
+          "frames": 0,
+          "text_bytes": 24,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.05448774993419647,
+        "wall_seconds_including_worker": 0.2554832911118865
+      },
+      "verification": {
+        "passed": true,
+        "decoded": [
+          236,
+          326,
+          404,
+          468,
+          598,
+          598
+        ],
+        "evidence": [
+          {
+            "bit": 1,
+            "frequency_hz": 1133,
+            "amplitude": 0.24999928471322874,
+            "samples": 1016
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1133,
+            "amplitude": 0.24951432491751446,
+            "samples": 584
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1133,
+            "amplitude": 0.24957714567099365,
+            "samples": 488
+          },
+          {
+            "bit": 0,
+            "frequency_hz": 359,
+            "amplitude": 0.24964446698207796,
+            "samples": 424
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1133,
+            "amplitude": 0.24968416491095335,
+            "samples": 856
+          }
+        ],
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": false,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        359,
+        1133
+      ],
+      "message": "1 0 0 127 17 144",
+      "execution": {
+        "ok": true,
+        "fuel_used": 175278,
+        "fuel_limit": 30000000,
+        "sample_rate": 8000,
+        "counts": {
+          "output_bytes": 4616,
+          "audio_samples": 1152,
+          "frames": 0,
+          "text_bytes": 8,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.018298582639545202,
+        "wall_seconds_including_worker": 0.21803112514317036
+      },
+      "verification": {
+        "passed": true,
+        "decoded": [
+          144,
+          144
+        ],
+        "evidence": [
+          {
+            "bit": 0,
+            "frequency_hz": 359,
+            "amplitude": 0.2495343142374931,
+            "samples": 1016
+          }
+        ],
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": false,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        359,
+        1133
+      ],
+      "message": "5 1 0 53 11 1 64 53 83 0 200 61 23 0 284 127 23 0 434 73 17 524",
+      "execution": {
+        "ok": true,
+        "fuel_used": 496194,
+        "fuel_limit": 30000000,
+        "sample_rate": 8000,
+        "counts": {
+          "output_bytes": 16791,
+          "audio_samples": 4192,
+          "frames": 0,
+          "text_bytes": 23,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.048534249886870384,
+        "wall_seconds_including_worker": 0.24869112484157085
+      },
+      "verification": {
+        "passed": true,
+        "decoded": [
+          64,
+          200,
+          284,
+          434,
+          524,
+          524
+        ],
+        "evidence": [
+          {
+            "bit": 1,
+            "frequency_hz": 1133,
+            "amplitude": 0.24980791175880676,
+            "samples": 424
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1133,
+            "amplitude": 0.24980791175880676,
+            "samples": 424
+          },
+          {
+            "bit": 0,
+            "frequency_hz": 359,
+            "amplitude": 0.25066578875248374,
+            "samples": 488
+          },
+          {
+            "bit": 0,
+            "frequency_hz": 359,
+            "amplitude": 0.2495343142374931,
+            "samples": 1016
+          },
+          {
+            "bit": 0,
+            "frequency_hz": 359,
+            "amplitude": 0.24922550613275687,
+            "samples": 584
+          }
+        ],
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": false,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        359,
+        1133
+      ],
+      "message": "1 0 0 107 11 118",
+      "execution": {
+        "ok": true,
+        "fuel_used": 149757,
+        "fuel_limit": 30000000,
+        "sample_rate": 8000,
+        "counts": {
+          "output_bytes": 3784,
+          "audio_samples": 944,
+          "frames": 0,
+          "text_bytes": 8,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.016492874827235937,
+        "wall_seconds_including_worker": 0.216796750202775
+      },
+      "verification": {
+        "passed": true,
+        "decoded": [
+          118,
+          118
+        ],
+        "evidence": [
+          {
+            "bit": 0,
+            "frequency_hz": 359,
+            "amplitude": 0.2503691279422633,
+            "samples": 856
+          }
+        ],
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": false,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        359,
+        1133
+      ],
+      "message": "5 0 0 127 17 1 144 107 11 1 262 127 23 1 412 61 23 1 496 37 109 642",
+      "execution": {
+        "ok": true,
+        "fuel_used": 615282,
+        "fuel_limit": 30000000,
+        "sample_rate": 8000,
+        "counts": {
+          "output_bytes": 20568,
+          "audio_samples": 5136,
+          "frames": 0,
+          "text_bytes": 24,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.05808716593310237,
+        "wall_seconds_including_worker": 0.2589371670037508
+      },
+      "verification": {
+        "passed": true,
+        "decoded": [
+          144,
+          262,
+          412,
+          496,
+          642,
+          642
+        ],
+        "evidence": [
+          {
+            "bit": 0,
+            "frequency_hz": 359,
+            "amplitude": 0.2495343142374931,
+            "samples": 1016
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1133,
+            "amplitude": 0.24968416491095335,
+            "samples": 856
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1133,
+            "amplitude": 0.24999928471322874,
+            "samples": 1016
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1133,
+            "amplitude": 0.24957714567099365,
+            "samples": 488
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1133,
+            "amplitude": 0.2500955014213946,
+            "samples": 296
+          }
+        ],
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": false,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        359,
+        1133
+      ],
+      "message": "5 0 0 107 23 0 130 127 109 0 366 61 11 1 438 107 11 0 556 107 11 674",
+      "execution": {
+        "ok": true,
+        "fuel_used": 669981,
+        "fuel_limit": 30000000,
+        "sample_rate": 8000,
+        "counts": {
+          "output_bytes": 21592,
+          "audio_samples": 5392,
+          "frames": 0,
+          "text_bytes": 24,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.06018358422443271,
+        "wall_seconds_including_worker": 0.2608604999259114
+      },
+      "verification": {
+        "passed": true,
+        "decoded": [
+          130,
+          366,
+          438,
+          556,
+          674,
+          674
+        ],
+        "evidence": [
+          {
+            "bit": 0,
+            "frequency_hz": 359,
+            "amplitude": 0.2503691279422633,
+            "samples": 856
+          },
+          {
+            "bit": 0,
+            "frequency_hz": 359,
+            "amplitude": 0.2495343142374931,
+            "samples": 1016
+          },
+          {
+            "bit": 0,
+            "frequency_hz": 359,
+            "amplitude": 0.25066578875248374,
+            "samples": 488
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1133,
+            "amplitude": 0.24968416491095335,
+            "samples": 856
+          },
+          {
+            "bit": 0,
+            "frequency_hz": 359,
+            "amplitude": 0.2503691279422633,
+            "samples": 856
+          }
+        ],
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": false,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        359,
+        1133
+      ],
+      "message": "3 1 0 37 11 1 48 73 83 1 204 107 83 394",
+      "execution": {
+        "ok": true,
+        "fuel_used": 318279,
+        "fuel_limit": 30000000,
+        "sample_rate": 8000,
+        "counts": {
+          "output_bytes": 12623,
+          "audio_samples": 3152,
+          "frames": 0,
+          "text_bytes": 15,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.03834687499329448,
+        "wall_seconds_including_worker": 0.24027075013145804
+      },
+      "verification": {
+        "passed": true,
+        "decoded": [
+          48,
+          204,
+          394,
+          394
+        ],
+        "evidence": [
+          {
+            "bit": 1,
+            "frequency_hz": 1133,
+            "amplitude": 0.2500955014213946,
+            "samples": 296
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1133,
+            "amplitude": 0.24951432491751446,
+            "samples": 584
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1133,
+            "amplitude": 0.24968416491095335,
+            "samples": 856
+          }
+        ],
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": false,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        359,
+        1133
+      ],
+      "message": "5 1 0 73 83 1 156 107 109 1 372 73 83 1 528 107 109 1 744 53 23 820",
+      "execution": {
+        "ok": true,
+        "fuel_used": 603189,
+        "fuel_limit": 30000000,
+        "sample_rate": 8000,
+        "counts": {
+          "output_bytes": 26264,
+          "audio_samples": 6560,
+          "frames": 0,
+          "text_bytes": 24,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.0724421669729054,
+        "wall_seconds_including_worker": 0.27393987495452166
+      },
+      "verification": {
+        "passed": true,
+        "decoded": [
+          156,
+          372,
+          528,
+          744,
+          820,
+          820
+        ],
+        "evidence": [
+          {
+            "bit": 1,
+            "frequency_hz": 1133,
+            "amplitude": 0.24951432491751446,
+            "samples": 584
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1133,
+            "amplitude": 0.24968416491095335,
+            "samples": 856
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1133,
+            "amplitude": 0.24951432491751446,
+            "samples": 584
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1133,
+            "amplitude": 0.24968416491095335,
+            "samples": 856
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1133,
+            "amplitude": 0.24980791175880676,
+            "samples": 424
+          }
+        ],
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": false,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        359,
+        1133
+      ],
+      "message": "1 1 0 12000 3000 15000",
+      "execution": {
+        "ok": true,
+        "fuel_used": 15210624,
+        "fuel_limit": 30000000,
+        "sample_rate": 8000,
+        "counts": {
+          "output_bytes": 480012,
+          "audio_samples": 120000,
+          "frames": 0,
+          "text_bytes": 12,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 1.2102231672033668,
+        "wall_seconds_including_worker": 1.4192073750309646
+      },
+      "verification": {
+        "passed": true,
+        "decoded": [
+          15000,
+          15000
+        ],
+        "evidence": [
+          {
+            "bit": 1,
+            "frequency_hz": 1133,
+            "amplitude": 0.2499996601318359,
+            "samples": 96000
+          }
+        ],
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": false,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        359,
+        1133
+      ],
+      "message": "0 0",
+      "execution": {
+        "ok": true,
+        "fuel_used": 17175,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 2,
+          "audio_samples": 0,
+          "frames": 0,
+          "text_bytes": 2,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.006153374910354614,
+        "wall_seconds_including_worker": 0.20644670771434903
+      },
+      "verification": {
+        "passed": true,
+        "decoded": [
+          0
+        ],
+        "evidence": [],
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": false,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        359,
+        1133
+      ],
+      "message": "1 2 0 53 17 70",
+      "execution": {
+        "ok": false,
+        "stage": "execution",
+        "error": "error while executing at wasm backtrace:\n    0:   0x2579 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "error_type": "Trap",
+        "fuel_used": 17703,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 0,
+          "audio_samples": 0,
+          "frames": 0,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.0068478332832455635,
+        "wall_seconds_including_worker": 0.20777975022792816
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "rejected invalid contract arguments",
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": true,
+        "passed": true,
+        "expected_samples": 0,
+        "expected_returns": [],
+        "observed_samples": 0,
+        "observed_returns": []
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        359,
+        1133
+      ],
+      "message": "1 0 0 0 17 17",
+      "execution": {
+        "ok": false,
+        "stage": "execution",
+        "error": "error while executing at wasm backtrace:\n    0:   0x2579 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "error_type": "Trap",
+        "fuel_used": 17652,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 0,
+          "audio_samples": 0,
+          "frames": 0,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.00592749984934926,
+        "wall_seconds_including_worker": 0.20712841721251607
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "rejected invalid contract arguments",
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": true,
+        "passed": true,
+        "expected_samples": 0,
+        "expected_returns": [],
+        "observed_samples": 0,
+        "observed_returns": []
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        359,
+        1133
+      ],
+      "message": "1 1 0 53 0 53",
+      "execution": {
+        "ok": false,
+        "stage": "execution",
+        "error": "error while executing at wasm backtrace:\n    0:   0x2579 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "error_type": "Trap",
+        "fuel_used": 17656,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 0,
+          "audio_samples": 0,
+          "frames": 0,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.006184583064168692,
+        "wall_seconds_including_worker": 0.2068719998933375
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "rejected invalid contract arguments",
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": true,
+        "passed": true,
+        "expected_samples": 0,
+        "expected_returns": [],
+        "observed_samples": 0,
+        "observed_returns": []
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        359,
+        1133
+      ],
+      "message": "1 1 1 53 17 71",
+      "execution": {
+        "ok": false,
+        "stage": "execution",
+        "error": "error while executing at wasm backtrace:\n    0:   0x2579 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "error_type": "Trap",
+        "fuel_used": 17681,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 0,
+          "audio_samples": 0,
+          "frames": 0,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.00648899981752038,
+        "wall_seconds_including_worker": 0.20708987535908818
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "rejected invalid contract arguments",
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": true,
+        "passed": true,
+        "expected_samples": 0,
+        "expected_returns": [],
+        "observed_samples": 0,
+        "observed_returns": []
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        359,
+        1133
+      ],
+      "message": "1 0 0 53 17 71",
+      "execution": {
+        "ok": false,
+        "stage": "execution",
+        "error": "error while executing at wasm backtrace:\n    0:   0x2579 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "error_type": "Trap",
+        "fuel_used": 84614,
+        "fuel_limit": 30000000,
+        "sample_rate": 8000,
+        "counts": {
+          "output_bytes": 2243,
+          "audio_samples": 560,
+          "frames": 0,
+          "text_bytes": 3,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.01265962515026331,
+        "wall_seconds_including_worker": 0.21296283276751637
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "rejected invalid contract arguments",
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": true,
+        "passed": true,
+        "expected_samples": 560,
+        "expected_returns": [
+          70
+        ],
+        "observed_samples": 560,
+        "observed_returns": [
+          70
+        ]
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        359,
+        1133
+      ],
+      "message": "1 0 0 53 17 70 1",
+      "execution": {
+        "ok": false,
+        "stage": "execution",
+        "error": "error while executing at wasm backtrace:\n    0:   0x2579 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "error_type": "Trap",
+        "fuel_used": 85023,
+        "fuel_limit": 30000000,
+        "sample_rate": 8000,
+        "counts": {
+          "output_bytes": 2246,
+          "audio_samples": 560,
+          "frames": 0,
+          "text_bytes": 6,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.012086707632988691,
+        "wall_seconds_including_worker": 0.21316129202023149
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "rejected invalid contract arguments",
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": true,
+        "passed": true,
+        "expected_samples": 560,
+        "expected_returns": [
+          70,
+          70
+        ],
+        "observed_samples": 560,
+        "observed_returns": [
+          70,
+          70
+        ]
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        359,
+        1133
+      ],
+      "message": "1 1 0 61 23 84 2",
+      "execution": {
+        "ok": false,
+        "stage": "execution",
+        "error": "error while executing at wasm backtrace:\n    0:   0x2579 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "error_type": "Trap",
+        "fuel_used": 96842,
+        "fuel_limit": 30000000,
+        "sample_rate": 8000,
+        "counts": {
+          "output_bytes": 2694,
+          "audio_samples": 672,
+          "frames": 0,
+          "text_bytes": 6,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.013562040869146585,
+        "wall_seconds_including_worker": 0.21520358277484775
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "rejected invalid contract arguments",
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": true,
+        "passed": true,
+        "expected_samples": 672,
+        "expected_returns": [
+          84,
+          84
+        ],
+        "observed_samples": 672,
+        "observed_returns": [
+          84,
+          84
+        ]
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        359,
+        1133
+      ],
+      "message": "1 1 0 14950 100 15050",
+      "execution": {
+        "ok": false,
+        "stage": "execution",
+        "error": "error while executing at wasm backtrace:\n    0:   0x2579 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "error_type": "Trap",
+        "fuel_used": 17831,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 0,
+          "audio_samples": 0,
+          "frames": 0,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.006618499755859375,
+        "wall_seconds_including_worker": 0.20626062527298927
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "rejected invalid contract arguments",
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": true,
+        "passed": true,
+        "expected_samples": 0,
+        "expected_returns": [],
+        "observed_samples": 0,
+        "observed_returns": []
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        359,
+        1133
+      ],
+      "message": "1 0 -1 53 17 69",
+      "execution": {
+        "ok": false,
+        "stage": "execution",
+        "error": "error while executing at wasm backtrace:\n    0:   0x2579 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "error_type": "Trap",
+        "fuel_used": 17702,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 0,
+          "audio_samples": 0,
+          "frames": 0,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.00671962508931756,
+        "wall_seconds_including_worker": 0.20641162479296327
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "rejected invalid contract arguments",
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": true,
+        "passed": true,
+        "expected_samples": 0,
+        "expected_returns": [],
+        "observed_samples": 0,
+        "observed_returns": []
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        359,
+        1133
+      ],
+      "message": "1 0 0 53 -1 52",
+      "execution": {
+        "ok": false,
+        "stage": "execution",
+        "error": "error while executing at wasm backtrace:\n    0:   0x2579 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "error_type": "Trap",
+        "fuel_used": 17677,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 0,
+          "audio_samples": 0,
+          "frames": 0,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.005837332922965288,
+        "wall_seconds_including_worker": 0.2160144578665495
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "rejected invalid contract arguments",
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": true,
+        "passed": true,
+        "expected_samples": 0,
+        "expected_returns": [],
+        "observed_samples": 0,
+        "observed_returns": []
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        697,
+        1531
+      ],
+      "message": "5 1 0 127 109 1 236 73 17 1 326 61 17 0 404 53 11 1 468 107 23 598",
+      "execution": {
+        "ok": true,
+        "fuel_used": 568840,
+        "fuel_limit": 30000000,
+        "sample_rate": 8000,
+        "counts": {
+          "output_bytes": 19160,
+          "audio_samples": 4784,
+          "frames": 0,
+          "text_bytes": 24,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.05494037503376603,
+        "wall_seconds_including_worker": 0.25517074996605515
+      },
+      "verification": {
+        "passed": true,
+        "decoded": [
+          236,
+          326,
+          404,
+          468,
+          598,
+          598
+        ],
+        "evidence": [
+          {
+            "bit": 1,
+            "frequency_hz": 1531,
+            "amplitude": 0.2499972070686313,
+            "samples": 1016
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1531,
+            "amplitude": 0.2495882431510331,
+            "samples": 584
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1531,
+            "amplitude": 0.2498920875829017,
+            "samples": 488
+          },
+          {
+            "bit": 0,
+            "frequency_hz": 697,
+            "amplitude": 0.25024944140937166,
+            "samples": 424
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1531,
+            "amplitude": 0.24979881677960636,
+            "samples": 856
+          }
+        ],
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": false,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        697,
+        1531
+      ],
+      "message": "1 0 0 127 17 144",
+      "execution": {
+        "ok": true,
+        "fuel_used": 175931,
+        "fuel_limit": 30000000,
+        "sample_rate": 8000,
+        "counts": {
+          "output_bytes": 4616,
+          "audio_samples": 1152,
+          "frames": 0,
+          "text_bytes": 8,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.018174709286540747,
+        "wall_seconds_including_worker": 0.2188838329166174
+      },
+      "verification": {
+        "passed": true,
+        "decoded": [
+          144,
+          144
+        ],
+        "evidence": [
+          {
+            "bit": 0,
+            "frequency_hz": 697,
+            "amplitude": 0.24994887641130933,
+            "samples": 1016
+          }
+        ],
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": false,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        697,
+        1531
+      ],
+      "message": "5 1 0 53 11 1 64 53 83 0 200 61 23 0 284 127 23 0 434 73 17 524",
+      "execution": {
+        "ok": true,
+        "fuel_used": 498374,
+        "fuel_limit": 30000000,
+        "sample_rate": 8000,
+        "counts": {
+          "output_bytes": 16791,
+          "audio_samples": 4192,
+          "frames": 0,
+          "text_bytes": 23,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.049160500057041645,
+        "wall_seconds_including_worker": 0.2494925418868661
+      },
+      "verification": {
+        "passed": true,
+        "decoded": [
+          64,
+          200,
+          284,
+          434,
+          524,
+          524
+        ],
+        "evidence": [
+          {
+            "bit": 1,
+            "frequency_hz": 1531,
+            "amplitude": 0.24952818997413073,
+            "samples": 424
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1531,
+            "amplitude": 0.24952818997413073,
+            "samples": 424
+          },
+          {
+            "bit": 0,
+            "frequency_hz": 697,
+            "amplitude": 0.24990507236760257,
+            "samples": 488
+          },
+          {
+            "bit": 0,
+            "frequency_hz": 697,
+            "amplitude": 0.24994887641130933,
+            "samples": 1016
+          },
+          {
+            "bit": 0,
+            "frequency_hz": 697,
+            "amplitude": 0.2501528148881772,
+            "samples": 584
+          }
+        ],
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": false,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        697,
+        1531
+      ],
+      "message": "1 0 0 107 11 118",
+      "execution": {
+        "ok": true,
+        "fuel_used": 150423,
+        "fuel_limit": 30000000,
+        "sample_rate": 8000,
+        "counts": {
+          "output_bytes": 3784,
+          "audio_samples": 944,
+          "frames": 0,
+          "text_bytes": 8,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.016485541127622128,
+        "wall_seconds_including_worker": 0.21757062477990985
+      },
+      "verification": {
+        "passed": true,
+        "decoded": [
+          118,
+          118
+        ],
+        "evidence": [
+          {
+            "bit": 0,
+            "frequency_hz": 697,
+            "amplitude": 0.24973320610444077,
+            "samples": 856
+          }
+        ],
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": false,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        697,
+        1531
+      ],
+      "message": "5 0 0 127 17 1 144 107 11 1 262 127 23 1 412 61 23 1 496 37 109 642",
+      "execution": {
+        "ok": true,
+        "fuel_used": 616310,
+        "fuel_limit": 30000000,
+        "sample_rate": 8000,
+        "counts": {
+          "output_bytes": 20568,
+          "audio_samples": 5136,
+          "frames": 0,
+          "text_bytes": 24,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.05772541696205735,
+        "wall_seconds_including_worker": 0.2611467083916068
+      },
+      "verification": {
+        "passed": true,
+        "decoded": [
+          144,
+          262,
+          412,
+          496,
+          642,
+          642
+        ],
+        "evidence": [
+          {
+            "bit": 0,
+            "frequency_hz": 697,
+            "amplitude": 0.24994887641130933,
+            "samples": 1016
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1531,
+            "amplitude": 0.24979881677960636,
+            "samples": 856
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1531,
+            "amplitude": 0.2499972070686313,
+            "samples": 1016
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1531,
+            "amplitude": 0.2498920875829017,
+            "samples": 488
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1531,
+            "amplitude": 0.2493056816934742,
+            "samples": 296
+          }
+        ],
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": false,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        697,
+        1531
+      ],
+      "message": "5 0 0 107 23 0 130 127 109 0 366 61 11 1 438 107 11 0 556 107 11 674",
+      "execution": {
+        "ok": true,
+        "fuel_used": 672720,
+        "fuel_limit": 30000000,
+        "sample_rate": 8000,
+        "counts": {
+          "output_bytes": 21592,
+          "audio_samples": 5392,
+          "frames": 0,
+          "text_bytes": 24,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.06062816735357046,
+        "wall_seconds_including_worker": 0.26184712490066886
+      },
+      "verification": {
+        "passed": true,
+        "decoded": [
+          130,
+          366,
+          438,
+          556,
+          674,
+          674
+        ],
+        "evidence": [
+          {
+            "bit": 0,
+            "frequency_hz": 697,
+            "amplitude": 0.24973320610444077,
+            "samples": 856
+          },
+          {
+            "bit": 0,
+            "frequency_hz": 697,
+            "amplitude": 0.24994887641130933,
+            "samples": 1016
+          },
+          {
+            "bit": 0,
+            "frequency_hz": 697,
+            "amplitude": 0.24990507236760257,
+            "samples": 488
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1531,
+            "amplitude": 0.24979881677960636,
+            "samples": 856
+          },
+          {
+            "bit": 0,
+            "frequency_hz": 697,
+            "amplitude": 0.24973320610444077,
+            "samples": 856
+          }
+        ],
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": false,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        697,
+        1531
+      ],
+      "message": "3 1 0 37 11 1 48 73 83 1 204 107 83 394",
+      "execution": {
+        "ok": true,
+        "fuel_used": 318566,
+        "fuel_limit": 30000000,
+        "sample_rate": 8000,
+        "counts": {
+          "output_bytes": 12623,
+          "audio_samples": 3152,
+          "frames": 0,
+          "text_bytes": 15,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.039355999790132046,
+        "wall_seconds_including_worker": 0.24094924982637167
+      },
+      "verification": {
+        "passed": true,
+        "decoded": [
+          48,
+          204,
+          394,
+          394
+        ],
+        "evidence": [
+          {
+            "bit": 1,
+            "frequency_hz": 1531,
+            "amplitude": 0.2493056816934742,
+            "samples": 296
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1531,
+            "amplitude": 0.2495882431510331,
+            "samples": 584
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1531,
+            "amplitude": 0.24979881677960636,
+            "samples": 856
+          }
+        ],
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": false,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        697,
+        1531
+      ],
+      "message": "5 1 0 73 83 1 156 107 109 1 372 73 83 1 528 107 109 1 744 53 23 820",
+      "execution": {
+        "ok": true,
+        "fuel_used": 603663,
+        "fuel_limit": 30000000,
+        "sample_rate": 8000,
+        "counts": {
+          "output_bytes": 26264,
+          "audio_samples": 6560,
+          "frames": 0,
+          "text_bytes": 24,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.07194608310237527,
+        "wall_seconds_including_worker": 0.2747699171304703
+      },
+      "verification": {
+        "passed": true,
+        "decoded": [
+          156,
+          372,
+          528,
+          744,
+          820,
+          820
+        ],
+        "evidence": [
+          {
+            "bit": 1,
+            "frequency_hz": 1531,
+            "amplitude": 0.2495882431510331,
+            "samples": 584
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1531,
+            "amplitude": 0.24979881677960636,
+            "samples": 856
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1531,
+            "amplitude": 0.2495882431510331,
+            "samples": 584
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1531,
+            "amplitude": 0.24979881677960636,
+            "samples": 856
+          },
+          {
+            "bit": 1,
+            "frequency_hz": 1531,
+            "amplitude": 0.24952818997413073,
+            "samples": 424
+          }
+        ],
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": false,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        697,
+        1531
+      ],
+      "message": "1 1 0 12000 3000 15000",
+      "execution": {
+        "ok": true,
+        "fuel_used": 15210702,
+        "fuel_limit": 30000000,
+        "sample_rate": 8000,
+        "counts": {
+          "output_bytes": 480012,
+          "audio_samples": 120000,
+          "frames": 0,
+          "text_bytes": 12,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 1.2294001248665154,
+        "wall_seconds_including_worker": 1.435236040968448
+      },
+      "verification": {
+        "passed": true,
+        "decoded": [
+          15000,
+          15000
+        ],
+        "evidence": [
+          {
+            "bit": 1,
+            "frequency_hz": 1531,
+            "amplitude": 0.24999954802146993,
+            "samples": 96000
+          }
+        ],
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": false,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        697,
+        1531
+      ],
+      "message": "0 0",
+      "execution": {
+        "ok": true,
+        "fuel_used": 17175,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 2,
+          "audio_samples": 0,
+          "frames": 0,
+          "text_bytes": 2,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.006734041962772608,
+        "wall_seconds_including_worker": 0.2068598330952227
+      },
+      "verification": {
+        "passed": true,
+        "decoded": [
+          0
+        ],
+        "evidence": [],
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": false,
+        "passed": true
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        697,
+        1531
+      ],
+      "message": "1 2 0 53 17 70",
+      "execution": {
+        "ok": false,
+        "stage": "execution",
+        "error": "error while executing at wasm backtrace:\n    0:   0x2579 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "error_type": "Trap",
+        "fuel_used": 17703,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 0,
+          "audio_samples": 0,
+          "frames": 0,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.006427542306482792,
+        "wall_seconds_including_worker": 0.20630729105323553
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "rejected invalid contract arguments",
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": true,
+        "passed": true,
+        "expected_samples": 0,
+        "expected_returns": [],
+        "observed_samples": 0,
+        "observed_returns": []
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        697,
+        1531
+      ],
+      "message": "1 0 0 0 17 17",
+      "execution": {
+        "ok": false,
+        "stage": "execution",
+        "error": "error while executing at wasm backtrace:\n    0:   0x2579 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "error_type": "Trap",
+        "fuel_used": 17652,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 0,
+          "audio_samples": 0,
+          "frames": 0,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.006502250209450722,
+        "wall_seconds_including_worker": 0.20670737512409687
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "rejected invalid contract arguments",
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": true,
+        "passed": true,
+        "expected_samples": 0,
+        "expected_returns": [],
+        "observed_samples": 0,
+        "observed_returns": []
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        697,
+        1531
+      ],
+      "message": "1 1 0 53 0 53",
+      "execution": {
+        "ok": false,
+        "stage": "execution",
+        "error": "error while executing at wasm backtrace:\n    0:   0x2579 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "error_type": "Trap",
+        "fuel_used": 17656,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 0,
+          "audio_samples": 0,
+          "frames": 0,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.007162417285144329,
+        "wall_seconds_including_worker": 0.20694466587156057
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "rejected invalid contract arguments",
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": true,
+        "passed": true,
+        "expected_samples": 0,
+        "expected_returns": [],
+        "observed_samples": 0,
+        "observed_returns": []
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        697,
+        1531
+      ],
+      "message": "1 1 1 53 17 71",
+      "execution": {
+        "ok": false,
+        "stage": "execution",
+        "error": "error while executing at wasm backtrace:\n    0:   0x2579 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "error_type": "Trap",
+        "fuel_used": 17681,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 0,
+          "audio_samples": 0,
+          "frames": 0,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.006310916971415281,
+        "wall_seconds_including_worker": 0.2061323751695454
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "rejected invalid contract arguments",
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": true,
+        "passed": true,
+        "expected_samples": 0,
+        "expected_returns": [],
+        "observed_samples": 0,
+        "observed_returns": []
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        697,
+        1531
+      ],
+      "message": "1 0 0 53 17 71",
+      "execution": {
+        "ok": false,
+        "stage": "execution",
+        "error": "error while executing at wasm backtrace:\n    0:   0x2579 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "error_type": "Trap",
+        "fuel_used": 85270,
+        "fuel_limit": 30000000,
+        "sample_rate": 8000,
+        "counts": {
+          "output_bytes": 2243,
+          "audio_samples": 560,
+          "frames": 0,
+          "text_bytes": 3,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.011988416779786348,
+        "wall_seconds_including_worker": 0.21176516683772206
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "rejected invalid contract arguments",
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": true,
+        "passed": true,
+        "expected_samples": 560,
+        "expected_returns": [
+          70
+        ],
+        "observed_samples": 560,
+        "observed_returns": [
+          70
+        ]
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        697,
+        1531
+      ],
+      "message": "1 0 0 53 17 70 1",
+      "execution": {
+        "ok": false,
+        "stage": "execution",
+        "error": "error while executing at wasm backtrace:\n    0:   0x2579 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "error_type": "Trap",
+        "fuel_used": 85679,
+        "fuel_limit": 30000000,
+        "sample_rate": 8000,
+        "counts": {
+          "output_bytes": 2246,
+          "audio_samples": 560,
+          "frames": 0,
+          "text_bytes": 6,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.012978749815374613,
+        "wall_seconds_including_worker": 0.21266329195350409
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "rejected invalid contract arguments",
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": true,
+        "passed": true,
+        "expected_samples": 560,
+        "expected_returns": [
+          70,
+          70
+        ],
+        "observed_samples": 560,
+        "observed_returns": [
+          70,
+          70
+        ]
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        697,
+        1531
+      ],
+      "message": "1 1 0 61 23 84 2",
+      "execution": {
+        "ok": false,
+        "stage": "execution",
+        "error": "error while executing at wasm backtrace:\n    0:   0x2579 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "error_type": "Trap",
+        "fuel_used": 96936,
+        "fuel_limit": 30000000,
+        "sample_rate": 8000,
+        "counts": {
+          "output_bytes": 2694,
+          "audio_samples": 672,
+          "frames": 0,
+          "text_bytes": 6,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.013594584073871374,
+        "wall_seconds_including_worker": 0.21340070804581046
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "rejected invalid contract arguments",
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": true,
+        "passed": true,
+        "expected_samples": 672,
+        "expected_returns": [
+          84,
+          84
+        ],
+        "observed_samples": 672,
+        "observed_returns": [
+          84,
+          84
+        ]
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        697,
+        1531
+      ],
+      "message": "1 1 0 14950 100 15050",
+      "execution": {
+        "ok": false,
+        "stage": "execution",
+        "error": "error while executing at wasm backtrace:\n    0:   0x2579 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "error_type": "Trap",
+        "fuel_used": 17831,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 0,
+          "audio_samples": 0,
+          "frames": 0,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.0071775419637560844,
+        "wall_seconds_including_worker": 0.20661037508398294
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "rejected invalid contract arguments",
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": true,
+        "passed": true,
+        "expected_samples": 0,
+        "expected_returns": [],
+        "observed_samples": 0,
+        "observed_returns": []
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        697,
+        1531
+      ],
+      "message": "1 0 -1 53 17 69",
+      "execution": {
+        "ok": false,
+        "stage": "execution",
+        "error": "error while executing at wasm backtrace:\n    0:   0x2579 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "error_type": "Trap",
+        "fuel_used": 17702,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 0,
+          "audio_samples": 0,
+          "frames": 0,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.005750874988734722,
+        "wall_seconds_including_worker": 0.20598595775663853
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "rejected invalid contract arguments",
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": true,
+        "passed": true,
+        "expected_samples": 0,
+        "expected_returns": [],
+        "observed_samples": 0,
+        "observed_returns": []
+      },
+      "passed": true
+    },
+    {
+      "carriers_hz": [
+        697,
+        1531
+      ],
+      "message": "1 0 0 53 -1 52",
+      "execution": {
+        "ok": false,
+        "stage": "execution",
+        "error": "error while executing at wasm backtrace:\n    0:   0x2579 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "error_type": "Trap",
+        "fuel_used": 17677,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 0,
+          "audio_samples": 0,
+          "frames": 0,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.0060835001058876514,
+        "wall_seconds_including_worker": 0.21142787486314774
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "rejected invalid contract arguments",
+        "error": null
+      },
+      "rejection_prefix": {
+        "required": true,
+        "passed": true,
+        "expected_samples": 0,
+        "expected_returns": [],
+        "observed_samples": 0,
+        "observed_returns": []
+      },
+      "passed": true
+    }
+  ]
+}

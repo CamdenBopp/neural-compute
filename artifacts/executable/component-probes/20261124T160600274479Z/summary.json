@@ -1,0 +1,363 @@
+{
+  "function": "emit_frame_for_bit",
+  "signature": "void emit_frame_for_bit(int kind,int timestamp_ms)",
+  "original_model_trial": "artifacts/executable/runs/20261124T152911245773Z/401-invented-visual",
+  "parent_whole_program_passed": false,
+  "source_path": "./artifacts/executable/runs/20261124T152911245773Z/401-invented-visual/attempt-2/program.c",
+  "source_sha256": "d5cf53e38d59fa15149a4a49cca2b83fe7b73253e214f2507fe115306e15e6d9",
+  "source_byte_span": [
+    703,
+    1477
+  ],
+  "fragment_sha256": "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+  "function_modified": false,
+  "driver_is_model_generated": false,
+  "ast_command": [
+    "/usr/bin/clang",
+    "-target",
+    "wasm32-wasi",
+    "-nostdinc",
+    "-isystem",
+    "./.venv-executable/lib/python3.12/site-packages/ziglang/lib/include",
+    "-isystem",
+    "./.venv-executable/lib/python3.12/site-packages/ziglang/lib/libc/include/wasm-wasi-musl",
+    "-isystem",
+    "./.venv-executable/lib/python3.12/site-packages/ziglang/lib/libc/include/generic-musl",
+    "-include",
+    "./artifacts/executable/runs/20261124T152911245773Z/401-invented-visual/attempt-2/device_abi.h",
+    "-Xclang",
+    "-ast-dump=json",
+    "-fsyntax-only",
+    "./artifacts/executable/runs/20261124T152911245773Z/401-invented-visual/attempt-2/program.c"
+  ],
+  "contract": {
+    "kind_0_rgba": [
+      38,
+      180,
+      70,
+      255
+    ],
+    "kind_1_rgba": [
+      210,
+      45,
+      160,
+      255
+    ],
+    "kind_2_rgba": [
+      0,
+      0,
+      0,
+      255
+    ],
+    "frame_size": [
+      8,
+      8
+    ],
+    "timestamp": "Forward integer argument unchanged"
+  },
+  "tests": [
+    {
+      "passed": true,
+      "kind": 0,
+      "timestamp_ms": 0,
+      "observed": {
+        "timestamp_ms": 0,
+        "shape": [
+          8,
+          8,
+          4
+        ],
+        "first_pixel_rgba": [
+          38,
+          180,
+          70,
+          255
+        ]
+      },
+      "expected_rgba": [
+        38,
+        180,
+        70,
+        255
+      ]
+    },
+    {
+      "passed": true,
+      "kind": 0,
+      "timestamp_ms": 1,
+      "observed": {
+        "timestamp_ms": 1,
+        "shape": [
+          8,
+          8,
+          4
+        ],
+        "first_pixel_rgba": [
+          38,
+          180,
+          70,
+          255
+        ]
+      },
+      "expected_rgba": [
+        38,
+        180,
+        70,
+        255
+      ]
+    },
+    {
+      "passed": true,
+      "kind": 0,
+      "timestamp_ms": 73,
+      "observed": {
+        "timestamp_ms": 73,
+        "shape": [
+          8,
+          8,
+          4
+        ],
+        "first_pixel_rgba": [
+          38,
+          180,
+          70,
+          255
+        ]
+      },
+      "expected_rgba": [
+        38,
+        180,
+        70,
+        255
+      ]
+    },
+    {
+      "passed": true,
+      "kind": 0,
+      "timestamp_ms": 15000,
+      "observed": {
+        "timestamp_ms": 15000,
+        "shape": [
+          8,
+          8,
+          4
+        ],
+        "first_pixel_rgba": [
+          38,
+          180,
+          70,
+          255
+        ]
+      },
+      "expected_rgba": [
+        38,
+        180,
+        70,
+        255
+      ]
+    },
+    {
+      "passed": true,
+      "kind": 1,
+      "timestamp_ms": 0,
+      "observed": {
+        "timestamp_ms": 0,
+        "shape": [
+          8,
+          8,
+          4
+        ],
+        "first_pixel_rgba": [
+          210,
+          45,
+          160,
+          255
+        ]
+      },
+      "expected_rgba": [
+        210,
+        45,
+        160,
+        255
+      ]
+    },
+    {
+      "passed": true,
+      "kind": 1,
+      "timestamp_ms": 1,
+      "observed": {
+        "timestamp_ms": 1,
+        "shape": [
+          8,
+          8,
+          4
+        ],
+        "first_pixel_rgba": [
+          210,
+          45,
+          160,
+          255
+        ]
+      },
+      "expected_rgba": [
+        210,
+        45,
+        160,
+        255
+      ]
+    },
+    {
+      "passed": true,
+      "kind": 1,
+      "timestamp_ms": 73,
+      "observed": {
+        "timestamp_ms": 73,
+        "shape": [
+          8,
+          8,
+          4
+        ],
+        "first_pixel_rgba": [
+          210,
+          45,
+          160,
+          255
+        ]
+      },
+      "expected_rgba": [
+        210,
+        45,
+        160,
+        255
+      ]
+    },
+    {
+      "passed": true,
+      "kind": 1,
+      "timestamp_ms": 15000,
+      "observed": {
+        "timestamp_ms": 15000,
+        "shape": [
+          8,
+          8,
+          4
+        ],
+        "first_pixel_rgba": [
+          210,
+          45,
+          160,
+          255
+        ]
+      },
+      "expected_rgba": [
+        210,
+        45,
+        160,
+        255
+      ]
+    },
+    {
+      "passed": true,
+      "kind": 2,
+      "timestamp_ms": 0,
+      "observed": {
+        "timestamp_ms": 0,
+        "shape": [
+          8,
+          8,
+          4
+        ],
+        "first_pixel_rgba": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      "expected_rgba": [
+        0,
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "passed": true,
+      "kind": 2,
+      "timestamp_ms": 1,
+      "observed": {
+        "timestamp_ms": 1,
+        "shape": [
+          8,
+          8,
+          4
+        ],
+        "first_pixel_rgba": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      "expected_rgba": [
+        0,
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "passed": true,
+      "kind": 2,
+      "timestamp_ms": 73,
+      "observed": {
+        "timestamp_ms": 73,
+        "shape": [
+          8,
+          8,
+          4
+        ],
+        "first_pixel_rgba": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      "expected_rgba": [
+        0,
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "passed": true,
+      "kind": 2,
+      "timestamp_ms": 15000,
+      "observed": {
+        "timestamp_ms": 15000,
+        "shape": [
+          8,
+          8,
+          4
+        ],
+        "first_pixel_rgba": [
+          0,
+          0,
+          0,
+          255
+        ]
+      },
+      "expected_rgba": [
+        0,
+        0,
+        0,
+        255
+      ]
+    }
+  ],
+  "passed": 12,
+  "total": 12,
+  "scope": "Finite function-level contract probes. Explicit human selection and trusted calling wrapper; no autonomous library discovery, whole-program success, or weight-level learning."
+}

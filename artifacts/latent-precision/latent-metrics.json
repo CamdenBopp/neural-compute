@@ -1,0 +1,7848 @@
+{
+  "experiment": "task_time_latent_program_fitting",
+  "environment": {
+    "python": "3.15.2",
+    "platform": "macOS-27.2-arm64-arm-64bit-Mach-O",
+    "mlx": "0.32.4",
+    "numpy": "2.5.5",
+    "pillow": "13.0.0"
+  },
+  "seed": 42,
+  "optimizer_steps_per_task": 400,
+  "parallel_restarts": 8,
+  "execution_profile": "structured",
+  "latent_parameters_per_restart": "3 * supplied chain length",
+  "seconds": 7.143439750187099,
+  "primitive_sha256": {
+    "compute": "8996b3ca9540e646f9a9df6a1ed18aec6a7eeab0c246544173d4a1a64fd08df6",
+    "multiply": "29f18badbaaeecb8ae221faeeb696214199eacdbd4c6d8f61cc3e69c5ea617da",
+    "decay": "d25cb283f47f126bc04d70e670e3108661ea721b9e652f790fde5230f549b5eb"
+  },
+  "summary": {
+    "tasks": 144,
+    "exact_sequence_accuracy": {
+      "neural": 0.020833333333333332,
+      "latent": 0.6666666666666666,
+      "random": 0.3402777777777778,
+      "search": 1.0
+    },
+    "mean_query_rmse": {
+      "neural": 0.3488014357252892,
+      "latent": 0.07333987934334424,
+      "random_candidates": 0.15073978367725344,
+      "exhaustive_search": 1.753685614543077e-07,
+      "explicit_correct_sequence": 1.753685614543077e-07
+    },
+    "fraction_query_rmse_below_0_01": {
+      "neural": 0.020833333333333332,
+      "latent": 0.6805555555555556,
+      "random_candidates": 0.3680555555555556,
+      "exhaustive_search": 1.0,
+      "explicit_correct_sequence": 1.0
+    }
+  },
+  "cases": [
+    {
+      "sequence": [
+        0,
+        2
+      ],
+      "replicate": 0,
+      "latent_sequence": [
+        0,
+        2
+      ],
+      "random_sequence": [
+        0,
+        2
+      ],
+      "searched_sequence": [
+        0,
+        2
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0
+      ],
+      "neural": {
+        "rmse": 0.25401596333324816,
+        "max_absolute_error": 0.7213029265403748
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 2.7556600276965254e-07,
+        "max_absolute_error": 1.4901161193847656e-06
+      },
+      "random_candidates": {
+        "rmse": 2.7556600276965254e-07,
+        "max_absolute_error": 1.4901161193847656e-06
+      },
+      "exhaustive_search": {
+        "rmse": 2.7556600276965254e-07,
+        "max_absolute_error": 1.4901161193847656e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 2.7556600276965254e-07,
+        "max_absolute_error": 1.4901161193847656e-06
+      },
+      "latent_support_rmse": 2.2831999046957208e-07,
+      "random_support_rmse": 2.2831999046957208e-07,
+      "search_support_rmse": 2.2831999046957208e-07
+    },
+    {
+      "sequence": [
+        0,
+        2
+      ],
+      "replicate": 1,
+      "latent_sequence": [
+        2,
+        0
+      ],
+      "random_sequence": [
+        0,
+        2
+      ],
+      "searched_sequence": [
+        0,
+        2
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0
+      ],
+      "neural": {
+        "rmse": 0.2609248886138016,
+        "max_absolute_error": 0.7214175164699554
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.2609248886138016,
+        "max_absolute_error": 0.7214175164699554
+      },
+      "random_candidates": {
+        "rmse": 3.118238859079246e-07,
+        "max_absolute_error": 1.7285346984863281e-06
+      },
+      "exhaustive_search": {
+        "rmse": 3.118238859079246e-07,
+        "max_absolute_error": 1.7285346984863281e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 3.118238859079246e-07,
+        "max_absolute_error": 1.7285346984863281e-06
+      },
+      "latent_support_rmse": 0.20304816961288452,
+      "random_support_rmse": 1.4257689429086895e-07,
+      "search_support_rmse": 1.4257689429086895e-07
+    },
+    {
+      "sequence": [
+        0,
+        2
+      ],
+      "replicate": 2,
+      "latent_sequence": [
+        2,
+        0
+      ],
+      "random_sequence": [
+        2,
+        0
+      ],
+      "searched_sequence": [
+        0,
+        2
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0
+      ],
+      "neural": {
+        "rmse": 0.24342367434073367,
+        "max_absolute_error": 0.721419170498848
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.24342367434073367,
+        "max_absolute_error": 0.721419170498848
+      },
+      "random_candidates": {
+        "rmse": 0.24342367434073367,
+        "max_absolute_error": 0.721419170498848
+      },
+      "exhaustive_search": {
+        "rmse": 2.784406069871601e-07,
+        "max_absolute_error": 1.6093254089355469e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 2.784406069871601e-07,
+        "max_absolute_error": 1.6093254089355469e-06
+      },
+      "latent_support_rmse": 0.2068987339735031,
+      "random_support_rmse": 0.2068987339735031,
+      "search_support_rmse": 4.689250943101797e-07
+    },
+    {
+      "sequence": [
+        0,
+        2
+      ],
+      "replicate": 3,
+      "latent_sequence": [
+        0,
+        2
+      ],
+      "random_sequence": [
+        0,
+        2
+      ],
+      "searched_sequence": [
+        0,
+        2
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0
+      ],
+      "neural": {
+        "rmse": 0.2693524218663162,
+        "max_absolute_error": 0.7214137017726898
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 3.044646809604662e-07,
+        "max_absolute_error": 1.6093254089355469e-06
+      },
+      "random_candidates": {
+        "rmse": 3.044646809604662e-07,
+        "max_absolute_error": 1.6093254089355469e-06
+      },
+      "exhaustive_search": {
+        "rmse": 3.044646809604662e-07,
+        "max_absolute_error": 1.6093254089355469e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 3.044646809604662e-07,
+        "max_absolute_error": 1.6093254089355469e-06
+      },
+      "latent_support_rmse": 3.1547298817713454e-07,
+      "random_support_rmse": 3.1547298817713454e-07,
+      "search_support_rmse": 3.1547298817713454e-07
+    },
+    {
+      "sequence": [
+        0,
+        2
+      ],
+      "replicate": 4,
+      "latent_sequence": [
+        0,
+        2
+      ],
+      "random_sequence": [
+        2,
+        0
+      ],
+      "searched_sequence": [
+        0,
+        2
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0
+      ],
+      "neural": {
+        "rmse": 0.2589599176674896,
+        "max_absolute_error": 0.7213853597640991
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 2.9177115366801505e-07,
+        "max_absolute_error": 1.5497207641601562e-06
+      },
+      "random_candidates": {
+        "rmse": 0.2589599176674896,
+        "max_absolute_error": 0.7213853597640991
+      },
+      "exhaustive_search": {
+        "rmse": 2.9177115366801505e-07,
+        "max_absolute_error": 1.5497207641601562e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 2.9177115366801505e-07,
+        "max_absolute_error": 1.5497207641601562e-06
+      },
+      "latent_support_rmse": 2.6635299832378223e-07,
+      "random_support_rmse": 0.24052204191684723,
+      "search_support_rmse": 2.6635299832378223e-07
+    },
+    {
+      "sequence": [
+        0,
+        2
+      ],
+      "replicate": 5,
+      "latent_sequence": [
+        0,
+        2
+      ],
+      "random_sequence": [
+        0,
+        2
+      ],
+      "searched_sequence": [
+        0,
+        2
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0
+      ],
+      "neural": {
+        "rmse": 0.24881134762098803,
+        "max_absolute_error": 0.7213601917028427
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 3.0048738549975045e-07,
+        "max_absolute_error": 1.6093254089355469e-06
+      },
+      "random_candidates": {
+        "rmse": 3.0048738549975045e-07,
+        "max_absolute_error": 1.6093254089355469e-06
+      },
+      "exhaustive_search": {
+        "rmse": 3.0048738549975045e-07,
+        "max_absolute_error": 1.6093254089355469e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 3.0048738549975045e-07,
+        "max_absolute_error": 1.6093254089355469e-06
+      },
+      "latent_support_rmse": 4.1520931404193107e-07,
+      "random_support_rmse": 4.1520931404193107e-07,
+      "search_support_rmse": 4.1520931404193107e-07
+    },
+    {
+      "sequence": [
+        0,
+        2
+      ],
+      "replicate": 6,
+      "latent_sequence": [
+        2,
+        0
+      ],
+      "random_sequence": [
+        2,
+        0
+      ],
+      "searched_sequence": [
+        0,
+        2
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0
+      ],
+      "neural": {
+        "rmse": 0.2713896374477327,
+        "max_absolute_error": 0.7213542610406876
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.2713896374477327,
+        "max_absolute_error": 0.7213542610406876
+      },
+      "random_candidates": {
+        "rmse": 0.2713896374477327,
+        "max_absolute_error": 0.7213542610406876
+      },
+      "exhaustive_search": {
+        "rmse": 2.9968893035654146e-07,
+        "max_absolute_error": 1.6093254089355469e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 2.9968893035654146e-07,
+        "max_absolute_error": 1.6093254089355469e-06
+      },
+      "latent_support_rmse": 0.3423091173171997,
+      "random_support_rmse": 0.3423091173171997,
+      "search_support_rmse": 3.7164588206906046e-07
+    },
+    {
+      "sequence": [
+        0,
+        2
+      ],
+      "replicate": 7,
+      "latent_sequence": [
+        2,
+        2
+      ],
+      "random_sequence": [
+        0,
+        2
+      ],
+      "searched_sequence": [
+        0,
+        2
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0
+      ],
+      "neural": {
+        "rmse": 0.2612462518675664,
+        "max_absolute_error": 0.7210364490747452
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.4145645998269726,
+        "max_absolute_error": 0.9745444655418396
+      },
+      "random_candidates": {
+        "rmse": 2.7996909132590797e-07,
+        "max_absolute_error": 1.6689300537109375e-06
+      },
+      "exhaustive_search": {
+        "rmse": 2.7996909132590797e-07,
+        "max_absolute_error": 1.6689300537109375e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 2.7996909132590797e-07,
+        "max_absolute_error": 1.6689300537109375e-06
+      },
+      "latent_support_rmse": 0.22029653191566467,
+      "random_support_rmse": 1.7283932152167836e-07,
+      "search_support_rmse": 1.7283932152167836e-07
+    },
+    {
+      "sequence": [
+        1,
+        0
+      ],
+      "replicate": 0,
+      "latent_sequence": [
+        1,
+        0
+      ],
+      "random_sequence": [
+        1,
+        0
+      ],
+      "searched_sequence": [
+        1,
+        0
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0
+      ],
+      "neural": {
+        "rmse": 0.8678668457202363,
+        "max_absolute_error": 1.9830400943756104
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 5.853732805455144e-08,
+        "max_absolute_error": 2.384185791015625e-07
+      },
+      "random_candidates": {
+        "rmse": 5.853732805455144e-08,
+        "max_absolute_error": 2.384185791015625e-07
+      },
+      "exhaustive_search": {
+        "rmse": 5.853732805455144e-08,
+        "max_absolute_error": 2.384185791015625e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 5.853732805455144e-08,
+        "max_absolute_error": 2.384185791015625e-07
+      },
+      "latent_support_rmse": 5.872688646491042e-08,
+      "random_support_rmse": 5.872688646491042e-08,
+      "search_support_rmse": 5.872688646491042e-08
+    },
+    {
+      "sequence": [
+        1,
+        0
+      ],
+      "replicate": 1,
+      "latent_sequence": [
+        1,
+        0
+      ],
+      "random_sequence": [
+        1,
+        0
+      ],
+      "searched_sequence": [
+        1,
+        0
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0
+      ],
+      "neural": {
+        "rmse": 0.8846242252473038,
+        "max_absolute_error": 1.9794053435325623
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 5.543415101394259e-08,
+        "max_absolute_error": 2.086162567138672e-07
+      },
+      "random_candidates": {
+        "rmse": 5.543415101394259e-08,
+        "max_absolute_error": 2.086162567138672e-07
+      },
+      "exhaustive_search": {
+        "rmse": 5.543415101394259e-08,
+        "max_absolute_error": 2.086162567138672e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 5.543415101394259e-08,
+        "max_absolute_error": 2.086162567138672e-07
+      },
+      "latent_support_rmse": 7.874255203432767e-08,
+      "random_support_rmse": 7.874255203432767e-08,
+      "search_support_rmse": 7.874255203432767e-08
+    },
+    {
+      "sequence": [
+        1,
+        0
+      ],
+      "replicate": 2,
+      "latent_sequence": [
+        1,
+        0
+      ],
+      "random_sequence": [
+        0,
+        1
+      ],
+      "searched_sequence": [
+        1,
+        0
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0
+      ],
+      "neural": {
+        "rmse": 0.8868832638159159,
+        "max_absolute_error": 1.9782854914665222
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 5.4595098383359924e-08,
+        "max_absolute_error": 2.2351741790771484e-07
+      },
+      "random_candidates": {
+        "rmse": 0.3260172037082761,
+        "max_absolute_error": 0.9477430703118443
+      },
+      "exhaustive_search": {
+        "rmse": 5.4595098383359924e-08,
+        "max_absolute_error": 2.2351741790771484e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 5.4595098383359924e-08,
+        "max_absolute_error": 2.2351741790771484e-07
+      },
+      "latent_support_rmse": 5.648351120157713e-08,
+      "random_support_rmse": 0.25832346081733704,
+      "search_support_rmse": 5.648351120157713e-08
+    },
+    {
+      "sequence": [
+        1,
+        0
+      ],
+      "replicate": 3,
+      "latent_sequence": [
+        1,
+        0
+      ],
+      "random_sequence": [
+        1,
+        0
+      ],
+      "searched_sequence": [
+        1,
+        0
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0
+      ],
+      "neural": {
+        "rmse": 0.8919680750486748,
+        "max_absolute_error": 1.9884215593338013
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 5.401938776621951e-08,
+        "max_absolute_error": 1.7881393432617188e-07
+      },
+      "random_candidates": {
+        "rmse": 5.401938776621951e-08,
+        "max_absolute_error": 1.7881393432617188e-07
+      },
+      "exhaustive_search": {
+        "rmse": 5.401938776621951e-08,
+        "max_absolute_error": 1.7881393432617188e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 5.401938776621951e-08,
+        "max_absolute_error": 1.7881393432617188e-07
+      },
+      "latent_support_rmse": 5.625064858350015e-08,
+      "random_support_rmse": 5.625064858350015e-08,
+      "search_support_rmse": 5.625064858350015e-08
+    },
+    {
+      "sequence": [
+        1,
+        0
+      ],
+      "replicate": 4,
+      "latent_sequence": [
+        1,
+        0
+      ],
+      "random_sequence": [
+        0,
+        1
+      ],
+      "searched_sequence": [
+        1,
+        0
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0
+      ],
+      "neural": {
+        "rmse": 0.885162546510401,
+        "max_absolute_error": 1.9840214848518372
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 5.465624707632134e-08,
+        "max_absolute_error": 2.086162567138672e-07
+      },
+      "random_candidates": {
+        "rmse": 0.3158223132123795,
+        "max_absolute_error": 0.9491407796740532
+      },
+      "exhaustive_search": {
+        "rmse": 5.465624707632134e-08,
+        "max_absolute_error": 2.086162567138672e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 5.465624707632134e-08,
+        "max_absolute_error": 2.086162567138672e-07
+      },
+      "latent_support_rmse": 5.602081287747751e-08,
+      "random_support_rmse": 0.3230438530445099,
+      "search_support_rmse": 5.602081287747751e-08
+    },
+    {
+      "sequence": [
+        1,
+        0
+      ],
+      "replicate": 5,
+      "latent_sequence": [
+        1,
+        0
+      ],
+      "random_sequence": [
+        1,
+        0
+      ],
+      "searched_sequence": [
+        1,
+        0
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0
+      ],
+      "neural": {
+        "rmse": 0.8816011659024482,
+        "max_absolute_error": 1.9923620223999023
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 5.978474909237275e-08,
+        "max_absolute_error": 2.384185791015625e-07
+      },
+      "random_candidates": {
+        "rmse": 5.978474909237275e-08,
+        "max_absolute_error": 2.384185791015625e-07
+      },
+      "exhaustive_search": {
+        "rmse": 5.978474909237275e-08,
+        "max_absolute_error": 2.384185791015625e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 5.978474909237275e-08,
+        "max_absolute_error": 2.384185791015625e-07
+      },
+      "latent_support_rmse": 5.057518848161635e-08,
+      "random_support_rmse": 5.057518848161635e-08,
+      "search_support_rmse": 5.057518848161635e-08
+    },
+    {
+      "sequence": [
+        1,
+        0
+      ],
+      "replicate": 6,
+      "latent_sequence": [
+        1,
+        0
+      ],
+      "random_sequence": [
+        1,
+        0
+      ],
+      "searched_sequence": [
+        1,
+        0
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0
+      ],
+      "neural": {
+        "rmse": 0.9119272806488706,
+        "max_absolute_error": 1.9904950857162476
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 5.565065352387688e-08,
+        "max_absolute_error": 1.7881393432617188e-07
+      },
+      "random_candidates": {
+        "rmse": 5.565065352387688e-08,
+        "max_absolute_error": 1.7881393432617188e-07
+      },
+      "exhaustive_search": {
+        "rmse": 5.565065352387688e-08,
+        "max_absolute_error": 1.7881393432617188e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 5.565065352387688e-08,
+        "max_absolute_error": 1.7881393432617188e-07
+      },
+      "latent_support_rmse": 5.3167017455280075e-08,
+      "random_support_rmse": 5.3167017455280075e-08,
+      "search_support_rmse": 5.3167017455280075e-08
+    },
+    {
+      "sequence": [
+        1,
+        0
+      ],
+      "replicate": 7,
+      "latent_sequence": [
+        1,
+        0
+      ],
+      "random_sequence": [
+        1,
+        0
+      ],
+      "searched_sequence": [
+        1,
+        0
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0
+      ],
+      "neural": {
+        "rmse": 0.9153040351116033,
+        "max_absolute_error": 1.9882857203483582
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 5.798885361729148e-08,
+        "max_absolute_error": 2.2351741790771484e-07
+      },
+      "random_candidates": {
+        "rmse": 5.798885361729148e-08,
+        "max_absolute_error": 2.2351741790771484e-07
+      },
+      "exhaustive_search": {
+        "rmse": 5.798885361729148e-08,
+        "max_absolute_error": 2.2351741790771484e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 5.798885361729148e-08,
+        "max_absolute_error": 2.2351741790771484e-07
+      },
+      "latent_support_rmse": 3.9259415274273124e-08,
+      "random_support_rmse": 3.9259415274273124e-08,
+      "search_support_rmse": 3.9259415274273124e-08
+    },
+    {
+      "sequence": [
+        2,
+        1
+      ],
+      "replicate": 0,
+      "latent_sequence": [
+        2,
+        1
+      ],
+      "random_sequence": [
+        2,
+        1
+      ],
+      "searched_sequence": [
+        2,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0
+      ],
+      "neural": {
+        "rmse": 0.4619205802974371,
+        "max_absolute_error": 1.445957601070404
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 7.682035147664296e-08,
+        "max_absolute_error": 4.775356501340866e-07
+      },
+      "random_candidates": {
+        "rmse": 7.682035147664296e-08,
+        "max_absolute_error": 4.775356501340866e-07
+      },
+      "exhaustive_search": {
+        "rmse": 7.682035147664296e-08,
+        "max_absolute_error": 4.775356501340866e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 7.682035147664296e-08,
+        "max_absolute_error": 4.775356501340866e-07
+      },
+      "latent_support_rmse": 1.0277000939140635e-07,
+      "random_support_rmse": 1.0277000939140635e-07,
+      "search_support_rmse": 1.0277000939140635e-07
+    },
+    {
+      "sequence": [
+        2,
+        1
+      ],
+      "replicate": 1,
+      "latent_sequence": [
+        2,
+        1
+      ],
+      "random_sequence": [
+        2,
+        1
+      ],
+      "searched_sequence": [
+        2,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0
+      ],
+      "neural": {
+        "rmse": 0.46899577779304696,
+        "max_absolute_error": 1.5169378519058228
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 7.160126399054902e-08,
+        "max_absolute_error": 3.5762786865234375e-07
+      },
+      "random_candidates": {
+        "rmse": 7.160126399054902e-08,
+        "max_absolute_error": 3.5762786865234375e-07
+      },
+      "exhaustive_search": {
+        "rmse": 7.160126399054902e-08,
+        "max_absolute_error": 3.5762786865234375e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 7.160126399054902e-08,
+        "max_absolute_error": 3.5762786865234375e-07
+      },
+      "latent_support_rmse": 6.179659806093696e-08,
+      "random_support_rmse": 6.179659806093696e-08,
+      "search_support_rmse": 6.179659806093696e-08
+    },
+    {
+      "sequence": [
+        2,
+        1
+      ],
+      "replicate": 2,
+      "latent_sequence": [
+        2,
+        1
+      ],
+      "random_sequence": [
+        2,
+        1
+      ],
+      "searched_sequence": [
+        2,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0
+      ],
+      "neural": {
+        "rmse": 0.4942797592956933,
+        "max_absolute_error": 1.5385082960128784
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 8.466477845201061e-08,
+        "max_absolute_error": 4.76837158203125e-07
+      },
+      "random_candidates": {
+        "rmse": 8.466477845201061e-08,
+        "max_absolute_error": 4.76837158203125e-07
+      },
+      "exhaustive_search": {
+        "rmse": 8.466477845201061e-08,
+        "max_absolute_error": 4.76837158203125e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 8.466477845201061e-08,
+        "max_absolute_error": 4.76837158203125e-07
+      },
+      "latent_support_rmse": 6.707892197255205e-08,
+      "random_support_rmse": 6.707892197255205e-08,
+      "search_support_rmse": 6.707892197255205e-08
+    },
+    {
+      "sequence": [
+        2,
+        1
+      ],
+      "replicate": 3,
+      "latent_sequence": [
+        2,
+        1
+      ],
+      "random_sequence": [
+        2,
+        1
+      ],
+      "searched_sequence": [
+        2,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": true,
+      "neural_sequence": [
+        2,
+        1
+      ],
+      "neural": {
+        "rmse": 7.941521138054717e-08,
+        "max_absolute_error": 5.445908755064011e-07
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 7.941521138054717e-08,
+        "max_absolute_error": 5.445908755064011e-07
+      },
+      "random_candidates": {
+        "rmse": 7.941521138054717e-08,
+        "max_absolute_error": 5.445908755064011e-07
+      },
+      "exhaustive_search": {
+        "rmse": 7.941521138054717e-08,
+        "max_absolute_error": 5.445908755064011e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 7.941521138054717e-08,
+        "max_absolute_error": 5.445908755064011e-07
+      },
+      "latent_support_rmse": 5.0101725435069966e-08,
+      "random_support_rmse": 5.0101725435069966e-08,
+      "search_support_rmse": 5.0101725435069966e-08
+    },
+    {
+      "sequence": [
+        2,
+        1
+      ],
+      "replicate": 4,
+      "latent_sequence": [
+        2,
+        1
+      ],
+      "random_sequence": [
+        2,
+        1
+      ],
+      "searched_sequence": [
+        2,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": true,
+      "neural_sequence": [
+        2,
+        1
+      ],
+      "neural": {
+        "rmse": 8.34196284646709e-08,
+        "max_absolute_error": 4.76837158203125e-07
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 8.34196284646709e-08,
+        "max_absolute_error": 4.76837158203125e-07
+      },
+      "random_candidates": {
+        "rmse": 8.34196284646709e-08,
+        "max_absolute_error": 4.76837158203125e-07
+      },
+      "exhaustive_search": {
+        "rmse": 8.34196284646709e-08,
+        "max_absolute_error": 4.76837158203125e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 8.34196284646709e-08,
+        "max_absolute_error": 4.76837158203125e-07
+      },
+      "latent_support_rmse": 3.336960929800625e-08,
+      "random_support_rmse": 3.336960929800625e-08,
+      "search_support_rmse": 3.336960929800625e-08
+    },
+    {
+      "sequence": [
+        2,
+        1
+      ],
+      "replicate": 5,
+      "latent_sequence": [
+        2,
+        1
+      ],
+      "random_sequence": [
+        2,
+        1
+      ],
+      "searched_sequence": [
+        2,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0
+      ],
+      "neural": {
+        "rmse": 0.48662729641987745,
+        "max_absolute_error": 1.469388484954834
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 8.3694990888254e-08,
+        "max_absolute_error": 5.364418029785156e-07
+      },
+      "random_candidates": {
+        "rmse": 8.3694990888254e-08,
+        "max_absolute_error": 5.364418029785156e-07
+      },
+      "exhaustive_search": {
+        "rmse": 8.3694990888254e-08,
+        "max_absolute_error": 5.364418029785156e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 8.3694990888254e-08,
+        "max_absolute_error": 5.364418029785156e-07
+      },
+      "latent_support_rmse": 7.68784857996252e-08,
+      "random_support_rmse": 7.68784857996252e-08,
+      "search_support_rmse": 7.68784857996252e-08
+    },
+    {
+      "sequence": [
+        2,
+        1
+      ],
+      "replicate": 6,
+      "latent_sequence": [
+        2,
+        1
+      ],
+      "random_sequence": [
+        2,
+        1
+      ],
+      "searched_sequence": [
+        2,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": true,
+      "neural_sequence": [
+        2,
+        1
+      ],
+      "neural": {
+        "rmse": 8.455726686091418e-08,
+        "max_absolute_error": 6.348127499222755e-07
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 8.455726686091418e-08,
+        "max_absolute_error": 6.348127499222755e-07
+      },
+      "random_candidates": {
+        "rmse": 8.455726686091418e-08,
+        "max_absolute_error": 6.348127499222755e-07
+      },
+      "exhaustive_search": {
+        "rmse": 8.455726686091418e-08,
+        "max_absolute_error": 6.348127499222755e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 8.455726686091418e-08,
+        "max_absolute_error": 6.348127499222755e-07
+      },
+      "latent_support_rmse": 8.55898107943176e-08,
+      "random_support_rmse": 8.55898107943176e-08,
+      "search_support_rmse": 8.55898107943176e-08
+    },
+    {
+      "sequence": [
+        2,
+        1
+      ],
+      "replicate": 7,
+      "latent_sequence": [
+        2,
+        1
+      ],
+      "random_sequence": [
+        2,
+        1
+      ],
+      "searched_sequence": [
+        2,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0
+      ],
+      "neural": {
+        "rmse": 0.48752278572398006,
+        "max_absolute_error": 1.5389695763587952
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 1.0289741439237879e-07,
+        "max_absolute_error": 1.1920928955078125e-06
+      },
+      "random_candidates": {
+        "rmse": 1.0289741439237879e-07,
+        "max_absolute_error": 1.1920928955078125e-06
+      },
+      "exhaustive_search": {
+        "rmse": 1.0289741439237879e-07,
+        "max_absolute_error": 1.1920928955078125e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.0289741439237879e-07,
+        "max_absolute_error": 1.1920928955078125e-06
+      },
+      "latent_support_rmse": 9.496765329686241e-08,
+      "random_support_rmse": 9.496765329686241e-08,
+      "search_support_rmse": 9.496765329686241e-08
+    },
+    {
+      "sequence": [
+        0,
+        0,
+        2
+      ],
+      "replicate": 0,
+      "latent_sequence": [
+        1,
+        1,
+        2
+      ],
+      "random_sequence": [
+        0,
+        1,
+        2
+      ],
+      "searched_sequence": [
+        0,
+        0,
+        2
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.49112630330705775,
+        "max_absolute_error": 1.9624075889587402
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.32129189956158916,
+        "max_absolute_error": 0.9471640586853027
+      },
+      "random_candidates": {
+        "rmse": 0.3699934942582984,
+        "max_absolute_error": 0.9838136434555054
+      },
+      "exhaustive_search": {
+        "rmse": 2.8510911370888833e-07,
+        "max_absolute_error": 1.6093254089355469e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 2.8510911370888833e-07,
+        "max_absolute_error": 1.6093254089355469e-06
+      },
+      "latent_support_rmse": 0.2456483691930771,
+      "random_support_rmse": 0.2130528837442398,
+      "search_support_rmse": 1.642811611191064e-07
+    },
+    {
+      "sequence": [
+        0,
+        0,
+        2
+      ],
+      "replicate": 1,
+      "latent_sequence": [
+        0,
+        0,
+        2
+      ],
+      "random_sequence": [
+        0,
+        0,
+        2
+      ],
+      "searched_sequence": [
+        0,
+        0,
+        2
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0,
+        0
+      ],
+      "neural": {
+        "rmse": 0.4400598028511118,
+        "max_absolute_error": 0.930695928633213
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 2.3251912476670735e-07,
+        "max_absolute_error": 1.430511474609375e-06
+      },
+      "random_candidates": {
+        "rmse": 2.3251912476670735e-07,
+        "max_absolute_error": 1.430511474609375e-06
+      },
+      "exhaustive_search": {
+        "rmse": 2.3251912476670735e-07,
+        "max_absolute_error": 1.430511474609375e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 2.3251912476670735e-07,
+        "max_absolute_error": 1.430511474609375e-06
+      },
+      "latent_support_rmse": 4.346375135355629e-07,
+      "random_support_rmse": 4.346375135355629e-07,
+      "search_support_rmse": 4.346375135355629e-07
+    },
+    {
+      "sequence": [
+        0,
+        0,
+        2
+      ],
+      "replicate": 2,
+      "latent_sequence": [
+        1,
+        1,
+        2
+      ],
+      "random_sequence": [
+        2,
+        1,
+        2
+      ],
+      "searched_sequence": [
+        0,
+        0,
+        2
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.48265240185399827,
+        "max_absolute_error": 1.8770573139190674
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.3205046801817612,
+        "max_absolute_error": 0.9465781450271606
+      },
+      "random_candidates": {
+        "rmse": 0.33716070150095295,
+        "max_absolute_error": 0.9878398776054382
+      },
+      "exhaustive_search": {
+        "rmse": 2.540253086384828e-07,
+        "max_absolute_error": 1.7881393432617188e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 2.540253086384828e-07,
+        "max_absolute_error": 1.7881393432617188e-06
+      },
+      "latent_support_rmse": 0.27914246916770935,
+      "random_support_rmse": 0.2872655391693115,
+      "search_support_rmse": 2.389380711065314e-07
+    },
+    {
+      "sequence": [
+        0,
+        0,
+        2
+      ],
+      "replicate": 3,
+      "latent_sequence": [
+        1,
+        1,
+        2
+      ],
+      "random_sequence": [
+        1,
+        2,
+        0
+      ],
+      "searched_sequence": [
+        0,
+        0,
+        2
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0,
+        0
+      ],
+      "neural": {
+        "rmse": 0.4279034929363254,
+        "max_absolute_error": 0.930696114897728
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.28063801645608194,
+        "max_absolute_error": 0.9400479197502136
+      },
+      "random_candidates": {
+        "rmse": 0.35174430077386293,
+        "max_absolute_error": 0.9974305108189583
+      },
+      "exhaustive_search": {
+        "rmse": 2.2787470349508832e-07,
+        "max_absolute_error": 1.3709068298339844e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 2.2787470349508832e-07,
+        "max_absolute_error": 1.3709068298339844e-06
+      },
+      "latent_support_rmse": 0.3812476396560669,
+      "random_support_rmse": 0.3344790041446686,
+      "search_support_rmse": 2.736089186328172e-07
+    },
+    {
+      "sequence": [
+        0,
+        0,
+        2
+      ],
+      "replicate": 4,
+      "latent_sequence": [
+        2,
+        2,
+        0
+      ],
+      "random_sequence": [
+        0,
+        0,
+        2
+      ],
+      "searched_sequence": [
+        0,
+        0,
+        2
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.4904595353619422,
+        "max_absolute_error": 1.895117461681366
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.3176671435581704,
+        "max_absolute_error": 0.9695463385432959
+      },
+      "random_candidates": {
+        "rmse": 2.537686333674941e-07,
+        "max_absolute_error": 1.4901161193847656e-06
+      },
+      "exhaustive_search": {
+        "rmse": 2.537686333674941e-07,
+        "max_absolute_error": 1.4901161193847656e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 2.537686333674941e-07,
+        "max_absolute_error": 1.4901161193847656e-06
+      },
+      "latent_support_rmse": 0.1828746497631073,
+      "random_support_rmse": 1.8710950655531633e-07,
+      "search_support_rmse": 1.8710950655531633e-07
+    },
+    {
+      "sequence": [
+        0,
+        0,
+        2
+      ],
+      "replicate": 5,
+      "latent_sequence": [
+        0,
+        2,
+        0
+      ],
+      "random_sequence": [
+        1,
+        1,
+        2
+      ],
+      "searched_sequence": [
+        0,
+        0,
+        2
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0,
+        0
+      ],
+      "neural": {
+        "rmse": 0.7736430667617189,
+        "max_absolute_error": 1.2525832653045654
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.2563941191269817,
+        "max_absolute_error": 0.7211589068174362
+      },
+      "random_candidates": {
+        "rmse": 0.2845089772373643,
+        "max_absolute_error": 0.9457196593284607
+      },
+      "exhaustive_search": {
+        "rmse": 2.393821487439182e-07,
+        "max_absolute_error": 1.3709068298339844e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 2.393821487439182e-07,
+        "max_absolute_error": 1.3709068298339844e-06
+      },
+      "latent_support_rmse": 0.17335326969623566,
+      "random_support_rmse": 0.35866954922676086,
+      "search_support_rmse": 2.922448345543671e-07
+    },
+    {
+      "sequence": [
+        0,
+        0,
+        2
+      ],
+      "replicate": 6,
+      "latent_sequence": [
+        1,
+        1,
+        2
+      ],
+      "random_sequence": [
+        1,
+        1,
+        2
+      ],
+      "searched_sequence": [
+        0,
+        0,
+        2
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.5286025039673891,
+        "max_absolute_error": 1.9548104405403137
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.3385484506986626,
+        "max_absolute_error": 0.9479061961174011
+      },
+      "random_candidates": {
+        "rmse": 0.3385484506986626,
+        "max_absolute_error": 0.9479061961174011
+      },
+      "exhaustive_search": {
+        "rmse": 2.959209391391257e-07,
+        "max_absolute_error": 1.6689300537109375e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 2.959209391391257e-07,
+        "max_absolute_error": 1.6689300537109375e-06
+      },
+      "latent_support_rmse": 0.19904816150665283,
+      "random_support_rmse": 0.19904816150665283,
+      "search_support_rmse": 2.3164736262515362e-07
+    },
+    {
+      "sequence": [
+        0,
+        0,
+        2
+      ],
+      "replicate": 7,
+      "latent_sequence": [
+        2,
+        2,
+        0
+      ],
+      "random_sequence": [
+        0,
+        2,
+        0
+      ],
+      "searched_sequence": [
+        0,
+        0,
+        2
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0,
+        0
+      ],
+      "neural": {
+        "rmse": 0.4443797991239846,
+        "max_absolute_error": 0.9306593537330627
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.34511598472497773,
+        "max_absolute_error": 0.9746431317180395
+      },
+      "random_candidates": {
+        "rmse": 0.2771909707452781,
+        "max_absolute_error": 0.7214076966047287
+      },
+      "exhaustive_search": {
+        "rmse": 2.647446454624912e-07,
+        "max_absolute_error": 1.3709068298339844e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 2.647446454624912e-07,
+        "max_absolute_error": 1.3709068298339844e-06
+      },
+      "latent_support_rmse": 0.33817586302757263,
+      "random_support_rmse": 0.3136606216430664,
+      "search_support_rmse": 1.5916295126316982e-07
+    },
+    {
+      "sequence": [
+        0,
+        1,
+        0
+      ],
+      "replicate": 0,
+      "latent_sequence": [
+        0,
+        1,
+        0
+      ],
+      "random_sequence": [
+        1,
+        0,
+        0
+      ],
+      "searched_sequence": [
+        0,
+        1,
+        0
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0,
+        0
+      ],
+      "neural": {
+        "rmse": 0.9149503969058748,
+        "max_absolute_error": 1.998490035533905
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 1.0520723867148292e-07,
+        "max_absolute_error": 6.556510925292969e-07
+      },
+      "random_candidates": {
+        "rmse": 0.3551653830326016,
+        "max_absolute_error": 0.9905377654358745
+      },
+      "exhaustive_search": {
+        "rmse": 1.0520723867148292e-07,
+        "max_absolute_error": 6.556510925292969e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.0520723867148292e-07,
+        "max_absolute_error": 6.556510925292969e-07
+      },
+      "latent_support_rmse": 1.2093215673303348e-07,
+      "random_support_rmse": 0.16541700065135956,
+      "search_support_rmse": 1.2093215673303348e-07
+    },
+    {
+      "sequence": [
+        0,
+        1,
+        0
+      ],
+      "replicate": 1,
+      "latent_sequence": [
+        0,
+        1,
+        0
+      ],
+      "random_sequence": [
+        1,
+        1,
+        1
+      ],
+      "searched_sequence": [
+        0,
+        1,
+        0
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.4360331754482488,
+        "max_absolute_error": 0.979652838781476
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 1.0657908587345103e-07,
+        "max_absolute_error": 5.252659320831299e-07
+      },
+      "random_candidates": {
+        "rmse": 0.557765059013967,
+        "max_absolute_error": 0.9466925971210003
+      },
+      "exhaustive_search": {
+        "rmse": 1.0657908587345103e-07,
+        "max_absolute_error": 5.252659320831299e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.0657908587345103e-07,
+        "max_absolute_error": 5.252659320831299e-07
+      },
+      "latent_support_rmse": 1.3621334460367507e-07,
+      "random_support_rmse": 0.5841575264930725,
+      "search_support_rmse": 1.3621334460367507e-07
+    },
+    {
+      "sequence": [
+        0,
+        1,
+        0
+      ],
+      "replicate": 2,
+      "latent_sequence": [
+        0,
+        1,
+        0
+      ],
+      "random_sequence": [
+        1,
+        1,
+        1
+      ],
+      "searched_sequence": [
+        0,
+        1,
+        0
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0,
+        0
+      ],
+      "neural": {
+        "rmse": 0.8856034399982586,
+        "max_absolute_error": 1.9793710708618164
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 1.1185426310284884e-07,
+        "max_absolute_error": 6.407499313354492e-07
+      },
+      "random_candidates": {
+        "rmse": 0.5602946534552055,
+        "max_absolute_error": 0.9438119828701019
+      },
+      "exhaustive_search": {
+        "rmse": 1.1185426310284884e-07,
+        "max_absolute_error": 6.407499313354492e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.1185426310284884e-07,
+        "max_absolute_error": 6.407499313354492e-07
+      },
+      "latent_support_rmse": 1.1534967114812389e-07,
+      "random_support_rmse": 0.6260108351707458,
+      "search_support_rmse": 1.1534967114812389e-07
+    },
+    {
+      "sequence": [
+        0,
+        1,
+        0
+      ],
+      "replicate": 3,
+      "latent_sequence": [
+        0,
+        1,
+        0
+      ],
+      "random_sequence": [
+        0,
+        1,
+        0
+      ],
+      "searched_sequence": [
+        0,
+        1,
+        0
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0,
+        0
+      ],
+      "neural": {
+        "rmse": 0.8834397771180122,
+        "max_absolute_error": 1.9859290719032288
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 1.1321977439755047e-07,
+        "max_absolute_error": 6.556510925292969e-07
+      },
+      "random_candidates": {
+        "rmse": 1.1321977439755047e-07,
+        "max_absolute_error": 6.556510925292969e-07
+      },
+      "exhaustive_search": {
+        "rmse": 1.1321977439755047e-07,
+        "max_absolute_error": 6.556510925292969e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.1321977439755047e-07,
+        "max_absolute_error": 6.556510925292969e-07
+      },
+      "latent_support_rmse": 8.82547936953415e-08,
+      "random_support_rmse": 8.82547936953415e-08,
+      "search_support_rmse": 8.82547936953415e-08
+    },
+    {
+      "sequence": [
+        0,
+        1,
+        0
+      ],
+      "replicate": 4,
+      "latent_sequence": [
+        0,
+        1,
+        0
+      ],
+      "random_sequence": [
+        0,
+        0,
+        1
+      ],
+      "searched_sequence": [
+        0,
+        1,
+        0
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0,
+        0
+      ],
+      "neural": {
+        "rmse": 0.882019326823447,
+        "max_absolute_error": 1.995491623878479
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 1.1387541119857193e-07,
+        "max_absolute_error": 7.152557373046875e-07
+      },
+      "random_candidates": {
+        "rmse": 0.428189139291917,
+        "max_absolute_error": 0.9991161007346818
+      },
+      "exhaustive_search": {
+        "rmse": 1.1387541119857193e-07,
+        "max_absolute_error": 7.152557373046875e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.1387541119857193e-07,
+        "max_absolute_error": 7.152557373046875e-07
+      },
+      "latent_support_rmse": 9.403245115890968e-08,
+      "random_support_rmse": 0.37985485792160034,
+      "search_support_rmse": 9.403245115890968e-08
+    },
+    {
+      "sequence": [
+        0,
+        1,
+        0
+      ],
+      "replicate": 5,
+      "latent_sequence": [
+        0,
+        1,
+        0
+      ],
+      "random_sequence": [
+        2,
+        2,
+        1
+      ],
+      "searched_sequence": [
+        0,
+        1,
+        0
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.46626462494888754,
+        "max_absolute_error": 0.9998083391965906
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 1.1918793671738446e-07,
+        "max_absolute_error": 8.381903171539307e-07
+      },
+      "random_candidates": {
+        "rmse": 0.6805711840820785,
+        "max_absolute_error": 1.0310610756278038
+      },
+      "exhaustive_search": {
+        "rmse": 1.1918793671738446e-07,
+        "max_absolute_error": 8.381903171539307e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.1918793671738446e-07,
+        "max_absolute_error": 8.381903171539307e-07
+      },
+      "latent_support_rmse": 9.285711399797947e-08,
+      "random_support_rmse": 0.6842778921127319,
+      "search_support_rmse": 9.285711399797947e-08
+    },
+    {
+      "sequence": [
+        0,
+        1,
+        0
+      ],
+      "replicate": 6,
+      "latent_sequence": [
+        0,
+        1,
+        0
+      ],
+      "random_sequence": [
+        0,
+        1,
+        0
+      ],
+      "searched_sequence": [
+        0,
+        1,
+        0
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0,
+        0
+      ],
+      "neural": {
+        "rmse": 0.9258085261987058,
+        "max_absolute_error": 1.9893620014190674
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 1.0997256961192666e-07,
+        "max_absolute_error": 7.152557373046875e-07
+      },
+      "random_candidates": {
+        "rmse": 1.0997256961192666e-07,
+        "max_absolute_error": 7.152557373046875e-07
+      },
+      "exhaustive_search": {
+        "rmse": 1.0997256961192666e-07,
+        "max_absolute_error": 7.152557373046875e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.0997256961192666e-07,
+        "max_absolute_error": 7.152557373046875e-07
+      },
+      "latent_support_rmse": 9.545033918811896e-08,
+      "random_support_rmse": 9.545033918811896e-08,
+      "search_support_rmse": 9.545033918811896e-08
+    },
+    {
+      "sequence": [
+        0,
+        1,
+        0
+      ],
+      "replicate": 7,
+      "latent_sequence": [
+        0,
+        1,
+        0
+      ],
+      "random_sequence": [
+        0,
+        1,
+        0
+      ],
+      "searched_sequence": [
+        0,
+        1,
+        0
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0,
+        0
+      ],
+      "neural": {
+        "rmse": 0.9130157368827968,
+        "max_absolute_error": 1.9882614612579346
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 1.134272289869664e-07,
+        "max_absolute_error": 6.407499313354492e-07
+      },
+      "random_candidates": {
+        "rmse": 1.134272289869664e-07,
+        "max_absolute_error": 6.407499313354492e-07
+      },
+      "exhaustive_search": {
+        "rmse": 1.134272289869664e-07,
+        "max_absolute_error": 6.407499313354492e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.134272289869664e-07,
+        "max_absolute_error": 6.407499313354492e-07
+      },
+      "latent_support_rmse": 1.0041264886240242e-07,
+      "random_support_rmse": 1.0041264886240242e-07,
+      "search_support_rmse": 1.0041264886240242e-07
+    },
+    {
+      "sequence": [
+        0,
+        2,
+        0
+      ],
+      "replicate": 0,
+      "latent_sequence": [
+        2,
+        0,
+        0
+      ],
+      "random_sequence": [
+        1,
+        0,
+        2
+      ],
+      "searched_sequence": [
+        0,
+        2,
+        0
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0,
+        0
+      ],
+      "neural": {
+        "rmse": 0.3728708391774459,
+        "max_absolute_error": 0.9575351383537054
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.3728708391774459,
+        "max_absolute_error": 0.9575351383537054
+      },
+      "random_candidates": {
+        "rmse": 0.4826274923833381,
+        "max_absolute_error": 0.9964472651481628
+      },
+      "exhaustive_search": {
+        "rmse": 8.015415052015814e-07,
+        "max_absolute_error": 5.461741238832474e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 8.015415052015814e-07,
+        "max_absolute_error": 5.461741238832474e-06
+      },
+      "latent_support_rmse": 0.31876441836357117,
+      "random_support_rmse": 0.38856181502342224,
+      "search_support_rmse": 7.065996214805637e-07
+    },
+    {
+      "sequence": [
+        0,
+        2,
+        0
+      ],
+      "replicate": 1,
+      "latent_sequence": [
+        2,
+        1,
+        1
+      ],
+      "random_sequence": [
+        2,
+        2,
+        2
+      ],
+      "searched_sequence": [
+        0,
+        2,
+        0
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0,
+        0
+      ],
+      "neural": {
+        "rmse": 0.3772632561541338,
+        "max_absolute_error": 0.9571553971618414
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.42045438955505776,
+        "max_absolute_error": 0.998572861746652
+      },
+      "random_candidates": {
+        "rmse": 0.4300008518294163,
+        "max_absolute_error": 0.9552084803581238
+      },
+      "exhaustive_search": {
+        "rmse": 8.120030311957293e-07,
+        "max_absolute_error": 5.643349140882492e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 8.120030311957293e-07,
+        "max_absolute_error": 5.643349140882492e-06
+      },
+      "latent_support_rmse": 0.47402533888816833,
+      "random_support_rmse": 0.5069913864135742,
+      "search_support_rmse": 5.817169039801229e-07
+    },
+    {
+      "sequence": [
+        0,
+        2,
+        0
+      ],
+      "replicate": 2,
+      "latent_sequence": [
+        2,
+        0,
+        0
+      ],
+      "random_sequence": [
+        2,
+        1,
+        1
+      ],
+      "searched_sequence": [
+        0,
+        2,
+        0
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0,
+        0
+      ],
+      "neural": {
+        "rmse": 0.39637775139922793,
+        "max_absolute_error": 0.9575234856456518
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.39637775139922793,
+        "max_absolute_error": 0.9575234856456518
+      },
+      "random_candidates": {
+        "rmse": 0.422567114519338,
+        "max_absolute_error": 0.9998210239209584
+      },
+      "exhaustive_search": {
+        "rmse": 8.565979294385279e-07,
+        "max_absolute_error": 5.730020347982645e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 8.565979294385279e-07,
+        "max_absolute_error": 5.730020347982645e-06
+      },
+      "latent_support_rmse": 0.39054521918296814,
+      "random_support_rmse": 0.5643376111984253,
+      "search_support_rmse": 4.0748449237071327e-07
+    },
+    {
+      "sequence": [
+        0,
+        2,
+        0
+      ],
+      "replicate": 3,
+      "latent_sequence": [
+        0,
+        2,
+        0
+      ],
+      "random_sequence": [
+        0,
+        0,
+        2
+      ],
+      "searched_sequence": [
+        0,
+        2,
+        0
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0,
+        0
+      ],
+      "neural": {
+        "rmse": 0.38470166235715014,
+        "max_absolute_error": 0.957469156011939
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 8.785509050125334e-07,
+        "max_absolute_error": 5.015172064304352e-06
+      },
+      "random_candidates": {
+        "rmse": 0.25377731880525556,
+        "max_absolute_error": 0.7213960289955139
+      },
+      "exhaustive_search": {
+        "rmse": 8.785509050125334e-07,
+        "max_absolute_error": 5.015172064304352e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 8.785509050125334e-07,
+        "max_absolute_error": 5.015172064304352e-06
+      },
+      "latent_support_rmse": 2.0789559584954986e-07,
+      "random_support_rmse": 0.1877295970916748,
+      "search_support_rmse": 2.0789559584954986e-07
+    },
+    {
+      "sequence": [
+        0,
+        2,
+        0
+      ],
+      "replicate": 4,
+      "latent_sequence": [
+        1,
+        1,
+        2
+      ],
+      "random_sequence": [
+        1,
+        2,
+        0
+      ],
+      "searched_sequence": [
+        0,
+        2,
+        0
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.5154806047080902,
+        "max_absolute_error": 1.958475649356842
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.39395338539333224,
+        "max_absolute_error": 0.948715090751648
+      },
+      "random_candidates": {
+        "rmse": 0.4137852156474217,
+        "max_absolute_error": 0.9782141651958227
+      },
+      "exhaustive_search": {
+        "rmse": 7.110265194223117e-07,
+        "max_absolute_error": 5.551144568016753e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 7.110265194223117e-07,
+        "max_absolute_error": 5.551144568016753e-06
+      },
+      "latent_support_rmse": 0.31641465425491333,
+      "random_support_rmse": 0.31656864285469055,
+      "search_support_rmse": 1.1176301768500707e-06
+    },
+    {
+      "sequence": [
+        0,
+        2,
+        0
+      ],
+      "replicate": 5,
+      "latent_sequence": [
+        2,
+        1,
+        2
+      ],
+      "random_sequence": [
+        1,
+        2,
+        2
+      ],
+      "searched_sequence": [
+        0,
+        2,
+        0
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.5421630443152311,
+        "max_absolute_error": 1.8673648834228516
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.406853236128078,
+        "max_absolute_error": 0.9754399061203003
+      },
+      "random_candidates": {
+        "rmse": 0.41860423939543134,
+        "max_absolute_error": 0.9694300293922424
+      },
+      "exhaustive_search": {
+        "rmse": 8.710508575043464e-07,
+        "max_absolute_error": 5.227280780673027e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 8.710508575043464e-07,
+        "max_absolute_error": 5.227280780673027e-06
+      },
+      "latent_support_rmse": 0.3137313425540924,
+      "random_support_rmse": 0.319797158241272,
+      "search_support_rmse": 7.064792271194165e-07
+    },
+    {
+      "sequence": [
+        0,
+        2,
+        0
+      ],
+      "replicate": 6,
+      "latent_sequence": [
+        2,
+        0,
+        0
+      ],
+      "random_sequence": [
+        2,
+        0,
+        0
+      ],
+      "searched_sequence": [
+        0,
+        2,
+        0
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0,
+        0
+      ],
+      "neural": {
+        "rmse": 0.4011052670434699,
+        "max_absolute_error": 0.9574806001037359
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.4011052670434699,
+        "max_absolute_error": 0.9574806001037359
+      },
+      "random_candidates": {
+        "rmse": 0.4011052670434699,
+        "max_absolute_error": 0.9574806001037359
+      },
+      "exhaustive_search": {
+        "rmse": 9.73884524906605e-07,
+        "max_absolute_error": 5.581416189670563e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 9.73884524906605e-07,
+        "max_absolute_error": 5.581416189670563e-06
+      },
+      "latent_support_rmse": 0.45518314838409424,
+      "random_support_rmse": 0.45518314838409424,
+      "search_support_rmse": 3.9292191900131e-07
+    },
+    {
+      "sequence": [
+        0,
+        2,
+        0
+      ],
+      "replicate": 7,
+      "latent_sequence": [
+        0,
+        2,
+        0
+      ],
+      "random_sequence": [
+        0,
+        2,
+        0
+      ],
+      "searched_sequence": [
+        0,
+        2,
+        0
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0,
+        0
+      ],
+      "neural": {
+        "rmse": 0.3815242432144606,
+        "max_absolute_error": 0.9572760965675116
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 7.733001886464844e-07,
+        "max_absolute_error": 4.717148840427399e-06
+      },
+      "random_candidates": {
+        "rmse": 7.733001886464844e-07,
+        "max_absolute_error": 4.717148840427399e-06
+      },
+      "exhaustive_search": {
+        "rmse": 7.733001886464844e-07,
+        "max_absolute_error": 4.717148840427399e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 7.733001886464844e-07,
+        "max_absolute_error": 4.717148840427399e-06
+      },
+      "latent_support_rmse": 6.431314432120416e-07,
+      "random_support_rmse": 6.431314432120416e-07,
+      "search_support_rmse": 6.431314432120416e-07
+    },
+    {
+      "sequence": [
+        0,
+        2,
+        1
+      ],
+      "replicate": 0,
+      "latent_sequence": [
+        0,
+        2,
+        1
+      ],
+      "random_sequence": [
+        2,
+        2,
+        1
+      ],
+      "searched_sequence": [
+        0,
+        2,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.15162532283182822,
+        "max_absolute_error": 0.6260322481393814
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 1.8361759405015802e-07,
+        "max_absolute_error": 1.7285346984863281e-06
+      },
+      "random_candidates": {
+        "rmse": 0.2315222035813053,
+        "max_absolute_error": 0.9718635417521
+      },
+      "exhaustive_search": {
+        "rmse": 1.8361759405015802e-07,
+        "max_absolute_error": 1.7285346984863281e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.8361759405015802e-07,
+        "max_absolute_error": 1.7285346984863281e-06
+      },
+      "latent_support_rmse": 1.1979497571701359e-07,
+      "random_support_rmse": 0.2056874781847,
+      "search_support_rmse": 1.1979497571701359e-07
+    },
+    {
+      "sequence": [
+        0,
+        2,
+        1
+      ],
+      "replicate": 1,
+      "latent_sequence": [
+        2,
+        2,
+        1
+      ],
+      "random_sequence": [
+        0,
+        2,
+        1
+      ],
+      "searched_sequence": [
+        0,
+        2,
+        1
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.14532832008224517,
+        "max_absolute_error": 0.6166340261697769
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.2404675162396828,
+        "max_absolute_error": 0.9597098287194967
+      },
+      "random_candidates": {
+        "rmse": 1.511459022866513e-07,
+        "max_absolute_error": 8.940696716308594e-07
+      },
+      "exhaustive_search": {
+        "rmse": 1.511459022866513e-07,
+        "max_absolute_error": 8.940696716308594e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.511459022866513e-07,
+        "max_absolute_error": 8.940696716308594e-07
+      },
+      "latent_support_rmse": 0.08646272122859955,
+      "random_support_rmse": 1.1256432941308958e-07,
+      "search_support_rmse": 1.1256432941308958e-07
+    },
+    {
+      "sequence": [
+        0,
+        2,
+        1
+      ],
+      "replicate": 2,
+      "latent_sequence": [
+        0,
+        2,
+        1
+      ],
+      "random_sequence": [
+        0,
+        2,
+        1
+      ],
+      "searched_sequence": [
+        0,
+        2,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.14563075220041166,
+        "max_absolute_error": 0.6471226066350937
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 1.3299106961615846e-07,
+        "max_absolute_error": 8.344650268554688e-07
+      },
+      "random_candidates": {
+        "rmse": 1.3299106961615846e-07,
+        "max_absolute_error": 8.344650268554688e-07
+      },
+      "exhaustive_search": {
+        "rmse": 1.3299106961615846e-07,
+        "max_absolute_error": 8.344650268554688e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.3299106961615846e-07,
+        "max_absolute_error": 8.344650268554688e-07
+      },
+      "latent_support_rmse": 1.003282221745394e-07,
+      "random_support_rmse": 1.003282221745394e-07,
+      "search_support_rmse": 1.003282221745394e-07
+    },
+    {
+      "sequence": [
+        0,
+        2,
+        1
+      ],
+      "replicate": 3,
+      "latent_sequence": [
+        0,
+        2,
+        1
+      ],
+      "random_sequence": [
+        2,
+        2,
+        1
+      ],
+      "searched_sequence": [
+        0,
+        2,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.1425203566939969,
+        "max_absolute_error": 0.6843681633472443
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 1.6132763940028762e-07,
+        "max_absolute_error": 1.1324882507324219e-06
+      },
+      "random_candidates": {
+        "rmse": 0.22635109227183986,
+        "max_absolute_error": 0.9345080144703388
+      },
+      "exhaustive_search": {
+        "rmse": 1.6132763940028762e-07,
+        "max_absolute_error": 1.1324882507324219e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.6132763940028762e-07,
+        "max_absolute_error": 1.1324882507324219e-06
+      },
+      "latent_support_rmse": 7.453469663687429e-08,
+      "random_support_rmse": 0.14589180052280426,
+      "search_support_rmse": 7.453469663687429e-08
+    },
+    {
+      "sequence": [
+        0,
+        2,
+        1
+      ],
+      "replicate": 4,
+      "latent_sequence": [
+        0,
+        2,
+        1
+      ],
+      "random_sequence": [
+        2,
+        2,
+        1
+      ],
+      "searched_sequence": [
+        0,
+        2,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.15468051490385942,
+        "max_absolute_error": 0.6930700540542603
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 1.550212708225432e-07,
+        "max_absolute_error": 9.5367431640625e-07
+      },
+      "random_candidates": {
+        "rmse": 0.24453195486547155,
+        "max_absolute_error": 0.909061586484313
+      },
+      "exhaustive_search": {
+        "rmse": 1.550212708225432e-07,
+        "max_absolute_error": 9.5367431640625e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.550212708225432e-07,
+        "max_absolute_error": 9.5367431640625e-07
+      },
+      "latent_support_rmse": 6.208321678968787e-08,
+      "random_support_rmse": 0.17542842030525208,
+      "search_support_rmse": 6.208321678968787e-08
+    },
+    {
+      "sequence": [
+        0,
+        2,
+        1
+      ],
+      "replicate": 5,
+      "latent_sequence": [
+        1,
+        0,
+        2
+      ],
+      "random_sequence": [
+        2,
+        1,
+        0
+      ],
+      "searched_sequence": [
+        0,
+        2,
+        1
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.15249445299320766,
+        "max_absolute_error": 0.6833191514015198
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.35069160073753153,
+        "max_absolute_error": 1.0175955947488546
+      },
+      "random_candidates": {
+        "rmse": 0.27279987591678573,
+        "max_absolute_error": 0.9639971069991589
+      },
+      "exhaustive_search": {
+        "rmse": 1.781756176716018e-07,
+        "max_absolute_error": 1.1920928955078125e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.781756176716018e-07,
+        "max_absolute_error": 1.1920928955078125e-06
+      },
+      "latent_support_rmse": 0.1736331284046173,
+      "random_support_rmse": 0.1228085458278656,
+      "search_support_rmse": 2.2366691609931877e-07
+    },
+    {
+      "sequence": [
+        0,
+        2,
+        1
+      ],
+      "replicate": 6,
+      "latent_sequence": [
+        0,
+        2,
+        1
+      ],
+      "random_sequence": [
+        1,
+        1,
+        2
+      ],
+      "searched_sequence": [
+        0,
+        2,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.14673313998166723,
+        "max_absolute_error": 0.6750152409076691
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 1.9379064906380182e-07,
+        "max_absolute_error": 1.430511474609375e-06
+      },
+      "random_candidates": {
+        "rmse": 0.25086629573118907,
+        "max_absolute_error": 1.1900537610054016
+      },
+      "exhaustive_search": {
+        "rmse": 1.9379064906380182e-07,
+        "max_absolute_error": 1.430511474609375e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.9379064906380182e-07,
+        "max_absolute_error": 1.430511474609375e-06
+      },
+      "latent_support_rmse": 8.225286052265801e-08,
+      "random_support_rmse": 0.20613352954387665,
+      "search_support_rmse": 8.225286052265801e-08
+    },
+    {
+      "sequence": [
+        0,
+        2,
+        1
+      ],
+      "replicate": 7,
+      "latent_sequence": [
+        0,
+        2,
+        1
+      ],
+      "random_sequence": [
+        2,
+        1,
+        0
+      ],
+      "searched_sequence": [
+        0,
+        2,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.1532038697093826,
+        "max_absolute_error": 0.6978308260440826
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 1.7591788323040487e-07,
+        "max_absolute_error": 1.1920928955078125e-06
+      },
+      "random_candidates": {
+        "rmse": 0.2742368302830913,
+        "max_absolute_error": 0.9696288779377937
+      },
+      "exhaustive_search": {
+        "rmse": 1.7591788323040487e-07,
+        "max_absolute_error": 1.1920928955078125e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.7591788323040487e-07,
+        "max_absolute_error": 1.1920928955078125e-06
+      },
+      "latent_support_rmse": 2.0176925374926213e-07,
+      "random_support_rmse": 0.1408030241727829,
+      "search_support_rmse": 2.0176925374926213e-07
+    },
+    {
+      "sequence": [
+        0,
+        2,
+        2
+      ],
+      "replicate": 0,
+      "latent_sequence": [
+        2,
+        2,
+        2
+      ],
+      "random_sequence": [
+        1,
+        2,
+        2
+      ],
+      "searched_sequence": [
+        0,
+        2,
+        2
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        1,
+        2,
+        2
+      ],
+      "neural": {
+        "rmse": 0.01974029668241989,
+        "max_absolute_error": 0.04503617878071964
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.021063805126118083,
+        "max_absolute_error": 0.043758205603808165
+      },
+      "random_candidates": {
+        "rmse": 0.01974029668241989,
+        "max_absolute_error": 0.04503617878071964
+      },
+      "exhaustive_search": {
+        "rmse": 1.353349071616167e-07,
+        "max_absolute_error": 1.1683441698551178e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.353349071616167e-07,
+        "max_absolute_error": 1.1683441698551178e-06
+      },
+      "latent_support_rmse": 0.020651983097195625,
+      "random_support_rmse": 0.018744178116321564,
+      "search_support_rmse": 1.3588316960522207e-07
+    },
+    {
+      "sequence": [
+        0,
+        2,
+        2
+      ],
+      "replicate": 1,
+      "latent_sequence": [
+        2,
+        2,
+        2
+      ],
+      "random_sequence": [
+        2,
+        1,
+        2
+      ],
+      "searched_sequence": [
+        0,
+        2,
+        2
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        2,
+        2
+      ],
+      "neural": {
+        "rmse": 0.022587590364485054,
+        "max_absolute_error": 0.04375921282917261
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.022587590364485054,
+        "max_absolute_error": 0.04375921282917261
+      },
+      "random_candidates": {
+        "rmse": 0.05013035077338204,
+        "max_absolute_error": 0.3822813592851162
+      },
+      "exhaustive_search": {
+        "rmse": 1.4875576317802835e-07,
+        "max_absolute_error": 8.370261639356613e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.4875576317802835e-07,
+        "max_absolute_error": 8.370261639356613e-07
+      },
+      "latent_support_rmse": 0.025890260934829712,
+      "random_support_rmse": 0.040034808218479156,
+      "search_support_rmse": 1.313103439315455e-07
+    },
+    {
+      "sequence": [
+        0,
+        2,
+        2
+      ],
+      "replicate": 2,
+      "latent_sequence": [
+        0,
+        2,
+        2
+      ],
+      "random_sequence": [
+        0,
+        2,
+        2
+      ],
+      "searched_sequence": [
+        0,
+        2,
+        2
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        1,
+        1,
+        2
+      ],
+      "neural": {
+        "rmse": 0.08777983001753042,
+        "max_absolute_error": 0.6413921602070332
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 1.347875407548972e-07,
+        "max_absolute_error": 7.434282451868057e-07
+      },
+      "random_candidates": {
+        "rmse": 1.347875407548972e-07,
+        "max_absolute_error": 7.434282451868057e-07
+      },
+      "exhaustive_search": {
+        "rmse": 1.347875407548972e-07,
+        "max_absolute_error": 7.434282451868057e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.347875407548972e-07,
+        "max_absolute_error": 7.434282451868057e-07
+      },
+      "latent_support_rmse": 1.4988546581662376e-07,
+      "random_support_rmse": 1.4988546581662376e-07,
+      "search_support_rmse": 1.4988546581662376e-07
+    },
+    {
+      "sequence": [
+        0,
+        2,
+        2
+      ],
+      "replicate": 3,
+      "latent_sequence": [
+        2,
+        2,
+        2
+      ],
+      "random_sequence": [
+        2,
+        2,
+        1
+      ],
+      "searched_sequence": [
+        0,
+        2,
+        2
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        2,
+        2
+      ],
+      "neural": {
+        "rmse": 0.02213347919071086,
+        "max_absolute_error": 0.043758518528193235
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.02213347919071086,
+        "max_absolute_error": 0.043758518528193235
+      },
+      "random_candidates": {
+        "rmse": 0.04389367428364599,
+        "max_absolute_error": 0.0971723347902298
+      },
+      "exhaustive_search": {
+        "rmse": 1.5129899397551039e-07,
+        "max_absolute_error": 1.0284129530191422e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.5129899397551039e-07,
+        "max_absolute_error": 1.0284129530191422e-06
+      },
+      "latent_support_rmse": 0.02051706612110138,
+      "random_support_rmse": 0.03939453884959221,
+      "search_support_rmse": 2.779875103442464e-07
+    },
+    {
+      "sequence": [
+        0,
+        2,
+        2
+      ],
+      "replicate": 4,
+      "latent_sequence": [
+        2,
+        1,
+        2
+      ],
+      "random_sequence": [
+        0,
+        2,
+        2
+      ],
+      "searched_sequence": [
+        0,
+        2,
+        2
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        2,
+        2
+      ],
+      "neural": {
+        "rmse": 0.022845152199895084,
+        "max_absolute_error": 0.04375929944217205
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.07165543915900298,
+        "max_absolute_error": 0.5631461478769779
+      },
+      "random_candidates": {
+        "rmse": 1.505541349956738e-07,
+        "max_absolute_error": 9.71369445323944e-07
+      },
+      "exhaustive_search": {
+        "rmse": 1.505541349956738e-07,
+        "max_absolute_error": 9.71369445323944e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.505541349956738e-07,
+        "max_absolute_error": 9.71369445323944e-07
+      },
+      "latent_support_rmse": 0.008568302728235722,
+      "random_support_rmse": 1.2647076630400989e-07,
+      "search_support_rmse": 1.2647076630400989e-07
+    },
+    {
+      "sequence": [
+        0,
+        2,
+        2
+      ],
+      "replicate": 5,
+      "latent_sequence": [
+        2,
+        2,
+        2
+      ],
+      "random_sequence": [
+        1,
+        2,
+        2
+      ],
+      "searched_sequence": [
+        0,
+        2,
+        2
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        2,
+        2
+      ],
+      "neural": {
+        "rmse": 0.021885279488676353,
+        "max_absolute_error": 0.04375841352157295
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.021885279488676353,
+        "max_absolute_error": 0.04375841352157295
+      },
+      "random_candidates": {
+        "rmse": 0.020620524796106196,
+        "max_absolute_error": 0.045340350829064846
+      },
+      "exhaustive_search": {
+        "rmse": 1.5396479013140744e-07,
+        "max_absolute_error": 1.0940711945295334e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.5396479013140744e-07,
+        "max_absolute_error": 1.0940711945295334e-06
+      },
+      "latent_support_rmse": 0.019190317019820213,
+      "random_support_rmse": 0.018411116674542427,
+      "search_support_rmse": 1.6754681553265982e-07
+    },
+    {
+      "sequence": [
+        0,
+        2,
+        2
+      ],
+      "replicate": 6,
+      "latent_sequence": [
+        0,
+        2,
+        2
+      ],
+      "random_sequence": [
+        2,
+        0,
+        2
+      ],
+      "searched_sequence": [
+        0,
+        2,
+        2
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        1,
+        2,
+        2
+      ],
+      "neural": {
+        "rmse": 0.021165011861965507,
+        "max_absolute_error": 0.04566038120537996
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 1.6556120341049194e-07,
+        "max_absolute_error": 1.0789372026920319e-06
+      },
+      "random_candidates": {
+        "rmse": 0.009724819952626937,
+        "max_absolute_error": 0.0287143737077713
+      },
+      "exhaustive_search": {
+        "rmse": 1.6556120341049194e-07,
+        "max_absolute_error": 1.0789372026920319e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.6556120341049194e-07,
+        "max_absolute_error": 1.0789372026920319e-06
+      },
+      "latent_support_rmse": 1.1226972418398873e-07,
+      "random_support_rmse": 0.00916721485555172,
+      "search_support_rmse": 1.1226972418398873e-07
+    },
+    {
+      "sequence": [
+        0,
+        2,
+        2
+      ],
+      "replicate": 7,
+      "latent_sequence": [
+        0,
+        2,
+        2
+      ],
+      "random_sequence": [
+        2,
+        2,
+        2
+      ],
+      "searched_sequence": [
+        0,
+        2,
+        2
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        1,
+        2,
+        2
+      ],
+      "neural": {
+        "rmse": 0.02268076638824774,
+        "max_absolute_error": 0.04555455548688769
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 1.3275686063623527e-07,
+        "max_absolute_error": 1.13598071038723e-06
+      },
+      "random_candidates": {
+        "rmse": 0.02404923455015187,
+        "max_absolute_error": 0.04375881189480424
+      },
+      "exhaustive_search": {
+        "rmse": 1.3275686063623527e-07,
+        "max_absolute_error": 1.13598071038723e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.3275686063623527e-07,
+        "max_absolute_error": 1.13598071038723e-06
+      },
+      "latent_support_rmse": 1.566170055866678e-07,
+      "random_support_rmse": 0.02447494864463806,
+      "search_support_rmse": 1.566170055866678e-07
+    },
+    {
+      "sequence": [
+        1,
+        0,
+        0
+      ],
+      "replicate": 0,
+      "latent_sequence": [
+        1,
+        0,
+        0
+      ],
+      "random_sequence": [
+        0,
+        1,
+        0
+      ],
+      "searched_sequence": [
+        1,
+        0,
+        0
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0,
+        0
+      ],
+      "neural": {
+        "rmse": 0.8700887181003095,
+        "max_absolute_error": 1.9940059185028076
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 1.669455036731906e-07,
+        "max_absolute_error": 5.490146577358246e-07
+      },
+      "random_candidates": {
+        "rmse": 0.36367072663579686,
+        "max_absolute_error": 0.9778594356030226
+      },
+      "exhaustive_search": {
+        "rmse": 1.669455036731906e-07,
+        "max_absolute_error": 5.490146577358246e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.669455036731906e-07,
+        "max_absolute_error": 5.490146577358246e-07
+      },
+      "latent_support_rmse": 1.539888074830742e-07,
+      "random_support_rmse": 0.4430370330810547,
+      "search_support_rmse": 1.539888074830742e-07
+    },
+    {
+      "sequence": [
+        1,
+        0,
+        0
+      ],
+      "replicate": 1,
+      "latent_sequence": [
+        1,
+        0,
+        0
+      ],
+      "random_sequence": [
+        0,
+        0,
+        1
+      ],
+      "searched_sequence": [
+        1,
+        0,
+        0
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0,
+        0
+      ],
+      "neural": {
+        "rmse": 0.8668312728487215,
+        "max_absolute_error": 1.9975873231887817
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 1.7112820750346305e-07,
+        "max_absolute_error": 8.12578946352005e-07
+      },
+      "random_candidates": {
+        "rmse": 0.4767898393407289,
+        "max_absolute_error": 0.9986088572622975
+      },
+      "exhaustive_search": {
+        "rmse": 1.7112820750346305e-07,
+        "max_absolute_error": 8.12578946352005e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.7112820750346305e-07,
+        "max_absolute_error": 8.12578946352005e-07
+      },
+      "latent_support_rmse": 1.6753106990563538e-07,
+      "random_support_rmse": 0.44783684611320496,
+      "search_support_rmse": 1.6753106990563538e-07
+    },
+    {
+      "sequence": [
+        1,
+        0,
+        0
+      ],
+      "replicate": 2,
+      "latent_sequence": [
+        1,
+        0,
+        0
+      ],
+      "random_sequence": [
+        0,
+        0,
+        1
+      ],
+      "searched_sequence": [
+        1,
+        0,
+        0
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.4754299019143487,
+        "max_absolute_error": 0.9953014809871092
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 1.6676036339311748e-07,
+        "max_absolute_error": 6.742775440216064e-07
+      },
+      "random_candidates": {
+        "rmse": 0.4754299019143487,
+        "max_absolute_error": 0.9953014809871092
+      },
+      "exhaustive_search": {
+        "rmse": 1.6676036339311748e-07,
+        "max_absolute_error": 6.742775440216064e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.6676036339311748e-07,
+        "max_absolute_error": 6.742775440216064e-07
+      },
+      "latent_support_rmse": 1.460244050122128e-07,
+      "random_support_rmse": 0.5513163208961487,
+      "search_support_rmse": 1.460244050122128e-07
+    },
+    {
+      "sequence": [
+        1,
+        0,
+        0
+      ],
+      "replicate": 3,
+      "latent_sequence": [
+        1,
+        0,
+        0
+      ],
+      "random_sequence": [
+        0,
+        1,
+        0
+      ],
+      "searched_sequence": [
+        1,
+        0,
+        0
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0,
+        0
+      ],
+      "neural": {
+        "rmse": 0.8525860416842295,
+        "max_absolute_error": 1.9849917888641357
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 1.6752306643865717e-07,
+        "max_absolute_error": 8.726492524147034e-07
+      },
+      "random_candidates": {
+        "rmse": 0.37233401478465067,
+        "max_absolute_error": 0.9833033363102004
+      },
+      "exhaustive_search": {
+        "rmse": 1.6752306643865717e-07,
+        "max_absolute_error": 8.726492524147034e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.6752306643865717e-07,
+        "max_absolute_error": 8.726492524147034e-07
+      },
+      "latent_support_rmse": 1.1932564802918932e-07,
+      "random_support_rmse": 0.355945885181427,
+      "search_support_rmse": 1.1932564802918932e-07
+    },
+    {
+      "sequence": [
+        1,
+        0,
+        0
+      ],
+      "replicate": 4,
+      "latent_sequence": [
+        1,
+        0,
+        0
+      ],
+      "random_sequence": [
+        0,
+        0,
+        1
+      ],
+      "searched_sequence": [
+        1,
+        0,
+        0
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0,
+        0
+      ],
+      "neural": {
+        "rmse": 0.8644699676408659,
+        "max_absolute_error": 1.9947683215141296
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 1.7011240453919692e-07,
+        "max_absolute_error": 8.226488716900349e-07
+      },
+      "random_candidates": {
+        "rmse": 0.4852377451104947,
+        "max_absolute_error": 0.9980497929500416
+      },
+      "exhaustive_search": {
+        "rmse": 1.7011240453919692e-07,
+        "max_absolute_error": 8.226488716900349e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.7011240453919692e-07,
+        "max_absolute_error": 8.226488716900349e-07
+      },
+      "latent_support_rmse": 1.7761220760803553e-07,
+      "random_support_rmse": 0.5625475645065308,
+      "search_support_rmse": 1.7761220760803553e-07
+    },
+    {
+      "sequence": [
+        1,
+        0,
+        0
+      ],
+      "replicate": 5,
+      "latent_sequence": [
+        1,
+        0,
+        0
+      ],
+      "random_sequence": [
+        0,
+        1,
+        0
+      ],
+      "searched_sequence": [
+        1,
+        0,
+        0
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.4762257348401276,
+        "max_absolute_error": 0.9953052885830402
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 1.773666345730517e-07,
+        "max_absolute_error": 8.642673492431641e-07
+      },
+      "random_candidates": {
+        "rmse": 0.3651337256848589,
+        "max_absolute_error": 0.9988861959427595
+      },
+      "exhaustive_search": {
+        "rmse": 1.773666345730517e-07,
+        "max_absolute_error": 8.642673492431641e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.773666345730517e-07,
+        "max_absolute_error": 8.642673492431641e-07
+      },
+      "latent_support_rmse": 2.2793147991251317e-07,
+      "random_support_rmse": 0.40389660000801086,
+      "search_support_rmse": 2.2793147991251317e-07
+    },
+    {
+      "sequence": [
+        1,
+        0,
+        0
+      ],
+      "replicate": 6,
+      "latent_sequence": [
+        1,
+        0,
+        0
+      ],
+      "random_sequence": [
+        0,
+        1,
+        0
+      ],
+      "searched_sequence": [
+        1,
+        0,
+        0
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0,
+        0
+      ],
+      "neural": {
+        "rmse": 0.8436164838389231,
+        "max_absolute_error": 1.9841055274009705
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 1.6698239753409574e-07,
+        "max_absolute_error": 6.437717274820898e-07
+      },
+      "random_candidates": {
+        "rmse": 0.3655277760373253,
+        "max_absolute_error": 0.9943997832015157
+      },
+      "exhaustive_search": {
+        "rmse": 1.6698239753409574e-07,
+        "max_absolute_error": 6.437717274820898e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.6698239753409574e-07,
+        "max_absolute_error": 6.437717274820898e-07
+      },
+      "latent_support_rmse": 2.1811298722695938e-07,
+      "random_support_rmse": 0.25073888897895813,
+      "search_support_rmse": 2.1811298722695938e-07
+    },
+    {
+      "sequence": [
+        1,
+        0,
+        0
+      ],
+      "replicate": 7,
+      "latent_sequence": [
+        1,
+        0,
+        0
+      ],
+      "random_sequence": [
+        2,
+        1,
+        2
+      ],
+      "searched_sequence": [
+        1,
+        0,
+        0
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.4691503781156803,
+        "max_absolute_error": 0.9959133951924741
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 1.6642673205153763e-07,
+        "max_absolute_error": 7.034977898001671e-07
+      },
+      "random_candidates": {
+        "rmse": 0.612018708741899,
+        "max_absolute_error": 1.0532717108726501
+      },
+      "exhaustive_search": {
+        "rmse": 1.6642673205153763e-07,
+        "max_absolute_error": 7.034977898001671e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.6642673205153763e-07,
+        "max_absolute_error": 7.034977898001671e-07
+      },
+      "latent_support_rmse": 1.1976980829331296e-07,
+      "random_support_rmse": 0.5658962726593018,
+      "search_support_rmse": 1.1976980829331296e-07
+    },
+    {
+      "sequence": [
+        1,
+        0,
+        1
+      ],
+      "replicate": 0,
+      "latent_sequence": [
+        1,
+        1,
+        0
+      ],
+      "random_sequence": [
+        0,
+        1,
+        1
+      ],
+      "searched_sequence": [
+        1,
+        0,
+        1
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.5657165869659522,
+        "max_absolute_error": 1.5611042380332947
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.1083076352618893,
+        "max_absolute_error": 0.44288039207458496
+      },
+      "random_candidates": {
+        "rmse": 0.17524804961157472,
+        "max_absolute_error": 0.569756762124598
+      },
+      "exhaustive_search": {
+        "rmse": 3.85561345879075e-08,
+        "max_absolute_error": 2.682209014892578e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 3.85561345879075e-08,
+        "max_absolute_error": 2.682209014892578e-07
+      },
+      "latent_support_rmse": 0.1696157604455948,
+      "random_support_rmse": 0.2529114782810211,
+      "search_support_rmse": 3.4381219649048944e-08
+    },
+    {
+      "sequence": [
+        1,
+        0,
+        1
+      ],
+      "replicate": 1,
+      "latent_sequence": [
+        1,
+        0,
+        1
+      ],
+      "random_sequence": [
+        0,
+        0,
+        0
+      ],
+      "searched_sequence": [
+        1,
+        0,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        1,
+        1
+      ],
+      "neural": {
+        "rmse": 0.17411094559582152,
+        "max_absolute_error": 0.5679336786270142
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 3.657576427544869e-08,
+        "max_absolute_error": 2.2351741790771484e-07
+      },
+      "random_candidates": {
+        "rmse": 0.4687341301812189,
+        "max_absolute_error": 0.9905174858868122
+      },
+      "exhaustive_search": {
+        "rmse": 3.657576427544869e-08,
+        "max_absolute_error": 2.2351741790771484e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 3.657576427544869e-08,
+        "max_absolute_error": 2.2351741790771484e-07
+      },
+      "latent_support_rmse": 4.674219411526792e-08,
+      "random_support_rmse": 0.3101436495780945,
+      "search_support_rmse": 4.674219411526792e-08
+    },
+    {
+      "sequence": [
+        1,
+        0,
+        1
+      ],
+      "replicate": 2,
+      "latent_sequence": [
+        1,
+        0,
+        1
+      ],
+      "random_sequence": [
+        1,
+        1,
+        0
+      ],
+      "searched_sequence": [
+        1,
+        0,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        1,
+        1
+      ],
+      "neural": {
+        "rmse": 0.16484592449379165,
+        "max_absolute_error": 0.5713854869827628
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 3.850279437265029e-08,
+        "max_absolute_error": 1.9371509552001953e-07
+      },
+      "random_candidates": {
+        "rmse": 0.10344299732203822,
+        "max_absolute_error": 0.43118607997894287
+      },
+      "exhaustive_search": {
+        "rmse": 3.850279437265029e-08,
+        "max_absolute_error": 1.9371509552001953e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 3.850279437265029e-08,
+        "max_absolute_error": 1.9371509552001953e-07
+      },
+      "latent_support_rmse": 1.5928065977277583e-08,
+      "random_support_rmse": 0.07583637535572052,
+      "search_support_rmse": 1.5928065977277583e-08
+    },
+    {
+      "sequence": [
+        1,
+        0,
+        1
+      ],
+      "replicate": 3,
+      "latent_sequence": [
+        0,
+        1,
+        1
+      ],
+      "random_sequence": [
+        1,
+        1,
+        0
+      ],
+      "searched_sequence": [
+        1,
+        0,
+        1
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.5559903192216071,
+        "max_absolute_error": 1.55210280418396
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.17791078739411048,
+        "max_absolute_error": 0.5622693169862032
+      },
+      "random_candidates": {
+        "rmse": 0.1081150261287683,
+        "max_absolute_error": 0.44920629262924194
+      },
+      "exhaustive_search": {
+        "rmse": 3.6113175623881925e-08,
+        "max_absolute_error": 2.086162567138672e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 3.6113175623881925e-08,
+        "max_absolute_error": 2.086162567138672e-07
+      },
+      "latent_support_rmse": 0.17130745947360992,
+      "random_support_rmse": 0.09080906212329865,
+      "search_support_rmse": 3.679608084894426e-08
+    },
+    {
+      "sequence": [
+        1,
+        0,
+        1
+      ],
+      "replicate": 4,
+      "latent_sequence": [
+        1,
+        0,
+        1
+      ],
+      "random_sequence": [
+        0,
+        1,
+        1
+      ],
+      "searched_sequence": [
+        1,
+        0,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.5931551576602457,
+        "max_absolute_error": 1.5581249594688416
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 4.3679260593021385e-08,
+        "max_absolute_error": 2.7567148208618164e-07
+      },
+      "random_candidates": {
+        "rmse": 0.18309754478244397,
+        "max_absolute_error": 0.5703072678297758
+      },
+      "exhaustive_search": {
+        "rmse": 4.3679260593021385e-08,
+        "max_absolute_error": 2.7567148208618164e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 4.3679260593021385e-08,
+        "max_absolute_error": 2.7567148208618164e-07
+      },
+      "latent_support_rmse": 3.5257443187219906e-08,
+      "random_support_rmse": 0.2317667454481125,
+      "search_support_rmse": 3.5257443187219906e-08
+    },
+    {
+      "sequence": [
+        1,
+        0,
+        1
+      ],
+      "replicate": 5,
+      "latent_sequence": [
+        1,
+        1,
+        0
+      ],
+      "random_sequence": [
+        1,
+        1,
+        2
+      ],
+      "searched_sequence": [
+        1,
+        0,
+        1
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.5108719561464765,
+        "max_absolute_error": 1.5345401167869568
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.09608046737638902,
+        "max_absolute_error": 0.4309597611427307
+      },
+      "random_candidates": {
+        "rmse": 0.4454160742664595,
+        "max_absolute_error": 1.2455185055732727
+      },
+      "exhaustive_search": {
+        "rmse": 3.8213390981869394e-08,
+        "max_absolute_error": 1.7881393432617188e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 3.8213390981869394e-08,
+        "max_absolute_error": 1.7881393432617188e-07
+      },
+      "latent_support_rmse": 0.12248118966817856,
+      "random_support_rmse": 0.4057838022708893,
+      "search_support_rmse": 3.613472188135347e-08
+    },
+    {
+      "sequence": [
+        1,
+        0,
+        1
+      ],
+      "replicate": 6,
+      "latent_sequence": [
+        0,
+        2,
+        0
+      ],
+      "random_sequence": [
+        2,
+        2,
+        1
+      ],
+      "searched_sequence": [
+        1,
+        0,
+        1
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.5734324589378704,
+        "max_absolute_error": 1.5518816113471985
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.7131208310773923,
+        "max_absolute_error": 1.8028143048286438
+      },
+      "random_candidates": {
+        "rmse": 0.41763181678426425,
+        "max_absolute_error": 1.0042653195559978
+      },
+      "exhaustive_search": {
+        "rmse": 3.9062347181832534e-08,
+        "max_absolute_error": 2.086162567138672e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 3.9062347181832534e-08,
+        "max_absolute_error": 2.086162567138672e-07
+      },
+      "latent_support_rmse": 0.9383127093315125,
+      "random_support_rmse": 0.4734620749950409,
+      "search_support_rmse": 3.730162134729653e-08
+    },
+    {
+      "sequence": [
+        1,
+        0,
+        1
+      ],
+      "replicate": 7,
+      "latent_sequence": [
+        1,
+        0,
+        1
+      ],
+      "random_sequence": [
+        1,
+        0,
+        1
+      ],
+      "searched_sequence": [
+        1,
+        0,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        1,
+        1
+      ],
+      "neural": {
+        "rmse": 0.1706303785829601,
+        "max_absolute_error": 0.5377912446856499
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 3.659064648125236e-08,
+        "max_absolute_error": 1.7881393432617188e-07
+      },
+      "random_candidates": {
+        "rmse": 3.659064648125236e-08,
+        "max_absolute_error": 1.7881393432617188e-07
+      },
+      "exhaustive_search": {
+        "rmse": 3.659064648125236e-08,
+        "max_absolute_error": 1.7881393432617188e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 3.659064648125236e-08,
+        "max_absolute_error": 1.7881393432617188e-07
+      },
+      "latent_support_rmse": 4.198357927975849e-08,
+      "random_support_rmse": 4.198357927975849e-08,
+      "search_support_rmse": 4.198357927975849e-08
+    },
+    {
+      "sequence": [
+        1,
+        0,
+        2
+      ],
+      "replicate": 0,
+      "latent_sequence": [
+        1,
+        0,
+        2
+      ],
+      "random_sequence": [
+        1,
+        0,
+        2
+      ],
+      "searched_sequence": [
+        1,
+        0,
+        2
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        1,
+        2
+      ],
+      "neural": {
+        "rmse": 0.24533314049904686,
+        "max_absolute_error": 0.9299975037574768
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 2.513704773844405e-07,
+        "max_absolute_error": 1.6689300537109375e-06
+      },
+      "random_candidates": {
+        "rmse": 2.513704773844405e-07,
+        "max_absolute_error": 1.6689300537109375e-06
+      },
+      "exhaustive_search": {
+        "rmse": 2.513704773844405e-07,
+        "max_absolute_error": 1.6689300537109375e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 2.513704773844405e-07,
+        "max_absolute_error": 1.6689300537109375e-06
+      },
+      "latent_support_rmse": 1.0612570378043529e-07,
+      "random_support_rmse": 1.0612570378043529e-07,
+      "search_support_rmse": 1.0612570378043529e-07
+    },
+    {
+      "sequence": [
+        1,
+        0,
+        2
+      ],
+      "replicate": 1,
+      "latent_sequence": [
+        2,
+        2,
+        0
+      ],
+      "random_sequence": [
+        2,
+        2,
+        0
+      ],
+      "searched_sequence": [
+        1,
+        0,
+        2
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        1,
+        2
+      ],
+      "neural": {
+        "rmse": 0.2506116482140589,
+        "max_absolute_error": 0.9285467267036438
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.32943090184920415,
+        "max_absolute_error": 0.9819133784621954
+      },
+      "random_candidates": {
+        "rmse": 0.32943090184920415,
+        "max_absolute_error": 0.9819133784621954
+      },
+      "exhaustive_search": {
+        "rmse": 2.716309706049539e-07,
+        "max_absolute_error": 1.6093254089355469e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 2.716309706049539e-07,
+        "max_absolute_error": 1.6093254089355469e-06
+      },
+      "latent_support_rmse": 0.4223298132419586,
+      "random_support_rmse": 0.4223298132419586,
+      "search_support_rmse": 5.268911422717792e-07
+    },
+    {
+      "sequence": [
+        1,
+        0,
+        2
+      ],
+      "replicate": 2,
+      "latent_sequence": [
+        0,
+        2,
+        2
+      ],
+      "random_sequence": [
+        1,
+        0,
+        2
+      ],
+      "searched_sequence": [
+        1,
+        0,
+        2
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        1,
+        2
+      ],
+      "neural": {
+        "rmse": 0.21219895694509486,
+        "max_absolute_error": 0.9457985162734985
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.31641124912287044,
+        "max_absolute_error": 0.9946886897087097
+      },
+      "random_candidates": {
+        "rmse": 2.556305872335856e-07,
+        "max_absolute_error": 1.3709068298339844e-06
+      },
+      "exhaustive_search": {
+        "rmse": 2.556305872335856e-07,
+        "max_absolute_error": 1.3709068298339844e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 2.556305872335856e-07,
+        "max_absolute_error": 1.3709068298339844e-06
+      },
+      "latent_support_rmse": 0.09372279793024063,
+      "random_support_rmse": 1.486831564534441e-07,
+      "search_support_rmse": 1.486831564534441e-07
+    },
+    {
+      "sequence": [
+        1,
+        0,
+        2
+      ],
+      "replicate": 3,
+      "latent_sequence": [
+        1,
+        2,
+        0
+      ],
+      "random_sequence": [
+        2,
+        2,
+        0
+      ],
+      "searched_sequence": [
+        1,
+        0,
+        2
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        1,
+        2
+      ],
+      "neural": {
+        "rmse": 0.21845251244541292,
+        "max_absolute_error": 0.9273367524147034
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.17018421518782073,
+        "max_absolute_error": 0.7153964638710022
+      },
+      "random_candidates": {
+        "rmse": 0.3083025957567074,
+        "max_absolute_error": 0.9615486450493336
+      },
+      "exhaustive_search": {
+        "rmse": 2.494640067148741e-07,
+        "max_absolute_error": 1.6689300537109375e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 2.494640067148741e-07,
+        "max_absolute_error": 1.6689300537109375e-06
+      },
+      "latent_support_rmse": 0.11718384921550751,
+      "random_support_rmse": 0.24682655930519104,
+      "search_support_rmse": 3.5961758726443804e-07
+    },
+    {
+      "sequence": [
+        1,
+        0,
+        2
+      ],
+      "replicate": 4,
+      "latent_sequence": [
+        2,
+        2,
+        0
+      ],
+      "random_sequence": [
+        0,
+        1,
+        2
+      ],
+      "searched_sequence": [
+        1,
+        0,
+        2
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        1,
+        2
+      ],
+      "neural": {
+        "rmse": 0.24777904538885825,
+        "max_absolute_error": 0.9451501369476318
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.32647470251004146,
+        "max_absolute_error": 0.9807442035526037
+      },
+      "random_candidates": {
+        "rmse": 0.24777904538885825,
+        "max_absolute_error": 0.9451501369476318
+      },
+      "exhaustive_search": {
+        "rmse": 2.408749686162909e-07,
+        "max_absolute_error": 1.5497207641601562e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 2.408749686162909e-07,
+        "max_absolute_error": 1.5497207641601562e-06
+      },
+      "latent_support_rmse": 0.25742390751838684,
+      "random_support_rmse": 0.15843062102794647,
+      "search_support_rmse": 3.3267707522099954e-07
+    },
+    {
+      "sequence": [
+        1,
+        0,
+        2
+      ],
+      "replicate": 5,
+      "latent_sequence": [
+        0,
+        2,
+        1
+      ],
+      "random_sequence": [
+        1,
+        0,
+        2
+      ],
+      "searched_sequence": [
+        1,
+        0,
+        2
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        1,
+        2
+      ],
+      "neural": {
+        "rmse": 0.21195300118403543,
+        "max_absolute_error": 0.9254955053329468
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.3330620008241979,
+        "max_absolute_error": 0.9981311226729304
+      },
+      "random_candidates": {
+        "rmse": 2.16008638227704e-07,
+        "max_absolute_error": 1.2516975402832031e-06
+      },
+      "exhaustive_search": {
+        "rmse": 2.16008638227704e-07,
+        "max_absolute_error": 1.2516975402832031e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 2.16008638227704e-07,
+        "max_absolute_error": 1.2516975402832031e-06
+      },
+      "latent_support_rmse": 0.11677342653274536,
+      "random_support_rmse": 1.2475160815483832e-07,
+      "search_support_rmse": 1.2475160815483832e-07
+    },
+    {
+      "sequence": [
+        1,
+        0,
+        2
+      ],
+      "replicate": 6,
+      "latent_sequence": [
+        1,
+        0,
+        2
+      ],
+      "random_sequence": [
+        0,
+        1,
+        2
+      ],
+      "searched_sequence": [
+        1,
+        0,
+        2
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        1,
+        2
+      ],
+      "neural": {
+        "rmse": 0.23025641716550332,
+        "max_absolute_error": 0.9452825784683228
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 2.541739179784573e-07,
+        "max_absolute_error": 1.7285346984863281e-06
+      },
+      "random_candidates": {
+        "rmse": 0.23025641716550332,
+        "max_absolute_error": 0.9452825784683228
+      },
+      "exhaustive_search": {
+        "rmse": 2.541739179784573e-07,
+        "max_absolute_error": 1.7285346984863281e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 2.541739179784573e-07,
+        "max_absolute_error": 1.7285346984863281e-06
+      },
+      "latent_support_rmse": 3.47615468854201e-07,
+      "random_support_rmse": 0.27335405349731445,
+      "search_support_rmse": 3.47615468854201e-07
+    },
+    {
+      "sequence": [
+        1,
+        0,
+        2
+      ],
+      "replicate": 7,
+      "latent_sequence": [
+        2,
+        1,
+        0
+      ],
+      "random_sequence": [
+        1,
+        0,
+        2
+      ],
+      "searched_sequence": [
+        1,
+        0,
+        2
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0,
+        0
+      ],
+      "neural": {
+        "rmse": 0.6917388413319829,
+        "max_absolute_error": 1.9705406427383423
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.3640747546676047,
+        "max_absolute_error": 1.0124053563922644
+      },
+      "random_candidates": {
+        "rmse": 2.42411236976699e-07,
+        "max_absolute_error": 1.4901161193847656e-06
+      },
+      "exhaustive_search": {
+        "rmse": 2.42411236976699e-07,
+        "max_absolute_error": 1.4901161193847656e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 2.42411236976699e-07,
+        "max_absolute_error": 1.4901161193847656e-06
+      },
+      "latent_support_rmse": 0.34532609581947327,
+      "random_support_rmse": 1.4900288647368143e-07,
+      "search_support_rmse": 1.4900288647368143e-07
+    },
+    {
+      "sequence": [
+        1,
+        1,
+        0
+      ],
+      "replicate": 0,
+      "latent_sequence": [
+        0,
+        1,
+        1
+      ],
+      "random_sequence": [
+        1,
+        1,
+        0
+      ],
+      "searched_sequence": [
+        1,
+        1,
+        0
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        1,
+        1
+      ],
+      "neural": {
+        "rmse": 0.27761929269677255,
+        "max_absolute_error": 0.9831657968461514
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.27761929269677255,
+        "max_absolute_error": 0.9831657968461514
+      },
+      "random_candidates": {
+        "rmse": 5.354030814978195e-08,
+        "max_absolute_error": 1.7881393432617188e-07
+      },
+      "exhaustive_search": {
+        "rmse": 5.354030814978195e-08,
+        "max_absolute_error": 1.7881393432617188e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 5.354030814978195e-08,
+        "max_absolute_error": 1.7881393432617188e-07
+      },
+      "latent_support_rmse": 0.18252480030059814,
+      "random_support_rmse": 5.030409155892812e-08,
+      "search_support_rmse": 5.030409155892812e-08
+    },
+    {
+      "sequence": [
+        1,
+        1,
+        0
+      ],
+      "replicate": 1,
+      "latent_sequence": [
+        1,
+        0,
+        1
+      ],
+      "random_sequence": [
+        1,
+        0,
+        1
+      ],
+      "searched_sequence": [
+        1,
+        1,
+        0
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0,
+        0
+      ],
+      "neural": {
+        "rmse": 0.5092359516601778,
+        "max_absolute_error": 0.9993184655322693
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.10947416702253741,
+        "max_absolute_error": 0.4266347885131836
+      },
+      "random_candidates": {
+        "rmse": 0.10947416702253741,
+        "max_absolute_error": 0.4266347885131836
+      },
+      "exhaustive_search": {
+        "rmse": 5.0141880900190354e-08,
+        "max_absolute_error": 2.384185791015625e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 5.0141880900190354e-08,
+        "max_absolute_error": 2.384185791015625e-07
+      },
+      "latent_support_rmse": 0.10568423569202423,
+      "random_support_rmse": 0.10568423569202423,
+      "search_support_rmse": 4.082461302346019e-08
+    },
+    {
+      "sequence": [
+        1,
+        1,
+        0
+      ],
+      "replicate": 2,
+      "latent_sequence": [
+        1,
+        1,
+        0
+      ],
+      "random_sequence": [
+        1,
+        2,
+        1
+      ],
+      "searched_sequence": [
+        1,
+        1,
+        0
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        1,
+        1
+      ],
+      "neural": {
+        "rmse": 0.26097745551073476,
+        "max_absolute_error": 0.9846319868956925
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 5.308445748842393e-08,
+        "max_absolute_error": 2.086162567138672e-07
+      },
+      "random_candidates": {
+        "rmse": 0.553697511873174,
+        "max_absolute_error": 1.32870414853096
+      },
+      "exhaustive_search": {
+        "rmse": 5.308445748842393e-08,
+        "max_absolute_error": 2.086162567138672e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 5.308445748842393e-08,
+        "max_absolute_error": 2.086162567138672e-07
+      },
+      "latent_support_rmse": 3.873491394301709e-08,
+      "random_support_rmse": 0.39606764912605286,
+      "search_support_rmse": 3.873491394301709e-08
+    },
+    {
+      "sequence": [
+        1,
+        1,
+        0
+      ],
+      "replicate": 3,
+      "latent_sequence": [
+        1,
+        0,
+        1
+      ],
+      "random_sequence": [
+        1,
+        0,
+        1
+      ],
+      "searched_sequence": [
+        1,
+        1,
+        0
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.6115487610833783,
+        "max_absolute_error": 1.798637330532074
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.1091704561069567,
+        "max_absolute_error": 0.4309930205345154
+      },
+      "random_candidates": {
+        "rmse": 0.1091704561069567,
+        "max_absolute_error": 0.4309930205345154
+      },
+      "exhaustive_search": {
+        "rmse": 5.190438322980124e-08,
+        "max_absolute_error": 1.7881393432617188e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 5.190438322980124e-08,
+        "max_absolute_error": 1.7881393432617188e-07
+      },
+      "latent_support_rmse": 0.11519978195428848,
+      "random_support_rmse": 0.11519978195428848,
+      "search_support_rmse": 5.164545413549604e-08
+    },
+    {
+      "sequence": [
+        1,
+        1,
+        0
+      ],
+      "replicate": 4,
+      "latent_sequence": [
+        1,
+        0,
+        1
+      ],
+      "random_sequence": [
+        1,
+        0,
+        1
+      ],
+      "searched_sequence": [
+        1,
+        1,
+        0
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        1,
+        1
+      ],
+      "neural": {
+        "rmse": 0.27486436255119634,
+        "max_absolute_error": 0.9719098601490259
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.10512207022824825,
+        "max_absolute_error": 0.4364164471626282
+      },
+      "random_candidates": {
+        "rmse": 0.10512207022824825,
+        "max_absolute_error": 0.4364164471626282
+      },
+      "exhaustive_search": {
+        "rmse": 4.759969894331843e-08,
+        "max_absolute_error": 1.7881393432617188e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 4.759969894331843e-08,
+        "max_absolute_error": 1.7881393432617188e-07
+      },
+      "latent_support_rmse": 0.04650864005088806,
+      "random_support_rmse": 0.04650864005088806,
+      "search_support_rmse": 5.3336904670686636e-08
+    },
+    {
+      "sequence": [
+        1,
+        1,
+        0
+      ],
+      "replicate": 5,
+      "latent_sequence": [
+        1,
+        1,
+        0
+      ],
+      "random_sequence": [
+        1,
+        0,
+        1
+      ],
+      "searched_sequence": [
+        1,
+        1,
+        0
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        1,
+        1
+      ],
+      "neural": {
+        "rmse": 0.28844624304348176,
+        "max_absolute_error": 0.918704379349947
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 5.087823586922129e-08,
+        "max_absolute_error": 1.7881393432617188e-07
+      },
+      "random_candidates": {
+        "rmse": 0.11005411669260198,
+        "max_absolute_error": 0.4102124869823456
+      },
+      "exhaustive_search": {
+        "rmse": 5.087823586922129e-08,
+        "max_absolute_error": 1.7881393432617188e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 5.087823586922129e-08,
+        "max_absolute_error": 1.7881393432617188e-07
+      },
+      "latent_support_rmse": 4.916121909559479e-08,
+      "random_support_rmse": 0.07524645328521729,
+      "search_support_rmse": 4.916121909559479e-08
+    },
+    {
+      "sequence": [
+        1,
+        1,
+        0
+      ],
+      "replicate": 6,
+      "latent_sequence": [
+        1,
+        1,
+        0
+      ],
+      "random_sequence": [
+        1,
+        1,
+        0
+      ],
+      "searched_sequence": [
+        1,
+        1,
+        0
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.6786682734466881,
+        "max_absolute_error": 1.8046327829360962
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 5.301459824586331e-08,
+        "max_absolute_error": 1.7881393432617188e-07
+      },
+      "random_candidates": {
+        "rmse": 5.301459824586331e-08,
+        "max_absolute_error": 1.7881393432617188e-07
+      },
+      "exhaustive_search": {
+        "rmse": 5.301459824586331e-08,
+        "max_absolute_error": 1.7881393432617188e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 5.301459824586331e-08,
+        "max_absolute_error": 1.7881393432617188e-07
+      },
+      "latent_support_rmse": 3.812015592075113e-08,
+      "random_support_rmse": 3.812015592075113e-08,
+      "search_support_rmse": 3.812015592075113e-08
+    },
+    {
+      "sequence": [
+        1,
+        1,
+        0
+      ],
+      "replicate": 7,
+      "latent_sequence": [
+        1,
+        1,
+        0
+      ],
+      "random_sequence": [
+        2,
+        2,
+        1
+      ],
+      "searched_sequence": [
+        1,
+        1,
+        0
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        0,
+        1,
+        1
+      ],
+      "neural": {
+        "rmse": 0.26407827736650696,
+        "max_absolute_error": 0.9814212191849947
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 5.425731113417489e-08,
+        "max_absolute_error": 1.7881393432617188e-07
+      },
+      "random_candidates": {
+        "rmse": 0.4781480470443206,
+        "max_absolute_error": 1.0370278991758823
+      },
+      "exhaustive_search": {
+        "rmse": 5.425731113417489e-08,
+        "max_absolute_error": 1.7881393432617188e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 5.425731113417489e-08,
+        "max_absolute_error": 1.7881393432617188e-07
+      },
+      "latent_support_rmse": 4.888611826459055e-08,
+      "random_support_rmse": 0.3284977972507477,
+      "search_support_rmse": 4.888611826459055e-08
+    },
+    {
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "replicate": 0,
+      "latent_sequence": [
+        1,
+        2,
+        1
+      ],
+      "random_sequence": [
+        1,
+        1,
+        2
+      ],
+      "searched_sequence": [
+        1,
+        2,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        1,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.4840685018253929,
+        "max_absolute_error": 1.2229325473308563
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 7.015910424072635e-08,
+        "max_absolute_error": 5.364418029785156e-07
+      },
+      "random_candidates": {
+        "rmse": 0.10064660806373003,
+        "max_absolute_error": 0.7286648750305176
+      },
+      "exhaustive_search": {
+        "rmse": 7.015910424072635e-08,
+        "max_absolute_error": 5.364418029785156e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 7.015910424072635e-08,
+        "max_absolute_error": 5.364418029785156e-07
+      },
+      "latent_support_rmse": 7.922821509964706e-08,
+      "random_support_rmse": 0.07540944218635559,
+      "search_support_rmse": 7.922821509964706e-08
+    },
+    {
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "replicate": 1,
+      "latent_sequence": [
+        1,
+        2,
+        1
+      ],
+      "random_sequence": [
+        2,
+        0,
+        2
+      ],
+      "searched_sequence": [
+        1,
+        2,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        1,
+        1,
+        1
+      ],
+      "neural": {
+        "rmse": 0.2362486319491946,
+        "max_absolute_error": 1.374992847442627
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 6.865736417834652e-08,
+        "max_absolute_error": 3.0314549803733826e-07
+      },
+      "random_candidates": {
+        "rmse": 0.11863407531055634,
+        "max_absolute_error": 0.7016267776489258
+      },
+      "exhaustive_search": {
+        "rmse": 6.865736417834652e-08,
+        "max_absolute_error": 3.0314549803733826e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 6.865736417834652e-08,
+        "max_absolute_error": 3.0314549803733826e-07
+      },
+      "latent_support_rmse": 6.0435702664563e-08,
+      "random_support_rmse": 0.0753827840089798,
+      "search_support_rmse": 6.0435702664563e-08
+    },
+    {
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "replicate": 2,
+      "latent_sequence": [
+        1,
+        2,
+        1
+      ],
+      "random_sequence": [
+        2,
+        1,
+        1
+      ],
+      "searched_sequence": [
+        1,
+        2,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        1,
+        1,
+        1
+      ],
+      "neural": {
+        "rmse": 0.2484652071965159,
+        "max_absolute_error": 1.2606768012046814
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 6.146212667278231e-08,
+        "max_absolute_error": 2.7497299015522003e-07
+      },
+      "random_candidates": {
+        "rmse": 0.12022022550870902,
+        "max_absolute_error": 0.7393418038263917
+      },
+      "exhaustive_search": {
+        "rmse": 6.146212667278231e-08,
+        "max_absolute_error": 2.7497299015522003e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 6.146212667278231e-08,
+        "max_absolute_error": 2.7497299015522003e-07
+      },
+      "latent_support_rmse": 5.650606027529648e-08,
+      "random_support_rmse": 0.11181553453207016,
+      "search_support_rmse": 5.650606027529648e-08
+    },
+    {
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "replicate": 3,
+      "latent_sequence": [
+        1,
+        2,
+        1
+      ],
+      "random_sequence": [
+        1,
+        2,
+        1
+      ],
+      "searched_sequence": [
+        1,
+        2,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        1,
+        1,
+        1
+      ],
+      "neural": {
+        "rmse": 0.24413608432911155,
+        "max_absolute_error": 1.4775105118751526
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 6.638155036011018e-08,
+        "max_absolute_error": 2.980232238769531e-07
+      },
+      "random_candidates": {
+        "rmse": 6.638155036011018e-08,
+        "max_absolute_error": 2.980232238769531e-07
+      },
+      "exhaustive_search": {
+        "rmse": 6.638155036011018e-08,
+        "max_absolute_error": 2.980232238769531e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 6.638155036011018e-08,
+        "max_absolute_error": 2.980232238769531e-07
+      },
+      "latent_support_rmse": 6.326741441853301e-08,
+      "random_support_rmse": 6.326741441853301e-08,
+      "search_support_rmse": 6.326741441853301e-08
+    },
+    {
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "replicate": 4,
+      "latent_sequence": [
+        1,
+        2,
+        1
+      ],
+      "random_sequence": [
+        2,
+        2,
+        1
+      ],
+      "searched_sequence": [
+        1,
+        2,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.21903863102789645,
+        "max_absolute_error": 0.8988404208794236
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 6.186226092693841e-08,
+        "max_absolute_error": 2.4959444999694824e-07
+      },
+      "random_candidates": {
+        "rmse": 0.10339518281100997,
+        "max_absolute_error": 0.7416122914291918
+      },
+      "exhaustive_search": {
+        "rmse": 6.186226092693841e-08,
+        "max_absolute_error": 2.4959444999694824e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 6.186226092693841e-08,
+        "max_absolute_error": 2.4959444999694824e-07
+      },
+      "latent_support_rmse": 9.001433909361367e-08,
+      "random_support_rmse": 0.03181189298629761,
+      "search_support_rmse": 9.001433909361367e-08
+    },
+    {
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "replicate": 5,
+      "latent_sequence": [
+        1,
+        2,
+        1
+      ],
+      "random_sequence": [
+        1,
+        2,
+        1
+      ],
+      "searched_sequence": [
+        1,
+        2,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        1,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.4903760533200197,
+        "max_absolute_error": 1.1990797817707062
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 6.034974297758174e-08,
+        "max_absolute_error": 2.812594175338745e-07
+      },
+      "random_candidates": {
+        "rmse": 6.034974297758174e-08,
+        "max_absolute_error": 2.812594175338745e-07
+      },
+      "exhaustive_search": {
+        "rmse": 6.034974297758174e-08,
+        "max_absolute_error": 2.812594175338745e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 6.034974297758174e-08,
+        "max_absolute_error": 2.812594175338745e-07
+      },
+      "latent_support_rmse": 4.465419323196329e-08,
+      "random_support_rmse": 4.465419323196329e-08,
+      "search_support_rmse": 4.465419323196329e-08
+    },
+    {
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "replicate": 6,
+      "latent_sequence": [
+        1,
+        2,
+        1
+      ],
+      "random_sequence": [
+        1,
+        2,
+        2
+      ],
+      "searched_sequence": [
+        1,
+        2,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        1,
+        1,
+        1
+      ],
+      "neural": {
+        "rmse": 0.2459474483665364,
+        "max_absolute_error": 1.838459074497223
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 6.312240437814546e-08,
+        "max_absolute_error": 3.5762786865234375e-07
+      },
+      "random_candidates": {
+        "rmse": 0.1202638111116215,
+        "max_absolute_error": 0.9008792638778687
+      },
+      "exhaustive_search": {
+        "rmse": 6.312240437814546e-08,
+        "max_absolute_error": 3.5762786865234375e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 6.312240437814546e-08,
+        "max_absolute_error": 3.5762786865234375e-07
+      },
+      "latent_support_rmse": 5.488587717650262e-08,
+      "random_support_rmse": 0.058902621269226074,
+      "search_support_rmse": 5.488587717650262e-08
+    },
+    {
+      "sequence": [
+        1,
+        2,
+        1
+      ],
+      "replicate": 7,
+      "latent_sequence": [
+        1,
+        2,
+        1
+      ],
+      "random_sequence": [
+        0,
+        2,
+        1
+      ],
+      "searched_sequence": [
+        1,
+        2,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        1,
+        1,
+        1
+      ],
+      "neural": {
+        "rmse": 0.28553822137648877,
+        "max_absolute_error": 1.766543209552765
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 6.706076037432704e-08,
+        "max_absolute_error": 3.1385570764541626e-07
+      },
+      "random_candidates": {
+        "rmse": 0.2316885040002555,
+        "max_absolute_error": 0.9204302048310637
+      },
+      "exhaustive_search": {
+        "rmse": 6.706076037432704e-08,
+        "max_absolute_error": 3.1385570764541626e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 6.706076037432704e-08,
+        "max_absolute_error": 3.1385570764541626e-07
+      },
+      "latent_support_rmse": 6.108619032829665e-08,
+      "random_support_rmse": 0.2170405238866806,
+      "search_support_rmse": 6.108619032829665e-08
+    },
+    {
+      "sequence": [
+        2,
+        0,
+        2
+      ],
+      "replicate": 0,
+      "latent_sequence": [
+        1,
+        2,
+        2
+      ],
+      "random_sequence": [
+        0,
+        2,
+        2
+      ],
+      "searched_sequence": [
+        2,
+        0,
+        2
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        2,
+        2
+      ],
+      "neural": {
+        "rmse": 0.02476588617195356,
+        "max_absolute_error": 0.04580815485678613
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.021576033524806394,
+        "max_absolute_error": 0.04643702204339206
+      },
+      "random_candidates": {
+        "rmse": 0.009940514585072306,
+        "max_absolute_error": 0.02873159060254693
+      },
+      "exhaustive_search": {
+        "rmse": 1.5788360443370904e-07,
+        "max_absolute_error": 1.0654330253601074e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.5788360443370904e-07,
+        "max_absolute_error": 1.0654330253601074e-06
+      },
+      "latent_support_rmse": 0.022132638841867447,
+      "random_support_rmse": 0.008868257515132427,
+      "search_support_rmse": 1.5572616973713593e-07
+    },
+    {
+      "sequence": [
+        2,
+        0,
+        2
+      ],
+      "replicate": 1,
+      "latent_sequence": [
+        0,
+        2,
+        2
+      ],
+      "random_sequence": [
+        0,
+        2,
+        2
+      ],
+      "searched_sequence": [
+        2,
+        0,
+        2
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        2,
+        2
+      ],
+      "neural": {
+        "rmse": 0.023965048162854257,
+        "max_absolute_error": 0.045806550886482
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.00963082516455401,
+        "max_absolute_error": 0.028726402670145035
+      },
+      "random_candidates": {
+        "rmse": 0.00963082516455401,
+        "max_absolute_error": 0.028726402670145035
+      },
+      "exhaustive_search": {
+        "rmse": 1.633667825571293e-07,
+        "max_absolute_error": 9.781215339899063e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.633667825571293e-07,
+        "max_absolute_error": 9.781215339899063e-07
+      },
+      "latent_support_rmse": 0.013577180914580822,
+      "random_support_rmse": 0.013577180914580822,
+      "search_support_rmse": 1.228532795494175e-07
+    },
+    {
+      "sequence": [
+        2,
+        0,
+        2
+      ],
+      "replicate": 2,
+      "latent_sequence": [
+        2,
+        2,
+        2
+      ],
+      "random_sequence": [
+        0,
+        2,
+        2
+      ],
+      "searched_sequence": [
+        2,
+        0,
+        2
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        1,
+        2,
+        2
+      ],
+      "neural": {
+        "rmse": 0.022246804410983267,
+        "max_absolute_error": 0.04628532356582582
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.025157223308793986,
+        "max_absolute_error": 0.045807983027771115
+      },
+      "random_candidates": {
+        "rmse": 0.010365598837131897,
+        "max_absolute_error": 0.028731850907206535
+      },
+      "exhaustive_search": {
+        "rmse": 1.4550920570967415e-07,
+        "max_absolute_error": 8.89413058757782e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.4550920570967415e-07,
+        "max_absolute_error": 8.89413058757782e-07
+      },
+      "latent_support_rmse": 0.023125238716602325,
+      "random_support_rmse": 0.0071390303783118725,
+      "search_support_rmse": 1.3519128572170303e-07
+    },
+    {
+      "sequence": [
+        2,
+        0,
+        2
+      ],
+      "replicate": 3,
+      "latent_sequence": [
+        2,
+        2,
+        2
+      ],
+      "random_sequence": [
+        2,
+        2,
+        2
+      ],
+      "searched_sequence": [
+        2,
+        0,
+        2
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        1,
+        2,
+        2
+      ],
+      "neural": {
+        "rmse": 0.022400831837633056,
+        "max_absolute_error": 0.04628915386274457
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.02527715052781483,
+        "max_absolute_error": 0.04580799420364201
+      },
+      "random_candidates": {
+        "rmse": 0.02527715052781483,
+        "max_absolute_error": 0.04580799420364201
+      },
+      "exhaustive_search": {
+        "rmse": 1.500581785648669e-07,
+        "max_absolute_error": 8.747447282075882e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.500581785648669e-07,
+        "max_absolute_error": 8.747447282075882e-07
+      },
+      "latent_support_rmse": 0.023098908364772797,
+      "random_support_rmse": 0.023098908364772797,
+      "search_support_rmse": 1.1083038486958685e-07
+    },
+    {
+      "sequence": [
+        2,
+        0,
+        2
+      ],
+      "replicate": 4,
+      "latent_sequence": [
+        2,
+        2,
+        2
+      ],
+      "random_sequence": [
+        2,
+        2,
+        2
+      ],
+      "searched_sequence": [
+        2,
+        0,
+        2
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        1,
+        2,
+        2
+      ],
+      "neural": {
+        "rmse": 0.021511672251358513,
+        "max_absolute_error": 0.04590549459680915
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.02491708085281057,
+        "max_absolute_error": 0.04580789478495717
+      },
+      "random_candidates": {
+        "rmse": 0.02491708085281057,
+        "max_absolute_error": 0.04580789478495717
+      },
+      "exhaustive_search": {
+        "rmse": 1.5822961437850666e-07,
+        "max_absolute_error": 1.0775402188301086e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.5822961437850666e-07,
+        "max_absolute_error": 1.0775402188301086e-06
+      },
+      "latent_support_rmse": 0.01936444081366062,
+      "random_support_rmse": 0.01936444081366062,
+      "search_support_rmse": 1.1391350795975086e-07
+    },
+    {
+      "sequence": [
+        2,
+        0,
+        2
+      ],
+      "replicate": 5,
+      "latent_sequence": [
+        0,
+        2,
+        2
+      ],
+      "random_sequence": [
+        2,
+        0,
+        2
+      ],
+      "searched_sequence": [
+        2,
+        0,
+        2
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        1,
+        2,
+        2
+      ],
+      "neural": {
+        "rmse": 0.023730972588845888,
+        "max_absolute_error": 0.04654559725895524
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.01092100767320838,
+        "max_absolute_error": 0.028730925172567368
+      },
+      "random_candidates": {
+        "rmse": 1.6292951078365827e-07,
+        "max_absolute_error": 9.862706065177917e-07
+      },
+      "exhaustive_search": {
+        "rmse": 1.6292951078365827e-07,
+        "max_absolute_error": 9.862706065177917e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.6292951078365827e-07,
+        "max_absolute_error": 9.862706065177917e-07
+      },
+      "latent_support_rmse": 0.014695363119244576,
+      "random_support_rmse": 1.3240324392427283e-07,
+      "search_support_rmse": 1.3240324392427283e-07
+    },
+    {
+      "sequence": [
+        2,
+        0,
+        2
+      ],
+      "replicate": 6,
+      "latent_sequence": [
+        0,
+        2,
+        2
+      ],
+      "random_sequence": [
+        2,
+        2,
+        1
+      ],
+      "searched_sequence": [
+        2,
+        0,
+        2
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        2,
+        2
+      ],
+      "neural": {
+        "rmse": 0.02545282820569678,
+        "max_absolute_error": 0.045807886170223355
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.010337918106688918,
+        "max_absolute_error": 0.028722346294671297
+      },
+      "random_candidates": {
+        "rmse": 0.03913109813289243,
+        "max_absolute_error": 0.09585044905543327
+      },
+      "exhaustive_search": {
+        "rmse": 1.734363302770645e-07,
+        "max_absolute_error": 1.0491348803043365e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.734363302770645e-07,
+        "max_absolute_error": 1.0491348803043365e-06
+      },
+      "latent_support_rmse": 0.013771169818937778,
+      "random_support_rmse": 0.04281536117196083,
+      "search_support_rmse": 1.395389404024172e-07
+    },
+    {
+      "sequence": [
+        2,
+        0,
+        2
+      ],
+      "replicate": 7,
+      "latent_sequence": [
+        0,
+        2,
+        2
+      ],
+      "random_sequence": [
+        0,
+        2,
+        2
+      ],
+      "searched_sequence": [
+        2,
+        0,
+        2
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        1,
+        2,
+        2
+      ],
+      "neural": {
+        "rmse": 0.022771950929903948,
+        "max_absolute_error": 0.04640730726532638
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.009939322045781658,
+        "max_absolute_error": 0.02873167721554637
+      },
+      "random_candidates": {
+        "rmse": 0.009939322045781658,
+        "max_absolute_error": 0.02873167721554637
+      },
+      "exhaustive_search": {
+        "rmse": 1.677531946623614e-07,
+        "max_absolute_error": 1.0237563401460648e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.677531946623614e-07,
+        "max_absolute_error": 1.0237563401460648e-06
+      },
+      "latent_support_rmse": 0.009472128003835678,
+      "random_support_rmse": 0.009472128003835678,
+      "search_support_rmse": 1.3890820582673769e-07
+    },
+    {
+      "sequence": [
+        2,
+        1,
+        0
+      ],
+      "replicate": 0,
+      "latent_sequence": [
+        2,
+        1,
+        0
+      ],
+      "random_sequence": [
+        2,
+        1,
+        0
+      ],
+      "searched_sequence": [
+        2,
+        1,
+        0
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.16426199668036814,
+        "max_absolute_error": 0.9859817833639681
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 2.1331609528200983e-07,
+        "max_absolute_error": 1.6391277313232422e-06
+      },
+      "random_candidates": {
+        "rmse": 2.1331609528200983e-07,
+        "max_absolute_error": 1.6391277313232422e-06
+      },
+      "exhaustive_search": {
+        "rmse": 2.1331609528200983e-07,
+        "max_absolute_error": 1.6391277313232422e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 2.1331609528200983e-07,
+        "max_absolute_error": 1.6391277313232422e-06
+      },
+      "latent_support_rmse": 4.020194808163069e-07,
+      "random_support_rmse": 4.020194808163069e-07,
+      "search_support_rmse": 4.020194808163069e-07
+    },
+    {
+      "sequence": [
+        2,
+        1,
+        0
+      ],
+      "replicate": 1,
+      "latent_sequence": [
+        2,
+        1,
+        0
+      ],
+      "random_sequence": [
+        0,
+        2,
+        1
+      ],
+      "searched_sequence": [
+        2,
+        1,
+        0
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.13161202726722843,
+        "max_absolute_error": 0.9102159440517426
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 2.409660198528738e-07,
+        "max_absolute_error": 2.6151537895202637e-06
+      },
+      "random_candidates": {
+        "rmse": 0.24991318357437012,
+        "max_absolute_error": 0.9687532093375921
+      },
+      "exhaustive_search": {
+        "rmse": 2.409660198528738e-07,
+        "max_absolute_error": 2.6151537895202637e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 2.409660198528738e-07,
+        "max_absolute_error": 2.6151537895202637e-06
+      },
+      "latent_support_rmse": 2.632590394568979e-07,
+      "random_support_rmse": 0.22988168895244598,
+      "search_support_rmse": 2.632590394568979e-07
+    },
+    {
+      "sequence": [
+        2,
+        1,
+        0
+      ],
+      "replicate": 2,
+      "latent_sequence": [
+        2,
+        1,
+        0
+      ],
+      "random_sequence": [
+        2,
+        1,
+        0
+      ],
+      "searched_sequence": [
+        2,
+        1,
+        0
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.11797042928816866,
+        "max_absolute_error": 0.9024685397744179
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 2.2576484778918164e-07,
+        "max_absolute_error": 1.300126314163208e-06
+      },
+      "random_candidates": {
+        "rmse": 2.2576484778918164e-07,
+        "max_absolute_error": 1.300126314163208e-06
+      },
+      "exhaustive_search": {
+        "rmse": 2.2576484778918164e-07,
+        "max_absolute_error": 1.300126314163208e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 2.2576484778918164e-07,
+        "max_absolute_error": 1.300126314163208e-06
+      },
+      "latent_support_rmse": 1.4342560916702496e-07,
+      "random_support_rmse": 1.4342560916702496e-07,
+      "search_support_rmse": 1.4342560916702496e-07
+    },
+    {
+      "sequence": [
+        2,
+        1,
+        0
+      ],
+      "replicate": 3,
+      "latent_sequence": [
+        0,
+        2,
+        1
+      ],
+      "random_sequence": [
+        2,
+        0,
+        1
+      ],
+      "searched_sequence": [
+        2,
+        1,
+        0
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.13309529483551746,
+        "max_absolute_error": 0.9175872839987278
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.23300063650940345,
+        "max_absolute_error": 0.9366333819925785
+      },
+      "random_candidates": {
+        "rmse": 0.13309529483551746,
+        "max_absolute_error": 0.9175872839987278
+      },
+      "exhaustive_search": {
+        "rmse": 2.4546178890835327e-07,
+        "max_absolute_error": 1.4677643775939941e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 2.4546178890835327e-07,
+        "max_absolute_error": 1.4677643775939941e-06
+      },
+      "latent_support_rmse": 0.08507926762104034,
+      "random_support_rmse": 0.03507628291845322,
+      "search_support_rmse": 1.365740303072016e-07
+    },
+    {
+      "sequence": [
+        2,
+        1,
+        0
+      ],
+      "replicate": 4,
+      "latent_sequence": [
+        2,
+        1,
+        0
+      ],
+      "random_sequence": [
+        0,
+        2,
+        1
+      ],
+      "searched_sequence": [
+        2,
+        1,
+        0
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.14496239949178072,
+        "max_absolute_error": 0.8365038931369781
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 2.031762966534605e-07,
+        "max_absolute_error": 1.2516975402832031e-06
+      },
+      "random_candidates": {
+        "rmse": 0.26639224152225327,
+        "max_absolute_error": 0.9493995681405067
+      },
+      "exhaustive_search": {
+        "rmse": 2.031762966534605e-07,
+        "max_absolute_error": 1.2516975402832031e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 2.031762966534605e-07,
+        "max_absolute_error": 1.2516975402832031e-06
+      },
+      "latent_support_rmse": 3.457199397871591e-07,
+      "random_support_rmse": 0.18423166871070862,
+      "search_support_rmse": 3.457199397871591e-07
+    },
+    {
+      "sequence": [
+        2,
+        1,
+        0
+      ],
+      "replicate": 5,
+      "latent_sequence": [
+        2,
+        0,
+        1
+      ],
+      "random_sequence": [
+        2,
+        0,
+        1
+      ],
+      "searched_sequence": [
+        2,
+        1,
+        0
+      ],
+      "latent_exact_tokens": false,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.14116661605632314,
+        "max_absolute_error": 0.8541647046804428
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 0.14116661605632314,
+        "max_absolute_error": 0.8541647046804428
+      },
+      "random_candidates": {
+        "rmse": 0.14116661605632314,
+        "max_absolute_error": 0.8541647046804428
+      },
+      "exhaustive_search": {
+        "rmse": 2.0440536130656083e-07,
+        "max_absolute_error": 8.651986718177795e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 2.0440536130656083e-07,
+        "max_absolute_error": 8.651986718177795e-07
+      },
+      "latent_support_rmse": 0.08817298710346222,
+      "random_support_rmse": 0.08817298710346222,
+      "search_support_rmse": 1.6367704347430845e-07
+    },
+    {
+      "sequence": [
+        2,
+        1,
+        0
+      ],
+      "replicate": 6,
+      "latent_sequence": [
+        2,
+        1,
+        0
+      ],
+      "random_sequence": [
+        0,
+        2,
+        1
+      ],
+      "searched_sequence": [
+        2,
+        1,
+        0
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.1310694120874369,
+        "max_absolute_error": 0.8589442223310471
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 2.3186994166789556e-07,
+        "max_absolute_error": 1.5310943126678467e-06
+      },
+      "random_candidates": {
+        "rmse": 0.25820817018390557,
+        "max_absolute_error": 0.9424211047589779
+      },
+      "exhaustive_search": {
+        "rmse": 2.3186994166789556e-07,
+        "max_absolute_error": 1.5310943126678467e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 2.3186994166789556e-07,
+        "max_absolute_error": 1.5310943126678467e-06
+      },
+      "latent_support_rmse": 2.0240381104486005e-07,
+      "random_support_rmse": 0.35742905735969543,
+      "search_support_rmse": 2.0240381104486005e-07
+    },
+    {
+      "sequence": [
+        2,
+        1,
+        0
+      ],
+      "replicate": 7,
+      "latent_sequence": [
+        2,
+        1,
+        0
+      ],
+      "random_sequence": [
+        2,
+        1,
+        0
+      ],
+      "searched_sequence": [
+        2,
+        1,
+        0
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.13745209336777953,
+        "max_absolute_error": 0.8348017930984497
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 2.158285884765684e-07,
+        "max_absolute_error": 1.3974495232105255e-06
+      },
+      "random_candidates": {
+        "rmse": 2.158285884765684e-07,
+        "max_absolute_error": 1.3974495232105255e-06
+      },
+      "exhaustive_search": {
+        "rmse": 2.158285884765684e-07,
+        "max_absolute_error": 1.3974495232105255e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 2.158285884765684e-07,
+        "max_absolute_error": 1.3974495232105255e-06
+      },
+      "latent_support_rmse": 1.6872527908162738e-07,
+      "random_support_rmse": 1.6872527908162738e-07,
+      "search_support_rmse": 1.6872527908162738e-07
+    },
+    {
+      "sequence": [
+        2,
+        1,
+        1
+      ],
+      "replicate": 0,
+      "latent_sequence": [
+        2,
+        1,
+        1
+      ],
+      "random_sequence": [
+        2,
+        1,
+        1
+      ],
+      "searched_sequence": [
+        2,
+        1,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        1,
+        1,
+        1
+      ],
+      "neural": {
+        "rmse": 0.2971552445800107,
+        "max_absolute_error": 1.8865136504173279
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 7.945101203148546e-08,
+        "max_absolute_error": 6.582122296094894e-07
+      },
+      "random_candidates": {
+        "rmse": 7.945101203148546e-08,
+        "max_absolute_error": 6.582122296094894e-07
+      },
+      "exhaustive_search": {
+        "rmse": 7.945101203148546e-08,
+        "max_absolute_error": 6.582122296094894e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 7.945101203148546e-08,
+        "max_absolute_error": 6.582122296094894e-07
+      },
+      "latent_support_rmse": 2.9441743265579134e-08,
+      "random_support_rmse": 2.9441743265579134e-08,
+      "search_support_rmse": 2.9441743265579134e-08
+    },
+    {
+      "sequence": [
+        2,
+        1,
+        1
+      ],
+      "replicate": 1,
+      "latent_sequence": [
+        2,
+        1,
+        1
+      ],
+      "random_sequence": [
+        2,
+        2,
+        1
+      ],
+      "searched_sequence": [
+        2,
+        1,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        1,
+        1,
+        1
+      ],
+      "neural": {
+        "rmse": 0.2470050249831115,
+        "max_absolute_error": 1.410569965839386
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 6.914937551171013e-08,
+        "max_absolute_error": 4.877801984548569e-07
+      },
+      "random_candidates": {
+        "rmse": 0.1284427931788299,
+        "max_absolute_error": 0.8041902394033968
+      },
+      "exhaustive_search": {
+        "rmse": 6.914937551171013e-08,
+        "max_absolute_error": 4.877801984548569e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 6.914937551171013e-08,
+        "max_absolute_error": 4.877801984548569e-07
+      },
+      "latent_support_rmse": 3.7646163519866604e-08,
+      "random_support_rmse": 0.08135870844125748,
+      "search_support_rmse": 3.7646163519866604e-08
+    },
+    {
+      "sequence": [
+        2,
+        1,
+        1
+      ],
+      "replicate": 2,
+      "latent_sequence": [
+        2,
+        1,
+        1
+      ],
+      "random_sequence": [
+        2,
+        1,
+        1
+      ],
+      "searched_sequence": [
+        2,
+        1,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        1,
+        1,
+        1
+      ],
+      "neural": {
+        "rmse": 0.2822565231193714,
+        "max_absolute_error": 1.803866446018219
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 7.985596620715476e-08,
+        "max_absolute_error": 1.1920928955078125e-06
+      },
+      "random_candidates": {
+        "rmse": 7.985596620715476e-08,
+        "max_absolute_error": 1.1920928955078125e-06
+      },
+      "exhaustive_search": {
+        "rmse": 7.985596620715476e-08,
+        "max_absolute_error": 1.1920928955078125e-06
+      },
+      "explicit_correct_sequence": {
+        "rmse": 7.985596620715476e-08,
+        "max_absolute_error": 1.1920928955078125e-06
+      },
+      "latent_support_rmse": 3.8054420059552285e-08,
+      "random_support_rmse": 3.8054420059552285e-08,
+      "search_support_rmse": 3.8054420059552285e-08
+    },
+    {
+      "sequence": [
+        2,
+        1,
+        1
+      ],
+      "replicate": 3,
+      "latent_sequence": [
+        2,
+        1,
+        1
+      ],
+      "random_sequence": [
+        2,
+        2,
+        0
+      ],
+      "searched_sequence": [
+        2,
+        1,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        1,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.4884364389622279,
+        "max_absolute_error": 1.2373208701610565
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 6.816478202644175e-08,
+        "max_absolute_error": 7.152557373046875e-07
+      },
+      "random_candidates": {
+        "rmse": 0.15287972609772124,
+        "max_absolute_error": 0.843577285297215
+      },
+      "exhaustive_search": {
+        "rmse": 6.816478202644175e-08,
+        "max_absolute_error": 7.152557373046875e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 6.816478202644175e-08,
+        "max_absolute_error": 7.152557373046875e-07
+      },
+      "latent_support_rmse": 4.103674200450769e-08,
+      "random_support_rmse": 0.13093598186969757,
+      "search_support_rmse": 4.103674200450769e-08
+    },
+    {
+      "sequence": [
+        2,
+        1,
+        1
+      ],
+      "replicate": 4,
+      "latent_sequence": [
+        2,
+        1,
+        1
+      ],
+      "random_sequence": [
+        1,
+        2,
+        1
+      ],
+      "searched_sequence": [
+        2,
+        1,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.3101925357636886,
+        "max_absolute_error": 1.5240100622177124
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 6.573372445955704e-08,
+        "max_absolute_error": 4.172325134277344e-07
+      },
+      "random_candidates": {
+        "rmse": 0.12754006506118457,
+        "max_absolute_error": 0.7084591283928603
+      },
+      "exhaustive_search": {
+        "rmse": 6.573372445955704e-08,
+        "max_absolute_error": 4.172325134277344e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 6.573372445955704e-08,
+        "max_absolute_error": 4.172325134277344e-07
+      },
+      "latent_support_rmse": 1.0573642583722176e-07,
+      "random_support_rmse": 0.134060800075531,
+      "search_support_rmse": 1.0573642583722176e-07
+    },
+    {
+      "sequence": [
+        2,
+        1,
+        1
+      ],
+      "replicate": 5,
+      "latent_sequence": [
+        2,
+        1,
+        1
+      ],
+      "random_sequence": [
+        2,
+        1,
+        1
+      ],
+      "searched_sequence": [
+        2,
+        1,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        1,
+        1,
+        1
+      ],
+      "neural": {
+        "rmse": 0.2614812278545198,
+        "max_absolute_error": 1.7639451622962952
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 6.915150217029886e-08,
+        "max_absolute_error": 5.313195288181305e-07
+      },
+      "random_candidates": {
+        "rmse": 6.915150217029886e-08,
+        "max_absolute_error": 5.313195288181305e-07
+      },
+      "exhaustive_search": {
+        "rmse": 6.915150217029886e-08,
+        "max_absolute_error": 5.313195288181305e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 6.915150217029886e-08,
+        "max_absolute_error": 5.313195288181305e-07
+      },
+      "latent_support_rmse": 7.536956303511033e-08,
+      "random_support_rmse": 7.536956303511033e-08,
+      "search_support_rmse": 7.536956303511033e-08
+    },
+    {
+      "sequence": [
+        2,
+        1,
+        1
+      ],
+      "replicate": 6,
+      "latent_sequence": [
+        2,
+        1,
+        1
+      ],
+      "random_sequence": [
+        2,
+        1,
+        1
+      ],
+      "searched_sequence": [
+        2,
+        1,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        1,
+        1,
+        1
+      ],
+      "neural": {
+        "rmse": 0.2577375625047646,
+        "max_absolute_error": 1.49708890914917
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 5.6952018981336796e-08,
+        "max_absolute_error": 3.9208680391311646e-07
+      },
+      "random_candidates": {
+        "rmse": 5.6952018981336796e-08,
+        "max_absolute_error": 3.9208680391311646e-07
+      },
+      "exhaustive_search": {
+        "rmse": 5.6952018981336796e-08,
+        "max_absolute_error": 3.9208680391311646e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 5.6952018981336796e-08,
+        "max_absolute_error": 3.9208680391311646e-07
+      },
+      "latent_support_rmse": 5.3150934320456145e-08,
+      "random_support_rmse": 5.3150934320456145e-08,
+      "search_support_rmse": 5.3150934320456145e-08
+    },
+    {
+      "sequence": [
+        2,
+        1,
+        1
+      ],
+      "replicate": 7,
+      "latent_sequence": [
+        2,
+        1,
+        1
+      ],
+      "random_sequence": [
+        1,
+        2,
+        1
+      ],
+      "searched_sequence": [
+        2,
+        1,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.2815244492080227,
+        "max_absolute_error": 1.518762469291687
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 6.43850264488482e-08,
+        "max_absolute_error": 4.172325134277344e-07
+      },
+      "random_candidates": {
+        "rmse": 0.11920992329825028,
+        "max_absolute_error": 0.7226415476761758
+      },
+      "exhaustive_search": {
+        "rmse": 6.43850264488482e-08,
+        "max_absolute_error": 4.172325134277344e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 6.43850264488482e-08,
+        "max_absolute_error": 4.172325134277344e-07
+      },
+      "latent_support_rmse": 1.3409255927854247e-07,
+      "random_support_rmse": 0.07043410837650299,
+      "search_support_rmse": 1.3409255927854247e-07
+    },
+    {
+      "sequence": [
+        2,
+        1,
+        2
+      ],
+      "replicate": 0,
+      "latent_sequence": [
+        2,
+        1,
+        2
+      ],
+      "random_sequence": [
+        1,
+        2,
+        2
+      ],
+      "searched_sequence": [
+        2,
+        1,
+        2
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        2,
+        2
+      ],
+      "neural": {
+        "rmse": 0.05518013165106047,
+        "max_absolute_error": 0.4375520348548889
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 1.1362060861318227e-07,
+        "max_absolute_error": 5.364418029785156e-07
+      },
+      "random_candidates": {
+        "rmse": 0.05492865429004739,
+        "max_absolute_error": 0.4374766945838928
+      },
+      "exhaustive_search": {
+        "rmse": 1.1362060861318227e-07,
+        "max_absolute_error": 5.364418029785156e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.1362060861318227e-07,
+        "max_absolute_error": 5.364418029785156e-07
+      },
+      "latent_support_rmse": 1.1250515541405548e-07,
+      "random_support_rmse": 0.044806137681007385,
+      "search_support_rmse": 1.1250515541405548e-07
+    },
+    {
+      "sequence": [
+        2,
+        1,
+        2
+      ],
+      "replicate": 1,
+      "latent_sequence": [
+        2,
+        1,
+        2
+      ],
+      "random_sequence": [
+        1,
+        2,
+        2
+      ],
+      "searched_sequence": [
+        2,
+        1,
+        2
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        1,
+        2,
+        2
+      ],
+      "neural": {
+        "rmse": 0.06358986414949964,
+        "max_absolute_error": 0.8307235240936279
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 1.2877207840460564e-07,
+        "max_absolute_error": 9.5367431640625e-07
+      },
+      "random_candidates": {
+        "rmse": 0.06358986414949964,
+        "max_absolute_error": 0.8307235240936279
+      },
+      "exhaustive_search": {
+        "rmse": 1.2877207840460564e-07,
+        "max_absolute_error": 9.5367431640625e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.2877207840460564e-07,
+        "max_absolute_error": 9.5367431640625e-07
+      },
+      "latent_support_rmse": 9.641241405233814e-08,
+      "random_support_rmse": 0.05423542112112045,
+      "search_support_rmse": 9.641241405233814e-08
+    },
+    {
+      "sequence": [
+        2,
+        1,
+        2
+      ],
+      "replicate": 2,
+      "latent_sequence": [
+        2,
+        1,
+        2
+      ],
+      "random_sequence": [
+        0,
+        2,
+        2
+      ],
+      "searched_sequence": [
+        2,
+        1,
+        2
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        2,
+        2
+      ],
+      "neural": {
+        "rmse": 0.0488822469708299,
+        "max_absolute_error": 0.5133761167526245
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 1.1986192535038623e-07,
+        "max_absolute_error": 8.344650268554688e-07
+      },
+      "random_candidates": {
+        "rmse": 0.05641660015018031,
+        "max_absolute_error": 0.5245437026023865
+      },
+      "exhaustive_search": {
+        "rmse": 1.1986192535038623e-07,
+        "max_absolute_error": 8.344650268554688e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.1986192535038623e-07,
+        "max_absolute_error": 8.344650268554688e-07
+      },
+      "latent_support_rmse": 7.879451402459381e-08,
+      "random_support_rmse": 0.016685403883457184,
+      "search_support_rmse": 7.879451402459381e-08
+    },
+    {
+      "sequence": [
+        2,
+        1,
+        2
+      ],
+      "replicate": 3,
+      "latent_sequence": [
+        2,
+        1,
+        2
+      ],
+      "random_sequence": [
+        1,
+        1,
+        2
+      ],
+      "searched_sequence": [
+        2,
+        1,
+        2
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        1,
+        1,
+        2
+      ],
+      "neural": {
+        "rmse": 0.0786091057739695,
+        "max_absolute_error": 0.8094233139418066
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 1.1192117346512601e-07,
+        "max_absolute_error": 3.5762786865234375e-07
+      },
+      "random_candidates": {
+        "rmse": 0.0786091057739695,
+        "max_absolute_error": 0.8094233139418066
+      },
+      "exhaustive_search": {
+        "rmse": 1.1192117346512601e-07,
+        "max_absolute_error": 3.5762786865234375e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.1192117346512601e-07,
+        "max_absolute_error": 3.5762786865234375e-07
+      },
+      "latent_support_rmse": 1.2156525031059573e-07,
+      "random_support_rmse": 0.045344945043325424,
+      "search_support_rmse": 1.2156525031059573e-07
+    },
+    {
+      "sequence": [
+        2,
+        1,
+        2
+      ],
+      "replicate": 4,
+      "latent_sequence": [
+        2,
+        1,
+        2
+      ],
+      "random_sequence": [
+        2,
+        0,
+        2
+      ],
+      "searched_sequence": [
+        2,
+        1,
+        2
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        2,
+        2
+      ],
+      "neural": {
+        "rmse": 0.03884123775880467,
+        "max_absolute_error": 0.3436933755874634
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 1.1330146474796915e-07,
+        "max_absolute_error": 4.172325134277344e-07
+      },
+      "random_candidates": {
+        "rmse": 0.052447997372640935,
+        "max_absolute_error": 0.3869848847389221
+      },
+      "exhaustive_search": {
+        "rmse": 1.1330146474796915e-07,
+        "max_absolute_error": 4.172325134277344e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.1330146474796915e-07,
+        "max_absolute_error": 4.172325134277344e-07
+      },
+      "latent_support_rmse": 1.1428095803012184e-07,
+      "random_support_rmse": 0.051267337054014206,
+      "search_support_rmse": 1.1428095803012184e-07
+    },
+    {
+      "sequence": [
+        2,
+        1,
+        2
+      ],
+      "replicate": 5,
+      "latent_sequence": [
+        2,
+        1,
+        2
+      ],
+      "random_sequence": [
+        1,
+        2,
+        2
+      ],
+      "searched_sequence": [
+        2,
+        1,
+        2
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        1,
+        2,
+        2
+      ],
+      "neural": {
+        "rmse": 0.04683325053530234,
+        "max_absolute_error": 0.7199209332466125
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 1.1668210925840483e-07,
+        "max_absolute_error": 7.748603820800781e-07
+      },
+      "random_candidates": {
+        "rmse": 0.04683325053530234,
+        "max_absolute_error": 0.7199209332466125
+      },
+      "exhaustive_search": {
+        "rmse": 1.1668210925840483e-07,
+        "max_absolute_error": 7.748603820800781e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.1668210925840483e-07,
+        "max_absolute_error": 7.748603820800781e-07
+      },
+      "latent_support_rmse": 9.682732127203053e-08,
+      "random_support_rmse": 0.055260274559259415,
+      "search_support_rmse": 9.682732127203053e-08
+    },
+    {
+      "sequence": [
+        2,
+        1,
+        2
+      ],
+      "replicate": 6,
+      "latent_sequence": [
+        2,
+        1,
+        2
+      ],
+      "random_sequence": [
+        2,
+        2,
+        2
+      ],
+      "searched_sequence": [
+        2,
+        1,
+        2
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        2,
+        2,
+        2
+      ],
+      "neural": {
+        "rmse": 0.05445836267901882,
+        "max_absolute_error": 0.5940542221069336
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 1.1116244760805543e-07,
+        "max_absolute_error": 4.76837158203125e-07
+      },
+      "random_candidates": {
+        "rmse": 0.05445836267901882,
+        "max_absolute_error": 0.5940542221069336
+      },
+      "exhaustive_search": {
+        "rmse": 1.1116244760805543e-07,
+        "max_absolute_error": 4.76837158203125e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.1116244760805543e-07,
+        "max_absolute_error": 4.76837158203125e-07
+      },
+      "latent_support_rmse": 1.1969940771905385e-07,
+      "random_support_rmse": 0.012656573206186295,
+      "search_support_rmse": 1.1969940771905385e-07
+    },
+    {
+      "sequence": [
+        2,
+        1,
+        2
+      ],
+      "replicate": 7,
+      "latent_sequence": [
+        2,
+        1,
+        2
+      ],
+      "random_sequence": [
+        2,
+        1,
+        2
+      ],
+      "searched_sequence": [
+        2,
+        1,
+        2
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        1,
+        2,
+        2
+      ],
+      "neural": {
+        "rmse": 0.05055289808292926,
+        "max_absolute_error": 0.5630599856376648
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 1.108652166219089e-07,
+        "max_absolute_error": 4.76837158203125e-07
+      },
+      "random_candidates": {
+        "rmse": 1.108652166219089e-07,
+        "max_absolute_error": 4.76837158203125e-07
+      },
+      "exhaustive_search": {
+        "rmse": 1.108652166219089e-07,
+        "max_absolute_error": 4.76837158203125e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 1.108652166219089e-07,
+        "max_absolute_error": 4.76837158203125e-07
+      },
+      "latent_support_rmse": 1.1730228521855679e-07,
+      "random_support_rmse": 1.1730228521855679e-07,
+      "search_support_rmse": 1.1730228521855679e-07
+    },
+    {
+      "sequence": [
+        2,
+        2,
+        1
+      ],
+      "replicate": 0,
+      "latent_sequence": [
+        2,
+        2,
+        1
+      ],
+      "random_sequence": [
+        2,
+        2,
+        1
+      ],
+      "searched_sequence": [
+        2,
+        2,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        1,
+        1,
+        1
+      ],
+      "neural": {
+        "rmse": 0.2119543317574731,
+        "max_absolute_error": 0.9814669843763113
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 6.476781350876952e-08,
+        "max_absolute_error": 3.5390257835388184e-07
+      },
+      "random_candidates": {
+        "rmse": 6.476781350876952e-08,
+        "max_absolute_error": 3.5390257835388184e-07
+      },
+      "exhaustive_search": {
+        "rmse": 6.476781350876952e-08,
+        "max_absolute_error": 3.5390257835388184e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 6.476781350876952e-08,
+        "max_absolute_error": 3.5390257835388184e-07
+      },
+      "latent_support_rmse": 4.1694242725043296e-08,
+      "random_support_rmse": 4.1694242725043296e-08,
+      "search_support_rmse": 4.1694242725043296e-08
+    },
+    {
+      "sequence": [
+        2,
+        2,
+        1
+      ],
+      "replicate": 1,
+      "latent_sequence": [
+        2,
+        2,
+        1
+      ],
+      "random_sequence": [
+        2,
+        0,
+        2
+      ],
+      "searched_sequence": [
+        2,
+        2,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        1,
+        1,
+        1
+      ],
+      "neural": {
+        "rmse": 0.21313848229741367,
+        "max_absolute_error": 0.8409812250174582
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 7.715242657429301e-08,
+        "max_absolute_error": 5.408655852079391e-07
+      },
+      "random_candidates": {
+        "rmse": 0.04008177471382252,
+        "max_absolute_error": 0.09546481445431709
+      },
+      "exhaustive_search": {
+        "rmse": 7.715242657429301e-08,
+        "max_absolute_error": 5.408655852079391e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 7.715242657429301e-08,
+        "max_absolute_error": 5.408655852079391e-07
+      },
+      "latent_support_rmse": 9.057750105512241e-08,
+      "random_support_rmse": 0.040444113314151764,
+      "search_support_rmse": 9.057750105512241e-08
+    },
+    {
+      "sequence": [
+        2,
+        2,
+        1
+      ],
+      "replicate": 2,
+      "latent_sequence": [
+        2,
+        2,
+        1
+      ],
+      "random_sequence": [
+        2,
+        0,
+        2
+      ],
+      "searched_sequence": [
+        2,
+        2,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        1,
+        1,
+        1
+      ],
+      "neural": {
+        "rmse": 0.2218656910527252,
+        "max_absolute_error": 0.8574880897067487
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 7.146587190524974e-08,
+        "max_absolute_error": 4.4563785195350647e-07
+      },
+      "random_candidates": {
+        "rmse": 0.03975074332555154,
+        "max_absolute_error": 0.09657639637589455
+      },
+      "exhaustive_search": {
+        "rmse": 7.146587190524974e-08,
+        "max_absolute_error": 4.4563785195350647e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 7.146587190524974e-08,
+        "max_absolute_error": 4.4563785195350647e-07
+      },
+      "latent_support_rmse": 6.649366213196117e-08,
+      "random_support_rmse": 0.043651070445775986,
+      "search_support_rmse": 6.649366213196117e-08
+    },
+    {
+      "sequence": [
+        2,
+        2,
+        1
+      ],
+      "replicate": 3,
+      "latent_sequence": [
+        2,
+        2,
+        1
+      ],
+      "random_sequence": [
+        2,
+        1,
+        2
+      ],
+      "searched_sequence": [
+        2,
+        2,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        1,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.4216258339632854,
+        "max_absolute_error": 1.0195666514337063
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 6.63054400466048e-08,
+        "max_absolute_error": 3.5087577998638153e-07
+      },
+      "random_candidates": {
+        "rmse": 0.07571705076797856,
+        "max_absolute_error": 0.5897811830509454
+      },
+      "exhaustive_search": {
+        "rmse": 6.63054400466048e-08,
+        "max_absolute_error": 3.5087577998638153e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 6.63054400466048e-08,
+        "max_absolute_error": 3.5087577998638153e-07
+      },
+      "latent_support_rmse": 4.3870123533906735e-08,
+      "random_support_rmse": 0.12748070061206818,
+      "search_support_rmse": 4.3870123533906735e-08
+    },
+    {
+      "sequence": [
+        2,
+        2,
+        1
+      ],
+      "replicate": 4,
+      "latent_sequence": [
+        2,
+        2,
+        1
+      ],
+      "random_sequence": [
+        2,
+        2,
+        2
+      ],
+      "searched_sequence": [
+        2,
+        2,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        1,
+        1,
+        1
+      ],
+      "neural": {
+        "rmse": 0.20970609039442173,
+        "max_absolute_error": 0.8901079148054123
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 6.72109913213457e-08,
+        "max_absolute_error": 3.1245872378349304e-07
+      },
+      "random_candidates": {
+        "rmse": 0.050674376024434,
+        "max_absolute_error": 0.09058758988976479
+      },
+      "exhaustive_search": {
+        "rmse": 6.72109913213457e-08,
+        "max_absolute_error": 3.1245872378349304e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 6.72109913213457e-08,
+        "max_absolute_error": 3.1245872378349304e-07
+      },
+      "latent_support_rmse": 8.423065622764625e-08,
+      "random_support_rmse": 0.04913320019841194,
+      "search_support_rmse": 8.423065622764625e-08
+    },
+    {
+      "sequence": [
+        2,
+        2,
+        1
+      ],
+      "replicate": 5,
+      "latent_sequence": [
+        2,
+        2,
+        1
+      ],
+      "random_sequence": [
+        1,
+        1,
+        2
+      ],
+      "searched_sequence": [
+        2,
+        2,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        1,
+        1,
+        1
+      ],
+      "neural": {
+        "rmse": 0.2147517557737098,
+        "max_absolute_error": 0.8354013115167618
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 6.51503282140615e-08,
+        "max_absolute_error": 3.3690594136714935e-07
+      },
+      "random_candidates": {
+        "rmse": 0.10559038297375281,
+        "max_absolute_error": 0.6986642812844366
+      },
+      "exhaustive_search": {
+        "rmse": 6.51503282140615e-08,
+        "max_absolute_error": 3.3690594136714935e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 6.51503282140615e-08,
+        "max_absolute_error": 3.3690594136714935e-07
+      },
+      "latent_support_rmse": 5.1945502121952813e-08,
+      "random_support_rmse": 0.06120533496141434,
+      "search_support_rmse": 5.1945502121952813e-08
+    },
+    {
+      "sequence": [
+        2,
+        2,
+        1
+      ],
+      "replicate": 6,
+      "latent_sequence": [
+        2,
+        2,
+        1
+      ],
+      "random_sequence": [
+        2,
+        0,
+        2
+      ],
+      "searched_sequence": [
+        2,
+        2,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        1,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.4293140330344245,
+        "max_absolute_error": 1.0371219515800476
+      },
+      "random_exact_tokens": false,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 7.081150769857503e-08,
+        "max_absolute_error": 3.243330866098404e-07
+      },
+      "random_candidates": {
+        "rmse": 0.039582329042587766,
+        "max_absolute_error": 0.09750870615243912
+      },
+      "exhaustive_search": {
+        "rmse": 7.081150769857503e-08,
+        "max_absolute_error": 3.243330866098404e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 7.081150769857503e-08,
+        "max_absolute_error": 3.243330866098404e-07
+      },
+      "latent_support_rmse": 5.743902775634524e-08,
+      "random_support_rmse": 0.04488822817802429,
+      "search_support_rmse": 5.743902775634524e-08
+    },
+    {
+      "sequence": [
+        2,
+        2,
+        1
+      ],
+      "replicate": 7,
+      "latent_sequence": [
+        2,
+        2,
+        1
+      ],
+      "random_sequence": [
+        2,
+        2,
+        1
+      ],
+      "searched_sequence": [
+        2,
+        2,
+        1
+      ],
+      "latent_exact_tokens": true,
+      "neural_exact_tokens": false,
+      "neural_sequence": [
+        1,
+        0,
+        1
+      ],
+      "neural": {
+        "rmse": 0.4158542693122379,
+        "max_absolute_error": 1.0023417733609676
+      },
+      "random_exact_tokens": true,
+      "search_exact_tokens": true,
+      "latent": {
+        "rmse": 6.606834182485663e-08,
+        "max_absolute_error": 4.0116719901561737e-07
+      },
+      "random_candidates": {
+        "rmse": 6.606834182485663e-08,
+        "max_absolute_error": 4.0116719901561737e-07
+      },
+      "exhaustive_search": {
+        "rmse": 6.606834182485663e-08,
+        "max_absolute_error": 4.0116719901561737e-07
+      },
+      "explicit_correct_sequence": {
+        "rmse": 6.606834182485663e-08,
+        "max_absolute_error": 4.0116719901561737e-07
+      },
+      "latent_support_rmse": 4.0473079110370236e-08,
+      "random_support_rmse": 4.0473079110370236e-08,
+      "search_support_rmse": 4.0473079110370236e-08
+    }
+  ],
+  "composer_sha256": "69d857d51458ac2850b9f63aca0d9944c3a2b7272d1bbeb63a4fc1d59cde7276",
+  "limits": "Task-time gradient optimization fits soft operation gates to numerical support examples; frozen expert weights are never optimized. Final programs are discretized and selected by hard-program support residual, then tested on independent queries. Caller supplies chain length and grammar. This is per-task adaptation with multiple restarts, not feed-forward compositional generalization. Random control selects the best initial hard candidate with the same number of starts; enumeration searches the complete bounded space."
+}

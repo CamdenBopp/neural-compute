@@ -1,0 +1,22 @@
+{
+  "utc": "2026-11-24T15:34:28.234468+00:00",
+  "objective": "Test whether development feedback at maximum valid input length repairs the undersized-buffer failure, under a separately labeled evaluation condition.",
+  "task_seed": 402,
+  "evaluation_profile": "bounded-lengths",
+  "preset": "v0.1",
+  "attempts": 3,
+  "library": null,
+  "adapter": null,
+  "development_lengths": [
+    4,
+    4096
+  ],
+  "sealed_lengths": [
+    1,
+    2,
+    17,
+    257
+  ],
+  "scope": "Targeted debugging experiment on a previously inspected task family, not an untouched generalization evaluation. No manual edits to generated C; unchanged text decoder and physical output limits. Short-profile scores remain separate.",
+  "feedback_policy": "Preserve complete messages and decoded outputs on disk; summarize inputs/decoded strings longer than 128 labels and expose mismatch index in repair context. No sealed feedback enters repair."
+}

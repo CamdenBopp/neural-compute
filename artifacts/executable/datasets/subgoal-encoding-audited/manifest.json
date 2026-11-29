@@ -1,0 +1,82 @@
+{
+  "distill_library": false,
+  "source_replays": [],
+  "excluded_known_stress_failures": [
+    {
+      "source": "./artifacts/executable/runs/20261124T152421920746Z/402-invented-text/attempt-0",
+      "reason": "known_in_domain_stress_failure",
+      "audits": [
+        {
+          "utc": "2026-11-24T15:30:51.933700+00:00",
+          "module_sha256": "db1da7a55e862cd6564cb3b3a20a6554ac677e3ba2f2c0857e791a2cc9fca42f",
+          "in_domain_passed": 25,
+          "in_domain_total": 29,
+          "scope": "Finite nonempty-message probes, not proof. Over-budget cases are diagnostic and excluded from in-domain accuracy. Resource success need not imply full-message correctness.",
+          "summary": "./artifacts/executable/subgoal-curriculum/text-402-extended-stress/summary.json",
+          "failed_in_domain_lengths": [
+            256,
+            512,
+            1024,
+            4096
+          ],
+          "tested_in_domain_lengths": [
+            1,
+            2,
+            7,
+            16,
+            32,
+            64,
+            128,
+            256,
+            512,
+            1024,
+            4096
+          ]
+        }
+      ]
+    },
+    {
+      "source": "./artifacts/executable/runs/20261124T152421920746Z/403-invented-text/attempt-0",
+      "reason": "known_in_domain_stress_failure",
+      "audits": [
+        {
+          "utc": "2026-11-24T15:30:51.939314+00:00",
+          "module_sha256": "26ed80f6be112c5323560c6d767152f1304cb79dd6d7d67bbc625c41ba5c41ed",
+          "in_domain_passed": 26,
+          "in_domain_total": 29,
+          "scope": "Finite nonempty-message probes, not proof. Over-budget cases are diagnostic and excluded from in-domain accuracy. Resource success need not imply full-message correctness.",
+          "summary": "./artifacts/executable/subgoal-curriculum/text-403-extended-stress/summary.json",
+          "failed_in_domain_lengths": [
+            512,
+            1024,
+            4096
+          ],
+          "tested_in_domain_lengths": [
+            1,
+            2,
+            7,
+            16,
+            32,
+            64,
+            128,
+            256,
+            512,
+            1024,
+            4096
+          ]
+        }
+      ]
+    }
+  ],
+  "train": 0,
+  "valid": 0,
+  "trajectories": 5,
+  "kind_filter": null,
+  "modality_filter": null,
+  "include_repairs": false,
+  "validation_seeds": [
+    403
+  ],
+  "inventory": [],
+  "policy": "Whole task-seed split; no sealed messages/decoder outputs in SFT. Failed programs are RL history, not positive SFT targets."
+}

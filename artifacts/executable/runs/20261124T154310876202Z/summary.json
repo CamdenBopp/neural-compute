@@ -1,0 +1,3576 @@
+{
+  "initialization": "repair",
+  "parent_trial": "artifacts/executable/runs/20261124T152911245773Z/401-invented-visual",
+  "trials": 2,
+  "pass_at_one": 0.0,
+  "repair_or_first_success": 0.0,
+  "results": [
+    {
+      "seed": 401,
+      "kind": "invented",
+      "modality": "visual",
+      "library_access": true,
+      "evaluation_profile": "short",
+      "initialization": "repair",
+      "parent_trial": "artifacts/executable/runs/20261124T152911245773Z/401-invented-visual",
+      "feedback_detail": "media",
+      "feedback_paths": "stable",
+      "repair_context": "last",
+      "repair_strategy": "diagnose",
+      "temperature": 0.7,
+      "repair_temperature": null,
+      "adapter": null,
+      "model_revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+      "model_id": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+      "success": false,
+      "pass_at_one": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "development_passed": false,
+          "generated_tokens": 1204,
+          "generation_seconds": 42.87919695908204,
+          "wasm_bytes": 11846,
+          "feedback": {
+            "compilation": {
+              "ok": true,
+              "language": "c",
+              "profile": "standard-c-sdk-v2",
+              "commands": [
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-0/device_abi.h",
+                  "-S",
+                  "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-0/program.c",
+                  "-o",
+                  "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-0/program.s"
+                ],
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-0/device_abi.h",
+                  "-S",
+                  "-emit-llvm",
+                  "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-0/program.c",
+                  "-o",
+                  "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-0/program.ll"
+                ],
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-0/device_abi.h",
+                  "-c",
+                  "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-0/program.c",
+                  "-o",
+                  "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-0/program.o"
+                ],
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-0/device_abi.h",
+                  "-mexec-model=reactor",
+                  "-Wl,--no-entry",
+                  "-Wl,--export=run",
+                  "-Wl,--export-memory",
+                  "-Wl,--initial-memory=2097152",
+                  "-Wl,--max-memory=8388608",
+                  "-Wl,-z,stack-size=1048576",
+                  "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-0/program.c",
+                  "-o",
+                  "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-0/program.wasm"
+                ]
+              ],
+              "processes": [
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.41151741705834866,
+                  "stdout_file": "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-0/compile-0.stdout",
+                  "stderr_file": "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-0/compile-0.stderr"
+                },
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.10623587481677532,
+                  "stdout_file": "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-0/compile-1.stdout",
+                  "stderr_file": "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-0/compile-1.stderr"
+                },
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.1415189174003899,
+                  "stdout_file": "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-0/compile-2.stdout",
+                  "stderr_file": "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-0/compile-2.stderr"
+                },
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.21161237498745322,
+                  "stdout_file": "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-0/compile-3.stdout",
+                  "stderr_file": "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-0/compile-3.stderr"
+                }
+              ],
+              "diagnostics": "",
+              "wasm_bytes": 11846,
+              "compile_seconds": 0.8714619590900838
+            },
+            "development": [
+              {
+                "message": "AABA",
+                "execution": {
+                  "ok": true,
+                  "fuel_used": 27509,
+                  "fuel_limit": 30000000,
+                  "sample_rate": null,
+                  "counts": {
+                    "output_bytes": 3584,
+                    "audio_samples": 0,
+                    "frames": 14,
+                    "text_bytes": 0,
+                    "input_reads": 1,
+                    "random_calls": 0
+                  },
+                  "simulated_ms": 0,
+                  "execution_seconds_including_validation": 0.012436166871339083,
+                  "wall_seconds_including_worker": 0.1057976670563221
+                },
+                "verification": {
+                  "passed": false,
+                  "error": "Final frame must be black",
+                  "expected": "AABA"
+                },
+                "media_observations": {
+                  "frame_count": 14,
+                  "first_frames": [
+                    {
+                      "time_ms": 0,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 73,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 163,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 253,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 423,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 513,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 603,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 773,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 863,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 953,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1123,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1213,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1303,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1400,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    }
+                  ],
+                  "last_frame_time_ms": 1400
+                }
+              },
+              {
+                "message": "BBAB",
+                "execution": {
+                  "ok": true,
+                  "fuel_used": 27733,
+                  "fuel_limit": 30000000,
+                  "sample_rate": null,
+                  "counts": {
+                    "output_bytes": 3584,
+                    "audio_samples": 0,
+                    "frames": 14,
+                    "text_bytes": 0,
+                    "input_reads": 1,
+                    "random_calls": 0
+                  },
+                  "simulated_ms": 0,
+                  "execution_seconds_including_validation": 0.011662874836474657,
+                  "wall_seconds_including_worker": 0.0970873748883605
+                },
+                "verification": {
+                  "passed": false,
+                  "error": "Final frame must be black",
+                  "expected": "BBAB"
+                },
+                "media_observations": {
+                  "frame_count": 14,
+                  "first_frames": [
+                    {
+                      "time_ms": 0,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 73,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 163,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 253,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 423,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 513,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 603,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 773,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 863,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 953,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1123,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1213,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1303,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1400,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    }
+                  ],
+                  "last_frame_time_ms": 1400
+                }
+              }
+            ]
+          }
+        },
+        {
+          "attempt": 1,
+          "development_passed": false,
+          "generated_tokens": 1124,
+          "generation_seconds": 39.13009220920503,
+          "wasm_bytes": 11842,
+          "feedback": {
+            "compilation": {
+              "ok": true,
+              "language": "c",
+              "profile": "standard-c-sdk-v2",
+              "commands": [
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-1/device_abi.h",
+                  "-S",
+                  "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-1/program.c",
+                  "-o",
+                  "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-1/program.s"
+                ],
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-1/device_abi.h",
+                  "-S",
+                  "-emit-llvm",
+                  "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-1/program.c",
+                  "-o",
+                  "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-1/program.ll"
+                ],
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-1/device_abi.h",
+                  "-c",
+                  "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-1/program.c",
+                  "-o",
+                  "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-1/program.o"
+                ],
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-1/device_abi.h",
+                  "-mexec-model=reactor",
+                  "-Wl,--no-entry",
+                  "-Wl,--export=run",
+                  "-Wl,--export-memory",
+                  "-Wl,--initial-memory=2097152",
+                  "-Wl,--max-memory=8388608",
+                  "-Wl,-z,stack-size=1048576",
+                  "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-1/program.c",
+                  "-o",
+                  "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-1/program.wasm"
+                ]
+              ],
+              "processes": [
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.16707266680896282,
+                  "stdout_file": "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-1/compile-0.stdout",
+                  "stderr_file": "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-1/compile-0.stderr"
+                },
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.10549829201772809,
+                  "stdout_file": "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-1/compile-1.stdout",
+                  "stderr_file": "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-1/compile-1.stderr"
+                },
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.13941774982959032,
+                  "stdout_file": "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-1/compile-2.stdout",
+                  "stderr_file": "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-1/compile-2.stderr"
+                },
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.16993325017392635,
+                  "stdout_file": "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-1/compile-3.stdout",
+                  "stderr_file": "./artifacts/executable/runs/20261124T154310876202Z/media/attempt-1/compile-3.stderr"
+                }
+              ],
+              "diagnostics": "",
+              "wasm_bytes": 11842,
+              "compile_seconds": 0.5824954998679459
+            },
+            "development": [
+              {
+                "message": "AABA",
+                "execution": {
+                  "ok": true,
+                  "fuel_used": 27509,
+                  "fuel_limit": 30000000,
+                  "sample_rate": null,
+                  "counts": {
+                    "output_bytes": 3584,
+                    "audio_samples": 0,
+                    "frames": 14,
+                    "text_bytes": 0,
+                    "input_reads": 1,
+                    "random_calls": 0
+                  },
+                  "simulated_ms": 0,
+                  "execution_seconds_including_validation": 0.011835291981697083,
+                  "wall_seconds_including_worker": 0.10085041727870703
+                },
+                "verification": {
+                  "passed": false,
+                  "error": "Final frame must be black",
+                  "expected": "AABA"
+                },
+                "media_observations": {
+                  "frame_count": 14,
+                  "first_frames": [
+                    {
+                      "time_ms": 0,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 73,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 163,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 253,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 423,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 513,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 603,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 773,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 863,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 953,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1123,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1213,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1303,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1400,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    }
+                  ],
+                  "last_frame_time_ms": 1400
+                }
+              },
+              {
+                "message": "BBAB",
+                "execution": {
+                  "ok": true,
+                  "fuel_used": 27733,
+                  "fuel_limit": 30000000,
+                  "sample_rate": null,
+                  "counts": {
+                    "output_bytes": 3584,
+                    "audio_samples": 0,
+                    "frames": 14,
+                    "text_bytes": 0,
+                    "input_reads": 1,
+                    "random_calls": 0
+                  },
+                  "simulated_ms": 0,
+                  "execution_seconds_including_validation": 0.011431958992034197,
+                  "wall_seconds_including_worker": 0.09691337496042252
+                },
+                "verification": {
+                  "passed": false,
+                  "error": "Final frame must be black",
+                  "expected": "BBAB"
+                },
+                "media_observations": {
+                  "frame_count": 14,
+                  "first_frames": [
+                    {
+                      "time_ms": 0,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 73,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 163,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 253,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 423,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 513,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 603,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 773,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 863,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 953,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1123,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1213,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1303,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1400,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    }
+                  ],
+                  "last_frame_time_ms": 1400
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "total_generated_tokens": 2328
+    },
+    {
+      "seed": 401,
+      "kind": "invented",
+      "modality": "visual",
+      "library_access": true,
+      "evaluation_profile": "short",
+      "initialization": "repair",
+      "parent_trial": "artifacts/executable/runs/20261124T152911245773Z/401-invented-visual",
+      "feedback_detail": "trace",
+      "feedback_paths": "stable",
+      "repair_context": "last",
+      "repair_strategy": "diagnose",
+      "temperature": 0.7,
+      "repair_temperature": null,
+      "adapter": null,
+      "model_revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+      "model_id": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+      "success": false,
+      "pass_at_one": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "development_passed": false,
+          "generated_tokens": 1150,
+          "generation_seconds": 46.683998707681894,
+          "wasm_bytes": 11846,
+          "feedback": {
+            "compilation": {
+              "ok": true,
+              "language": "c",
+              "profile": "standard-c-sdk-v2",
+              "commands": [
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-0/device_abi.h",
+                  "-S",
+                  "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-0/program.c",
+                  "-o",
+                  "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-0/program.s"
+                ],
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-0/device_abi.h",
+                  "-S",
+                  "-emit-llvm",
+                  "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-0/program.c",
+                  "-o",
+                  "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-0/program.ll"
+                ],
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-0/device_abi.h",
+                  "-c",
+                  "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-0/program.c",
+                  "-o",
+                  "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-0/program.o"
+                ],
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-0/device_abi.h",
+                  "-mexec-model=reactor",
+                  "-Wl,--no-entry",
+                  "-Wl,--export=run",
+                  "-Wl,--export-memory",
+                  "-Wl,--initial-memory=2097152",
+                  "-Wl,--max-memory=8388608",
+                  "-Wl,-z,stack-size=1048576",
+                  "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-0/program.c",
+                  "-o",
+                  "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-0/program.wasm"
+                ]
+              ],
+              "processes": [
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.17320991680026054,
+                  "stdout_file": "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-0/compile-0.stdout",
+                  "stderr_file": "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-0/compile-0.stderr"
+                },
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.10529529210180044,
+                  "stdout_file": "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-0/compile-1.stdout",
+                  "stderr_file": "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-0/compile-1.stderr"
+                },
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.14034554222598672,
+                  "stdout_file": "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-0/compile-2.stdout",
+                  "stderr_file": "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-0/compile-2.stderr"
+                },
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.17798579204827547,
+                  "stdout_file": "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-0/compile-3.stdout",
+                  "stderr_file": "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-0/compile-3.stderr"
+                }
+              ],
+              "diagnostics": "",
+              "wasm_bytes": 11846,
+              "compile_seconds": 0.5974898752756417
+            },
+            "development": [
+              {
+                "message": "AABA",
+                "execution": {
+                  "ok": true,
+                  "fuel_used": 27509,
+                  "fuel_limit": 30000000,
+                  "sample_rate": null,
+                  "counts": {
+                    "output_bytes": 3584,
+                    "audio_samples": 0,
+                    "frames": 14,
+                    "text_bytes": 0,
+                    "input_reads": 1,
+                    "random_calls": 0
+                  },
+                  "simulated_ms": 0,
+                  "execution_seconds_including_validation": 0.011541042011231184,
+                  "wall_seconds_including_worker": 0.10048500029370189
+                },
+                "verification": {
+                  "passed": false,
+                  "error": "Final frame must be black",
+                  "expected": "AABA"
+                },
+                "media_observations": {
+                  "frame_count": 14,
+                  "first_frames": [
+                    {
+                      "time_ms": 0,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 73,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 163,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 253,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 423,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 513,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 603,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 773,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 863,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 953,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1123,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1213,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1303,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1400,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    }
+                  ],
+                  "last_frame_time_ms": 1400,
+                  "layout_contract": {
+                    "violation_count": 20,
+                    "first_12_violations": [
+                      {
+                        "kind": "frame_count",
+                        "observed": 14,
+                        "required": 25
+                      },
+                      {
+                        "kind": "segment_color",
+                        "frame_index": 1,
+                        "observed_first_pixel": [
+                          38,
+                          180,
+                          70,
+                          255
+                        ],
+                        "allowed": [
+                          [
+                            0,
+                            0,
+                            0,
+                            255
+                          ]
+                        ]
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 1,
+                        "observed_ms": 90,
+                        "required_ms": 17
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 2,
+                        "observed_ms": 90,
+                        "required_ms": 73
+                      },
+                      {
+                        "kind": "segment_color",
+                        "frame_index": 3,
+                        "observed_first_pixel": [
+                          210,
+                          45,
+                          160,
+                          255
+                        ],
+                        "allowed": [
+                          [
+                            0,
+                            0,
+                            0,
+                            255
+                          ]
+                        ]
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 3,
+                        "observed_ms": 170,
+                        "required_ms": 17
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 4,
+                        "observed_ms": 90,
+                        "required_ms": 73
+                      },
+                      {
+                        "kind": "segment_color",
+                        "frame_index": 5,
+                        "observed_first_pixel": [
+                          210,
+                          45,
+                          160,
+                          255
+                        ],
+                        "allowed": [
+                          [
+                            0,
+                            0,
+                            0,
+                            255
+                          ]
+                        ]
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 5,
+                        "observed_ms": 90,
+                        "required_ms": 97
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 6,
+                        "observed_ms": 170,
+                        "required_ms": 73
+                      },
+                      {
+                        "kind": "segment_color",
+                        "frame_index": 7,
+                        "observed_first_pixel": [
+                          210,
+                          45,
+                          160,
+                          255
+                        ],
+                        "allowed": [
+                          [
+                            0,
+                            0,
+                            0,
+                            255
+                          ]
+                        ]
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 7,
+                        "observed_ms": 90,
+                        "required_ms": 17
+                      }
+                    ],
+                    "last_frame": {
+                      "time_ms": 1400,
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    "scope": "Checks only frame layout, timing and permitted colors, not whether signal bits encode the requested labels."
+                  }
+                }
+              },
+              {
+                "message": "BBAB",
+                "execution": {
+                  "ok": true,
+                  "fuel_used": 27733,
+                  "fuel_limit": 30000000,
+                  "sample_rate": null,
+                  "counts": {
+                    "output_bytes": 3584,
+                    "audio_samples": 0,
+                    "frames": 14,
+                    "text_bytes": 0,
+                    "input_reads": 1,
+                    "random_calls": 0
+                  },
+                  "simulated_ms": 0,
+                  "execution_seconds_including_validation": 0.011899666860699654,
+                  "wall_seconds_including_worker": 0.09766216715797782
+                },
+                "verification": {
+                  "passed": false,
+                  "error": "Final frame must be black",
+                  "expected": "BBAB"
+                },
+                "media_observations": {
+                  "frame_count": 14,
+                  "first_frames": [
+                    {
+                      "time_ms": 0,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 73,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 163,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 253,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 423,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 513,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 603,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 773,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 863,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 953,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1123,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1213,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1303,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1400,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    }
+                  ],
+                  "last_frame_time_ms": 1400,
+                  "layout_contract": {
+                    "violation_count": 20,
+                    "first_12_violations": [
+                      {
+                        "kind": "frame_count",
+                        "observed": 14,
+                        "required": 25
+                      },
+                      {
+                        "kind": "segment_color",
+                        "frame_index": 1,
+                        "observed_first_pixel": [
+                          210,
+                          45,
+                          160,
+                          255
+                        ],
+                        "allowed": [
+                          [
+                            0,
+                            0,
+                            0,
+                            255
+                          ]
+                        ]
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 1,
+                        "observed_ms": 90,
+                        "required_ms": 17
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 2,
+                        "observed_ms": 90,
+                        "required_ms": 73
+                      },
+                      {
+                        "kind": "segment_color",
+                        "frame_index": 3,
+                        "observed_first_pixel": [
+                          210,
+                          45,
+                          160,
+                          255
+                        ],
+                        "allowed": [
+                          [
+                            0,
+                            0,
+                            0,
+                            255
+                          ]
+                        ]
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 3,
+                        "observed_ms": 170,
+                        "required_ms": 17
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 4,
+                        "observed_ms": 90,
+                        "required_ms": 73
+                      },
+                      {
+                        "kind": "segment_color",
+                        "frame_index": 5,
+                        "observed_first_pixel": [
+                          38,
+                          180,
+                          70,
+                          255
+                        ],
+                        "allowed": [
+                          [
+                            0,
+                            0,
+                            0,
+                            255
+                          ]
+                        ]
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 5,
+                        "observed_ms": 90,
+                        "required_ms": 97
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 6,
+                        "observed_ms": 170,
+                        "required_ms": 73
+                      },
+                      {
+                        "kind": "segment_color",
+                        "frame_index": 7,
+                        "observed_first_pixel": [
+                          38,
+                          180,
+                          70,
+                          255
+                        ],
+                        "allowed": [
+                          [
+                            0,
+                            0,
+                            0,
+                            255
+                          ]
+                        ]
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 7,
+                        "observed_ms": 90,
+                        "required_ms": 17
+                      }
+                    ],
+                    "last_frame": {
+                      "time_ms": 1400,
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    "scope": "Checks only frame layout, timing and permitted colors, not whether signal bits encode the requested labels."
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "attempt": 1,
+          "development_passed": false,
+          "generated_tokens": 1105,
+          "generation_seconds": 43.539267582818866,
+          "wasm_bytes": 11846,
+          "feedback": {
+            "compilation": {
+              "ok": true,
+              "language": "c",
+              "profile": "standard-c-sdk-v2",
+              "commands": [
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-1/device_abi.h",
+                  "-S",
+                  "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-1/program.c",
+                  "-o",
+                  "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-1/program.s"
+                ],
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-1/device_abi.h",
+                  "-S",
+                  "-emit-llvm",
+                  "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-1/program.c",
+                  "-o",
+                  "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-1/program.ll"
+                ],
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-1/device_abi.h",
+                  "-c",
+                  "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-1/program.c",
+                  "-o",
+                  "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-1/program.o"
+                ],
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-1/device_abi.h",
+                  "-mexec-model=reactor",
+                  "-Wl,--no-entry",
+                  "-Wl,--export=run",
+                  "-Wl,--export-memory",
+                  "-Wl,--initial-memory=2097152",
+                  "-Wl,--max-memory=8388608",
+                  "-Wl,-z,stack-size=1048576",
+                  "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-1/program.c",
+                  "-o",
+                  "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-1/program.wasm"
+                ]
+              ],
+              "processes": [
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.15657079173251987,
+                  "stdout_file": "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-1/compile-0.stdout",
+                  "stderr_file": "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-1/compile-0.stderr"
+                },
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.10834641708061099,
+                  "stdout_file": "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-1/compile-1.stdout",
+                  "stderr_file": "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-1/compile-1.stderr"
+                },
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.140347708016634,
+                  "stdout_file": "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-1/compile-2.stdout",
+                  "stderr_file": "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-1/compile-2.stderr"
+                },
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.17141700023785233,
+                  "stdout_file": "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-1/compile-3.stdout",
+                  "stderr_file": "./artifacts/executable/runs/20261124T154310876202Z/trace/attempt-1/compile-3.stderr"
+                }
+              ],
+              "diagnostics": "",
+              "wasm_bytes": 11846,
+              "compile_seconds": 0.577005208004266
+            },
+            "development": [
+              {
+                "message": "AABA",
+                "execution": {
+                  "ok": true,
+                  "fuel_used": 27509,
+                  "fuel_limit": 30000000,
+                  "sample_rate": null,
+                  "counts": {
+                    "output_bytes": 3584,
+                    "audio_samples": 0,
+                    "frames": 14,
+                    "text_bytes": 0,
+                    "input_reads": 1,
+                    "random_calls": 0
+                  },
+                  "simulated_ms": 0,
+                  "execution_seconds_including_validation": 0.011713041923940182,
+                  "wall_seconds_including_worker": 0.10045529203489423
+                },
+                "verification": {
+                  "passed": false,
+                  "error": "Final frame must be black",
+                  "expected": "AABA"
+                },
+                "media_observations": {
+                  "frame_count": 14,
+                  "first_frames": [
+                    {
+                      "time_ms": 0,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 73,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 163,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 253,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 423,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 513,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 603,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 773,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 863,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 953,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1123,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1213,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1303,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1400,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    }
+                  ],
+                  "last_frame_time_ms": 1400,
+                  "layout_contract": {
+                    "violation_count": 20,
+                    "first_12_violations": [
+                      {
+                        "kind": "frame_count",
+                        "observed": 14,
+                        "required": 25
+                      },
+                      {
+                        "kind": "segment_color",
+                        "frame_index": 1,
+                        "observed_first_pixel": [
+                          38,
+                          180,
+                          70,
+                          255
+                        ],
+                        "allowed": [
+                          [
+                            0,
+                            0,
+                            0,
+                            255
+                          ]
+                        ]
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 1,
+                        "observed_ms": 90,
+                        "required_ms": 17
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 2,
+                        "observed_ms": 90,
+                        "required_ms": 73
+                      },
+                      {
+                        "kind": "segment_color",
+                        "frame_index": 3,
+                        "observed_first_pixel": [
+                          210,
+                          45,
+                          160,
+                          255
+                        ],
+                        "allowed": [
+                          [
+                            0,
+                            0,
+                            0,
+                            255
+                          ]
+                        ]
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 3,
+                        "observed_ms": 170,
+                        "required_ms": 17
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 4,
+                        "observed_ms": 90,
+                        "required_ms": 73
+                      },
+                      {
+                        "kind": "segment_color",
+                        "frame_index": 5,
+                        "observed_first_pixel": [
+                          210,
+                          45,
+                          160,
+                          255
+                        ],
+                        "allowed": [
+                          [
+                            0,
+                            0,
+                            0,
+                            255
+                          ]
+                        ]
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 5,
+                        "observed_ms": 90,
+                        "required_ms": 97
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 6,
+                        "observed_ms": 170,
+                        "required_ms": 73
+                      },
+                      {
+                        "kind": "segment_color",
+                        "frame_index": 7,
+                        "observed_first_pixel": [
+                          210,
+                          45,
+                          160,
+                          255
+                        ],
+                        "allowed": [
+                          [
+                            0,
+                            0,
+                            0,
+                            255
+                          ]
+                        ]
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 7,
+                        "observed_ms": 90,
+                        "required_ms": 17
+                      }
+                    ],
+                    "last_frame": {
+                      "time_ms": 1400,
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    "scope": "Checks only frame layout, timing and permitted colors, not whether signal bits encode the requested labels."
+                  }
+                }
+              },
+              {
+                "message": "BBAB",
+                "execution": {
+                  "ok": true,
+                  "fuel_used": 27733,
+                  "fuel_limit": 30000000,
+                  "sample_rate": null,
+                  "counts": {
+                    "output_bytes": 3584,
+                    "audio_samples": 0,
+                    "frames": 14,
+                    "text_bytes": 0,
+                    "input_reads": 1,
+                    "random_calls": 0
+                  },
+                  "simulated_ms": 0,
+                  "execution_seconds_including_validation": 0.01189916580915451,
+                  "wall_seconds_including_worker": 0.09713745908811688
+                },
+                "verification": {
+                  "passed": false,
+                  "error": "Final frame must be black",
+                  "expected": "BBAB"
+                },
+                "media_observations": {
+                  "frame_count": 14,
+                  "first_frames": [
+                    {
+                      "time_ms": 0,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 73,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 163,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 253,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 423,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 513,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 603,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 773,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 863,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 953,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1123,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1213,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1303,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1400,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    }
+                  ],
+                  "last_frame_time_ms": 1400,
+                  "layout_contract": {
+                    "violation_count": 20,
+                    "first_12_violations": [
+                      {
+                        "kind": "frame_count",
+                        "observed": 14,
+                        "required": 25
+                      },
+                      {
+                        "kind": "segment_color",
+                        "frame_index": 1,
+                        "observed_first_pixel": [
+                          210,
+                          45,
+                          160,
+                          255
+                        ],
+                        "allowed": [
+                          [
+                            0,
+                            0,
+                            0,
+                            255
+                          ]
+                        ]
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 1,
+                        "observed_ms": 90,
+                        "required_ms": 17
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 2,
+                        "observed_ms": 90,
+                        "required_ms": 73
+                      },
+                      {
+                        "kind": "segment_color",
+                        "frame_index": 3,
+                        "observed_first_pixel": [
+                          210,
+                          45,
+                          160,
+                          255
+                        ],
+                        "allowed": [
+                          [
+                            0,
+                            0,
+                            0,
+                            255
+                          ]
+                        ]
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 3,
+                        "observed_ms": 170,
+                        "required_ms": 17
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 4,
+                        "observed_ms": 90,
+                        "required_ms": 73
+                      },
+                      {
+                        "kind": "segment_color",
+                        "frame_index": 5,
+                        "observed_first_pixel": [
+                          38,
+                          180,
+                          70,
+                          255
+                        ],
+                        "allowed": [
+                          [
+                            0,
+                            0,
+                            0,
+                            255
+                          ]
+                        ]
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 5,
+                        "observed_ms": 90,
+                        "required_ms": 97
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 6,
+                        "observed_ms": 170,
+                        "required_ms": 73
+                      },
+                      {
+                        "kind": "segment_color",
+                        "frame_index": 7,
+                        "observed_first_pixel": [
+                          38,
+                          180,
+                          70,
+                          255
+                        ],
+                        "allowed": [
+                          [
+                            0,
+                            0,
+                            0,
+                            255
+                          ]
+                        ]
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 7,
+                        "observed_ms": 90,
+                        "required_ms": 17
+                      }
+                    ],
+                    "last_frame": {
+                      "time_ms": 1400,
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    "scope": "Checks only frame layout, timing and permitted colors, not whether signal bits encode the requested labels."
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "total_generated_tokens": 2255
+    }
+  ],
+  "caution": "Conditional repair of a selected inspected failure, not fresh generation."
+}

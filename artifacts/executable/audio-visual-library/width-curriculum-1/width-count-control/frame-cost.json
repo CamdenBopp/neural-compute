@@ -1,0 +1,114 @@
+[
+  {
+    "actor": "mixed-7101",
+    "seed": "222012",
+    "reference_bytes": 10514,
+    "model_bytes": 11169,
+    "cases": [
+      {
+        "message": "ACAC",
+        "frames": 33,
+        "reference_fuel": 20814,
+        "model_fuel": 20384
+      },
+      {
+        "message": "ACADCBACCBADBBACDACBBBAABACDAACA",
+        "frames": 265,
+        "reference_fuel": 51869,
+        "model_fuel": 48337
+      },
+      {
+        "message": "D",
+        "frames": 9,
+        "reference_fuel": 17601,
+        "model_fuel": 17494
+      },
+      {
+        "message": "DC",
+        "frames": 15,
+        "reference_fuel": 18415,
+        "model_fuel": 18223
+      },
+      {
+        "message": "AABDADBAD",
+        "frames": 81,
+        "reference_fuel": 27208,
+        "model_fuel": 26151
+      },
+      {
+        "message": "DBBACADCBCABDCADB",
+        "frames": 137,
+        "reference_fuel": 34757,
+        "model_fuel": 32929
+      },
+      {
+        "message": "ABCABCCBACBA",
+        "frames": 97,
+        "reference_fuel": 29386,
+        "model_fuel": 28094
+      },
+      {
+        "message": "ABDCABCCBACDBA",
+        "frames": 113,
+        "reference_fuel": 31540,
+        "model_fuel": 30034
+      }
+    ]
+  },
+  {
+    "actor": "mixed-7102",
+    "seed": "222001",
+    "reference_bytes": 10516,
+    "model_bytes": 11827,
+    "cases": [
+      {
+        "message": "BDBC",
+        "frames": 35,
+        "reference_fuel": 21076,
+        "model_fuel": 20622
+      },
+      {
+        "message": "CDABBBAAABDCDDCBDCDAADDBB",
+        "frames": 207,
+        "reference_fuel": 44112,
+        "model_fuel": 41362
+      },
+      {
+        "message": "C",
+        "frames": 7,
+        "reference_fuel": 17343,
+        "model_fuel": 17259
+      },
+      {
+        "message": "BB",
+        "frames": 21,
+        "reference_fuel": 19194,
+        "model_fuel": 18930
+      },
+      {
+        "message": "CBCDCCAAA",
+        "frames": 67,
+        "reference_fuel": 25405,
+        "model_fuel": 24510
+      },
+      {
+        "message": "ACBACDADCDCACCCDD",
+        "frames": 125,
+        "reference_fuel": 33202,
+        "model_fuel": 31524
+      },
+      {
+        "message": "ABCABCCBACBA",
+        "frames": 97,
+        "reference_fuel": 29394,
+        "model_fuel": 28102
+      },
+      {
+        "message": "ABDCABCCBACDBA",
+        "frames": 113,
+        "reference_fuel": 31532,
+        "model_fuel": 30028
+      }
+    ]
+  }
+]

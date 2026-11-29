@@ -1,0 +1,268 @@
+{
+  "notes": [
+    {
+      "seed": 92000,
+      "exact": true,
+      "extraction_tokens": 78
+    },
+    {
+      "seed": 92001,
+      "exact": true,
+      "extraction_tokens": 78
+    },
+    {
+      "seed": 92002,
+      "exact": true,
+      "extraction_tokens": 79
+    },
+    {
+      "seed": 92009,
+      "exact": true,
+      "extraction_tokens": 78
+    }
+  ],
+  "counts": {
+    "direct": 3,
+    "repeat": 4,
+    "note": 2
+  },
+  "rows": [
+    {
+      "arm": "direct",
+      "seed": 92000,
+      "passed": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "tokens": 725,
+      "exact_note": true,
+      "stage": "verified",
+      "extra_checks": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "arm": "direct",
+      "seed": 92001,
+      "passed": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "tokens": 725,
+      "exact_note": true,
+      "stage": "verified",
+      "extra_checks": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "arm": "direct",
+      "seed": 92002,
+      "passed": false,
+      "checks": [
+        false,
+        false
+      ],
+      "tokens": 845,
+      "exact_note": true,
+      "stage": "media",
+      "extra_checks": []
+    },
+    {
+      "arm": "direct",
+      "seed": 92009,
+      "passed": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "tokens": 771,
+      "exact_note": true,
+      "stage": "verified",
+      "extra_checks": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "arm": "repeat",
+      "seed": 92000,
+      "passed": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "tokens": 729,
+      "exact_note": true,
+      "stage": "verified",
+      "extra_checks": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "arm": "repeat",
+      "seed": 92001,
+      "passed": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "tokens": 770,
+      "exact_note": true,
+      "stage": "verified",
+      "extra_checks": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "arm": "repeat",
+      "seed": 92002,
+      "passed": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "tokens": 799,
+      "exact_note": true,
+      "stage": "verified",
+      "extra_checks": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "arm": "repeat",
+      "seed": 92009,
+      "passed": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "tokens": 745,
+      "exact_note": true,
+      "stage": "verified",
+      "extra_checks": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "arm": "note",
+      "seed": 92000,
+      "passed": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "tokens": 713,
+      "exact_note": true,
+      "stage": "verified",
+      "extra_checks": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "arm": "note",
+      "seed": 92001,
+      "passed": true,
+      "checks": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "tokens": 729,
+      "exact_note": true,
+      "stage": "verified",
+      "extra_checks": [
+        true,
+        true,
+        true,
+        true
+      ]
+    },
+    {
+      "arm": "note",
+      "seed": 92002,
+      "passed": false,
+      "checks": [
+        false,
+        false
+      ],
+      "tokens": 803,
+      "exact_note": true,
+      "stage": "media",
+      "extra_checks": []
+    },
+    {
+      "arm": "note",
+      "seed": 92009,
+      "passed": false,
+      "checks": [
+        false,
+        false
+      ],
+      "tokens": 694,
+      "exact_note": true,
+      "stage": "media",
+      "extra_checks": []
+    }
+  ]
+}

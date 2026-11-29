@@ -1,0 +1,1023 @@
+{
+  "seed": 617,
+  "kind": "invented",
+  "modality": "visual",
+  "library_access": true,
+  "evaluation_profile": "short",
+  "initialization": "fresh",
+  "parent_trial": null,
+  "proposal_format": "program",
+  "generation_seed": 2701,
+  "components": [
+    {
+      "sha256": "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce",
+      "entry": "artifacts/executable/components/ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce",
+      "contract": {
+        "kind_0_rgba": [
+          38,
+          180,
+          70,
+          255
+        ],
+        "kind_1_rgba": [
+          210,
+          45,
+          160,
+          255
+        ],
+        "kind_2_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "frame_size": [
+          8,
+          8
+        ],
+        "operation": "pulse-functions",
+        "pulse": "Emit the encoded signal at start, then black at start+signal_ms; RETURN start+signal_ms+gap_ms.",
+        "finish": "Emit a black end marker at end_ms and RETURN end_ms unchanged."
+      },
+      "signature": "int nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms); int nc_finish_sequence(int end_ms);",
+      "scope": "Model-authored functions tested through a trusted argument/return driver. Explicit dependency selection; no whole-encoder success or weight-level learning.",
+      "bundle_sources": [
+        {
+          "entry": "./artifacts/executable/components/a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+          "sha256": "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75"
+        },
+        {
+          "entry": "./artifacts/executable/components/0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+          "sha256": "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2"
+        },
+        {
+          "entry": "./artifacts/executable/components/ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce",
+          "sha256": "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+        }
+      ],
+      "output_interface": "pulse-only"
+    }
+  ],
+  "feedback_detail": "media",
+  "feedback_paths": "stable",
+  "repair_context": "last",
+  "repair_strategy": "diagnose",
+  "temperature": 0.7,
+  "repair_temperature": null,
+  "adapter": null,
+  "model_revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+  "model_id": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+  "success": false,
+  "pass_at_one": false,
+  "attempts": [
+    {
+      "attempt": 0,
+      "development_passed": false,
+      "generated_tokens": 921,
+      "generation_seconds": 19.01600283291191,
+      "wasm_bytes": 11509,
+      "feedback": {
+        "compilation": {
+          "ok": true,
+          "language": "c",
+          "profile": "standard-c-sdk-v2",
+          "commands": [
+            [
+              "./.venv-executable/bin/python",
+              "-m",
+              "ziglang",
+              "cc",
+              "-target",
+              "wasm32-wasi",
+              "-O2",
+              "-include",
+              "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-0/device_abi.h",
+              "-S",
+              "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-0/program.c",
+              "-o",
+              "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-0/program.s"
+            ],
+            [
+              "./.venv-executable/bin/python",
+              "-m",
+              "ziglang",
+              "cc",
+              "-target",
+              "wasm32-wasi",
+              "-O2",
+              "-include",
+              "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-0/device_abi.h",
+              "-S",
+              "-emit-llvm",
+              "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-0/program.c",
+              "-o",
+              "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-0/program.ll"
+            ],
+            [
+              "./.venv-executable/bin/python",
+              "-m",
+              "ziglang",
+              "cc",
+              "-target",
+              "wasm32-wasi",
+              "-O2",
+              "-include",
+              "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-0/device_abi.h",
+              "-c",
+              "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-0/program.c",
+              "-o",
+              "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-0/program.o"
+            ],
+            [
+              "./.venv-executable/bin/python",
+              "-m",
+              "ziglang",
+              "cc",
+              "-target",
+              "wasm32-wasi",
+              "-O2",
+              "-include",
+              "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-0/device_abi.h",
+              "-mexec-model=reactor",
+              "-Wl,--no-entry",
+              "-Wl,--export=run",
+              "-Wl,--export-memory",
+              "-Wl,--initial-memory=2097152",
+              "-Wl,--max-memory=8388608",
+              "-Wl,-z,stack-size=1048576",
+              "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-0/program.c",
+              "-o",
+              "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-0/program.wasm"
+            ]
+          ],
+          "processes": [
+            {
+              "returncode": 0,
+              "timed_out": false,
+              "seconds": 0.42414287524297833,
+              "stdout_file": "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-0/compile-0.stdout",
+              "stderr_file": "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-0/compile-0.stderr"
+            },
+            {
+              "returncode": 0,
+              "timed_out": false,
+              "seconds": 0.11156504228711128,
+              "stdout_file": "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-0/compile-1.stdout",
+              "stderr_file": "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-0/compile-1.stderr"
+            },
+            {
+              "returncode": 0,
+              "timed_out": false,
+              "seconds": 0.13426979118958116,
+              "stdout_file": "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-0/compile-2.stdout",
+              "stderr_file": "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-0/compile-2.stderr"
+            },
+            {
+              "returncode": 0,
+              "timed_out": false,
+              "seconds": 0.20306962495669723,
+              "stdout_file": "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-0/compile-3.stdout",
+              "stderr_file": "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-0/compile-3.stderr"
+            }
+          ],
+          "diagnostics": "",
+          "wasm_bytes": 11509,
+          "compile_seconds": 0.8741745832376182,
+          "linked_components": [
+            {
+              "sha256": "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce",
+              "entry": "artifacts/executable/components/ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce",
+              "contract": {
+                "kind_0_rgba": [
+                  38,
+                  180,
+                  70,
+                  255
+                ],
+                "kind_1_rgba": [
+                  210,
+                  45,
+                  160,
+                  255
+                ],
+                "kind_2_rgba": [
+                  0,
+                  0,
+                  0,
+                  255
+                ],
+                "frame_size": [
+                  8,
+                  8
+                ],
+                "operation": "pulse-functions",
+                "pulse": "Emit the encoded signal at start, then black at start+signal_ms; RETURN start+signal_ms+gap_ms.",
+                "finish": "Emit a black end marker at end_ms and RETURN end_ms unchanged."
+              },
+              "signature": "int nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms); int nc_finish_sequence(int end_ms);",
+              "scope": "Model-authored functions tested through a trusted argument/return driver. Explicit dependency selection; no whole-encoder success or weight-level learning.",
+              "bundle_sources": [
+                {
+                  "entry": "./artifacts/executable/components/a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+                  "sha256": "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75"
+                },
+                {
+                  "entry": "./artifacts/executable/components/0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+                  "sha256": "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2"
+                },
+                {
+                  "entry": "./artifacts/executable/components/ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce",
+                  "sha256": "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+                }
+              ],
+              "output_interface": "pulse-only"
+            }
+          ]
+        },
+        "development": [
+          {
+            "message": "DACC",
+            "execution": {
+              "ok": false,
+              "stage": "execution",
+              "error": "Frame timestamps must increase strictly",
+              "error_type": "DeviceError",
+              "fuel_used": 16805,
+              "fuel_limit": 30000000,
+              "sample_rate": null,
+              "counts": {
+                "output_bytes": 512,
+                "audio_samples": 0,
+                "frames": 2,
+                "text_bytes": 0,
+                "input_reads": 1,
+                "random_calls": 0
+              },
+              "simulated_ms": 0,
+              "execution_seconds_including_validation": 0.011559333186596632,
+              "wall_seconds_including_worker": 0.12044562492519617
+            },
+            "verification": {
+              "passed": false,
+              "error": "Execution failed: Frame timestamps must increase strictly",
+              "expected": "DACC"
+            },
+            "media_observations": {
+              "frame_count": 2,
+              "first_frames": [
+                {
+                  "time_ms": 0,
+                  "shape": [
+                    8,
+                    8,
+                    4
+                  ],
+                  "first_pixel_rgba": [
+                    38,
+                    180,
+                    70,
+                    255
+                  ],
+                  "mean_rgba": [
+                    38.0,
+                    180.0,
+                    70.0,
+                    255.0
+                  ]
+                },
+                {
+                  "time_ms": 73,
+                  "shape": [
+                    8,
+                    8,
+                    4
+                  ],
+                  "first_pixel_rgba": [
+                    0,
+                    0,
+                    0,
+                    255
+                  ],
+                  "mean_rgba": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    255.0
+                  ]
+                }
+              ],
+              "last_frame_time_ms": 73
+            }
+          },
+          {
+            "message": "AADD",
+            "execution": {
+              "ok": false,
+              "stage": "execution",
+              "error": "Frame timestamps must increase strictly",
+              "error_type": "DeviceError",
+              "fuel_used": 16805,
+              "fuel_limit": 30000000,
+              "sample_rate": null,
+              "counts": {
+                "output_bytes": 512,
+                "audio_samples": 0,
+                "frames": 2,
+                "text_bytes": 0,
+                "input_reads": 1,
+                "random_calls": 0
+              },
+              "simulated_ms": 0,
+              "execution_seconds_including_validation": 0.008777834009379148,
+              "wall_seconds_including_worker": 0.09380466677248478
+            },
+            "verification": {
+              "passed": false,
+              "error": "Execution failed: Frame timestamps must increase strictly",
+              "expected": "AADD"
+            },
+            "media_observations": {
+              "frame_count": 2,
+              "first_frames": [
+                {
+                  "time_ms": 0,
+                  "shape": [
+                    8,
+                    8,
+                    4
+                  ],
+                  "first_pixel_rgba": [
+                    38,
+                    180,
+                    70,
+                    255
+                  ],
+                  "mean_rgba": [
+                    38.0,
+                    180.0,
+                    70.0,
+                    255.0
+                  ]
+                },
+                {
+                  "time_ms": 73,
+                  "shape": [
+                    8,
+                    8,
+                    4
+                  ],
+                  "first_pixel_rgba": [
+                    0,
+                    0,
+                    0,
+                    255
+                  ],
+                  "mean_rgba": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    255.0
+                  ]
+                }
+              ],
+              "last_frame_time_ms": 73
+            }
+          }
+        ]
+      }
+    },
+    {
+      "attempt": 1,
+      "development_passed": false,
+      "generated_tokens": 799,
+      "generation_seconds": 21.350870915688574,
+      "wasm_bytes": 11509,
+      "feedback": {
+        "compilation": {
+          "ok": true,
+          "language": "c",
+          "profile": "standard-c-sdk-v2",
+          "commands": [
+            [
+              "./.venv-executable/bin/python",
+              "-m",
+              "ziglang",
+              "cc",
+              "-target",
+              "wasm32-wasi",
+              "-O2",
+              "-include",
+              "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-1/device_abi.h",
+              "-S",
+              "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-1/program.c",
+              "-o",
+              "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-1/program.s"
+            ],
+            [
+              "./.venv-executable/bin/python",
+              "-m",
+              "ziglang",
+              "cc",
+              "-target",
+              "wasm32-wasi",
+              "-O2",
+              "-include",
+              "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-1/device_abi.h",
+              "-S",
+              "-emit-llvm",
+              "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-1/program.c",
+              "-o",
+              "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-1/program.ll"
+            ],
+            [
+              "./.venv-executable/bin/python",
+              "-m",
+              "ziglang",
+              "cc",
+              "-target",
+              "wasm32-wasi",
+              "-O2",
+              "-include",
+              "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-1/device_abi.h",
+              "-c",
+              "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-1/program.c",
+              "-o",
+              "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-1/program.o"
+            ],
+            [
+              "./.venv-executable/bin/python",
+              "-m",
+              "ziglang",
+              "cc",
+              "-target",
+              "wasm32-wasi",
+              "-O2",
+              "-include",
+              "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-1/device_abi.h",
+              "-mexec-model=reactor",
+              "-Wl,--no-entry",
+              "-Wl,--export=run",
+              "-Wl,--export-memory",
+              "-Wl,--initial-memory=2097152",
+              "-Wl,--max-memory=8388608",
+              "-Wl,-z,stack-size=1048576",
+              "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-1/program.c",
+              "-o",
+              "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-1/program.wasm"
+            ]
+          ],
+          "processes": [
+            {
+              "returncode": 0,
+              "timed_out": false,
+              "seconds": 0.16836162470281124,
+              "stdout_file": "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-1/compile-0.stdout",
+              "stderr_file": "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-1/compile-0.stderr"
+            },
+            {
+              "returncode": 0,
+              "timed_out": false,
+              "seconds": 0.11033895891159773,
+              "stdout_file": "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-1/compile-1.stdout",
+              "stderr_file": "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-1/compile-1.stderr"
+            },
+            {
+              "returncode": 0,
+              "timed_out": false,
+              "seconds": 0.1329827499575913,
+              "stdout_file": "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-1/compile-2.stdout",
+              "stderr_file": "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-1/compile-2.stderr"
+            },
+            {
+              "returncode": 0,
+              "timed_out": false,
+              "seconds": 0.1688104160130024,
+              "stdout_file": "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-1/compile-3.stdout",
+              "stderr_file": "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-1/compile-3.stderr"
+            }
+          ],
+          "diagnostics": "",
+          "wasm_bytes": 11509,
+          "compile_seconds": 0.5812895828858018,
+          "linked_components": [
+            {
+              "sha256": "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce",
+              "entry": "artifacts/executable/components/ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce",
+              "contract": {
+                "kind_0_rgba": [
+                  38,
+                  180,
+                  70,
+                  255
+                ],
+                "kind_1_rgba": [
+                  210,
+                  45,
+                  160,
+                  255
+                ],
+                "kind_2_rgba": [
+                  0,
+                  0,
+                  0,
+                  255
+                ],
+                "frame_size": [
+                  8,
+                  8
+                ],
+                "operation": "pulse-functions",
+                "pulse": "Emit the encoded signal at start, then black at start+signal_ms; RETURN start+signal_ms+gap_ms.",
+                "finish": "Emit a black end marker at end_ms and RETURN end_ms unchanged."
+              },
+              "signature": "int nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms); int nc_finish_sequence(int end_ms);",
+              "scope": "Model-authored functions tested through a trusted argument/return driver. Explicit dependency selection; no whole-encoder success or weight-level learning.",
+              "bundle_sources": [
+                {
+                  "entry": "./artifacts/executable/components/a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+                  "sha256": "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75"
+                },
+                {
+                  "entry": "./artifacts/executable/components/0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+                  "sha256": "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2"
+                },
+                {
+                  "entry": "./artifacts/executable/components/ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce",
+                  "sha256": "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+                }
+              ],
+              "output_interface": "pulse-only"
+            }
+          ]
+        },
+        "development": [
+          {
+            "message": "DACC",
+            "execution": {
+              "ok": false,
+              "stage": "execution",
+              "error": "Frame timestamps must increase strictly",
+              "error_type": "DeviceError",
+              "fuel_used": 16805,
+              "fuel_limit": 30000000,
+              "sample_rate": null,
+              "counts": {
+                "output_bytes": 512,
+                "audio_samples": 0,
+                "frames": 2,
+                "text_bytes": 0,
+                "input_reads": 1,
+                "random_calls": 0
+              },
+              "simulated_ms": 0,
+              "execution_seconds_including_validation": 0.009318916127085686,
+              "wall_seconds_including_worker": 0.11647858424112201
+            },
+            "verification": {
+              "passed": false,
+              "error": "Execution failed: Frame timestamps must increase strictly",
+              "expected": "DACC"
+            },
+            "media_observations": {
+              "frame_count": 2,
+              "first_frames": [
+                {
+                  "time_ms": 0,
+                  "shape": [
+                    8,
+                    8,
+                    4
+                  ],
+                  "first_pixel_rgba": [
+                    38,
+                    180,
+                    70,
+                    255
+                  ],
+                  "mean_rgba": [
+                    38.0,
+                    180.0,
+                    70.0,
+                    255.0
+                  ]
+                },
+                {
+                  "time_ms": 73,
+                  "shape": [
+                    8,
+                    8,
+                    4
+                  ],
+                  "first_pixel_rgba": [
+                    0,
+                    0,
+                    0,
+                    255
+                  ],
+                  "mean_rgba": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    255.0
+                  ]
+                }
+              ],
+              "last_frame_time_ms": 73
+            }
+          },
+          {
+            "message": "AADD",
+            "execution": {
+              "ok": false,
+              "stage": "execution",
+              "error": "Frame timestamps must increase strictly",
+              "error_type": "DeviceError",
+              "fuel_used": 16805,
+              "fuel_limit": 30000000,
+              "sample_rate": null,
+              "counts": {
+                "output_bytes": 512,
+                "audio_samples": 0,
+                "frames": 2,
+                "text_bytes": 0,
+                "input_reads": 1,
+                "random_calls": 0
+              },
+              "simulated_ms": 0,
+              "execution_seconds_including_validation": 0.00907812500372529,
+              "wall_seconds_including_worker": 0.096775374840945
+            },
+            "verification": {
+              "passed": false,
+              "error": "Execution failed: Frame timestamps must increase strictly",
+              "expected": "AADD"
+            },
+            "media_observations": {
+              "frame_count": 2,
+              "first_frames": [
+                {
+                  "time_ms": 0,
+                  "shape": [
+                    8,
+                    8,
+                    4
+                  ],
+                  "first_pixel_rgba": [
+                    38,
+                    180,
+                    70,
+                    255
+                  ],
+                  "mean_rgba": [
+                    38.0,
+                    180.0,
+                    70.0,
+                    255.0
+                  ]
+                },
+                {
+                  "time_ms": 73,
+                  "shape": [
+                    8,
+                    8,
+                    4
+                  ],
+                  "first_pixel_rgba": [
+                    0,
+                    0,
+                    0,
+                    255
+                  ],
+                  "mean_rgba": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    255.0
+                  ]
+                }
+              ],
+              "last_frame_time_ms": 73
+            }
+          }
+        ]
+      }
+    },
+    {
+      "attempt": 2,
+      "development_passed": false,
+      "generated_tokens": 725,
+      "generation_seconds": 19.59598729107529,
+      "wasm_bytes": 11509,
+      "feedback": {
+        "compilation": {
+          "ok": true,
+          "language": "c",
+          "profile": "standard-c-sdk-v2",
+          "commands": [
+            [
+              "./.venv-executable/bin/python",
+              "-m",
+              "ziglang",
+              "cc",
+              "-target",
+              "wasm32-wasi",
+              "-O2",
+              "-include",
+              "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-2/device_abi.h",
+              "-S",
+              "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-2/program.c",
+              "-o",
+              "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-2/program.s"
+            ],
+            [
+              "./.venv-executable/bin/python",
+              "-m",
+              "ziglang",
+              "cc",
+              "-target",
+              "wasm32-wasi",
+              "-O2",
+              "-include",
+              "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-2/device_abi.h",
+              "-S",
+              "-emit-llvm",
+              "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-2/program.c",
+              "-o",
+              "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-2/program.ll"
+            ],
+            [
+              "./.venv-executable/bin/python",
+              "-m",
+              "ziglang",
+              "cc",
+              "-target",
+              "wasm32-wasi",
+              "-O2",
+              "-include",
+              "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-2/device_abi.h",
+              "-c",
+              "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-2/program.c",
+              "-o",
+              "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-2/program.o"
+            ],
+            [
+              "./.venv-executable/bin/python",
+              "-m",
+              "ziglang",
+              "cc",
+              "-target",
+              "wasm32-wasi",
+              "-O2",
+              "-include",
+              "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-2/device_abi.h",
+              "-mexec-model=reactor",
+              "-Wl,--no-entry",
+              "-Wl,--export=run",
+              "-Wl,--export-memory",
+              "-Wl,--initial-memory=2097152",
+              "-Wl,--max-memory=8388608",
+              "-Wl,-z,stack-size=1048576",
+              "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-2/program.c",
+              "-o",
+              "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-2/program.wasm"
+            ]
+          ],
+          "processes": [
+            {
+              "returncode": 0,
+              "timed_out": false,
+              "seconds": 0.17018483439460397,
+              "stdout_file": "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-2/compile-0.stdout",
+              "stderr_file": "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-2/compile-0.stderr"
+            },
+            {
+              "returncode": 0,
+              "timed_out": false,
+              "seconds": 0.11071983398869634,
+              "stdout_file": "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-2/compile-1.stdout",
+              "stderr_file": "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-2/compile-1.stderr"
+            },
+            {
+              "returncode": 0,
+              "timed_out": false,
+              "seconds": 0.13198541710153222,
+              "stdout_file": "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-2/compile-2.stdout",
+              "stderr_file": "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-2/compile-2.stderr"
+            },
+            {
+              "returncode": 0,
+              "timed_out": false,
+              "seconds": 0.16699437471106648,
+              "stdout_file": "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-2/compile-3.stdout",
+              "stderr_file": "./artifacts/executable/runs/20261124T165514360273Z/617-invented-visual/attempt-2/compile-3.stderr"
+            }
+          ],
+          "diagnostics": "",
+          "wasm_bytes": 11509,
+          "compile_seconds": 0.5806145411916077,
+          "linked_components": [
+            {
+              "sha256": "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce",
+              "entry": "artifacts/executable/components/ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce",
+              "contract": {
+                "kind_0_rgba": [
+                  38,
+                  180,
+                  70,
+                  255
+                ],
+                "kind_1_rgba": [
+                  210,
+                  45,
+                  160,
+                  255
+                ],
+                "kind_2_rgba": [
+                  0,
+                  0,
+                  0,
+                  255
+                ],
+                "frame_size": [
+                  8,
+                  8
+                ],
+                "operation": "pulse-functions",
+                "pulse": "Emit the encoded signal at start, then black at start+signal_ms; RETURN start+signal_ms+gap_ms.",
+                "finish": "Emit a black end marker at end_ms and RETURN end_ms unchanged."
+              },
+              "signature": "int nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms); int nc_finish_sequence(int end_ms);",
+              "scope": "Model-authored functions tested through a trusted argument/return driver. Explicit dependency selection; no whole-encoder success or weight-level learning.",
+              "bundle_sources": [
+                {
+                  "entry": "./artifacts/executable/components/a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+                  "sha256": "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75"
+                },
+                {
+                  "entry": "./artifacts/executable/components/0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+                  "sha256": "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2"
+                },
+                {
+                  "entry": "./artifacts/executable/components/ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce",
+                  "sha256": "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+                }
+              ],
+              "output_interface": "pulse-only"
+            }
+          ]
+        },
+        "development": [
+          {
+            "message": "DACC",
+            "execution": {
+              "ok": false,
+              "stage": "execution",
+              "error": "Frame timestamps must increase strictly",
+              "error_type": "DeviceError",
+              "fuel_used": 16805,
+              "fuel_limit": 30000000,
+              "sample_rate": null,
+              "counts": {
+                "output_bytes": 512,
+                "audio_samples": 0,
+                "frames": 2,
+                "text_bytes": 0,
+                "input_reads": 1,
+                "random_calls": 0
+              },
+              "simulated_ms": 0,
+              "execution_seconds_including_validation": 0.009209708776324987,
+              "wall_seconds_including_worker": 0.09676200011745095
+            },
+            "verification": {
+              "passed": false,
+              "error": "Execution failed: Frame timestamps must increase strictly",
+              "expected": "DACC"
+            },
+            "media_observations": {
+              "frame_count": 2,
+              "first_frames": [
+                {
+                  "time_ms": 0,
+                  "shape": [
+                    8,
+                    8,
+                    4
+                  ],
+                  "first_pixel_rgba": [
+                    38,
+                    180,
+                    70,
+                    255
+                  ],
+                  "mean_rgba": [
+                    38.0,
+                    180.0,
+                    70.0,
+                    255.0
+                  ]
+                },
+                {
+                  "time_ms": 73,
+                  "shape": [
+                    8,
+                    8,
+                    4
+                  ],
+                  "first_pixel_rgba": [
+                    0,
+                    0,
+                    0,
+                    255
+                  ],
+                  "mean_rgba": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    255.0
+                  ]
+                }
+              ],
+              "last_frame_time_ms": 73
+            }
+          },
+          {
+            "message": "AADD",
+            "execution": {
+              "ok": false,
+              "stage": "execution",
+              "error": "Frame timestamps must increase strictly",
+              "error_type": "DeviceError",
+              "fuel_used": 16805,
+              "fuel_limit": 30000000,
+              "sample_rate": null,
+              "counts": {
+                "output_bytes": 512,
+                "audio_samples": 0,
+                "frames": 2,
+                "text_bytes": 0,
+                "input_reads": 1,
+                "random_calls": 0
+              },
+              "simulated_ms": 0,
+              "execution_seconds_including_validation": 0.009223542176187038,
+              "wall_seconds_including_worker": 0.09480862505733967
+            },
+            "verification": {
+              "passed": false,
+              "error": "Execution failed: Frame timestamps must increase strictly",
+              "expected": "AADD"
+            },
+            "media_observations": {
+              "frame_count": 2,
+              "first_frames": [
+                {
+                  "time_ms": 0,
+                  "shape": [
+                    8,
+                    8,
+                    4
+                  ],
+                  "first_pixel_rgba": [
+                    38,
+                    180,
+                    70,
+                    255
+                  ],
+                  "mean_rgba": [
+                    38.0,
+                    180.0,
+                    70.0,
+                    255.0
+                  ]
+                },
+                {
+                  "time_ms": 73,
+                  "shape": [
+                    8,
+                    8,
+                    4
+                  ],
+                  "first_pixel_rgba": [
+                    0,
+                    0,
+                    0,
+                    255
+                  ],
+                  "mean_rgba": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    255.0
+                  ]
+                }
+              ],
+              "last_frame_time_ms": 73
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "total_generated_tokens": 2445
+}

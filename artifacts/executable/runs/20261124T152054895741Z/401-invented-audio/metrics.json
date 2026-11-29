@@ -1,0 +1,1276 @@
+{
+  "seed": 401,
+  "kind": "invented",
+  "modality": "audio",
+  "library_access": false,
+  "feedback_detail": "media",
+  "feedback_paths": "stable",
+  "repair_context": "last",
+  "repair_strategy": "diagnose",
+  "temperature": 0.7,
+  "repair_temperature": null,
+  "adapter": null,
+  "model_revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+  "model_id": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+  "success": true,
+  "pass_at_one": false,
+  "attempts": [
+    {
+      "attempt": 0,
+      "development_passed": false,
+      "generated_tokens": 1182,
+      "generation_seconds": 22.48681120807305,
+      "wasm_bytes": 46611,
+      "feedback": {
+        "compilation": {
+          "ok": true,
+          "language": "c",
+          "profile": "standard-c-sdk-v2",
+          "commands": [
+            [
+              "./.venv-executable/bin/python",
+              "-m",
+              "ziglang",
+              "cc",
+              "-target",
+              "wasm32-wasi",
+              "-O2",
+              "-include",
+              "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-0/device_abi.h",
+              "-S",
+              "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-0/program.c",
+              "-o",
+              "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-0/program.s"
+            ],
+            [
+              "./.venv-executable/bin/python",
+              "-m",
+              "ziglang",
+              "cc",
+              "-target",
+              "wasm32-wasi",
+              "-O2",
+              "-include",
+              "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-0/device_abi.h",
+              "-S",
+              "-emit-llvm",
+              "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-0/program.c",
+              "-o",
+              "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-0/program.ll"
+            ],
+            [
+              "./.venv-executable/bin/python",
+              "-m",
+              "ziglang",
+              "cc",
+              "-target",
+              "wasm32-wasi",
+              "-O2",
+              "-include",
+              "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-0/device_abi.h",
+              "-c",
+              "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-0/program.c",
+              "-o",
+              "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-0/program.o"
+            ],
+            [
+              "./.venv-executable/bin/python",
+              "-m",
+              "ziglang",
+              "cc",
+              "-target",
+              "wasm32-wasi",
+              "-O2",
+              "-include",
+              "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-0/device_abi.h",
+              "-mexec-model=reactor",
+              "-Wl,--no-entry",
+              "-Wl,--export=run",
+              "-Wl,--export-memory",
+              "-Wl,--initial-memory=2097152",
+              "-Wl,--max-memory=8388608",
+              "-Wl,-z,stack-size=1048576",
+              "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-0/program.c",
+              "-o",
+              "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-0/program.wasm"
+            ]
+          ],
+          "processes": [
+            {
+              "returncode": 0,
+              "timed_out": false,
+              "seconds": 0.11308920802548528,
+              "stdout_file": "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-0/compile-0.stdout",
+              "stderr_file": "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-0/compile-0.stderr"
+            },
+            {
+              "returncode": 0,
+              "timed_out": false,
+              "seconds": 0.07633454073220491,
+              "stdout_file": "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-0/compile-1.stdout",
+              "stderr_file": "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-0/compile-1.stderr"
+            },
+            {
+              "returncode": 0,
+              "timed_out": false,
+              "seconds": 0.07685325015336275,
+              "stdout_file": "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-0/compile-2.stdout",
+              "stderr_file": "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-0/compile-2.stderr"
+            },
+            {
+              "returncode": 0,
+              "timed_out": false,
+              "seconds": 0.10680837463587523,
+              "stdout_file": "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-0/compile-3.stdout",
+              "stderr_file": "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-0/compile-3.stderr"
+            }
+          ],
+          "diagnostics": "",
+          "wasm_bytes": 46611,
+          "compile_seconds": 0.3744481666944921
+        },
+        "development": [
+          {
+            "message": "AABA",
+            "execution": {
+              "ok": true,
+              "fuel_used": 1012392,
+              "fuel_limit": 30000000,
+              "sample_rate": 8000,
+              "counts": {
+                "output_bytes": 40448,
+                "audio_samples": 10112,
+                "frames": 0,
+                "text_bytes": 0,
+                "input_reads": 1,
+                "random_calls": 0
+              },
+              "simulated_ms": 0,
+              "execution_seconds_including_validation": 0.007288250140845776,
+              "wall_seconds_including_worker": 0.09312774986028671
+            },
+            "verification": {
+              "passed": false,
+              "error": "Signal does not match a permitted carrier (explained energy 0.442)",
+              "expected": "AABA"
+            },
+            "media_observations": {
+              "samples": 10112,
+              "duration_ms": 1264.0,
+              "first_segments": [
+                {
+                  "active": true,
+                  "start_ms": 0.0,
+                  "end_ms": 219.0,
+                  "dominant_peaks_hz": [
+                    648.44
+                  ],
+                  "second_window_peaks_hz": [
+                    1328.12,
+                    648.44,
+                    1292.97
+                  ]
+                },
+                {
+                  "active": false,
+                  "start_ms": 219.0,
+                  "end_ms": 316.0
+                },
+                {
+                  "active": true,
+                  "start_ms": 316.0,
+                  "end_ms": 535.0,
+                  "dominant_peaks_hz": [
+                    1328.12
+                  ],
+                  "second_window_peaks_hz": [
+                    648.44,
+                    1328.12,
+                    683.59
+                  ]
+                },
+                {
+                  "active": false,
+                  "start_ms": 535.0,
+                  "end_ms": 632.0
+                },
+                {
+                  "active": true,
+                  "start_ms": 632.0,
+                  "end_ms": 851.0,
+                  "dominant_peaks_hz": [
+                    1328.12
+                  ],
+                  "second_window_peaks_hz": [
+                    1328.12
+                  ]
+                },
+                {
+                  "active": false,
+                  "start_ms": 851.0,
+                  "end_ms": 948.0
+                },
+                {
+                  "active": true,
+                  "start_ms": 948.0,
+                  "end_ms": 1167.0,
+                  "dominant_peaks_hz": [
+                    1328.12
+                  ],
+                  "second_window_peaks_hz": [
+                    648.44,
+                    1328.12,
+                    613.28
+                  ]
+                },
+                {
+                  "active": false,
+                  "start_ms": 1167.0,
+                  "end_ms": 1264.0
+                }
+              ]
+            }
+          },
+          {
+            "message": "BBAB",
+            "execution": {
+              "ok": true,
+              "fuel_used": 1012687,
+              "fuel_limit": 30000000,
+              "sample_rate": 8000,
+              "counts": {
+                "output_bytes": 40448,
+                "audio_samples": 10112,
+                "frames": 0,
+                "text_bytes": 0,
+                "input_reads": 1,
+                "random_calls": 0
+              },
+              "simulated_ms": 0,
+              "execution_seconds_including_validation": 0.006295082625001669,
+              "wall_seconds_including_worker": 0.09230687515810132
+            },
+            "verification": {
+              "passed": false,
+              "error": "Signal does not match a permitted carrier (explained energy 0.442)",
+              "expected": "BBAB"
+            },
+            "media_observations": {
+              "samples": 10112,
+              "duration_ms": 1264.0,
+              "first_segments": [
+                {
+                  "active": true,
+                  "start_ms": 0.0,
+                  "end_ms": 219.0,
+                  "dominant_peaks_hz": [
+                    1328.12
+                  ],
+                  "second_window_peaks_hz": [
+                    1328.12
+                  ]
+                },
+                {
+                  "active": false,
+                  "start_ms": 219.0,
+                  "end_ms": 316.0
+                },
+                {
+                  "active": true,
+                  "start_ms": 316.0,
+                  "end_ms": 535.0,
+                  "dominant_peaks_hz": [
+                    648.44
+                  ],
+                  "second_window_peaks_hz": [
+                    648.44
+                  ]
+                },
+                {
+                  "active": false,
+                  "start_ms": 535.0,
+                  "end_ms": 632.0
+                },
+                {
+                  "active": true,
+                  "start_ms": 632.0,
+                  "end_ms": 851.0,
+                  "dominant_peaks_hz": [
+                    648.44
+                  ],
+                  "second_window_peaks_hz": [
+                    1328.12,
+                    648.44,
+                    1363.28
+                  ]
+                },
+                {
+                  "active": false,
+                  "start_ms": 851.0,
+                  "end_ms": 948.0
+                },
+                {
+                  "active": true,
+                  "start_ms": 948.0,
+                  "end_ms": 1167.0,
+                  "dominant_peaks_hz": [
+                    648.44
+                  ],
+                  "second_window_peaks_hz": [
+                    648.44
+                  ]
+                },
+                {
+                  "active": false,
+                  "start_ms": 1167.0,
+                  "end_ms": 1264.0
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "attempt": 1,
+      "development_passed": true,
+      "generated_tokens": 1905,
+      "generation_seconds": 44.40293554216623,
+      "wasm_bytes": 46922,
+      "feedback": {
+        "compilation": {
+          "ok": true,
+          "language": "c",
+          "profile": "standard-c-sdk-v2",
+          "commands": [
+            [
+              "./.venv-executable/bin/python",
+              "-m",
+              "ziglang",
+              "cc",
+              "-target",
+              "wasm32-wasi",
+              "-O2",
+              "-include",
+              "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-1/device_abi.h",
+              "-S",
+              "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-1/program.c",
+              "-o",
+              "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-1/program.s"
+            ],
+            [
+              "./.venv-executable/bin/python",
+              "-m",
+              "ziglang",
+              "cc",
+              "-target",
+              "wasm32-wasi",
+              "-O2",
+              "-include",
+              "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-1/device_abi.h",
+              "-S",
+              "-emit-llvm",
+              "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-1/program.c",
+              "-o",
+              "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-1/program.ll"
+            ],
+            [
+              "./.venv-executable/bin/python",
+              "-m",
+              "ziglang",
+              "cc",
+              "-target",
+              "wasm32-wasi",
+              "-O2",
+              "-include",
+              "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-1/device_abi.h",
+              "-c",
+              "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-1/program.c",
+              "-o",
+              "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-1/program.o"
+            ],
+            [
+              "./.venv-executable/bin/python",
+              "-m",
+              "ziglang",
+              "cc",
+              "-target",
+              "wasm32-wasi",
+              "-O2",
+              "-include",
+              "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-1/device_abi.h",
+              "-mexec-model=reactor",
+              "-Wl,--no-entry",
+              "-Wl,--export=run",
+              "-Wl,--export-memory",
+              "-Wl,--initial-memory=2097152",
+              "-Wl,--max-memory=8388608",
+              "-Wl,-z,stack-size=1048576",
+              "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-1/program.c",
+              "-o",
+              "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-1/program.wasm"
+            ]
+          ],
+          "processes": [
+            {
+              "returncode": 0,
+              "timed_out": false,
+              "seconds": 0.09945266740396619,
+              "stdout_file": "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-1/compile-0.stdout",
+              "stderr_file": "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-1/compile-0.stderr"
+            },
+            {
+              "returncode": 0,
+              "timed_out": false,
+              "seconds": 0.07472791615873575,
+              "stdout_file": "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-1/compile-1.stdout",
+              "stderr_file": "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-1/compile-1.stderr"
+            },
+            {
+              "returncode": 0,
+              "timed_out": false,
+              "seconds": 0.0773148750886321,
+              "stdout_file": "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-1/compile-2.stdout",
+              "stderr_file": "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-1/compile-2.stderr"
+            },
+            {
+              "returncode": 0,
+              "timed_out": false,
+              "seconds": 0.10809424985200167,
+              "stdout_file": "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-1/compile-3.stdout",
+              "stderr_file": "./artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-1/compile-3.stderr"
+            }
+          ],
+          "diagnostics": "",
+          "wasm_bytes": 46922,
+          "compile_seconds": 0.36009266693145037
+        },
+        "development": [
+          {
+            "message": "AABA",
+            "execution": {
+              "ok": true,
+              "fuel_used": 1017069,
+              "fuel_limit": 30000000,
+              "sample_rate": 8000,
+              "counts": {
+                "output_bytes": 44800,
+                "audio_samples": 11200,
+                "frames": 0,
+                "text_bytes": 0,
+                "input_reads": 1,
+                "random_calls": 0
+              },
+              "simulated_ms": 0,
+              "execution_seconds_including_validation": 0.006936584133654833,
+              "wall_seconds_including_worker": 0.09345008293166757
+            },
+            "verification": {
+              "passed": true,
+              "decoded": "AABA",
+              "expected": "AABA",
+              "evidence": [
+                {
+                  "encoded": 0,
+                  "raw": 0,
+                  "start_ms": 0.0,
+                  "end_ms": 73.0
+                },
+                {
+                  "encoded": 0,
+                  "raw": 0,
+                  "start_ms": 90.0,
+                  "end_ms": 163.0
+                },
+                {
+                  "encoded": 1,
+                  "raw": 1,
+                  "start_ms": 180.0,
+                  "end_ms": 253.0
+                },
+                {
+                  "encoded": 1,
+                  "raw": 0,
+                  "start_ms": 350.0,
+                  "end_ms": 423.0
+                },
+                {
+                  "encoded": 1,
+                  "raw": 0,
+                  "start_ms": 440.0,
+                  "end_ms": 513.0
+                },
+                {
+                  "encoded": 0,
+                  "raw": 1,
+                  "start_ms": 530.0,
+                  "end_ms": 603.0
+                },
+                {
+                  "encoded": 1,
+                  "raw": 1,
+                  "start_ms": 700.0,
+                  "end_ms": 773.0
+                },
+                {
+                  "encoded": 1,
+                  "raw": 0,
+                  "start_ms": 790.0,
+                  "end_ms": 863.0
+                },
+                {
+                  "encoded": 1,
+                  "raw": 0,
+                  "start_ms": 880.0,
+                  "end_ms": 953.0
+                },
+                {
+                  "encoded": 1,
+                  "raw": 0,
+                  "start_ms": 1050.0,
+                  "end_ms": 1123.0
+                },
+                {
+                  "encoded": 1,
+                  "raw": 0,
+                  "start_ms": 1140.0,
+                  "end_ms": 1213.0
+                },
+                {
+                  "encoded": 0,
+                  "raw": 1,
+                  "start_ms": 1230.0,
+                  "end_ms": 1303.0
+                }
+              ],
+              "error": null
+            },
+            "media_observations": {
+              "samples": 11200,
+              "duration_ms": 1400.0,
+              "first_segments": [
+                {
+                  "active": true,
+                  "start_ms": 0.0,
+                  "end_ms": 73.0,
+                  "dominant_peaks_hz": [
+                    648.44
+                  ]
+                },
+                {
+                  "active": false,
+                  "start_ms": 73.0,
+                  "end_ms": 90.0
+                },
+                {
+                  "active": true,
+                  "start_ms": 90.0,
+                  "end_ms": 163.0,
+                  "dominant_peaks_hz": [
+                    648.44
+                  ]
+                },
+                {
+                  "active": false,
+                  "start_ms": 163.0,
+                  "end_ms": 180.0
+                },
+                {
+                  "active": true,
+                  "start_ms": 180.0,
+                  "end_ms": 253.0,
+                  "dominant_peaks_hz": [
+                    1328.12
+                  ]
+                },
+                {
+                  "active": false,
+                  "start_ms": 253.0,
+                  "end_ms": 350.0
+                },
+                {
+                  "active": true,
+                  "start_ms": 350.0,
+                  "end_ms": 423.0,
+                  "dominant_peaks_hz": [
+                    1328.12
+                  ]
+                },
+                {
+                  "active": false,
+                  "start_ms": 423.0,
+                  "end_ms": 440.0
+                },
+                {
+                  "active": true,
+                  "start_ms": 440.0,
+                  "end_ms": 513.0,
+                  "dominant_peaks_hz": [
+                    1328.12
+                  ]
+                },
+                {
+                  "active": false,
+                  "start_ms": 513.0,
+                  "end_ms": 530.0
+                },
+                {
+                  "active": true,
+                  "start_ms": 530.0,
+                  "end_ms": 603.0,
+                  "dominant_peaks_hz": [
+                    648.44
+                  ]
+                },
+                {
+                  "active": false,
+                  "start_ms": 603.0,
+                  "end_ms": 700.0
+                },
+                {
+                  "active": true,
+                  "start_ms": 700.0,
+                  "end_ms": 773.0,
+                  "dominant_peaks_hz": [
+                    1328.12
+                  ]
+                },
+                {
+                  "active": false,
+                  "start_ms": 773.0,
+                  "end_ms": 790.0
+                },
+                {
+                  "active": true,
+                  "start_ms": 790.0,
+                  "end_ms": 863.0,
+                  "dominant_peaks_hz": [
+                    1328.12
+                  ]
+                },
+                {
+                  "active": false,
+                  "start_ms": 863.0,
+                  "end_ms": 880.0
+                }
+              ]
+            }
+          },
+          {
+            "message": "BBAB",
+            "execution": {
+              "ok": true,
+              "fuel_used": 1017267,
+              "fuel_limit": 30000000,
+              "sample_rate": 8000,
+              "counts": {
+                "output_bytes": 44800,
+                "audio_samples": 11200,
+                "frames": 0,
+                "text_bytes": 0,
+                "input_reads": 1,
+                "random_calls": 0
+              },
+              "simulated_ms": 0,
+              "execution_seconds_including_validation": 0.006860875058919191,
+              "wall_seconds_including_worker": 0.09201258327811956
+            },
+            "verification": {
+              "passed": true,
+              "decoded": "BBAB",
+              "expected": "BBAB",
+              "evidence": [
+                {
+                  "encoded": 1,
+                  "raw": 1,
+                  "start_ms": 0.0,
+                  "end_ms": 73.0
+                },
+                {
+                  "encoded": 1,
+                  "raw": 0,
+                  "start_ms": 90.0,
+                  "end_ms": 163.0
+                },
+                {
+                  "encoded": 1,
+                  "raw": 0,
+                  "start_ms": 180.0,
+                  "end_ms": 253.0
+                },
+                {
+                  "encoded": 0,
+                  "raw": 1,
+                  "start_ms": 350.0,
+                  "end_ms": 423.0
+                },
+                {
+                  "encoded": 0,
+                  "raw": 0,
+                  "start_ms": 440.0,
+                  "end_ms": 513.0
+                },
+                {
+                  "encoded": 0,
+                  "raw": 0,
+                  "start_ms": 530.0,
+                  "end_ms": 603.0
+                },
+                {
+                  "encoded": 0,
+                  "raw": 0,
+                  "start_ms": 700.0,
+                  "end_ms": 773.0
+                },
+                {
+                  "encoded": 0,
+                  "raw": 0,
+                  "start_ms": 790.0,
+                  "end_ms": 863.0
+                },
+                {
+                  "encoded": 1,
+                  "raw": 1,
+                  "start_ms": 880.0,
+                  "end_ms": 953.0
+                },
+                {
+                  "encoded": 0,
+                  "raw": 1,
+                  "start_ms": 1050.0,
+                  "end_ms": 1123.0
+                },
+                {
+                  "encoded": 0,
+                  "raw": 0,
+                  "start_ms": 1140.0,
+                  "end_ms": 1213.0
+                },
+                {
+                  "encoded": 0,
+                  "raw": 0,
+                  "start_ms": 1230.0,
+                  "end_ms": 1303.0
+                }
+              ],
+              "error": null
+            },
+            "media_observations": {
+              "samples": 11200,
+              "duration_ms": 1400.0,
+              "first_segments": [
+                {
+                  "active": true,
+                  "start_ms": 0.0,
+                  "end_ms": 73.0,
+                  "dominant_peaks_hz": [
+                    1328.12
+                  ]
+                },
+                {
+                  "active": false,
+                  "start_ms": 73.0,
+                  "end_ms": 90.0
+                },
+                {
+                  "active": true,
+                  "start_ms": 90.0,
+                  "end_ms": 163.0,
+                  "dominant_peaks_hz": [
+                    1328.12
+                  ]
+                },
+                {
+                  "active": false,
+                  "start_ms": 163.0,
+                  "end_ms": 180.0
+                },
+                {
+                  "active": true,
+                  "start_ms": 180.0,
+                  "end_ms": 253.0,
+                  "dominant_peaks_hz": [
+                    1328.12
+                  ]
+                },
+                {
+                  "active": false,
+                  "start_ms": 253.0,
+                  "end_ms": 350.0
+                },
+                {
+                  "active": true,
+                  "start_ms": 350.0,
+                  "end_ms": 423.0,
+                  "dominant_peaks_hz": [
+                    648.44
+                  ]
+                },
+                {
+                  "active": false,
+                  "start_ms": 423.0,
+                  "end_ms": 440.0
+                },
+                {
+                  "active": true,
+                  "start_ms": 440.0,
+                  "end_ms": 513.0,
+                  "dominant_peaks_hz": [
+                    648.44
+                  ]
+                },
+                {
+                  "active": false,
+                  "start_ms": 513.0,
+                  "end_ms": 530.0
+                },
+                {
+                  "active": true,
+                  "start_ms": 530.0,
+                  "end_ms": 603.0,
+                  "dominant_peaks_hz": [
+                    648.44
+                  ]
+                },
+                {
+                  "active": false,
+                  "start_ms": 603.0,
+                  "end_ms": 700.0
+                },
+                {
+                  "active": true,
+                  "start_ms": 700.0,
+                  "end_ms": 773.0,
+                  "dominant_peaks_hz": [
+                    648.44
+                  ]
+                },
+                {
+                  "active": false,
+                  "start_ms": 773.0,
+                  "end_ms": 790.0
+                },
+                {
+                  "active": true,
+                  "start_ms": 790.0,
+                  "end_ms": 863.0,
+                  "dominant_peaks_hz": [
+                    648.44
+                  ]
+                },
+                {
+                  "active": false,
+                  "start_ms": 863.0,
+                  "end_ms": 880.0
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "sealed": [
+        {
+          "message": "DAAA",
+          "execution": {
+            "ok": true,
+            "fuel_used": 1017013,
+            "fuel_limit": 30000000,
+            "sample_rate": 8000,
+            "counts": {
+              "output_bytes": 44800,
+              "audio_samples": 11200,
+              "frames": 0,
+              "text_bytes": 0,
+              "input_reads": 1,
+              "random_calls": 0
+            },
+            "simulated_ms": 0,
+            "execution_seconds_including_validation": 0.006860624998807907,
+            "wall_seconds_including_worker": 0.09179395763203502
+          },
+          "verification": {
+            "passed": true,
+            "decoded": "DAAA",
+            "expected": "DAAA",
+            "evidence": [
+              {
+                "encoded": 0,
+                "raw": 0,
+                "start_ms": 0.0,
+                "end_ms": 73.0
+              },
+              {
+                "encoded": 1,
+                "raw": 1,
+                "start_ms": 90.0,
+                "end_ms": 163.0
+              },
+              {
+                "encoded": 0,
+                "raw": 1,
+                "start_ms": 180.0,
+                "end_ms": 253.0
+              },
+              {
+                "encoded": 0,
+                "raw": 0,
+                "start_ms": 350.0,
+                "end_ms": 423.0
+              },
+              {
+                "encoded": 0,
+                "raw": 0,
+                "start_ms": 440.0,
+                "end_ms": 513.0
+              },
+              {
+                "encoded": 1,
+                "raw": 1,
+                "start_ms": 530.0,
+                "end_ms": 603.0
+              },
+              {
+                "encoded": 1,
+                "raw": 0,
+                "start_ms": 700.0,
+                "end_ms": 773.0
+              },
+              {
+                "encoded": 1,
+                "raw": 0,
+                "start_ms": 790.0,
+                "end_ms": 863.0
+              },
+              {
+                "encoded": 0,
+                "raw": 1,
+                "start_ms": 880.0,
+                "end_ms": 953.0
+              },
+              {
+                "encoded": 0,
+                "raw": 0,
+                "start_ms": 1050.0,
+                "end_ms": 1123.0
+              },
+              {
+                "encoded": 0,
+                "raw": 0,
+                "start_ms": 1140.0,
+                "end_ms": 1213.0
+              },
+              {
+                "encoded": 1,
+                "raw": 1,
+                "start_ms": 1230.0,
+                "end_ms": 1303.0
+              }
+            ],
+            "error": null
+          }
+        },
+        {
+          "message": "ACAA",
+          "execution": {
+            "ok": true,
+            "fuel_used": 1017000,
+            "fuel_limit": 30000000,
+            "sample_rate": 8000,
+            "counts": {
+              "output_bytes": 44800,
+              "audio_samples": 11200,
+              "frames": 0,
+              "text_bytes": 0,
+              "input_reads": 1,
+              "random_calls": 0
+            },
+            "simulated_ms": 0,
+            "execution_seconds_including_validation": 0.007338541094213724,
+            "wall_seconds_including_worker": 0.09223354095593095
+          },
+          "verification": {
+            "passed": true,
+            "decoded": "ACAA",
+            "expected": "ACAA",
+            "evidence": [
+              {
+                "encoded": 0,
+                "raw": 0,
+                "start_ms": 0.0,
+                "end_ms": 73.0
+              },
+              {
+                "encoded": 0,
+                "raw": 0,
+                "start_ms": 90.0,
+                "end_ms": 163.0
+              },
+              {
+                "encoded": 1,
+                "raw": 1,
+                "start_ms": 180.0,
+                "end_ms": 253.0
+              },
+              {
+                "encoded": 1,
+                "raw": 0,
+                "start_ms": 350.0,
+                "end_ms": 423.0
+              },
+              {
+                "encoded": 0,
+                "raw": 1,
+                "start_ms": 440.0,
+                "end_ms": 513.0
+              },
+              {
+                "encoded": 0,
+                "raw": 0,
+                "start_ms": 530.0,
+                "end_ms": 603.0
+              },
+              {
+                "encoded": 0,
+                "raw": 0,
+                "start_ms": 700.0,
+                "end_ms": 773.0
+              },
+              {
+                "encoded": 0,
+                "raw": 0,
+                "start_ms": 790.0,
+                "end_ms": 863.0
+              },
+              {
+                "encoded": 1,
+                "raw": 1,
+                "start_ms": 880.0,
+                "end_ms": 953.0
+              },
+              {
+                "encoded": 1,
+                "raw": 0,
+                "start_ms": 1050.0,
+                "end_ms": 1123.0
+              },
+              {
+                "encoded": 1,
+                "raw": 0,
+                "start_ms": 1140.0,
+                "end_ms": 1213.0
+              },
+              {
+                "encoded": 0,
+                "raw": 1,
+                "start_ms": 1230.0,
+                "end_ms": 1303.0
+              }
+            ],
+            "error": null
+          }
+        },
+        {
+          "message": "CDBD",
+          "execution": {
+            "ok": true,
+            "fuel_used": 1016926,
+            "fuel_limit": 30000000,
+            "sample_rate": 8000,
+            "counts": {
+              "output_bytes": 44800,
+              "audio_samples": 11200,
+              "frames": 0,
+              "text_bytes": 0,
+              "input_reads": 1,
+              "random_calls": 0
+            },
+            "simulated_ms": 0,
+            "execution_seconds_including_validation": 0.006425166968256235,
+            "wall_seconds_including_worker": 0.09182208264246583
+          },
+          "verification": {
+            "passed": true,
+            "decoded": "CDBD",
+            "expected": "CDBD",
+            "evidence": [
+              {
+                "encoded": 0,
+                "raw": 0,
+                "start_ms": 0.0,
+                "end_ms": 73.0
+              },
+              {
+                "encoded": 1,
+                "raw": 1,
+                "start_ms": 90.0,
+                "end_ms": 163.0
+              },
+              {
+                "encoded": 1,
+                "raw": 0,
+                "start_ms": 180.0,
+                "end_ms": 253.0
+              },
+              {
+                "encoded": 1,
+                "raw": 0,
+                "start_ms": 350.0,
+                "end_ms": 423.0
+              },
+              {
+                "encoded": 0,
+                "raw": 1,
+                "start_ms": 440.0,
+                "end_ms": 513.0
+              },
+              {
+                "encoded": 1,
+                "raw": 1,
+                "start_ms": 530.0,
+                "end_ms": 603.0
+              },
+              {
+                "encoded": 0,
+                "raw": 1,
+                "start_ms": 700.0,
+                "end_ms": 773.0
+              },
+              {
+                "encoded": 0,
+                "raw": 0,
+                "start_ms": 790.0,
+                "end_ms": 863.0
+              },
+              {
+                "encoded": 0,
+                "raw": 0,
+                "start_ms": 880.0,
+                "end_ms": 953.0
+              },
+              {
+                "encoded": 0,
+                "raw": 0,
+                "start_ms": 1050.0,
+                "end_ms": 1123.0
+              },
+              {
+                "encoded": 1,
+                "raw": 1,
+                "start_ms": 1140.0,
+                "end_ms": 1213.0
+              },
+              {
+                "encoded": 0,
+                "raw": 1,
+                "start_ms": 1230.0,
+                "end_ms": 1303.0
+              }
+            ],
+            "error": null
+          }
+        },
+        {
+          "message": "DCBA",
+          "execution": {
+            "ok": true,
+            "fuel_used": 1016948,
+            "fuel_limit": 30000000,
+            "sample_rate": 8000,
+            "counts": {
+              "output_bytes": 44800,
+              "audio_samples": 11200,
+              "frames": 0,
+              "text_bytes": 0,
+              "input_reads": 1,
+              "random_calls": 0
+            },
+            "simulated_ms": 0,
+            "execution_seconds_including_validation": 0.00723999971523881,
+            "wall_seconds_including_worker": 0.09263679198920727
+          },
+          "verification": {
+            "passed": true,
+            "decoded": "DCBA",
+            "expected": "DCBA",
+            "evidence": [
+              {
+                "encoded": 0,
+                "raw": 0,
+                "start_ms": 0.0,
+                "end_ms": 73.0
+              },
+              {
+                "encoded": 1,
+                "raw": 1,
+                "start_ms": 90.0,
+                "end_ms": 163.0
+              },
+              {
+                "encoded": 0,
+                "raw": 1,
+                "start_ms": 180.0,
+                "end_ms": 253.0
+              },
+              {
+                "encoded": 0,
+                "raw": 0,
+                "start_ms": 350.0,
+                "end_ms": 423.0
+              },
+              {
+                "encoded": 1,
+                "raw": 1,
+                "start_ms": 440.0,
+                "end_ms": 513.0
+              },
+              {
+                "encoded": 1,
+                "raw": 0,
+                "start_ms": 530.0,
+                "end_ms": 603.0
+              },
+              {
+                "encoded": 0,
+                "raw": 1,
+                "start_ms": 700.0,
+                "end_ms": 773.0
+              },
+              {
+                "encoded": 0,
+                "raw": 0,
+                "start_ms": 790.0,
+                "end_ms": 863.0
+              },
+              {
+                "encoded": 0,
+                "raw": 0,
+                "start_ms": 880.0,
+                "end_ms": 953.0
+              },
+              {
+                "encoded": 0,
+                "raw": 0,
+                "start_ms": 1050.0,
+                "end_ms": 1123.0
+              },
+              {
+                "encoded": 0,
+                "raw": 0,
+                "start_ms": 1140.0,
+                "end_ms": 1213.0
+              },
+              {
+                "encoded": 1,
+                "raw": 1,
+                "start_ms": 1230.0,
+                "end_ms": 1303.0
+              }
+            ],
+            "error": null
+          }
+        }
+      ]
+    }
+  ],
+  "total_generated_tokens": 3087
+}

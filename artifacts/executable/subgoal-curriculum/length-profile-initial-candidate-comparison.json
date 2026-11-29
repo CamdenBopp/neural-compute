@@ -1,0 +1,8 @@
+{
+  "program.c": true,
+  "program.wasm": false,
+  "messages.json": true,
+  "execution_sections_identical": true,
+  "known_audits_follow_recompile": true,
+  "note": "Only the .debug_str custom section differs; original binaries are retained. Source and initial prompts match exactly."
+}

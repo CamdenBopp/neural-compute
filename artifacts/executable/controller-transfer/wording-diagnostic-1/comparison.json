@@ -1,0 +1,366 @@
+{
+  "complete": true,
+  "rows": [
+    {
+      "arm": "base",
+      "modality": "visual",
+      "expected": 8,
+      "completed": 8,
+      "success": 0,
+      "tokens": 13356,
+      "truncated": 2,
+      "compiled": 0,
+      "trials": [
+        {
+          "job": "visual-17000",
+          "success": false,
+          "stage": "parse_or_interface",
+          "hit_token_cap": false,
+          "generated_tokens": 1089,
+          "error": "Constrained output requires the documented top-level component interface; remove candidate references to emit_frame",
+          "compiled": false,
+          "development_errors": [],
+          "sealed_errors": []
+        },
+        {
+          "job": "visual-17001",
+          "success": false,
+          "stage": "compilation",
+          "hit_token_cap": false,
+          "generated_tokens": 799,
+          "error": null,
+          "compiled": false,
+          "development_errors": [],
+          "sealed_errors": []
+        },
+        {
+          "job": "visual-17002",
+          "success": false,
+          "stage": "parse_or_interface",
+          "hit_token_cap": true,
+          "generated_tokens": 3600,
+          "error": "Return a complete fenced C or WAT program",
+          "compiled": false,
+          "development_errors": [],
+          "sealed_errors": []
+        },
+        {
+          "job": "visual-17003",
+          "success": false,
+          "stage": "compilation",
+          "hit_token_cap": false,
+          "generated_tokens": 835,
+          "error": null,
+          "compiled": false,
+          "development_errors": [],
+          "sealed_errors": []
+        },
+        {
+          "job": "visual-17004",
+          "success": false,
+          "stage": "parse_or_interface",
+          "hit_token_cap": false,
+          "generated_tokens": 1269,
+          "error": "Constrained output requires the documented top-level component interface; remove candidate references to emit_frame",
+          "compiled": false,
+          "development_errors": [],
+          "sealed_errors": []
+        },
+        {
+          "job": "visual-17005",
+          "success": false,
+          "stage": "parse_or_interface",
+          "hit_token_cap": false,
+          "generated_tokens": 855,
+          "error": "Constrained output requires the documented top-level component interface; remove candidate references to emit_frame",
+          "compiled": false,
+          "development_errors": [],
+          "sealed_errors": []
+        },
+        {
+          "job": "visual-17006",
+          "success": false,
+          "stage": "parse_or_interface",
+          "hit_token_cap": true,
+          "generated_tokens": 3600,
+          "error": "Return a complete fenced C or WAT program",
+          "compiled": false,
+          "development_errors": [],
+          "sealed_errors": []
+        },
+        {
+          "job": "visual-17007",
+          "success": false,
+          "stage": "parse_or_interface",
+          "hit_token_cap": false,
+          "generated_tokens": 1309,
+          "error": "Constrained output requires the documented top-level component interface; remove candidate references to emit_frame_for_bit",
+          "compiled": false,
+          "development_errors": [],
+          "sealed_errors": []
+        }
+      ]
+    },
+    {
+      "arm": "base",
+      "modality": "audio",
+      "expected": 0,
+      "completed": 0,
+      "success": 0,
+      "tokens": 0,
+      "truncated": 0,
+      "compiled": 0,
+      "trials": []
+    },
+    {
+      "arm": "adapted",
+      "modality": "visual",
+      "expected": 8,
+      "completed": 8,
+      "success": 8,
+      "tokens": 2219,
+      "truncated": 0,
+      "compiled": 8,
+      "trials": [
+        {
+          "job": "visual-17000",
+          "success": true,
+          "stage": "verified",
+          "hit_token_cap": false,
+          "generated_tokens": 278,
+          "error": null,
+          "compiled": true,
+          "development_errors": [
+            null,
+            null
+          ],
+          "sealed_errors": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "job": "visual-17001",
+          "success": true,
+          "stage": "verified",
+          "hit_token_cap": false,
+          "generated_tokens": 277,
+          "error": null,
+          "compiled": true,
+          "development_errors": [
+            null,
+            null
+          ],
+          "sealed_errors": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "job": "visual-17002",
+          "success": true,
+          "stage": "verified",
+          "hit_token_cap": false,
+          "generated_tokens": 278,
+          "error": null,
+          "compiled": true,
+          "development_errors": [
+            null,
+            null
+          ],
+          "sealed_errors": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "job": "visual-17003",
+          "success": true,
+          "stage": "verified",
+          "hit_token_cap": false,
+          "generated_tokens": 278,
+          "error": null,
+          "compiled": true,
+          "development_errors": [
+            null,
+            null
+          ],
+          "sealed_errors": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "job": "visual-17004",
+          "success": true,
+          "stage": "verified",
+          "hit_token_cap": false,
+          "generated_tokens": 277,
+          "error": null,
+          "compiled": true,
+          "development_errors": [
+            null,
+            null
+          ],
+          "sealed_errors": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "job": "visual-17005",
+          "success": true,
+          "stage": "verified",
+          "hit_token_cap": false,
+          "generated_tokens": 277,
+          "error": null,
+          "compiled": true,
+          "development_errors": [
+            null,
+            null
+          ],
+          "sealed_errors": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "job": "visual-17006",
+          "success": true,
+          "stage": "verified",
+          "hit_token_cap": false,
+          "generated_tokens": 277,
+          "error": null,
+          "compiled": true,
+          "development_errors": [
+            null,
+            null
+          ],
+          "sealed_errors": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "job": "visual-17007",
+          "success": true,
+          "stage": "verified",
+          "hit_token_cap": false,
+          "generated_tokens": 277,
+          "error": null,
+          "compiled": true,
+          "development_errors": [
+            null,
+            null
+          ],
+          "sealed_errors": [
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    {
+      "arm": "adapted",
+      "modality": "audio",
+      "expected": 0,
+      "completed": 0,
+      "success": 0,
+      "tokens": 0,
+      "truncated": 0,
+      "compiled": 0,
+      "trials": []
+    }
+  ],
+  "paired_input_checks": [
+    {
+      "job": "visual-17000",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true,
+      "matched_base_and_template": true,
+      "registered_adapter": true
+    },
+    {
+      "job": "visual-17001",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true,
+      "matched_base_and_template": true,
+      "registered_adapter": true
+    },
+    {
+      "job": "visual-17002",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true,
+      "matched_base_and_template": true,
+      "registered_adapter": true
+    },
+    {
+      "job": "visual-17003",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true,
+      "matched_base_and_template": true,
+      "registered_adapter": true
+    },
+    {
+      "job": "visual-17004",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true,
+      "matched_base_and_template": true,
+      "registered_adapter": true
+    },
+    {
+      "job": "visual-17005",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true,
+      "matched_base_and_template": true,
+      "registered_adapter": true
+    },
+    {
+      "job": "visual-17006",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true,
+      "matched_base_and_template": true,
+      "registered_adapter": true
+    },
+    {
+      "job": "visual-17007",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true,
+      "matched_base_and_template": true,
+      "registered_adapter": true
+    }
+  ],
+  "scope": "Post-hoc paired request-formulation diagnostic on the primary cohort visual tasks. Original teacher request style versus the already scored clean API style. No training, source reference, renderer, verifier, generation budget or test-message changes. The old request also includes redundant pixel-device documentation; this does not isolate individual words or token count. Not an untouched generalization cohort."
+}

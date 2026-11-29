@@ -1,0 +1,167 @@
+{
+  "scope": "Imports show statically referenced host functions, not dynamic call counts. Identifier presence excludes strings/comments but does not establish execution. Nonzero observed simulated time establishes that time was advanced during that run. No score changes.",
+  "attempts": [
+    {
+      "arm": "numeric",
+      "attempt": "attempt-0",
+      "source": "artifacts/executable/runs/20261124T162229890114Z/617-invented-visual/attempt-0/candidate.c",
+      "compiled_imports": [
+        "env.emit_frame",
+        "env.input_read"
+      ],
+      "named_identifiers_in_candidate_code": [],
+      "observed_development_simulated_ms": [
+        0,
+        0
+      ]
+    },
+    {
+      "arm": "numeric",
+      "attempt": "attempt-1",
+      "source": "artifacts/executable/runs/20261124T162229890114Z/617-invented-visual/attempt-1/candidate.c",
+      "compiled_imports": [
+        "env.emit_frame",
+        "env.input_read"
+      ],
+      "named_identifiers_in_candidate_code": [],
+      "observed_development_simulated_ms": [
+        0,
+        0
+      ]
+    },
+    {
+      "arm": "numeric",
+      "attempt": "attempt-2",
+      "source": "artifacts/executable/runs/20261124T162229890114Z/617-invented-visual/attempt-2/candidate.c",
+      "compiled_imports": [
+        "env.emit_frame",
+        "env.input_read"
+      ],
+      "named_identifiers_in_candidate_code": [],
+      "observed_development_simulated_ms": [
+        0,
+        0
+      ]
+    },
+    {
+      "arm": "clock",
+      "attempt": "attempt-0",
+      "source": "artifacts/executable/runs/20261124T162431713220Z/617-invented-visual/attempt-0/candidate.c",
+      "compiled_imports": null,
+      "named_identifiers_in_candidate_code": [],
+      "observed_development_simulated_ms": []
+    },
+    {
+      "arm": "clock",
+      "attempt": "attempt-1",
+      "source": "artifacts/executable/runs/20261124T162431713220Z/617-invented-visual/attempt-1/candidate.c",
+      "compiled_imports": [
+        "env.emit_frame",
+        "env.input_read",
+        "env.advance_time"
+      ],
+      "named_identifiers_in_candidate_code": [],
+      "observed_development_simulated_ms": [
+        516,
+        516
+      ]
+    },
+    {
+      "arm": "clock",
+      "attempt": "attempt-2",
+      "source": "artifacts/executable/runs/20261124T162431713220Z/617-invented-visual/attempt-2/candidate.c",
+      "compiled_imports": [
+        "env.emit_frame",
+        "env.input_read",
+        "env.advance_time"
+      ],
+      "named_identifiers_in_candidate_code": [],
+      "observed_development_simulated_ms": [
+        332,
+        332
+      ]
+    },
+    {
+      "arm": "named",
+      "attempt": "attempt-0",
+      "source": "artifacts/executable/runs/20261124T162625322052Z/617-invented-visual/attempt-0/candidate.c",
+      "compiled_imports": [
+        "env.emit_frame",
+        "env.input_read"
+      ],
+      "named_identifiers_in_candidate_code": [
+        "NC_GAP",
+        "NC_SIGNAL_ONE",
+        "NC_SIGNAL_ZERO"
+      ],
+      "observed_development_simulated_ms": [
+        0,
+        0
+      ]
+    },
+    {
+      "arm": "named",
+      "attempt": "attempt-1",
+      "source": "artifacts/executable/runs/20261124T162625322052Z/617-invented-visual/attempt-1/candidate.c",
+      "compiled_imports": [
+        "env.emit_frame",
+        "env.input_read"
+      ],
+      "named_identifiers_in_candidate_code": [
+        "NC_GAP",
+        "NC_SIGNAL_ONE",
+        "NC_SIGNAL_ZERO"
+      ],
+      "observed_development_simulated_ms": [
+        0,
+        0
+      ]
+    },
+    {
+      "arm": "named",
+      "attempt": "attempt-2",
+      "source": "artifacts/executable/runs/20261124T162625322052Z/617-invented-visual/attempt-2/candidate.c",
+      "compiled_imports": [
+        "env.emit_frame",
+        "env.input_read"
+      ],
+      "named_identifiers_in_candidate_code": [
+        "NC_GAP",
+        "NC_SIGNAL_ONE",
+        "NC_SIGNAL_ZERO"
+      ],
+      "observed_development_simulated_ms": [
+        0,
+        0
+      ]
+    },
+    {
+      "arm": "clock-named",
+      "attempt": "attempt-0",
+      "source": null,
+      "compiled_imports": null,
+      "named_identifiers_in_candidate_code": [],
+      "observed_development_simulated_ms": []
+    },
+    {
+      "arm": "clock-named",
+      "attempt": "attempt-1",
+      "source": "artifacts/executable/runs/20261124T162805365814Z/617-invented-visual/attempt-1/candidate.c",
+      "compiled_imports": null,
+      "named_identifiers_in_candidate_code": [
+        "NC_GAP"
+      ],
+      "observed_development_simulated_ms": []
+    },
+    {
+      "arm": "clock-named",
+      "attempt": "attempt-2",
+      "source": "artifacts/executable/runs/20261124T162805365814Z/617-invented-visual/attempt-2/candidate.c",
+      "compiled_imports": null,
+      "named_identifiers_in_candidate_code": [
+        "NC_GAP"
+      ],
+      "observed_development_simulated_ms": []
+    }
+  ]
+}

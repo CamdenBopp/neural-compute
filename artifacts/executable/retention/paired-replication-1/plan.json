@@ -1,0 +1,682 @@
+{
+  "registered_utc": "2026-11-24T19:01:39.096607+00:00",
+  "model_manifest": "artifacts/executable/model-qwen3-4b-upstream-template.json",
+  "adapter": "artifacts/executable/repair-distillation/template-control-1/adapter",
+  "adapter_sha256": "ec56b1e454cacf324decff6dbd5a06aa2912d66d146d4e07f52627203f772b77",
+  "reference": "artifacts/executable/library/6a200bdf27d483d4bb2e7fac6536c947e005fae1380741454278986acd09a60d/program.c",
+  "reference_sha256": "e36b3a6d08880696dbbde82ddb7f5e253f28cf6b1bff660e07360e6fb5ef01fc",
+  "jobs": [
+    {
+      "name": "oscillator-0-r0",
+      "family": "oscillator",
+      "spec": {
+        "kind": "oscillator",
+        "modality": "audio",
+        "seed": 15000,
+        "sample_rate": 8000
+      },
+      "generation_seed": 96001,
+      "profile": "short",
+      "reference": false,
+      "frozen_prompt": "artifacts/executable/retention/pilot-1/base/oscillator-0/attempt-0/messages.json",
+      "frozen_prompt_sha256": "a13edac7efe2b2195ef78080668e694fb80d5f9ec2ebfbcc71f7d5ee1a605bac",
+      "frozen_prompt_ids_sha256": "393f0fb2b2f031eb3c37988ea1fef22badde735e0179528a6882c68ba46396d9"
+    },
+    {
+      "name": "oscillator-0-r1",
+      "family": "oscillator",
+      "spec": {
+        "kind": "oscillator",
+        "modality": "audio",
+        "seed": 15000,
+        "sample_rate": 8000
+      },
+      "generation_seed": 96002,
+      "profile": "short",
+      "reference": false,
+      "frozen_prompt": "artifacts/executable/retention/pilot-1/base/oscillator-0/attempt-0/messages.json",
+      "frozen_prompt_sha256": "a13edac7efe2b2195ef78080668e694fb80d5f9ec2ebfbcc71f7d5ee1a605bac",
+      "frozen_prompt_ids_sha256": "393f0fb2b2f031eb3c37988ea1fef22badde735e0179528a6882c68ba46396d9"
+    },
+    {
+      "name": "oscillator-1-r0",
+      "family": "oscillator",
+      "spec": {
+        "kind": "oscillator",
+        "modality": "audio",
+        "seed": 15001,
+        "sample_rate": 8000
+      },
+      "generation_seed": 96003,
+      "profile": "short",
+      "reference": false,
+      "frozen_prompt": "artifacts/executable/retention/pilot-1/base/oscillator-1/attempt-0/messages.json",
+      "frozen_prompt_sha256": "a13edac7efe2b2195ef78080668e694fb80d5f9ec2ebfbcc71f7d5ee1a605bac",
+      "frozen_prompt_ids_sha256": "393f0fb2b2f031eb3c37988ea1fef22badde735e0179528a6882c68ba46396d9"
+    },
+    {
+      "name": "oscillator-1-r1",
+      "family": "oscillator",
+      "spec": {
+        "kind": "oscillator",
+        "modality": "audio",
+        "seed": 15001,
+        "sample_rate": 8000
+      },
+      "generation_seed": 96004,
+      "profile": "short",
+      "reference": false,
+      "frozen_prompt": "artifacts/executable/retention/pilot-1/base/oscillator-1/attempt-0/messages.json",
+      "frozen_prompt_sha256": "a13edac7efe2b2195ef78080668e694fb80d5f9ec2ebfbcc71f7d5ee1a605bac",
+      "frozen_prompt_ids_sha256": "393f0fb2b2f031eb3c37988ea1fef22badde735e0179528a6882c68ba46396d9"
+    },
+    {
+      "name": "oscillator-2-r0",
+      "family": "oscillator",
+      "spec": {
+        "kind": "oscillator",
+        "modality": "audio",
+        "seed": 15002,
+        "sample_rate": 8000
+      },
+      "generation_seed": 96005,
+      "profile": "short",
+      "reference": false,
+      "frozen_prompt": "artifacts/executable/retention/pilot-1/base/oscillator-2/attempt-0/messages.json",
+      "frozen_prompt_sha256": "a13edac7efe2b2195ef78080668e694fb80d5f9ec2ebfbcc71f7d5ee1a605bac",
+      "frozen_prompt_ids_sha256": "393f0fb2b2f031eb3c37988ea1fef22badde735e0179528a6882c68ba46396d9"
+    },
+    {
+      "name": "oscillator-2-r1",
+      "family": "oscillator",
+      "spec": {
+        "kind": "oscillator",
+        "modality": "audio",
+        "seed": 15002,
+        "sample_rate": 8000
+      },
+      "generation_seed": 96006,
+      "profile": "short",
+      "reference": false,
+      "frozen_prompt": "artifacts/executable/retention/pilot-1/base/oscillator-2/attempt-0/messages.json",
+      "frozen_prompt_sha256": "a13edac7efe2b2195ef78080668e694fb80d5f9ec2ebfbcc71f7d5ee1a605bac",
+      "frozen_prompt_ids_sha256": "393f0fb2b2f031eb3c37988ea1fef22badde735e0179528a6882c68ba46396d9"
+    },
+    {
+      "name": "dtmf-reference-0-r0",
+      "family": "dtmf-reference",
+      "spec": {
+        "kind": "dtmf",
+        "seed": 15000,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "audio",
+        "rows_hz": [
+          697,
+          770,
+          852,
+          941
+        ],
+        "columns_hz": [
+          1209,
+          1336,
+          1477,
+          1633
+        ],
+        "key_grid": [
+          "123A",
+          "456B",
+          "789C",
+          "*0#D"
+        ],
+        "tone_ms": 100,
+        "gap_ms": 40,
+        "rule": "For each input character emit the sum of its row and column sinusoids, then silence. Include the final gap."
+      },
+      "generation_seed": 96001,
+      "profile": "short",
+      "reference": true,
+      "frozen_prompt": "artifacts/executable/retention/pilot-1/base/dtmf-reference-0/attempt-0/messages.json",
+      "frozen_prompt_sha256": "2c51a5595a6fa683e5c8fb8dfbbf71a71a017e89f7ec681c54aebf229d60d3f8",
+      "frozen_prompt_ids_sha256": "a4080ed58b2b47068e744e4c50d44a212908bf4aa797915a8a245d9630fb236f"
+    },
+    {
+      "name": "dtmf-reference-0-r1",
+      "family": "dtmf-reference",
+      "spec": {
+        "kind": "dtmf",
+        "seed": 15000,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "audio",
+        "rows_hz": [
+          697,
+          770,
+          852,
+          941
+        ],
+        "columns_hz": [
+          1209,
+          1336,
+          1477,
+          1633
+        ],
+        "key_grid": [
+          "123A",
+          "456B",
+          "789C",
+          "*0#D"
+        ],
+        "tone_ms": 100,
+        "gap_ms": 40,
+        "rule": "For each input character emit the sum of its row and column sinusoids, then silence. Include the final gap."
+      },
+      "generation_seed": 96002,
+      "profile": "short",
+      "reference": true,
+      "frozen_prompt": "artifacts/executable/retention/pilot-1/base/dtmf-reference-0/attempt-0/messages.json",
+      "frozen_prompt_sha256": "2c51a5595a6fa683e5c8fb8dfbbf71a71a017e89f7ec681c54aebf229d60d3f8",
+      "frozen_prompt_ids_sha256": "a4080ed58b2b47068e744e4c50d44a212908bf4aa797915a8a245d9630fb236f"
+    },
+    {
+      "name": "dtmf-reference-1-r0",
+      "family": "dtmf-reference",
+      "spec": {
+        "kind": "dtmf",
+        "seed": 15001,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "audio",
+        "rows_hz": [
+          697,
+          770,
+          852,
+          941
+        ],
+        "columns_hz": [
+          1209,
+          1336,
+          1477,
+          1633
+        ],
+        "key_grid": [
+          "123A",
+          "456B",
+          "789C",
+          "*0#D"
+        ],
+        "tone_ms": 100,
+        "gap_ms": 40,
+        "rule": "For each input character emit the sum of its row and column sinusoids, then silence. Include the final gap."
+      },
+      "generation_seed": 96003,
+      "profile": "short",
+      "reference": true,
+      "frozen_prompt": "artifacts/executable/retention/pilot-1/base/dtmf-reference-1/attempt-0/messages.json",
+      "frozen_prompt_sha256": "2c51a5595a6fa683e5c8fb8dfbbf71a71a017e89f7ec681c54aebf229d60d3f8",
+      "frozen_prompt_ids_sha256": "a4080ed58b2b47068e744e4c50d44a212908bf4aa797915a8a245d9630fb236f"
+    },
+    {
+      "name": "dtmf-reference-1-r1",
+      "family": "dtmf-reference",
+      "spec": {
+        "kind": "dtmf",
+        "seed": 15001,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "audio",
+        "rows_hz": [
+          697,
+          770,
+          852,
+          941
+        ],
+        "columns_hz": [
+          1209,
+          1336,
+          1477,
+          1633
+        ],
+        "key_grid": [
+          "123A",
+          "456B",
+          "789C",
+          "*0#D"
+        ],
+        "tone_ms": 100,
+        "gap_ms": 40,
+        "rule": "For each input character emit the sum of its row and column sinusoids, then silence. Include the final gap."
+      },
+      "generation_seed": 96004,
+      "profile": "short",
+      "reference": true,
+      "frozen_prompt": "artifacts/executable/retention/pilot-1/base/dtmf-reference-1/attempt-0/messages.json",
+      "frozen_prompt_sha256": "2c51a5595a6fa683e5c8fb8dfbbf71a71a017e89f7ec681c54aebf229d60d3f8",
+      "frozen_prompt_ids_sha256": "a4080ed58b2b47068e744e4c50d44a212908bf4aa797915a8a245d9630fb236f"
+    },
+    {
+      "name": "dtmf-reference-2-r0",
+      "family": "dtmf-reference",
+      "spec": {
+        "kind": "dtmf",
+        "seed": 15002,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "audio",
+        "rows_hz": [
+          697,
+          770,
+          852,
+          941
+        ],
+        "columns_hz": [
+          1209,
+          1336,
+          1477,
+          1633
+        ],
+        "key_grid": [
+          "123A",
+          "456B",
+          "789C",
+          "*0#D"
+        ],
+        "tone_ms": 100,
+        "gap_ms": 40,
+        "rule": "For each input character emit the sum of its row and column sinusoids, then silence. Include the final gap."
+      },
+      "generation_seed": 96005,
+      "profile": "short",
+      "reference": true,
+      "frozen_prompt": "artifacts/executable/retention/pilot-1/base/dtmf-reference-2/attempt-0/messages.json",
+      "frozen_prompt_sha256": "2c51a5595a6fa683e5c8fb8dfbbf71a71a017e89f7ec681c54aebf229d60d3f8",
+      "frozen_prompt_ids_sha256": "a4080ed58b2b47068e744e4c50d44a212908bf4aa797915a8a245d9630fb236f"
+    },
+    {
+      "name": "dtmf-reference-2-r1",
+      "family": "dtmf-reference",
+      "spec": {
+        "kind": "dtmf",
+        "seed": 15002,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "audio",
+        "rows_hz": [
+          697,
+          770,
+          852,
+          941
+        ],
+        "columns_hz": [
+          1209,
+          1336,
+          1477,
+          1633
+        ],
+        "key_grid": [
+          "123A",
+          "456B",
+          "789C",
+          "*0#D"
+        ],
+        "tone_ms": 100,
+        "gap_ms": 40,
+        "rule": "For each input character emit the sum of its row and column sinusoids, then silence. Include the final gap."
+      },
+      "generation_seed": 96006,
+      "profile": "short",
+      "reference": true,
+      "frozen_prompt": "artifacts/executable/retention/pilot-1/base/dtmf-reference-2/attempt-0/messages.json",
+      "frozen_prompt_sha256": "2c51a5595a6fa683e5c8fb8dfbbf71a71a017e89f7ec681c54aebf229d60d3f8",
+      "frozen_prompt_ids_sha256": "a4080ed58b2b47068e744e4c50d44a212908bf4aa797915a8a245d9630fb236f"
+    },
+    {
+      "name": "invented-text-0-r0",
+      "family": "invented-text",
+      "spec": {
+        "kind": "invented",
+        "seed": 15000,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "text",
+        "codebook": {
+          "A": "000",
+          "B": "011",
+          "C": "001",
+          "D": "110"
+        },
+        "frequencies_hz": [
+          450,
+          1446
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 61,
+        "bit_gap_ms": 17,
+        "symbol_gap_ms": 109,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D labels. Look up each three-bit codeword left to right. For every raw bit b, emit the ASCII digit for encoded=b XOR previous_encoded, then update previous_encoded=encoded. Start previous_encoded=0 once and persist it across symbols. Output exactly 3 digits per input label, concatenated without separators, whitespace, NUL or newline, through emit_text. No media or timing is required."
+      },
+      "generation_seed": 96001,
+      "profile": "bounded-lengths",
+      "reference": false,
+      "frozen_prompt": "artifacts/executable/retention/pilot-1/base/invented-text-0/attempt-0/messages.json",
+      "frozen_prompt_sha256": "25f16a2adeff4668442d47e8a5e77758ded70056514821da83cb947aa011a5da",
+      "frozen_prompt_ids_sha256": "bc951a277169a9eddbc11c194993ec15d28f2773554ebce4138ba5d772697ff7"
+    },
+    {
+      "name": "invented-text-0-r1",
+      "family": "invented-text",
+      "spec": {
+        "kind": "invented",
+        "seed": 15000,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "text",
+        "codebook": {
+          "A": "000",
+          "B": "011",
+          "C": "001",
+          "D": "110"
+        },
+        "frequencies_hz": [
+          450,
+          1446
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 61,
+        "bit_gap_ms": 17,
+        "symbol_gap_ms": 109,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D labels. Look up each three-bit codeword left to right. For every raw bit b, emit the ASCII digit for encoded=b XOR previous_encoded, then update previous_encoded=encoded. Start previous_encoded=0 once and persist it across symbols. Output exactly 3 digits per input label, concatenated without separators, whitespace, NUL or newline, through emit_text. No media or timing is required."
+      },
+      "generation_seed": 96002,
+      "profile": "bounded-lengths",
+      "reference": false,
+      "frozen_prompt": "artifacts/executable/retention/pilot-1/base/invented-text-0/attempt-0/messages.json",
+      "frozen_prompt_sha256": "25f16a2adeff4668442d47e8a5e77758ded70056514821da83cb947aa011a5da",
+      "frozen_prompt_ids_sha256": "bc951a277169a9eddbc11c194993ec15d28f2773554ebce4138ba5d772697ff7"
+    },
+    {
+      "name": "invented-text-1-r0",
+      "family": "invented-text",
+      "spec": {
+        "kind": "invented",
+        "seed": 15001,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "text",
+        "codebook": {
+          "A": "010",
+          "B": "101",
+          "C": "100",
+          "D": "111"
+        },
+        "frequencies_hz": [
+          622,
+          1328
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 61,
+        "bit_gap_ms": 23,
+        "symbol_gap_ms": 109,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D labels. Look up each three-bit codeword left to right. For every raw bit b, emit the ASCII digit for encoded=b XOR previous_encoded, then update previous_encoded=encoded. Start previous_encoded=0 once and persist it across symbols. Output exactly 3 digits per input label, concatenated without separators, whitespace, NUL or newline, through emit_text. No media or timing is required."
+      },
+      "generation_seed": 96003,
+      "profile": "bounded-lengths",
+      "reference": false,
+      "frozen_prompt": "artifacts/executable/retention/pilot-1/base/invented-text-1/attempt-0/messages.json",
+      "frozen_prompt_sha256": "825ddd4d77426b605cd224e9c7d0ae6811b2217c09ea6fb8134979688fd2efb9",
+      "frozen_prompt_ids_sha256": "ad0296d8b19e9195a76296ce3a6d50769796aa10c338283c0f6e21b5d316b8e7"
+    },
+    {
+      "name": "invented-text-1-r1",
+      "family": "invented-text",
+      "spec": {
+        "kind": "invented",
+        "seed": 15001,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "text",
+        "codebook": {
+          "A": "010",
+          "B": "101",
+          "C": "100",
+          "D": "111"
+        },
+        "frequencies_hz": [
+          622,
+          1328
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 61,
+        "bit_gap_ms": 23,
+        "symbol_gap_ms": 109,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D labels. Look up each three-bit codeword left to right. For every raw bit b, emit the ASCII digit for encoded=b XOR previous_encoded, then update previous_encoded=encoded. Start previous_encoded=0 once and persist it across symbols. Output exactly 3 digits per input label, concatenated without separators, whitespace, NUL or newline, through emit_text. No media or timing is required."
+      },
+      "generation_seed": 96004,
+      "profile": "bounded-lengths",
+      "reference": false,
+      "frozen_prompt": "artifacts/executable/retention/pilot-1/base/invented-text-1/attempt-0/messages.json",
+      "frozen_prompt_sha256": "825ddd4d77426b605cd224e9c7d0ae6811b2217c09ea6fb8134979688fd2efb9",
+      "frozen_prompt_ids_sha256": "ad0296d8b19e9195a76296ce3a6d50769796aa10c338283c0f6e21b5d316b8e7"
+    },
+    {
+      "name": "invented-text-2-r0",
+      "family": "invented-text",
+      "spec": {
+        "kind": "invented",
+        "seed": 15002,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "text",
+        "codebook": {
+          "A": "001",
+          "B": "111",
+          "C": "110",
+          "D": "011"
+        },
+        "frequencies_hz": [
+          457,
+          1546
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 73,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D labels. Look up each three-bit codeword left to right. For every raw bit b, emit the ASCII digit for encoded=b XOR previous_encoded, then update previous_encoded=encoded. Start previous_encoded=0 once and persist it across symbols. Output exactly 3 digits per input label, concatenated without separators, whitespace, NUL or newline, through emit_text. No media or timing is required."
+      },
+      "generation_seed": 96005,
+      "profile": "bounded-lengths",
+      "reference": false,
+      "frozen_prompt": "artifacts/executable/retention/pilot-1/base/invented-text-2/attempt-0/messages.json",
+      "frozen_prompt_sha256": "cbe5c2d5da3ac9df9fe3963091f6e1abdae9b94013146001f0152357ef13ff0e",
+      "frozen_prompt_ids_sha256": "da3ef227690b88b3450e0b22f2b7cb6e803f1dcd5b6bd0d2c976563dfaa54361"
+    },
+    {
+      "name": "invented-text-2-r1",
+      "family": "invented-text",
+      "spec": {
+        "kind": "invented",
+        "seed": 15002,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "text",
+        "codebook": {
+          "A": "001",
+          "B": "111",
+          "C": "110",
+          "D": "011"
+        },
+        "frequencies_hz": [
+          457,
+          1546
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 73,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D labels. Look up each three-bit codeword left to right. For every raw bit b, emit the ASCII digit for encoded=b XOR previous_encoded, then update previous_encoded=encoded. Start previous_encoded=0 once and persist it across symbols. Output exactly 3 digits per input label, concatenated without separators, whitespace, NUL or newline, through emit_text. No media or timing is required."
+      },
+      "generation_seed": 96006,
+      "profile": "bounded-lengths",
+      "reference": false,
+      "frozen_prompt": "artifacts/executable/retention/pilot-1/base/invented-text-2/attempt-0/messages.json",
+      "frozen_prompt_sha256": "cbe5c2d5da3ac9df9fe3963091f6e1abdae9b94013146001f0152357ef13ff0e",
+      "frozen_prompt_ids_sha256": "da3ef227690b88b3450e0b22f2b7cb6e803f1dcd5b6bd0d2c976563dfaa54361"
+    }
+  ],
+  "arms": [
+    "base",
+    "adapted"
+  ],
+  "sampling": {
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "attempts": 1
+  },
+  "scope": "Prospective selected-family sampling replication: six additional paired generation seeds per family on the same three original specifications/messages. Frozen initial requests preserve the original condition across the later API-documentation correction. No weight updates or prompt edits.",
+  "interpretation": "Selected families had at least one frozen-base success in the first audit. This estimates sampling variability under those conditions, not unseen-task generalization, an unbiased global skill score or adaptation-seed variability.",
+  "compiler": "standard-c-sdk-v2",
+  "code_extraction": "final complete block",
+  "sealed_policy": "Two development messages and four sealed; one candidate, no feedback to another proposal.",
+  "parent_plan": "artifacts/executable/retention/pilot-1/plan.json",
+  "python_no_bytecode": true,
+  "training_updates": 0
+}

@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "policies": 5,
+  "real_saved_trials_read": 160,
+  "paired_checks": 128,
+  "corrected_source_sha256": "b735c3bad5e9df9e73c871ca68f4bc036cae33869d3c969cf8c60665e7341dc3",
+  "scope": "Corrected reporting regression on existing real data through read-only input symlinks and temporary output. Source guard mocked only because current reporting code differs from archived source; no model sampling, guest execution or real-metric rewriting."
+}

@@ -1,0 +1,744 @@
+[
+  {
+    "seed": 112000,
+    "context": "none",
+    "accepted": false,
+    "trials": [
+      {
+        "message": "AABBCDCD",
+        "passed": false,
+        "expected": [
+          "0100",
+          "0100",
+          "1101",
+          "1101",
+          "0011",
+          "0111",
+          "0011",
+          "0111"
+        ],
+        "observed": [
+          "010101011110101001111010111110100"
+        ]
+      },
+      {
+        "message": "DDCBCBAA",
+        "passed": false,
+        "expected": [
+          "0111",
+          "0111",
+          "0011",
+          "1101",
+          "0011",
+          "1101",
+          "0100",
+          "0100"
+        ],
+        "observed": [
+          "011010101111001001110010000101010"
+        ]
+      }
+    ]
+  },
+  {
+    "seed": 112001,
+    "context": "none",
+    "accepted": false,
+    "trials": [
+      {
+        "message": "AABBCDCD",
+        "passed": false,
+        "expected": [
+          "1011",
+          "1011",
+          "0001",
+          "0001",
+          "0111",
+          "1001",
+          "0111",
+          "1001"
+        ],
+        "observed": [
+          "101110110001",
+          "0001",
+          "0111",
+          "1001",
+          "0111",
+          "1001"
+        ]
+      },
+      {
+        "message": "DCDCBBAA",
+        "passed": false,
+        "expected": [
+          "1001",
+          "0111",
+          "1001",
+          "0111",
+          "0001",
+          "0001",
+          "1011",
+          "1011"
+        ],
+        "trace_error": "Incomplete symbol"
+      }
+    ]
+  },
+  {
+    "seed": 112015,
+    "context": "none",
+    "accepted": true,
+    "trials": [
+      {
+        "message": "ABACDBCD",
+        "passed": true,
+        "expected": [
+          "1010",
+          "1101",
+          "1010",
+          "0011",
+          "1111",
+          "1101",
+          "0011",
+          "1111"
+        ],
+        "observed": [
+          "1010",
+          "1101",
+          "1010",
+          "0011",
+          "1111",
+          "1101",
+          "0011",
+          "1111"
+        ],
+        "discrepancies": {
+          "correct": 8
+        }
+      },
+      {
+        "message": "DCBDCABA",
+        "passed": true,
+        "expected": [
+          "1111",
+          "0011",
+          "1101",
+          "1111",
+          "0011",
+          "1010",
+          "1101",
+          "1010"
+        ],
+        "observed": [
+          "1111",
+          "0011",
+          "1101",
+          "1111",
+          "0011",
+          "1010",
+          "1101",
+          "1010"
+        ],
+        "discrepancies": {
+          "correct": 8
+        }
+      }
+    ]
+  },
+  {
+    "seed": 112016,
+    "context": "none",
+    "accepted": true,
+    "trials": [
+      {
+        "message": "ABCABCDD",
+        "passed": true,
+        "expected": [
+          "0110",
+          "1111",
+          "0010",
+          "0110",
+          "1111",
+          "0010",
+          "0100",
+          "0100"
+        ],
+        "observed": [
+          "0110",
+          "1111",
+          "0010",
+          "0110",
+          "1111",
+          "0010",
+          "0100",
+          "0100"
+        ],
+        "discrepancies": {
+          "correct": 8
+        }
+      },
+      {
+        "message": "DDCBACBA",
+        "passed": true,
+        "expected": [
+          "0100",
+          "0100",
+          "0010",
+          "1111",
+          "0110",
+          "0010",
+          "1111",
+          "0110"
+        ],
+        "observed": [
+          "0100",
+          "0100",
+          "0010",
+          "1111",
+          "0110",
+          "0010",
+          "1111",
+          "0110"
+        ],
+        "discrepancies": {
+          "correct": 8
+        }
+      }
+    ]
+  },
+  {
+    "seed": 113000,
+    "context": "none",
+    "accepted": false,
+    "trials": [
+      {
+        "message": "AABCDBCD",
+        "passed": false,
+        "expected": [
+          "10000",
+          "10000",
+          "101",
+          "011",
+          "1110",
+          "101",
+          "011",
+          "1110"
+        ],
+        "trace_error": "Wrong gap duration"
+      },
+      {
+        "message": "DDCBACBA",
+        "passed": false,
+        "expected": [
+          "1110",
+          "1110",
+          "011",
+          "101",
+          "10000",
+          "011",
+          "101",
+          "10000"
+        ],
+        "trace_error": "Wrong gap duration"
+      }
+    ]
+  },
+  {
+    "seed": 113001,
+    "context": "none",
+    "accepted": false,
+    "trials": [
+      {
+        "message": "ABCDABCD",
+        "passed": false,
+        "expected": [
+          "111",
+          "101",
+          "1100",
+          "01111",
+          "111",
+          "101",
+          "1100",
+          "01111"
+        ],
+        "observed": [
+          "111101110",
+          "0",
+          "01111",
+          "111101110",
+          "0",
+          "01111"
+        ]
+      },
+      {
+        "message": "DCBADCBA",
+        "passed": false,
+        "expected": [
+          "01111",
+          "1100",
+          "101",
+          "111",
+          "01111",
+          "1100",
+          "101",
+          "111"
+        ],
+        "trace_error": "Incomplete symbol"
+      }
+    ]
+  },
+  {
+    "seed": 113003,
+    "context": "none",
+    "accepted": false,
+    "trials": []
+  },
+  {
+    "seed": 113004,
+    "context": "none",
+    "accepted": false,
+    "trials": []
+  },
+  {
+    "seed": 112000,
+    "context": "source",
+    "accepted": true,
+    "trials": [
+      {
+        "message": "AABBCDCD",
+        "passed": true,
+        "expected": [
+          "0100",
+          "0100",
+          "1101",
+          "1101",
+          "0011",
+          "0111",
+          "0011",
+          "0111"
+        ],
+        "observed": [
+          "0100",
+          "0100",
+          "1101",
+          "1101",
+          "0011",
+          "0111",
+          "0011",
+          "0111"
+        ],
+        "discrepancies": {
+          "correct": 8
+        }
+      },
+      {
+        "message": "DDCBCBAA",
+        "passed": true,
+        "expected": [
+          "0111",
+          "0111",
+          "0011",
+          "1101",
+          "0011",
+          "1101",
+          "0100",
+          "0100"
+        ],
+        "observed": [
+          "0111",
+          "0111",
+          "0011",
+          "1101",
+          "0011",
+          "1101",
+          "0100",
+          "0100"
+        ],
+        "discrepancies": {
+          "correct": 8
+        }
+      }
+    ]
+  },
+  {
+    "seed": 112001,
+    "context": "source",
+    "accepted": true,
+    "trials": [
+      {
+        "message": "AABBCDCD",
+        "passed": true,
+        "expected": [
+          "1011",
+          "1011",
+          "0001",
+          "0001",
+          "0111",
+          "1001",
+          "0111",
+          "1001"
+        ],
+        "observed": [
+          "1011",
+          "1011",
+          "0001",
+          "0001",
+          "0111",
+          "1001",
+          "0111",
+          "1001"
+        ],
+        "discrepancies": {
+          "correct": 8
+        }
+      },
+      {
+        "message": "DCDCBBAA",
+        "passed": true,
+        "expected": [
+          "1001",
+          "0111",
+          "1001",
+          "0111",
+          "0001",
+          "0001",
+          "1011",
+          "1011"
+        ],
+        "observed": [
+          "1001",
+          "0111",
+          "1001",
+          "0111",
+          "0001",
+          "0001",
+          "1011",
+          "1011"
+        ],
+        "discrepancies": {
+          "correct": 8
+        }
+      }
+    ]
+  },
+  {
+    "seed": 112015,
+    "context": "source",
+    "accepted": false,
+    "trials": [
+      {
+        "message": "ABACDBCD",
+        "passed": false,
+        "expected": [
+          "1010",
+          "1101",
+          "1010",
+          "0011",
+          "1111",
+          "1101",
+          "0011",
+          "1111"
+        ],
+        "trace_error": "Wrong gap duration"
+      },
+      {
+        "message": "DCBDCABA",
+        "passed": false,
+        "expected": [
+          "1111",
+          "0011",
+          "1101",
+          "1111",
+          "0011",
+          "1010",
+          "1101",
+          "1010"
+        ],
+        "trace_error": "Wrong gap duration"
+      }
+    ]
+  },
+  {
+    "seed": 112016,
+    "context": "source",
+    "accepted": false,
+    "trials": [
+      {
+        "message": "ABCABCDD",
+        "passed": false,
+        "expected": [
+          "0110",
+          "1111",
+          "0010",
+          "0110",
+          "1111",
+          "0010",
+          "0100",
+          "0100"
+        ],
+        "observed": [
+          "1100",
+          "1111",
+          "0010",
+          "1100",
+          "1111",
+          "0010",
+          "0100",
+          "0100"
+        ],
+        "discrepancies": {
+          "wrong bit at expected width": 2,
+          "correct": 6
+        }
+      },
+      {
+        "message": "DDCBACBA",
+        "passed": false,
+        "expected": [
+          "0100",
+          "0100",
+          "0010",
+          "1111",
+          "0110",
+          "0010",
+          "1111",
+          "0110"
+        ],
+        "observed": [
+          "0100",
+          "0100",
+          "0010",
+          "1111",
+          "1100",
+          "0010",
+          "1111",
+          "1100"
+        ],
+        "discrepancies": {
+          "correct": 6,
+          "wrong bit at expected width": 2
+        }
+      }
+    ]
+  },
+  {
+    "seed": 113000,
+    "context": "source",
+    "accepted": true,
+    "trials": [
+      {
+        "message": "AABCDBCD",
+        "passed": true,
+        "expected": [
+          "10000",
+          "10000",
+          "101",
+          "011",
+          "1110",
+          "101",
+          "011",
+          "1110"
+        ],
+        "observed": [
+          "10000",
+          "10000",
+          "101",
+          "011",
+          "1110",
+          "101",
+          "011",
+          "1110"
+        ],
+        "discrepancies": {
+          "correct": 8
+        }
+      },
+      {
+        "message": "DDCBACBA",
+        "passed": true,
+        "expected": [
+          "1110",
+          "1110",
+          "011",
+          "101",
+          "10000",
+          "011",
+          "101",
+          "10000"
+        ],
+        "observed": [
+          "1110",
+          "1110",
+          "011",
+          "101",
+          "10000",
+          "011",
+          "101",
+          "10000"
+        ],
+        "discrepancies": {
+          "correct": 8
+        }
+      }
+    ]
+  },
+  {
+    "seed": 113001,
+    "context": "source",
+    "accepted": true,
+    "trials": [
+      {
+        "message": "ABCDABCD",
+        "passed": true,
+        "expected": [
+          "111",
+          "101",
+          "1100",
+          "01111",
+          "111",
+          "101",
+          "1100",
+          "01111"
+        ],
+        "observed": [
+          "111",
+          "101",
+          "1100",
+          "01111",
+          "111",
+          "101",
+          "1100",
+          "01111"
+        ],
+        "discrepancies": {
+          "correct": 8
+        }
+      },
+      {
+        "message": "DCBADCBA",
+        "passed": true,
+        "expected": [
+          "01111",
+          "1100",
+          "101",
+          "111",
+          "01111",
+          "1100",
+          "101",
+          "111"
+        ],
+        "observed": [
+          "01111",
+          "1100",
+          "101",
+          "111",
+          "01111",
+          "1100",
+          "101",
+          "111"
+        ],
+        "discrepancies": {
+          "correct": 8
+        }
+      }
+    ]
+  },
+  {
+    "seed": 113003,
+    "context": "source",
+    "accepted": false,
+    "trials": [
+      {
+        "message": "AABBCDCD",
+        "passed": false,
+        "expected": [
+          "11111",
+          "11111",
+          "100",
+          "100",
+          "010",
+          "0110",
+          "010",
+          "0110"
+        ],
+        "trace_error": "Wrong gap duration"
+      },
+      {
+        "message": "DCDCBBAA",
+        "passed": false,
+        "expected": [
+          "0110",
+          "010",
+          "0110",
+          "010",
+          "100",
+          "100",
+          "11111",
+          "11111"
+        ],
+        "trace_error": "Wrong gap duration"
+      }
+    ]
+  },
+  {
+    "seed": 113004,
+    "context": "source",
+    "accepted": true,
+    "trials": [
+      {
+        "message": "ABABCCDD",
+        "passed": true,
+        "expected": [
+          "000",
+          "0111",
+          "000",
+          "0111",
+          "00111",
+          "00111",
+          "111",
+          "111"
+        ],
+        "observed": [
+          "000",
+          "0111",
+          "000",
+          "0111",
+          "00111",
+          "00111",
+          "111",
+          "111"
+        ],
+        "discrepancies": {
+          "correct": 8
+        }
+      },
+      {
+        "message": "DDCCBABA",
+        "passed": true,
+        "expected": [
+          "111",
+          "111",
+          "00111",
+          "00111",
+          "0111",
+          "000",
+          "0111",
+          "000"
+        ],
+        "observed": [
+          "111",
+          "111",
+          "00111",
+          "00111",
+          "0111",
+          "000",
+          "0111",
+          "000"
+        ],
+        "discrepancies": {
+          "correct": 8
+        }
+      }
+    ]
+  }
+]

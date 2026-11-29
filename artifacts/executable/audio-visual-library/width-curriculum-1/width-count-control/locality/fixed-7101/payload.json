@@ -1,0 +1,154 @@
+[
+  {
+    "seed": 222000,
+    "direction": "before",
+    "includes_changed": false,
+    "passed": null,
+    "observed": false,
+    "reason": "no executable"
+  },
+  {
+    "seed": 222000,
+    "direction": "after",
+    "includes_changed": false,
+    "passed": null,
+    "observed": false,
+    "reason": "no executable"
+  },
+  {
+    "seed": 222000,
+    "direction": "before",
+    "includes_changed": true,
+    "passed": null,
+    "observed": false,
+    "reason": "no executable"
+  },
+  {
+    "seed": 222000,
+    "direction": "after",
+    "includes_changed": true,
+    "passed": null,
+    "observed": false,
+    "reason": "no executable"
+  },
+  {
+    "seed": 222001,
+    "direction": "before",
+    "includes_changed": false,
+    "passed": null,
+    "observed": false,
+    "reason": "no executable"
+  },
+  {
+    "seed": 222001,
+    "direction": "after",
+    "includes_changed": false,
+    "passed": false,
+    "observed": true,
+    "alternating": true,
+    "exact_payload": true,
+    "incorrect_pulse_durations": 0,
+    "incorrect_pause_durations": 8
+  },
+  {
+    "seed": 222001,
+    "direction": "before",
+    "includes_changed": true,
+    "passed": null,
+    "observed": false,
+    "reason": "no executable"
+  },
+  {
+    "seed": 222001,
+    "direction": "after",
+    "includes_changed": true,
+    "passed": false,
+    "observed": true,
+    "alternating": true,
+    "exact_payload": true,
+    "incorrect_pulse_durations": 0,
+    "incorrect_pause_durations": 8
+  },
+  {
+    "seed": 222007,
+    "direction": "before",
+    "includes_changed": false,
+    "passed": null,
+    "observed": false,
+    "reason": "no executable"
+  },
+  {
+    "seed": 222007,
+    "direction": "after",
+    "includes_changed": false,
+    "passed": false,
+    "observed": true,
+    "alternating": true,
+    "exact_payload": true,
+    "incorrect_pulse_durations": 0,
+    "incorrect_pause_durations": 2
+  },
+  {
+    "seed": 222007,
+    "direction": "before",
+    "includes_changed": true,
+    "passed": null,
+    "observed": false,
+    "reason": "no executable"
+  },
+  {
+    "seed": 222007,
+    "direction": "after",
+    "includes_changed": true,
+    "passed": false,
+    "observed": true,
+    "alternating": true,
+    "exact_payload": true,
+    "incorrect_pulse_durations": 0,
+    "incorrect_pause_durations": 2
+  },
+  {
+    "seed": 222012,
+    "direction": "before",
+    "includes_changed": false,
+    "passed": false,
+    "observed": true,
+    "alternating": true,
+    "exact_payload": true,
+    "incorrect_pulse_durations": 0,
+    "incorrect_pause_durations": 8
+  },
+  {
+    "seed": 222012,
+    "direction": "after",
+    "includes_changed": false,
+    "passed": false,
+    "observed": true,
+    "alternating": true,
+    "exact_payload": true,
+    "incorrect_pulse_durations": 0,
+    "incorrect_pause_durations": 8
+  },
+  {
+    "seed": 222012,
+    "direction": "before",
+    "includes_changed": true,
+    "passed": false,
+    "observed": true,
+    "alternating": true,
+    "exact_payload": true,
+    "incorrect_pulse_durations": 0,
+    "incorrect_pause_durations": 8
+  },
+  {
+    "seed": 222012,
+    "direction": "after",
+    "includes_changed": true,
+    "passed": false,
+    "observed": true,
+    "alternating": true,
+    "exact_payload": true,
+    "incorrect_pulse_durations": 0,
+    "incorrect_pause_durations": 8
+  }
+]

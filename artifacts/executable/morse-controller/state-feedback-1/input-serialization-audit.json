@@ -1,0 +1,9 @@
+{
+  "checks": {
+    "exact_current_serialization": true,
+    "feedback_visible": true,
+    "assistant_prefix": true
+  },
+  "prompt_tokens": 2666,
+  "scope": "The additional observed contract rejection is present in the exact sampled input, with the expected generation prefix. Increasing histories have distinct token arrays; no input omission was found."
+}

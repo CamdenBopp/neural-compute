@@ -1,0 +1,68 @@
+{
+  "run": "artifacts/executable/runs/20261124T152205392999Z",
+  "trials": [
+    {
+      "task": "401-invented-visual",
+      "seed": 401,
+      "kind": "invented",
+      "modality": "visual",
+      "evaluation_profile": "short",
+      "post_trial_stress_audits": [],
+      "initialization": "fresh",
+      "parent_trial": null,
+      "proposal_format": "program",
+      "feedback_detail": "media",
+      "generation_seed": 401,
+      "components": [],
+      "success": false,
+      "pass_at_one": false,
+      "attempts": 3,
+      "attempt_outcomes": [
+        {
+          "attempt": 0,
+          "stage": "extraction_or_harness_failure",
+          "hit_token_cap": true,
+          "finish_reason": "length",
+          "generated_tokens": 3600
+        },
+        {
+          "attempt": 1,
+          "stage": "development_verification_failure",
+          "hit_token_cap": false,
+          "finish_reason": "stop",
+          "generated_tokens": 1288
+        },
+        {
+          "attempt": 2,
+          "stage": "development_verification_failure",
+          "hit_token_cap": false,
+          "finish_reason": "stop",
+          "generated_tokens": 1121
+        }
+      ],
+      "truncated_candidates": 1,
+      "prompt_tokens": 9010,
+      "generated_tokens": 6009,
+      "generation_seconds": 133.7966150417924,
+      "peak_mlx_bytes": 3512532150,
+      "fuel_all_executions": 3172,
+      "worker_seconds_all_executions": 0.38354729069396853,
+      "compile_seconds_where_recorded": 0.9106774586252868,
+      "sources": [
+        {
+          "bytes": 4388,
+          "sha256": "79e2706d83563b2e1f7b381340ba35fe039b8e713acaa7d096aba8e57dc6e48c"
+        },
+        {
+          "bytes": 3802,
+          "sha256": "06f127a609c6ff0b78fa21ff706f3d4b2f24b68b3d6bdb6d8393de90b62e6457"
+        }
+      ],
+      "wasm_bytes_final": 8990
+    }
+  ],
+  "completed_trials": 1,
+  "pass_at_one": 0.0,
+  "repair_or_first_success": 0.0,
+  "caution": "Exploratory per-condition counts. No transfer/internalization claim from this aggregate. Historical freestanding compiler timing was not recorded."
+}

@@ -1,0 +1,79 @@
+{
+  "run": "artifacts/executable/runs/20261124T152054895741Z",
+  "trials": [
+    {
+      "task": "401-invented-audio",
+      "seed": 401,
+      "kind": "invented",
+      "modality": "audio",
+      "evaluation_profile": "short",
+      "post_trial_stress_audits": [
+        {
+          "utc": "2026-11-24T15:37:04.066940+00:00",
+          "module_sha256": "a7b9b5c5c16a585e0d9a11acebe78b4d0e907242715576d5029d100d0bf2a8f7",
+          "in_domain_passed": 24,
+          "in_domain_total": 24,
+          "scope": "Finite nonempty-message probes, not proof. Over-budget cases are diagnostic and excluded from in-domain accuracy. Resource success need not imply full-message correctness.",
+          "summary": "./artifacts/executable/subgoal-curriculum/audio-linked-stress/summary.json",
+          "failed_in_domain_lengths": [],
+          "tested_in_domain_lengths": [
+            1,
+            2,
+            7,
+            16,
+            32,
+            57
+          ]
+        }
+      ],
+      "initialization": "fresh",
+      "parent_trial": null,
+      "proposal_format": "program",
+      "feedback_detail": "media",
+      "generation_seed": 401,
+      "components": [],
+      "success": true,
+      "pass_at_one": false,
+      "attempts": 2,
+      "attempt_outcomes": [
+        {
+          "attempt": 0,
+          "stage": "development_verification_failure",
+          "hit_token_cap": false,
+          "finish_reason": "stop",
+          "generated_tokens": 1182
+        },
+        {
+          "attempt": 1,
+          "stage": "verified",
+          "hit_token_cap": false,
+          "finish_reason": "stop",
+          "generated_tokens": 1905
+        }
+      ],
+      "truncated_candidates": 0,
+      "prompt_tokens": 4472,
+      "generated_tokens": 3087,
+      "generation_seconds": 66.88974675023928,
+      "peak_mlx_bytes": 3308646610,
+      "fuel_all_executions": 8127302,
+      "worker_seconds_all_executions": 0.7393836644478142,
+      "compile_seconds_where_recorded": 0.7345408336259425,
+      "sources": [
+        {
+          "bytes": 3866,
+          "sha256": "9fce0956723b71d52246d00932190c5930646cb84053af6fff0b775b3f63cd4c"
+        },
+        {
+          "bytes": 3812,
+          "sha256": "0602cee7823ba90e42f937a1cf2fe67a599f6fc5d32528e592f23ab10f27f356"
+        }
+      ],
+      "wasm_bytes_final": 46922
+    }
+  ],
+  "completed_trials": 1,
+  "pass_at_one": 0.0,
+  "repair_or_first_success": 1.0,
+  "caution": "Exploratory per-condition counts. No transfer/internalization claim from this aggregate. Historical freestanding compiler timing was not recorded."
+}

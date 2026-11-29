@@ -1,0 +1,295 @@
+{
+  "records": 28,
+  "stages": {
+    "media_or_finish": 2,
+    "compilation": 8,
+    "parse_or_policy": 14,
+    "runtime": 4
+  },
+  "capped": 14,
+  "rows": [
+    {
+      "condition": "base-execution-feedback",
+      "attempt": 0,
+      "stage": "media_or_finish",
+      "hit_token_cap": false,
+      "generated_tokens": 1546,
+      "contract_rejections": [],
+      "development_errors": [
+        "Signal does not match a permitted carrier (explained energy 0.000)",
+        "Signal does not match a permitted carrier (explained energy 0.000)"
+      ]
+    },
+    {
+      "condition": "base-execution-feedback",
+      "attempt": 1,
+      "stage": "media_or_finish",
+      "hit_token_cap": false,
+      "generated_tokens": 1553,
+      "contract_rejections": [],
+      "development_errors": [
+        "Signal does not match a permitted carrier (explained energy 0.000)",
+        "Signal does not match a permitted carrier (explained energy 0.000)"
+      ]
+    },
+    {
+      "condition": "base-independent-restarts",
+      "attempt": 0,
+      "stage": "compilation",
+      "hit_token_cap": false,
+      "generated_tokens": 910,
+      "contract_rejections": [],
+      "development_errors": []
+    },
+    {
+      "condition": "base-independent-restarts",
+      "attempt": 1,
+      "stage": "compilation",
+      "hit_token_cap": false,
+      "generated_tokens": 784,
+      "contract_rejections": [],
+      "development_errors": []
+    },
+    {
+      "condition": "single-7101-execution-feedback",
+      "attempt": 0,
+      "stage": "parse_or_policy",
+      "hit_token_cap": true,
+      "generated_tokens": 3600,
+      "contract_rejections": [],
+      "development_errors": []
+    },
+    {
+      "condition": "single-7101-execution-feedback",
+      "attempt": 1,
+      "stage": "parse_or_policy",
+      "hit_token_cap": true,
+      "generated_tokens": 3600,
+      "contract_rejections": [],
+      "development_errors": []
+    },
+    {
+      "condition": "single-7101-independent-restarts",
+      "attempt": 0,
+      "stage": "compilation",
+      "hit_token_cap": false,
+      "generated_tokens": 375,
+      "contract_rejections": [],
+      "development_errors": []
+    },
+    {
+      "condition": "single-7101-independent-restarts",
+      "attempt": 1,
+      "stage": "parse_or_policy",
+      "hit_token_cap": true,
+      "generated_tokens": 3600,
+      "contract_rejections": [],
+      "development_errors": []
+    },
+    {
+      "condition": "alternating-7101-execution-feedback",
+      "attempt": 0,
+      "stage": "parse_or_policy",
+      "hit_token_cap": true,
+      "generated_tokens": 3600,
+      "contract_rejections": [],
+      "development_errors": []
+    },
+    {
+      "condition": "alternating-7101-execution-feedback",
+      "attempt": 1,
+      "stage": "parse_or_policy",
+      "hit_token_cap": true,
+      "generated_tokens": 3600,
+      "contract_rejections": [],
+      "development_errors": []
+    },
+    {
+      "condition": "alternating-7101-independent-restarts",
+      "attempt": 0,
+      "stage": "parse_or_policy",
+      "hit_token_cap": true,
+      "generated_tokens": 3600,
+      "contract_rejections": [],
+      "development_errors": []
+    },
+    {
+      "condition": "alternating-7101-independent-restarts",
+      "attempt": 1,
+      "stage": "compilation",
+      "hit_token_cap": false,
+      "generated_tokens": 551,
+      "contract_rejections": [],
+      "development_errors": []
+    },
+    {
+      "condition": "single-7102-execution-feedback",
+      "attempt": 0,
+      "stage": "compilation",
+      "hit_token_cap": false,
+      "generated_tokens": 281,
+      "contract_rejections": [],
+      "development_errors": []
+    },
+    {
+      "condition": "single-7102-execution-feedback",
+      "attempt": 1,
+      "stage": "runtime",
+      "hit_token_cap": false,
+      "generated_tokens": 280,
+      "contract_rejections": [
+        "NC_CONTRACT pulse_duration 0 1120 3 0 1120\n",
+        "NC_CONTRACT pulse_duration 0 1400 3 0 1400\n"
+      ],
+      "development_errors": [
+        "Expected exactly one observed finish call; Execution failed: error while executing at wasm backtrace:\n    0:   0x1915 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "Expected exactly one observed finish call; Execution failed: error while executing at wasm backtrace:\n    0:   0x1915 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n"
+      ]
+    },
+    {
+      "condition": "single-7102-independent-restarts",
+      "attempt": 0,
+      "stage": "runtime",
+      "hit_token_cap": false,
+      "generated_tokens": 328,
+      "contract_rejections": [
+        "NC_CONTRACT pulse_duration 1 700 105 0 700\n",
+        "NC_CONTRACT pulse_duration 1 1330 105 0 1330\n"
+      ],
+      "development_errors": [
+        "Expected exactly one observed finish call; Execution failed: error while executing at wasm backtrace:\n    0:   0x1603 - program.wasm!nc_bit_pulse\n    1:   0x190f - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "Expected exactly one observed finish call; Execution failed: error while executing at wasm backtrace:\n    0:   0x1603 - program.wasm!nc_bit_pulse\n    1:   0x190f - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n"
+      ]
+    },
+    {
+      "condition": "single-7102-independent-restarts",
+      "attempt": 1,
+      "stage": "runtime",
+      "hit_token_cap": false,
+      "generated_tokens": 389,
+      "contract_rejections": [
+        "NC_CONTRACT pulse_cursor 1 0 35 1 36\n",
+        "NC_CONTRACT pulse_cursor 1 0 35 1 36\n"
+      ],
+      "development_errors": [
+        "Expected exactly one observed finish call; Execution failed: error while executing at wasm backtrace:\n    0:   0x1603 - program.wasm!nc_bit_pulse\n    1:   0x1942 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "Expected exactly one observed finish call; Execution failed: error while executing at wasm backtrace:\n    0:   0x1603 - program.wasm!nc_bit_pulse\n    1:   0x1942 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n"
+      ]
+    },
+    {
+      "condition": "alternating-7102-execution-feedback",
+      "attempt": 0,
+      "stage": "compilation",
+      "hit_token_cap": false,
+      "generated_tokens": 335,
+      "contract_rejections": [],
+      "development_errors": []
+    },
+    {
+      "condition": "alternating-7102-execution-feedback",
+      "attempt": 1,
+      "stage": "parse_or_policy",
+      "hit_token_cap": true,
+      "generated_tokens": 3600,
+      "contract_rejections": [],
+      "development_errors": []
+    },
+    {
+      "condition": "alternating-7102-independent-restarts",
+      "attempt": 0,
+      "stage": "parse_or_policy",
+      "hit_token_cap": true,
+      "generated_tokens": 3600,
+      "contract_rejections": [],
+      "development_errors": []
+    },
+    {
+      "condition": "alternating-7102-independent-restarts",
+      "attempt": 1,
+      "stage": "runtime",
+      "hit_token_cap": false,
+      "generated_tokens": 766,
+      "contract_rejections": [
+        "NC_CONTRACT pulse_cursor 0 0 35 35 70\n",
+        "NC_CONTRACT pulse_cursor 0 0 35 35 70\n"
+      ],
+      "development_errors": [
+        "Expected exactly one observed finish call; Execution failed: error while executing at wasm backtrace:\n    0:   0x161d - program.wasm!nc_bit_pulse\n    1:   0x1a08 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "Expected exactly one observed finish call; Execution failed: error while executing at wasm backtrace:\n    0:   0x161d - program.wasm!nc_bit_pulse\n    1:   0x1a08 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n"
+      ]
+    },
+    {
+      "condition": "aligned-7101-execution-feedback",
+      "attempt": 0,
+      "stage": "parse_or_policy",
+      "hit_token_cap": true,
+      "generated_tokens": 3600,
+      "contract_rejections": [],
+      "development_errors": []
+    },
+    {
+      "condition": "aligned-7101-execution-feedback",
+      "attempt": 1,
+      "stage": "parse_or_policy",
+      "hit_token_cap": true,
+      "generated_tokens": 3600,
+      "contract_rejections": [],
+      "development_errors": []
+    },
+    {
+      "condition": "aligned-7101-independent-restarts",
+      "attempt": 0,
+      "stage": "parse_or_policy",
+      "hit_token_cap": true,
+      "generated_tokens": 3600,
+      "contract_rejections": [],
+      "development_errors": []
+    },
+    {
+      "condition": "aligned-7101-independent-restarts",
+      "attempt": 1,
+      "stage": "parse_or_policy",
+      "hit_token_cap": true,
+      "generated_tokens": 3600,
+      "contract_rejections": [],
+      "development_errors": []
+    },
+    {
+      "condition": "aligned-7102-execution-feedback",
+      "attempt": 0,
+      "stage": "compilation",
+      "hit_token_cap": false,
+      "generated_tokens": 353,
+      "contract_rejections": [],
+      "development_errors": []
+    },
+    {
+      "condition": "aligned-7102-execution-feedback",
+      "attempt": 1,
+      "stage": "compilation",
+      "hit_token_cap": false,
+      "generated_tokens": 1584,
+      "contract_rejections": [],
+      "development_errors": []
+    },
+    {
+      "condition": "aligned-7102-independent-restarts",
+      "attempt": 0,
+      "stage": "parse_or_policy",
+      "hit_token_cap": true,
+      "generated_tokens": 3600,
+      "contract_rejections": [],
+      "development_errors": []
+    },
+    {
+      "condition": "aligned-7102-independent-restarts",
+      "attempt": 1,
+      "stage": "parse_or_policy",
+      "hit_token_cap": true,
+      "generated_tokens": 3600,
+      "contract_rejections": [],
+      "development_errors": []
+    }
+  ],
+  "scope": "Post-hoc descriptive staging from saved feedback only, no new execution, altered scoring or selected policies. Token caps and compiler/runtime failure categories overlap conceptually; stage reports the first recorded blocking boundary."
+}

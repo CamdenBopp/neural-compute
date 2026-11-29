@@ -1,0 +1,64 @@
+{
+  "complete": true,
+  "success": 8,
+  "expected": 8,
+  "rows": [
+    {
+      "job": "audio-17000",
+      "success": true,
+      "source_controller_unchanged": true,
+      "generated_neural_tokens": 0,
+      "library_entry": "artifacts/executable/library/e37aafa9b42fdc72ecafb342d9b4e8c50fa6436c15e2f322aac256b55ba5f948"
+    },
+    {
+      "job": "audio-17001",
+      "success": true,
+      "source_controller_unchanged": true,
+      "generated_neural_tokens": 0,
+      "library_entry": "artifacts/executable/library/b1d33475779116e7d5fdd6cf30319e3643c49f245b164935419da5993868af58"
+    },
+    {
+      "job": "audio-17002",
+      "success": true,
+      "source_controller_unchanged": true,
+      "generated_neural_tokens": 0,
+      "library_entry": "artifacts/executable/library/cc25932479be5506a0384c9135cc2280f9cb20972c480364fa73779d8ee9e7f4"
+    },
+    {
+      "job": "audio-17003",
+      "success": true,
+      "source_controller_unchanged": true,
+      "generated_neural_tokens": 0,
+      "library_entry": "artifacts/executable/library/1613e1c1e22042ea2167e168e87b7432633b6ff9e8ede6f80e3e3d042a122477"
+    },
+    {
+      "job": "audio-17004",
+      "success": true,
+      "source_controller_unchanged": true,
+      "generated_neural_tokens": 0,
+      "library_entry": "artifacts/executable/library/c7c740bc9a5a87b59b3cfa3b4a5930dda0b8a51eeda2e0f033e01fff3aef3eaa"
+    },
+    {
+      "job": "audio-17005",
+      "success": true,
+      "source_controller_unchanged": true,
+      "generated_neural_tokens": 0,
+      "library_entry": "artifacts/executable/library/21809664d44f35125fefc5bc8618999d2913e2a5366cbfe686772116c6d9f7e8"
+    },
+    {
+      "job": "audio-17006",
+      "success": true,
+      "source_controller_unchanged": true,
+      "generated_neural_tokens": 0,
+      "library_entry": "artifacts/executable/library/ca5be2ffd53eab72aeec959274012a3032f0862ec5606d973e643758bda6ce30"
+    },
+    {
+      "job": "audio-17007",
+      "success": true,
+      "source_controller_unchanged": true,
+      "generated_neural_tokens": 0,
+      "library_entry": "artifacts/executable/library/cb9eb0ca7f1f676412c362e4b64ada93918050cd0e04765cdb2017836e62e1a0"
+    }
+  ],
+  "scope": "Native cross-modal source relinking ceiling. Unchanged model-authored visual C controller, same codebook/timings/messages, explicitly supplied native-repaired audio backend. No neural generation, prompt interpretation, model routing, repair or weight update. Not a neural transfer success."
+}

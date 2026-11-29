@@ -1,0 +1,241 @@
+{
+  "arms": {
+    "base": {
+      "completed": 8,
+      "expected": 8,
+      "success": 0,
+      "compiled": 0,
+      "truncated": 1,
+      "trials": [
+        {
+          "seed": 13000,
+          "success": false,
+          "stage": "interface_or_parse",
+          "tokens": 882,
+          "generation_seconds": 16.062684417236596,
+          "hit_token_cap": false,
+          "peak_mlx_bytes": 2938145556,
+          "error": "Constrained output requires the documented top-level component interface; remove candidate references to emit_frame",
+          "development_errors": [],
+          "provenance": "artifacts/executable/repair-distillation/fresh-confirmation-1/base/13000/metrics.json"
+        },
+        {
+          "seed": 13001,
+          "success": false,
+          "stage": "compilation",
+          "tokens": 555,
+          "generation_seconds": 10.78506416734308,
+          "hit_token_cap": false,
+          "peak_mlx_bytes": 2938147072,
+          "error": null,
+          "development_errors": [],
+          "provenance": "artifacts/executable/repair-distillation/fresh-confirmation-1/base/13001/metrics.json"
+        },
+        {
+          "seed": 13002,
+          "success": false,
+          "stage": "compilation",
+          "tokens": 671,
+          "generation_seconds": 12.609036874957383,
+          "hit_token_cap": false,
+          "peak_mlx_bytes": 2938147072,
+          "error": null,
+          "development_errors": [],
+          "provenance": "artifacts/executable/repair-distillation/fresh-confirmation-1/base/13002/metrics.json"
+        },
+        {
+          "seed": 13003,
+          "success": false,
+          "stage": "interface_or_parse",
+          "tokens": 1376,
+          "generation_seconds": 24.19837695779279,
+          "hit_token_cap": false,
+          "peak_mlx_bytes": 2938147072,
+          "error": "Constrained output requires the documented top-level component interface; remove candidate references to emit_frame",
+          "development_errors": [],
+          "provenance": "artifacts/executable/repair-distillation/fresh-confirmation-1/base/13003/metrics.json"
+        },
+        {
+          "seed": 13004,
+          "success": false,
+          "stage": "interface_or_parse",
+          "tokens": 1321,
+          "generation_seconds": 23.25628579221666,
+          "hit_token_cap": false,
+          "peak_mlx_bytes": 2938147072,
+          "error": "Constrained output requires the documented top-level component interface; remove candidate references to emit_frame",
+          "development_errors": [],
+          "provenance": "artifacts/executable/repair-distillation/fresh-confirmation-1/base/13004/metrics.json"
+        },
+        {
+          "seed": 13005,
+          "success": false,
+          "stage": "interface_or_parse",
+          "tokens": 1284,
+          "generation_seconds": 22.637572499923408,
+          "hit_token_cap": false,
+          "peak_mlx_bytes": 2938147072,
+          "error": "Constrained output requires the documented top-level component interface; remove candidate references to emit_frame",
+          "development_errors": [],
+          "provenance": "artifacts/executable/repair-distillation/fresh-confirmation-1/base/13005/metrics.json"
+        },
+        {
+          "seed": 13007,
+          "success": false,
+          "stage": "interface_or_parse",
+          "tokens": 1089,
+          "generation_seconds": 19.425929042045027,
+          "hit_token_cap": false,
+          "peak_mlx_bytes": 2938147072,
+          "error": "Constrained output requires the documented top-level component interface; remove candidate references to emit_frame",
+          "development_errors": [],
+          "provenance": "artifacts/executable/repair-distillation/fresh-confirmation-1/base/13007/metrics.json"
+        },
+        {
+          "seed": 13010,
+          "success": false,
+          "stage": "interface_or_parse",
+          "tokens": 3600,
+          "generation_seconds": 63.7390654576011,
+          "hit_token_cap": true,
+          "peak_mlx_bytes": 3275062500,
+          "error": "Return a complete fenced C or WAT program",
+          "development_errors": [],
+          "provenance": "artifacts/executable/repair-distillation/fresh-confirmation-1/base/13010/metrics.json"
+        }
+      ]
+    },
+    "adapted": {
+      "completed": 8,
+      "expected": 8,
+      "success": 8,
+      "compiled": 8,
+      "truncated": 0,
+      "trials": [
+        {
+          "seed": 13000,
+          "success": true,
+          "stage": "verified",
+          "tokens": 277,
+          "generation_seconds": 6.66895362501964,
+          "hit_token_cap": false,
+          "peak_mlx_bytes": 2975427340,
+          "error": null,
+          "development_errors": [
+            null,
+            null
+          ],
+          "provenance": "artifacts/executable/repair-distillation/fresh-confirmation-1/adapted/13000/metrics.json"
+        },
+        {
+          "seed": 13001,
+          "success": true,
+          "stage": "verified",
+          "tokens": 278,
+          "generation_seconds": 6.698661374859512,
+          "hit_token_cap": false,
+          "peak_mlx_bytes": 2977066360,
+          "error": null,
+          "development_errors": [
+            null,
+            null
+          ],
+          "provenance": "artifacts/executable/repair-distillation/fresh-confirmation-1/adapted/13001/metrics.json"
+        },
+        {
+          "seed": 13002,
+          "success": true,
+          "stage": "verified",
+          "tokens": 278,
+          "generation_seconds": 6.70014258287847,
+          "hit_token_cap": false,
+          "peak_mlx_bytes": 2977066360,
+          "error": null,
+          "development_errors": [
+            null,
+            null
+          ],
+          "provenance": "artifacts/executable/repair-distillation/fresh-confirmation-1/adapted/13002/metrics.json"
+        },
+        {
+          "seed": 13003,
+          "success": true,
+          "stage": "verified",
+          "tokens": 278,
+          "generation_seconds": 6.697696958202869,
+          "hit_token_cap": false,
+          "peak_mlx_bytes": 2977066360,
+          "error": null,
+          "development_errors": [
+            null,
+            null
+          ],
+          "provenance": "artifacts/executable/repair-distillation/fresh-confirmation-1/adapted/13003/metrics.json"
+        },
+        {
+          "seed": 13004,
+          "success": true,
+          "stage": "verified",
+          "tokens": 278,
+          "generation_seconds": 6.725899790879339,
+          "hit_token_cap": false,
+          "peak_mlx_bytes": 2977066360,
+          "error": null,
+          "development_errors": [
+            null,
+            null
+          ],
+          "provenance": "artifacts/executable/repair-distillation/fresh-confirmation-1/adapted/13004/metrics.json"
+        },
+        {
+          "seed": 13005,
+          "success": true,
+          "stage": "verified",
+          "tokens": 277,
+          "generation_seconds": 6.676229124888778,
+          "hit_token_cap": false,
+          "peak_mlx_bytes": 2977066360,
+          "error": null,
+          "development_errors": [
+            null,
+            null
+          ],
+          "provenance": "artifacts/executable/repair-distillation/fresh-confirmation-1/adapted/13005/metrics.json"
+        },
+        {
+          "seed": 13007,
+          "success": true,
+          "stage": "verified",
+          "tokens": 278,
+          "generation_seconds": 6.711440790910274,
+          "hit_token_cap": false,
+          "peak_mlx_bytes": 2977066360,
+          "error": null,
+          "development_errors": [
+            null,
+            null
+          ],
+          "provenance": "artifacts/executable/repair-distillation/fresh-confirmation-1/adapted/13007/metrics.json"
+        },
+        {
+          "seed": 13010,
+          "success": true,
+          "stage": "verified",
+          "tokens": 278,
+          "generation_seconds": 6.701563375070691,
+          "hit_token_cap": false,
+          "peak_mlx_bytes": 2977066360,
+          "error": null,
+          "development_errors": [
+            null,
+            null
+          ],
+          "provenance": "artifacts/executable/repair-distillation/fresh-confirmation-1/adapted/13010/metrics.json"
+        }
+      ]
+    }
+  },
+  "complete": true,
+  "scope": "Prospective fresh-specification confirmation with one existing adaptation seed and explicit fixed vocabulary. No unrelated-program training control, no no-library test and no cross-modal transfer claim.",
+  "test_seed_policy": "Disjoint whole codebooks. Train/valid use bit 53/61, bit-gap17/23, symbol-gap83/97. Test excludes that timing Cartesian product. Existing seed617 is not a test. Test programs or scores never supplied to training."
+}

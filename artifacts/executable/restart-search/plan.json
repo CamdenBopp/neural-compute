@@ -1,0 +1,64 @@
+{
+  "registered_utc": "2026-11-24T15:53:09.798973+00:00",
+  "hypothesis": "Fresh program proposals escape source-copy stagnation more effectively than repeated last-candidate repair under the same proposal budget.",
+  "task_seed": 509,
+  "generation_seed": 1701,
+  "spec": {
+    "kind": "invented",
+    "seed": 509,
+    "sample_rate": 8000,
+    "amplitude_limit": 1.0,
+    "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+    "modality": "visual",
+    "codebook": {
+      "A": "100",
+      "B": "011",
+      "C": "010",
+      "D": "111"
+    },
+    "frequencies_hz": [
+      573,
+      1243
+    ],
+    "colors_rgba": [
+      [
+        38,
+        180,
+        70,
+        255
+      ],
+      [
+        210,
+        45,
+        160,
+        255
+      ]
+    ],
+    "silence_rgba": [
+      0,
+      0,
+      0,
+      255
+    ],
+    "bit_ms": 73,
+    "bit_gap_ms": 29,
+    "symbol_gap_ms": 83,
+    "frame_width": 8,
+    "frame_height": 8,
+    "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+  },
+  "arms": [
+    "last",
+    "restart"
+  ],
+  "attempts": 8,
+  "preset": "v0.1",
+  "model_manifest": "artifacts/executable/model-qwen3-4b.json",
+  "constraints": [
+    "No library or adapter. Same public prompt, task messages, RNG seed sequence, compiler, limits and unchanged verifier.",
+    "The first candidate must have an identical prompt in both arms. Later repair receives dev feedback; restart restores its exact initial task context and receives none.",
+    "Each arm stops at first development success and tests sealed messages once, even if that fails. Never continue sampling based on sealed results.",
+    "Report actual tokens/costs; attempt budgets are matched, prompt-token budgets differ."
+  ],
+  "interpretation": "Single newly selected task seed, exploratory policy comparison; no intrinsic architectural generalization or weight-learning claim."
+}

@@ -1,0 +1,17 @@
+{
+  "utc": "2026-11-24T22:39:40.555406+00:00",
+  "root": "./artifacts/executable/request-diversity",
+  "patterns": [
+    "frame-*.png"
+  ],
+  "files": 47956,
+  "unique_payloads": 3,
+  "limit": null,
+  "inventory": "inventory-before.jsonl.gz",
+  "scope": "APFS copy-on-write data sharing for identical completed artifacts. No hard links, path removal, numerical transformation or parameter-value changes. Independent future writes remain private.",
+  "verified": true,
+  "clones_created": 47953,
+  "free_bytes_before": 190324736,
+  "free_bytes_after": 212713472,
+  "free_space_observation_caution": "Volume free space also reflects concurrent activity and delayed APFS reclamation; not an exact attributable savings measurement."
+}

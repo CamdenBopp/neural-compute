@@ -1,0 +1,342 @@
+[
+  {
+    "control": "unchanged",
+    "cases": [
+      {
+        "message": "CCBA",
+        "strict": true,
+        "edits": 0,
+        "segments": 32,
+        "error": null
+      },
+      {
+        "message": "DDBBDDCDDADBCDDABABBCBCCACACCDDAABBAD",
+        "strict": true,
+        "edits": 0,
+        "segments": 296,
+        "error": null
+      },
+      {
+        "message": "C",
+        "strict": true,
+        "edits": 0,
+        "segments": 8,
+        "error": null
+      },
+      {
+        "message": "CC",
+        "strict": true,
+        "edits": 0,
+        "segments": 16,
+        "error": null
+      },
+      {
+        "message": "CDDCDDCAB",
+        "strict": true,
+        "edits": 0,
+        "segments": 72,
+        "error": null
+      },
+      {
+        "message": "DAACBDBCBCCDCCACA",
+        "strict": true,
+        "edits": 0,
+        "segments": 136,
+        "error": null
+      },
+      {
+        "message": "AAD",
+        "strict": true,
+        "edits": 0,
+        "segments": 24,
+        "error": null
+      },
+      {
+        "message": "AADCC",
+        "strict": true,
+        "edits": 0,
+        "segments": 40,
+        "error": null
+      },
+      {
+        "message": "DDBAAACBDCC",
+        "strict": true,
+        "edits": 0,
+        "segments": 88,
+        "error": null
+      },
+      {
+        "message": "CACCADCACDBABAC",
+        "strict": true,
+        "edits": 0,
+        "segments": 120,
+        "error": null
+      },
+      {
+        "message": "CCCDBABBADADBCDCBDDDBCCBAABCACBBCBADC",
+        "strict": true,
+        "edits": 0,
+        "segments": 296,
+        "error": null
+      }
+    ],
+    "passes": 11,
+    "edits": 0,
+    "segments": 1128
+  },
+  {
+    "control": "fixed_carrier",
+    "cases": [
+      {
+        "message": "CCBA",
+        "strict": false,
+        "edits": 8,
+        "segments": 32,
+        "error": "Observed symbol outside the codebook: 0000"
+      },
+      {
+        "message": "DDBBDDCDDADBCDDABABBCBCCACACCDDAABBAD",
+        "strict": false,
+        "edits": 76,
+        "segments": 296,
+        "error": "Observed symbol outside the codebook: 0000"
+      },
+      {
+        "message": "C",
+        "strict": false,
+        "edits": 2,
+        "segments": 8,
+        "error": "Observed symbol outside the codebook: 0000"
+      },
+      {
+        "message": "CC",
+        "strict": false,
+        "edits": 4,
+        "segments": 16,
+        "error": "Observed symbol outside the codebook: 0000"
+      },
+      {
+        "message": "CDDCDDCAB",
+        "strict": false,
+        "edits": 22,
+        "segments": 72,
+        "error": "Observed symbol outside the codebook: 0000"
+      },
+      {
+        "message": "DAACBDBCBCCDCCACA",
+        "strict": false,
+        "edits": 33,
+        "segments": 136,
+        "error": "Observed symbol outside the codebook: 0000"
+      },
+      {
+        "message": "AAD",
+        "strict": false,
+        "edits": 7,
+        "segments": 24,
+        "error": "Observed symbol outside the codebook: 0000"
+      },
+      {
+        "message": "AADCC",
+        "strict": false,
+        "edits": 11,
+        "segments": 40,
+        "error": "Observed symbol outside the codebook: 0000"
+      },
+      {
+        "message": "DDBAAACBDCC",
+        "strict": false,
+        "edits": 25,
+        "segments": 88,
+        "error": "Observed symbol outside the codebook: 0000"
+      },
+      {
+        "message": "CACCADCACDBABAC",
+        "strict": false,
+        "edits": 32,
+        "segments": 120,
+        "error": "Observed symbol outside the codebook: 0000"
+      },
+      {
+        "message": "CCCDBABBADADBCDCBDDDBCCBAABCACBBCBADC",
+        "strict": false,
+        "edits": 70,
+        "segments": 296,
+        "error": "Observed symbol outside the codebook: 0000"
+      }
+    ],
+    "passes": 0,
+    "edits": 290,
+    "segments": 1128
+  },
+  {
+    "control": "short_gaps",
+    "cases": [
+      {
+        "message": "CCBA",
+        "strict": false,
+        "edits": 4,
+        "segments": 32,
+        "error": "Missing final symbol gap"
+      },
+      {
+        "message": "DDBBDDCDDADBCDDABABBCBCCACACCDDAABBAD",
+        "strict": false,
+        "edits": 37,
+        "segments": 296,
+        "error": "Missing final symbol gap"
+      },
+      {
+        "message": "C",
+        "strict": false,
+        "edits": 1,
+        "segments": 8,
+        "error": "Missing final symbol gap"
+      },
+      {
+        "message": "CC",
+        "strict": false,
+        "edits": 2,
+        "segments": 16,
+        "error": "Missing final symbol gap"
+      },
+      {
+        "message": "CDDCDDCAB",
+        "strict": false,
+        "edits": 9,
+        "segments": 72,
+        "error": "Missing final symbol gap"
+      },
+      {
+        "message": "DAACBDBCBCCDCCACA",
+        "strict": false,
+        "edits": 17,
+        "segments": 136,
+        "error": "Missing final symbol gap"
+      },
+      {
+        "message": "AAD",
+        "strict": false,
+        "edits": 3,
+        "segments": 24,
+        "error": "Missing final symbol gap"
+      },
+      {
+        "message": "AADCC",
+        "strict": false,
+        "edits": 5,
+        "segments": 40,
+        "error": "Missing final symbol gap"
+      },
+      {
+        "message": "DDBAAACBDCC",
+        "strict": false,
+        "edits": 11,
+        "segments": 88,
+        "error": "Missing final symbol gap"
+      },
+      {
+        "message": "CACCADCACDBABAC",
+        "strict": false,
+        "edits": 15,
+        "segments": 120,
+        "error": "Missing final symbol gap"
+      },
+      {
+        "message": "CCCDBABBADADBCDCBDDDBCCBAABCACBBCBADC",
+        "strict": false,
+        "edits": 37,
+        "segments": 296,
+        "error": "Missing final symbol gap"
+      }
+    ],
+    "passes": 0,
+    "edits": 141,
+    "segments": 1128
+  },
+  {
+    "control": "no_finish",
+    "cases": [
+      {
+        "message": "CCBA",
+        "strict": false,
+        "edits": 0,
+        "segments": 32,
+        "error": "Additional exact-text acceptance condition failed"
+      },
+      {
+        "message": "DDBBDDCDDADBCDDABABBCBCCACACCDDAABBAD",
+        "strict": false,
+        "edits": 0,
+        "segments": 296,
+        "error": "Additional exact-text acceptance condition failed"
+      },
+      {
+        "message": "C",
+        "strict": false,
+        "edits": 0,
+        "segments": 8,
+        "error": "Additional exact-text acceptance condition failed"
+      },
+      {
+        "message": "CC",
+        "strict": false,
+        "edits": 0,
+        "segments": 16,
+        "error": "Additional exact-text acceptance condition failed"
+      },
+      {
+        "message": "CDDCDDCAB",
+        "strict": false,
+        "edits": 0,
+        "segments": 72,
+        "error": "Additional exact-text acceptance condition failed"
+      },
+      {
+        "message": "DAACBDBCBCCDCCACA",
+        "strict": false,
+        "edits": 0,
+        "segments": 136,
+        "error": "Additional exact-text acceptance condition failed"
+      },
+      {
+        "message": "AAD",
+        "strict": false,
+        "edits": 0,
+        "segments": 24,
+        "error": "Additional exact-text acceptance condition failed"
+      },
+      {
+        "message": "AADCC",
+        "strict": false,
+        "edits": 0,
+        "segments": 40,
+        "error": "Additional exact-text acceptance condition failed"
+      },
+      {
+        "message": "DDBAAACBDCC",
+        "strict": false,
+        "edits": 0,
+        "segments": 88,
+        "error": "Additional exact-text acceptance condition failed"
+      },
+      {
+        "message": "CACCADCACDBABAC",
+        "strict": false,
+        "edits": 0,
+        "segments": 120,
+        "error": "Additional exact-text acceptance condition failed"
+      },
+      {
+        "message": "CCCDBABBADADBCDCBDDDBCCBAABCACBBCBADC",
+        "strict": false,
+        "edits": 0,
+        "segments": 296,
+        "error": "Additional exact-text acceptance condition failed"
+      }
+    ],
+    "passes": 0,
+    "edits": 0,
+    "segments": 1128
+  }
+]

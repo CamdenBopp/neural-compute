@@ -1,0 +1,68 @@
+{
+  "run": "artifacts/executable/runs/20261124T130912427403Z",
+  "trials": [
+    {
+      "task": "11-dtmf",
+      "seed": 11,
+      "kind": "dtmf",
+      "modality": "audio",
+      "evaluation_profile": "short",
+      "post_trial_stress_audits": [],
+      "initialization": "fresh",
+      "parent_trial": null,
+      "proposal_format": "program",
+      "feedback_detail": "none",
+      "generation_seed": 11,
+      "components": [],
+      "success": true,
+      "pass_at_one": false,
+      "attempts": 3,
+      "attempt_outcomes": [
+        {
+          "attempt": 0,
+          "stage": "compilation_failure",
+          "hit_token_cap": false,
+          "finish_reason": "stop",
+          "generated_tokens": 1561
+        },
+        {
+          "attempt": 1,
+          "stage": "extraction_or_harness_failure",
+          "hit_token_cap": false,
+          "finish_reason": "stop",
+          "generated_tokens": 1481
+        },
+        {
+          "attempt": 2,
+          "stage": "verified",
+          "hit_token_cap": false,
+          "finish_reason": "stop",
+          "generated_tokens": 864
+        }
+      ],
+      "truncated_candidates": 0,
+      "prompt_tokens": 9794,
+      "generated_tokens": 3906,
+      "generation_seconds": 96.6261871252209,
+      "peak_mlx_bytes": 3562339510,
+      "fuel_all_executions": 5357873,
+      "worker_seconds_all_executions": 0.591684291139245,
+      "compile_seconds_where_recorded": 0.7806459167040884,
+      "sources": [
+        {
+          "bytes": 4729,
+          "sha256": "3398c3814d5a9951156f511283220d3ccffd46649b030ff97da87e0a3a6b44e1"
+        },
+        {
+          "bytes": 2527,
+          "sha256": "c98725e6bbd851b47d7a04c4ae7474fa498b3454353f88c556e58f5cc7492951"
+        }
+      ],
+      "wasm_bytes_final": 23823
+    }
+  ],
+  "completed_trials": 1,
+  "pass_at_one": 0.0,
+  "repair_or_first_success": 1.0,
+  "caution": "Exploratory per-condition counts. No transfer/internalization claim from this aggregate. Historical freestanding compiler timing was not recorded."
+}

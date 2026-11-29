@@ -1,0 +1,26 @@
+{
+  "source_origin": "native-search",
+  "function_modified_from_model": true,
+  "parent": "artifacts/executable/audio-pulse-acquisition/named-4b/20261124T192921028480Z/5101",
+  "source_sha256": "1452d6e16bc2fb63a1c9e3d15e8230c8c573ce57057ad85ea2278d0b2c006c23",
+  "contract": {
+    "operation": "audio-pulse-functions",
+    "modality": "audio",
+    "sample_rate": 8000,
+    "amplitude": 0.25,
+    "carriers_hz": [
+      467,
+      1201
+    ],
+    "configuration_macros": [
+      "NC_F0",
+      "NC_F1"
+    ],
+    "pulse": "Append selected carrier for signal_ms, then zero gap_ms; return updated cursor.",
+    "finish": "No PCM, return unchanged cursor; finish permanently.",
+    "cursor": "First start is zero; subsequent start must equal previous return. Invalid arguments trap.",
+    "binding_scope": "Carrier constants supplied by experiment compilation as public data; not learned frequency bindings."
+  },
+  "signature": "int nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms); int nc_finish_sequence(int end_ms);",
+  "scope": "Native-repaired model source, not a neural-only function acquisition. Fresh carrier/duration/state stress is required before use as a provided backend. No standard model-authored component entry is created."
+}

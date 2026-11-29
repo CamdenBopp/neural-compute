@@ -1,0 +1,197 @@
+[
+  {
+    "arm": "original",
+    "seed": 62000,
+    "fresh": false,
+    "passed": false,
+    "trial": "./artifacts/executable/audio-visual-library/variable-selection-1/selected/62000",
+    "acceptance_checks": [
+      false,
+      false
+    ],
+    "context_tokens": 1456,
+    "generated_tokens": 775,
+    "extra_checks": []
+  },
+  {
+    "arm": "original",
+    "seed": 62001,
+    "fresh": false,
+    "passed": false,
+    "trial": "./artifacts/executable/audio-visual-library/variable-selection-1/selected/62001",
+    "acceptance_checks": [
+      false,
+      false
+    ],
+    "context_tokens": 1455,
+    "generated_tokens": 729,
+    "extra_checks": []
+  },
+  {
+    "arm": "original",
+    "seed": 72000,
+    "fresh": true,
+    "passed": true,
+    "trial": "./artifacts/executable/audio-visual-library/refactor-1/original/72000",
+    "acceptance_checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "context_tokens": 1455,
+    "generated_tokens": 729,
+    "extra_checks": [
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "arm": "original",
+    "seed": 72001,
+    "fresh": true,
+    "passed": true,
+    "trial": "./artifacts/executable/audio-visual-library/refactor-1/original/72001",
+    "acceptance_checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "context_tokens": 1455,
+    "generated_tokens": 771,
+    "extra_checks": [
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "arm": "timing",
+    "seed": 62000,
+    "fresh": false,
+    "passed": false,
+    "trial": "./artifacts/executable/audio-visual-library/refactor-1/timing/62000",
+    "acceptance_checks": [
+      false,
+      false
+    ],
+    "context_tokens": 1466,
+    "generated_tokens": 793,
+    "extra_checks": []
+  },
+  {
+    "arm": "timing",
+    "seed": 62001,
+    "fresh": false,
+    "passed": false,
+    "trial": "./artifacts/executable/audio-visual-library/refactor-1/timing/62001",
+    "acceptance_checks": [
+      false,
+      false
+    ],
+    "context_tokens": 1465,
+    "generated_tokens": 740,
+    "extra_checks": []
+  },
+  {
+    "arm": "timing",
+    "seed": 72000,
+    "fresh": true,
+    "passed": false,
+    "trial": "./artifacts/executable/audio-visual-library/refactor-1/timing/72000",
+    "acceptance_checks": [
+      false,
+      false
+    ],
+    "context_tokens": 1465,
+    "generated_tokens": 758,
+    "extra_checks": []
+  },
+  {
+    "arm": "timing",
+    "seed": 72001,
+    "fresh": true,
+    "passed": false,
+    "trial": "./artifacts/executable/audio-visual-library/refactor-1/timing/72001",
+    "acceptance_checks": [
+      false,
+      false
+    ],
+    "context_tokens": 1465,
+    "generated_tokens": 826,
+    "extra_checks": []
+  },
+  {
+    "arm": "refactor",
+    "seed": 62000,
+    "fresh": false,
+    "passed": false,
+    "trial": "./artifacts/executable/audio-visual-library/refactor-1/refactor/62000",
+    "acceptance_checks": [
+      false,
+      false
+    ],
+    "context_tokens": 1874,
+    "generated_tokens": 904,
+    "extra_checks": []
+  },
+  {
+    "arm": "refactor",
+    "seed": 62001,
+    "fresh": false,
+    "passed": false,
+    "trial": "./artifacts/executable/audio-visual-library/refactor-1/refactor/62001",
+    "acceptance_checks": [
+      false,
+      false
+    ],
+    "context_tokens": 1873,
+    "generated_tokens": 844,
+    "extra_checks": []
+  },
+  {
+    "arm": "refactor",
+    "seed": 72000,
+    "fresh": true,
+    "passed": true,
+    "trial": "./artifacts/executable/audio-visual-library/refactor-1/refactor/72000",
+    "acceptance_checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "context_tokens": 1873,
+    "generated_tokens": 828,
+    "extra_checks": [
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "arm": "refactor",
+    "seed": 72001,
+    "fresh": true,
+    "passed": false,
+    "trial": "./artifacts/executable/audio-visual-library/refactor-1/refactor/72001",
+    "acceptance_checks": [
+      false,
+      false
+    ],
+    "context_tokens": 1873,
+    "generated_tokens": 828,
+    "extra_checks": []
+  }
+]

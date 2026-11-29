@@ -1,0 +1,148 @@
+[
+  {
+    "seed": 222000,
+    "symbol": "A",
+    "word": "001",
+    "accepted": false,
+    "status": "no executable"
+  },
+  {
+    "seed": 222000,
+    "symbol": "B",
+    "word": "000",
+    "accepted": false,
+    "status": "no executable"
+  },
+  {
+    "seed": 222000,
+    "symbol": "C",
+    "word": "1011",
+    "accepted": false,
+    "status": "no executable"
+  },
+  {
+    "seed": 222000,
+    "symbol": "D",
+    "word": "11000",
+    "accepted": false,
+    "status": "no executable"
+  },
+  {
+    "seed": 222001,
+    "symbol": "A",
+    "word": "1000",
+    "accepted": false,
+    "status": "no executable"
+  },
+  {
+    "seed": 222001,
+    "symbol": "B",
+    "word": "00011",
+    "accepted": false,
+    "status": "no executable"
+  },
+  {
+    "seed": 222001,
+    "symbol": "C",
+    "word": "101",
+    "accepted": false,
+    "status": "no executable"
+  },
+  {
+    "seed": 222001,
+    "symbol": "D",
+    "word": "010",
+    "accepted": false,
+    "status": "no executable"
+  },
+  {
+    "seed": 222007,
+    "symbol": "A",
+    "word": "1111",
+    "accepted": false,
+    "status": "no executable"
+  },
+  {
+    "seed": 222007,
+    "symbol": "B",
+    "word": "01000",
+    "accepted": false,
+    "status": "no executable"
+  },
+  {
+    "seed": 222007,
+    "symbol": "C",
+    "word": "001",
+    "accepted": false,
+    "status": "no executable"
+  },
+  {
+    "seed": 222007,
+    "symbol": "D",
+    "word": "100",
+    "accepted": false,
+    "status": "no executable"
+  },
+  {
+    "seed": 222012,
+    "symbol": "A",
+    "word": "10001",
+    "accepted": false,
+    "strict": false,
+    "status": "aligned",
+    "measured": [
+      "short",
+      "short",
+      "other",
+      "short",
+      "short"
+    ],
+    "fits": []
+  },
+  {
+    "seed": 222012,
+    "symbol": "B",
+    "word": "0101",
+    "accepted": false,
+    "strict": true,
+    "status": "aligned",
+    "measured": [
+      "short",
+      "short",
+      "short",
+      "long"
+    ]
+  },
+  {
+    "seed": 222012,
+    "symbol": "C",
+    "word": "101",
+    "accepted": false,
+    "strict": true,
+    "status": "aligned",
+    "measured": [
+      "short",
+      "short",
+      "long"
+    ],
+    "fits": [
+      "final"
+    ]
+  },
+  {
+    "seed": 222012,
+    "symbol": "D",
+    "word": "111",
+    "accepted": false,
+    "strict": true,
+    "status": "aligned",
+    "measured": [
+      "short",
+      "short",
+      "long"
+    ],
+    "fits": [
+      "final"
+    ]
+  }
+]

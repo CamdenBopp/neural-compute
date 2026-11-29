@@ -1,0 +1,237 @@
+{
+  "complete": true,
+  "rows": [
+    {
+      "family": "echo",
+      "expected": 3,
+      "arms": {
+        "base": {
+          "completed": 3,
+          "success": 0
+        },
+        "adapted": {
+          "completed": 3,
+          "success": 3
+        }
+      },
+      "matched": 3,
+      "base_only_success": 0,
+      "adapted_only_success": 3
+    },
+    {
+      "family": "oscillator",
+      "expected": 3,
+      "arms": {
+        "base": {
+          "completed": 3,
+          "success": 2
+        },
+        "adapted": {
+          "completed": 3,
+          "success": 1
+        }
+      },
+      "matched": 3,
+      "base_only_success": 1,
+      "adapted_only_success": 0
+    },
+    {
+      "family": "dtmf",
+      "expected": 3,
+      "arms": {
+        "base": {
+          "completed": 3,
+          "success": 0
+        },
+        "adapted": {
+          "completed": 3,
+          "success": 0
+        }
+      },
+      "matched": 3,
+      "base_only_success": 0,
+      "adapted_only_success": 0
+    },
+    {
+      "family": "dtmf-reference",
+      "expected": 3,
+      "arms": {
+        "base": {
+          "completed": 3,
+          "success": 1
+        },
+        "adapted": {
+          "completed": 3,
+          "success": 0
+        }
+      },
+      "matched": 3,
+      "base_only_success": 1,
+      "adapted_only_success": 0
+    },
+    {
+      "family": "morse",
+      "expected": 3,
+      "arms": {
+        "base": {
+          "completed": 3,
+          "success": 0
+        },
+        "adapted": {
+          "completed": 3,
+          "success": 0
+        }
+      },
+      "matched": 3,
+      "base_only_success": 0,
+      "adapted_only_success": 0
+    },
+    {
+      "family": "invented-text",
+      "expected": 3,
+      "arms": {
+        "base": {
+          "completed": 3,
+          "success": 1
+        },
+        "adapted": {
+          "completed": 3,
+          "success": 1
+        }
+      },
+      "matched": 3,
+      "base_only_success": 1,
+      "adapted_only_success": 1
+    }
+  ],
+  "paired_input_checks": [
+    {
+      "job": "echo-0",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    },
+    {
+      "job": "echo-1",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    },
+    {
+      "job": "echo-2",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    },
+    {
+      "job": "oscillator-0",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    },
+    {
+      "job": "oscillator-1",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    },
+    {
+      "job": "oscillator-2",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    },
+    {
+      "job": "dtmf-0",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    },
+    {
+      "job": "dtmf-1",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    },
+    {
+      "job": "dtmf-2",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    },
+    {
+      "job": "dtmf-reference-0",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    },
+    {
+      "job": "dtmf-reference-1",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    },
+    {
+      "job": "dtmf-reference-2",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    },
+    {
+      "job": "morse-0",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    },
+    {
+      "job": "morse-1",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    },
+    {
+      "job": "morse-2",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    },
+    {
+      "job": "invented-text-0",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    },
+    {
+      "job": "invented-text-1",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    },
+    {
+      "job": "invented-text-2",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    }
+  ],
+  "scope": "Exploratory matched retention/generalization audit after visual-only adaptation. Three sampled proposals per family, not three independent task definitions for fixed standard tasks. No inference-time repair, linked primitives or new training. Equal explicit source reference only in the DTMF-reference condition.",
+  "interpretation": "Base-success/adapted-failure pairs flag possible interference; three stochastic proposals cannot establish a population forgetting rate. A skill absent from the base in this audit cannot be classified as forgotten. Original historical scores remain separate."
+}

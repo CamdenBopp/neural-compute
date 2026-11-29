@@ -1,0 +1,64 @@
+{
+  "train": {
+    "fixed_targets": [
+      750,
+      750,
+      802,
+      750,
+      802,
+      750
+    ],
+    "mixed_targets": [
+      750,
+      750,
+      802,
+      750,
+      802,
+      750
+    ],
+    "fixed_prompt_tokens": [
+      880,
+      880,
+      882,
+      880,
+      882,
+      880
+    ],
+    "mixed_prompt_tokens": [
+      880,
+      880,
+      882,
+      880,
+      882,
+      880
+    ],
+    "pcm_verified": 48
+  },
+  "valid": {
+    "fixed_targets": [
+      802,
+      750,
+      754,
+      754
+    ],
+    "mixed_targets": [
+      802,
+      750,
+      754,
+      754
+    ],
+    "fixed_prompt_tokens": [
+      882,
+      880,
+      882,
+      882
+    ],
+    "mixed_prompt_tokens": [
+      882,
+      880,
+      882,
+      882
+    ],
+    "pcm_verified": 32
+  }
+}

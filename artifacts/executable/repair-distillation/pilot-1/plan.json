@@ -1,0 +1,1266 @@
+{
+  "registered_utc": "2026-11-24T17:49:27.440392+00:00",
+  "teacher": "artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-17/candidate.c",
+  "teacher_sha256": "332608faa0edd1cf344a407d6dc393c14c3c27bac58c19f9a9e36316b27006ce",
+  "component": "artifacts/executable/components/ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce",
+  "model_manifest": "artifacts/executable/model-qwen3-4b.json",
+  "splits": {
+    "train": [
+      {
+        "kind": "invented",
+        "seed": 9000,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "111",
+          "B": "110",
+          "C": "001",
+          "D": "011"
+        },
+        "frequencies_hz": [
+          563,
+          1139
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 61,
+        "bit_gap_ms": 17,
+        "symbol_gap_ms": 97,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      {
+        "kind": "invented",
+        "seed": 9001,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "011",
+          "B": "111",
+          "C": "001",
+          "D": "110"
+        },
+        "frequencies_hz": [
+          654,
+          1509
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 23,
+        "symbol_gap_ms": 97,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      {
+        "kind": "invented",
+        "seed": 9003,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "101",
+          "B": "100",
+          "C": "110",
+          "D": "001"
+        },
+        "frequencies_hz": [
+          383,
+          1354
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 17,
+        "symbol_gap_ms": 97,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      {
+        "kind": "invented",
+        "seed": 9005,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "101",
+          "B": "001",
+          "C": "010",
+          "D": "011"
+        },
+        "frequencies_hz": [
+          604,
+          1489
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 61,
+        "bit_gap_ms": 17,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      {
+        "kind": "invented",
+        "seed": 9006,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "011",
+          "B": "001",
+          "C": "010",
+          "D": "111"
+        },
+        "frequencies_hz": [
+          444,
+          1477
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 17,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      {
+        "kind": "invented",
+        "seed": 9012,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "101",
+          "B": "000",
+          "C": "100",
+          "D": "110"
+        },
+        "frequencies_hz": [
+          650,
+          1456
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 61,
+        "bit_gap_ms": 17,
+        "symbol_gap_ms": 97,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      {
+        "kind": "invented",
+        "seed": 9017,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "001",
+          "B": "111",
+          "C": "100",
+          "D": "011"
+        },
+        "frequencies_hz": [
+          467,
+          1482
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 61,
+        "bit_gap_ms": 17,
+        "symbol_gap_ms": 97,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      {
+        "kind": "invented",
+        "seed": 9022,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "010",
+          "B": "100",
+          "C": "110",
+          "D": "011"
+        },
+        "frequencies_hz": [
+          542,
+          1148
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 17,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      {
+        "kind": "invented",
+        "seed": 9028,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "111",
+          "B": "010",
+          "C": "100",
+          "D": "000"
+        },
+        "frequencies_hz": [
+          419,
+          1350
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 23,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      {
+        "kind": "invented",
+        "seed": 9033,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "000",
+          "B": "101",
+          "C": "010",
+          "D": "001"
+        },
+        "frequencies_hz": [
+          358,
+          1187
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 61,
+        "bit_gap_ms": 17,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      {
+        "kind": "invented",
+        "seed": 9040,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "000",
+          "B": "110",
+          "C": "011",
+          "D": "010"
+        },
+        "frequencies_hz": [
+          529,
+          1369
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 23,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      {
+        "kind": "invented",
+        "seed": 9041,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "001",
+          "B": "000",
+          "C": "100",
+          "D": "110"
+        },
+        "frequencies_hz": [
+          667,
+          1437
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 23,
+        "symbol_gap_ms": 97,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      {
+        "kind": "invented",
+        "seed": 9043,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "101",
+          "B": "111",
+          "C": "011",
+          "D": "110"
+        },
+        "frequencies_hz": [
+          537,
+          1432
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 17,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      {
+        "kind": "invented",
+        "seed": 9049,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "010",
+          "B": "011",
+          "C": "100",
+          "D": "101"
+        },
+        "frequencies_hz": [
+          560,
+          1344
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 23,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      {
+        "kind": "invented",
+        "seed": 9050,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "101",
+          "B": "011",
+          "C": "001",
+          "D": "111"
+        },
+        "frequencies_hz": [
+          378,
+          1303
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 23,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      {
+        "kind": "invented",
+        "seed": 9059,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "101",
+          "B": "010",
+          "C": "000",
+          "D": "011"
+        },
+        "frequencies_hz": [
+          543,
+          1471
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 17,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      }
+    ],
+    "valid": [
+      {
+        "kind": "invented",
+        "seed": 10004,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "001",
+          "B": "111",
+          "C": "101",
+          "D": "010"
+        },
+        "frequencies_hz": [
+          477,
+          1542
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 23,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      {
+        "kind": "invented",
+        "seed": 10005,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "010",
+          "B": "001",
+          "C": "011",
+          "D": "101"
+        },
+        "frequencies_hz": [
+          607,
+          1167
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 61,
+        "bit_gap_ms": 23,
+        "symbol_gap_ms": 97,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      {
+        "kind": "invented",
+        "seed": 10012,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "001",
+          "B": "010",
+          "C": "110",
+          "D": "000"
+        },
+        "frequencies_hz": [
+          386,
+          1465
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 23,
+        "symbol_gap_ms": 97,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      {
+        "kind": "invented",
+        "seed": 10013,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "111",
+          "B": "010",
+          "C": "101",
+          "D": "100"
+        },
+        "frequencies_hz": [
+          522,
+          1226
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 61,
+        "bit_gap_ms": 17,
+        "symbol_gap_ms": 97,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      }
+    ],
+    "test": [
+      {
+        "kind": "invented",
+        "seed": 12001,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "100",
+          "B": "101",
+          "C": "010",
+          "D": "111"
+        },
+        "frequencies_hz": [
+          408,
+          1490
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 73,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      {
+        "kind": "invented",
+        "seed": 12002,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "100",
+          "B": "011",
+          "C": "000",
+          "D": "010"
+        },
+        "frequencies_hz": [
+          626,
+          1310
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      {
+        "kind": "invented",
+        "seed": 12005,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "000",
+          "B": "010",
+          "C": "110",
+          "D": "011"
+        },
+        "frequencies_hz": [
+          692,
+          1145
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 61,
+        "bit_gap_ms": 17,
+        "symbol_gap_ms": 109,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      {
+        "kind": "invented",
+        "seed": 12006,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "101",
+          "B": "011",
+          "C": "100",
+          "D": "000"
+        },
+        "frequencies_hz": [
+          387,
+          1206
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 97,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      {
+        "kind": "invented",
+        "seed": 12011,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "000",
+          "B": "110",
+          "C": "100",
+          "D": "011"
+        },
+        "frequencies_hz": [
+          601,
+          1447
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 73,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      {
+        "kind": "invented",
+        "seed": 12012,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "110",
+          "B": "111",
+          "C": "100",
+          "D": "011"
+        },
+        "frequencies_hz": [
+          669,
+          1383
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 73,
+        "bit_gap_ms": 17,
+        "symbol_gap_ms": 109,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      {
+        "kind": "invented",
+        "seed": 12013,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "111",
+          "B": "101",
+          "C": "000",
+          "D": "100"
+        },
+        "frequencies_hz": [
+          651,
+          1151
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 61,
+        "bit_gap_ms": 17,
+        "symbol_gap_ms": 109,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      {
+        "kind": "invented",
+        "seed": 12014,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "111",
+          "B": "110",
+          "C": "101",
+          "D": "100"
+        },
+        "frequencies_hz": [
+          660,
+          1334
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 73,
+        "bit_gap_ms": 17,
+        "symbol_gap_ms": 109,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      }
+    ]
+  },
+  "generation_seed": 91001,
+  "training": {
+    "iterations": 80,
+    "seed": 7101,
+    "learning_rate": 1e-05,
+    "trainable_layers": 2,
+    "batch_size": 1
+  },
+  "evaluation": {
+    "arms": [
+      "base",
+      "adapted"
+    ],
+    "temperature": 0,
+    "candidates": 1,
+    "message_profile": "bounded-lengths"
+  },
+  "scope": "Off-policy native-repaired teacher, specialized by replacing public codebook and timing constants only. Explicit fixed vocabulary. Frozen-model comparison tests adaptation, not autonomous discovery or cross-modal transfer. No unrelated-training control in this pilot.",
+  "split_policy": "Disjoint whole codebooks. Train/valid use bit 53/61, bit-gap17/23, symbol-gap83/97. Test excludes that timing Cartesian product. Existing seed617 is not a test. Test programs or scores never supplied to training."
+}

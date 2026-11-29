@@ -1,0 +1,323 @@
+[
+  {
+    "seed": 11,
+    "kind": "oscillator",
+    "modality": "audio",
+    "library_access": false,
+    "repair_strategy": "diagnose",
+    "temperature": 0.7,
+    "repair_temperature": null,
+    "adapter": null,
+    "model_revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+    "model_id": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+    "success": true,
+    "pass_at_one": false,
+    "attempts": [
+      {
+        "attempt": 0,
+        "development_passed": false,
+        "generated_tokens": 631,
+        "generation_seconds": 20.380499791819602,
+        "wasm_bytes": null,
+        "feedback": {
+          "compilation": {
+            "ok": false,
+            "language": "c",
+            "profile": "standard-c-sdk-v1",
+            "commands": [
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/auxiliary/20261124T125536422732Z/11-oscillator/attempt-0/device_abi.h",
+                "-S",
+                "./artifacts/executable/auxiliary/20261124T125536422732Z/11-oscillator/attempt-0/program.c",
+                "-o",
+                "./artifacts/executable/auxiliary/20261124T125536422732Z/11-oscillator/attempt-0/program.s"
+              ]
+            ],
+            "diagnostics": "./artifacts/executable/auxiliary/20261124T125536422732Z/11-oscillator/attempt-0/program.c:37:22: error: call to undeclared library function 'malloc' with type 'void *(unsigned long)'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n   37 |     float *samples = malloc(total_samples * sizeof(float));\n      |                      ^\n./artifacts/executable/auxiliary/20261124T125536422732Z/11-oscillator/attempt-0/program.c:37:22: note: include the header <stdlib.h> or explicitly provide a declaration for 'malloc'\n./artifacts/executable/auxiliary/20261124T125536422732Z/11-oscillator/attempt-0/program.c:64:5: error: call to undeclared library function 'free' with type 'void (void *)'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n   64 |     free(samples);\n      |     ^\n./artifacts/executable/auxiliary/20261124T125536422732Z/11-oscillator/attempt-0/program.c:64:5: note: include the header <stdlib.h> or explicitly provide a declaration for 'free'\n2 errors generated.\n",
+            "error": "C SDK compilation failed",
+            "compile_seconds": 0.32746091671288013
+          }
+        }
+      },
+      {
+        "attempt": 1,
+        "development_passed": true,
+        "generated_tokens": 788,
+        "generation_seconds": 27.235719583928585,
+        "wasm_bytes": 23293,
+        "feedback": {
+          "compilation": {
+            "ok": true,
+            "language": "c",
+            "profile": "standard-c-sdk-v1",
+            "commands": [
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/auxiliary/20261124T125536422732Z/11-oscillator/attempt-1/device_abi.h",
+                "-S",
+                "./artifacts/executable/auxiliary/20261124T125536422732Z/11-oscillator/attempt-1/program.c",
+                "-o",
+                "./artifacts/executable/auxiliary/20261124T125536422732Z/11-oscillator/attempt-1/program.s"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/auxiliary/20261124T125536422732Z/11-oscillator/attempt-1/device_abi.h",
+                "-S",
+                "-emit-llvm",
+                "./artifacts/executable/auxiliary/20261124T125536422732Z/11-oscillator/attempt-1/program.c",
+                "-o",
+                "./artifacts/executable/auxiliary/20261124T125536422732Z/11-oscillator/attempt-1/program.ll"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/auxiliary/20261124T125536422732Z/11-oscillator/attempt-1/device_abi.h",
+                "-c",
+                "./artifacts/executable/auxiliary/20261124T125536422732Z/11-oscillator/attempt-1/program.c",
+                "-o",
+                "./artifacts/executable/auxiliary/20261124T125536422732Z/11-oscillator/attempt-1/program.o"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/auxiliary/20261124T125536422732Z/11-oscillator/attempt-1/device_abi.h",
+                "-mexec-model=reactor",
+                "-Wl,--no-entry",
+                "-Wl,--export=run",
+                "-Wl,--export-memory",
+                "-Wl,--initial-memory=2097152",
+                "-Wl,--max-memory=8388608",
+                "-Wl,-z,stack-size=1048576",
+                "./artifacts/executable/auxiliary/20261124T125536422732Z/11-oscillator/attempt-1/program.c",
+                "-o",
+                "./artifacts/executable/auxiliary/20261124T125536422732Z/11-oscillator/attempt-1/program.wasm"
+              ]
+            ],
+            "diagnostics": "",
+            "wasm_bytes": 23293,
+            "compile_seconds": 0.931283375248313
+          },
+          "development": [
+            {
+              "message": "887",
+              "execution": {
+                "ok": true,
+                "fuel_used": 243967,
+                "fuel_limit": 30000000,
+                "sample_rate": 8000,
+                "counts": {
+                  "output_bytes": 7680,
+                  "audio_samples": 1920,
+                  "frames": 0,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.007616375107318163,
+                "wall_seconds_including_worker": 0.16353804105892777
+              },
+              "verification": {
+                "passed": true,
+                "expected": "887",
+                "decoded": "887",
+                "evidence": {
+                  "frequency_hz": 887,
+                  "amplitude": 0.2500348926369032
+                },
+                "error": null
+              }
+            },
+            {
+              "message": "719",
+              "execution": {
+                "ok": true,
+                "fuel_used": 243878,
+                "fuel_limit": 30000000,
+                "sample_rate": 8000,
+                "counts": {
+                  "output_bytes": 7680,
+                  "audio_samples": 1920,
+                  "frames": 0,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.006917415652424097,
+                "wall_seconds_including_worker": 0.1032192911952734
+              },
+              "verification": {
+                "passed": true,
+                "expected": "719",
+                "decoded": "719",
+                "evidence": {
+                  "frequency_hz": 719,
+                  "amplitude": 0.2499313364212614
+                },
+                "error": null
+              }
+            }
+          ]
+        },
+        "sealed": [
+          {
+            "message": "1031",
+            "execution": {
+              "ok": true,
+              "fuel_used": 244113,
+              "fuel_limit": 30000000,
+              "sample_rate": 8000,
+              "counts": {
+                "output_bytes": 7680,
+                "audio_samples": 1920,
+                "frames": 0,
+                "text_bytes": 0,
+                "input_reads": 1,
+                "random_calls": 0
+              },
+              "simulated_ms": 0,
+              "execution_seconds_including_validation": 0.0072219171561300755,
+              "wall_seconds_including_worker": 0.11659879190847278
+            },
+            "verification": {
+              "passed": true,
+              "expected": "1031",
+              "decoded": "1031",
+              "evidence": {
+                "frequency_hz": 1031,
+                "amplitude": 0.2498148859266522
+              },
+              "error": null
+            }
+          },
+          {
+            "message": "1277",
+            "execution": {
+              "ok": true,
+              "fuel_used": 244172,
+              "fuel_limit": 30000000,
+              "sample_rate": 8000,
+              "counts": {
+                "output_bytes": 7680,
+                "audio_samples": 1920,
+                "frames": 0,
+                "text_bytes": 0,
+                "input_reads": 1,
+                "random_calls": 0
+              },
+              "simulated_ms": 0,
+              "execution_seconds_including_validation": 0.006973874755203724,
+              "wall_seconds_including_worker": 0.10616558324545622
+            },
+            "verification": {
+              "passed": true,
+              "expected": "1277",
+              "decoded": "1277",
+              "evidence": {
+                "frequency_hz": 1277,
+                "amplitude": 0.24999342533009697
+              },
+              "error": null
+            }
+          },
+          {
+            "message": "587",
+            "execution": {
+              "ok": true,
+              "fuel_used": 243722,
+              "fuel_limit": 30000000,
+              "sample_rate": 8000,
+              "counts": {
+                "output_bytes": 7680,
+                "audio_samples": 1920,
+                "frames": 0,
+                "text_bytes": 0,
+                "input_reads": 1,
+                "random_calls": 0
+              },
+              "simulated_ms": 0,
+              "execution_seconds_including_validation": 0.007275708951056004,
+              "wall_seconds_including_worker": 0.10622166562825441
+            },
+            "verification": {
+              "passed": true,
+              "expected": "587",
+              "decoded": "587",
+              "evidence": {
+                "frequency_hz": 587,
+                "amplitude": 0.25009566493151997
+              },
+              "error": null
+            }
+          },
+          {
+            "message": "431",
+            "execution": {
+              "ok": true,
+              "fuel_used": 243468,
+              "fuel_limit": 30000000,
+              "sample_rate": 8000,
+              "counts": {
+                "output_bytes": 7680,
+                "audio_samples": 1920,
+                "frames": 0,
+                "text_bytes": 0,
+                "input_reads": 1,
+                "random_calls": 0
+              },
+              "simulated_ms": 0,
+              "execution_seconds_including_validation": 0.006894916761666536,
+              "wall_seconds_including_worker": 0.1052844999358058
+            },
+            "verification": {
+              "passed": true,
+              "expected": "431",
+              "decoded": "431",
+              "evidence": {
+                "frequency_hz": 431,
+                "amplitude": 0.24972850746289182
+              },
+              "error": null
+            }
+          }
+        ]
+      }
+    ],
+    "total_generated_tokens": 1419
+  }
+]

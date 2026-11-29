@@ -1,0 +1,121 @@
+[
+  {
+    "seed": 11,
+    "kind": "oscillator",
+    "modality": "audio",
+    "library_access": false,
+    "repair_strategy": "diagnose",
+    "temperature": 0.7,
+    "repair_temperature": null,
+    "adapter": null,
+    "model_revision": "b3252a2f97102b1fb1571fec2c9b27219a8536be",
+    "model_id": "mlx-community/Qwen2.5-Coder-1.5B-Instruct-4bit",
+    "success": false,
+    "pass_at_one": false,
+    "attempts": [
+      {
+        "attempt": 0,
+        "development_passed": false,
+        "generated_tokens": 290,
+        "generation_seconds": 5.738320500124246,
+        "wasm_bytes": null,
+        "feedback": {
+          "compilation": {
+            "ok": false,
+            "language": "c",
+            "profile": "standard-c-sdk-v1",
+            "commands": [
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/auxiliary/20261124T125414201801Z/11-oscillator/attempt-0/device_abi.h",
+                "-S",
+                "./artifacts/executable/auxiliary/20261124T125414201801Z/11-oscillator/attempt-0/program.c",
+                "-o",
+                "./artifacts/executable/auxiliary/20261124T125414201801Z/11-oscillator/attempt-0/program.s"
+              ]
+            ],
+            "diagnostics": "./artifacts/executable/auxiliary/20261124T125414201801Z/11-oscillator/attempt-0/program.c:9:7: warning: incompatible redeclaration of library function 'sin' [-Wincompatible-library-redeclaration]\n    9 | float sin(float angle) {\n      |       ^\n./artifacts/executable/auxiliary/20261124T125414201801Z/11-oscillator/attempt-0/program.c:9:7: note: 'sin' is a builtin with type 'double (double)'\n./artifacts/executable/auxiliary/20261124T125414201801Z/11-oscillator/attempt-0/program.c:22:5: error: call to undeclared library function 'sscanf' with type 'int (const char *restrict, const char *restrict, ...)'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n   22 |     sscanf(buffer, \"%d\", &frequency);\n      |     ^\n./artifacts/executable/auxiliary/20261124T125414201801Z/11-oscillator/attempt-0/program.c:22:5: note: include the header <stdio.h> or explicitly provide a declaration for 'sscanf'\n1 warning and 1 error generated.\n",
+            "error": "C SDK compilation failed",
+            "compile_seconds": 0.3533499166369438
+          }
+        }
+      },
+      {
+        "attempt": 1,
+        "development_passed": false,
+        "generated_tokens": 391,
+        "generation_seconds": 5.989549667108804,
+        "wasm_bytes": null,
+        "feedback": {
+          "compilation": {
+            "ok": false,
+            "language": "c",
+            "profile": "standard-c-sdk-v1",
+            "commands": [
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/auxiliary/20261124T125414201801Z/11-oscillator/attempt-1/device_abi.h",
+                "-S",
+                "./artifacts/executable/auxiliary/20261124T125414201801Z/11-oscillator/attempt-1/program.c",
+                "-o",
+                "./artifacts/executable/auxiliary/20261124T125414201801Z/11-oscillator/attempt-1/program.s"
+              ]
+            ],
+            "diagnostics": "./artifacts/executable/auxiliary/20261124T125414201801Z/11-oscillator/attempt-1/program.c:12:7: error: conflicting types for 'sin'\n   12 | float sin(float angle) {\n      |       ^\n./.venv-executable/lib/python3.12/site-packages/ziglang/lib/libc/include/wasm-wasi-musl/math.h:352:13: note: previous declaration is here\n  352 | double      sin(double);\n      |             ^\n1 error generated.\n",
+            "error": "C SDK compilation failed",
+            "compile_seconds": 0.10595949972048402
+          }
+        }
+      },
+      {
+        "attempt": 2,
+        "development_passed": false,
+        "generated_tokens": 382,
+        "generation_seconds": 12.048280917108059,
+        "wasm_bytes": null,
+        "feedback": {
+          "compilation": {
+            "ok": false,
+            "language": "c",
+            "profile": "standard-c-sdk-v1",
+            "commands": [
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/auxiliary/20261124T125414201801Z/11-oscillator/attempt-2/device_abi.h",
+                "-S",
+                "./artifacts/executable/auxiliary/20261124T125414201801Z/11-oscillator/attempt-2/program.c",
+                "-o",
+                "./artifacts/executable/auxiliary/20261124T125414201801Z/11-oscillator/attempt-2/program.s"
+              ]
+            ],
+            "diagnostics": "./artifacts/executable/auxiliary/20261124T125414201801Z/11-oscillator/attempt-2/program.c:12:7: error: conflicting types for 'sin'\n   12 | float sin(float angle) {\n      |       ^\n./.venv-executable/lib/python3.12/site-packages/ziglang/lib/libc/include/wasm-wasi-musl/math.h:352:13: note: previous declaration is here\n  352 | double      sin(double);\n      |             ^\n1 error generated.\n",
+            "error": "C SDK compilation failed",
+            "compile_seconds": 0.10159579198807478
+          }
+        }
+      }
+    ],
+    "total_generated_tokens": 1063
+  }
+]

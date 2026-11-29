@@ -1,0 +1,66 @@
+{
+  "registered_utc": "2026-11-24T18:37:30.833536+00:00",
+  "model_manifest": "artifacts/executable/model-qwen3-4b-upstream-template.json",
+  "adapter": "artifacts/executable/repair-distillation/template-control-1/adapter",
+  "adapter_sha256": "ec56b1e454cacf324decff6dbd5a06aa2912d66d146d4e07f52627203f772b77",
+  "reference": "artifacts/executable/library/6a200bdf27d483d4bb2e7fac6536c947e005fae1380741454278986acd09a60d/program.c",
+  "reference_sha256": "e36b3a6d08880696dbbde82ddb7f5e253f28cf6b1bff660e07360e6fb5ef01fc",
+  "jobs": [
+    {
+      "name": "echo-0",
+      "family": "echo",
+      "spec": {
+        "kind": "echo",
+        "modality": "text",
+        "seed": 15000,
+        "sample_rate": 8000
+      },
+      "generation_seed": 95001,
+      "profile": "short",
+      "reference": false
+    },
+    {
+      "name": "echo-1",
+      "family": "echo",
+      "spec": {
+        "kind": "echo",
+        "modality": "text",
+        "seed": 15001,
+        "sample_rate": 8000
+      },
+      "generation_seed": 95002,
+      "profile": "short",
+      "reference": false
+    },
+    {
+      "name": "echo-2",
+      "family": "echo",
+      "spec": {
+        "kind": "echo",
+        "modality": "text",
+        "seed": 15002,
+        "sample_rate": 8000
+      },
+      "generation_seed": 95003,
+      "profile": "short",
+      "reference": false
+    }
+  ],
+  "arms": [
+    "base",
+    "adapted"
+  ],
+  "sampling": {
+    "temperature": 0.7,
+    "top_p": 0.8,
+    "top_k": 20,
+    "attempts": 1
+  },
+  "scope": "Selected-case diagnostic of omitted input-device repeat-call semantics. Both arms get the same snapshot clarification; same messages, sampler seeds and one-candidate budget as the registered echo trials. Original scores remain unchanged.",
+  "interpretation": "This tests whether complete public API documentation explains the echo gap. It is not a fresh algorithm-learning benchmark or a change to runtime semantics.",
+  "compiler": "standard-c-sdk-v2",
+  "code_extraction": "final complete block",
+  "sealed_policy": "Two development messages and four sealed; one candidate, no feedback to another proposal.",
+  "parent_plan": "artifacts/executable/retention/pilot-1/plan.json",
+  "input_snapshot_docs": true
+}

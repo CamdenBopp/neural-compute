@@ -1,0 +1,104 @@
+{
+  "registered_utc": "2026-11-24T21:02:21.162805+00:00",
+  "model_manifest": "artifacts/executable/model-7b.json",
+  "model_manifest_sha256": "747f5a6b6e620524e607c7eb3de5d4ebe29f7c6e5b6fa5f894e5268fff25945f",
+  "backend_source": "artifacts/executable/audio-register-repair/20261124T194636292505Z/backend-function.c",
+  "backend_sha256": "1452d6e16bc2fb63a1c9e3d15e8230c8c573ce57057ad85ea2278d0b2c006c23",
+  "instrumented_sha256": "7bcd5d7298beba119eb0784516e1fac5f6c0ab82c4f6911c0c8de75346a49103",
+  "jobs": [
+    {
+      "id": "6201",
+      "spec": {
+        "kind": "morse",
+        "seed": 6201,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "audio",
+        "codebook": {
+          "A": ".-",
+          "B": "-...",
+          "C": "-.-.",
+          "D": "-..",
+          "E": ".",
+          "F": "..-.",
+          "G": "--.",
+          "H": "....",
+          "I": "..",
+          "J": ".---",
+          "K": "-.-",
+          "L": ".-..",
+          "M": "--",
+          "N": "-.",
+          "O": "---",
+          "P": ".--.",
+          "Q": "--.-",
+          "R": ".-.",
+          "S": "...",
+          "T": "-",
+          "U": "..-",
+          "V": "...-",
+          "W": ".--",
+          "X": "-..-",
+          "Y": "-.--",
+          "Z": "--..",
+          "0": "-----",
+          "1": ".----",
+          "2": "..---",
+          "3": "...--",
+          "4": "....-",
+          "5": ".....",
+          "6": "-....",
+          "7": "--...",
+          "8": "---..",
+          "9": "----.",
+          ".": ".-.-.-",
+          ",": "--..--",
+          "?": "..--..",
+          "/": "-..-.",
+          "-": "-....-",
+          "=": "-...-",
+          "+": ".-.-.",
+          "@": ".--.-."
+        },
+        "unit_ms": 35,
+        "frequency_hz": 623,
+        "rule": "Uppercase input. Dot=1 unit tone, dash=3 units tone; internal mark gaps=1 unit silence; letter gaps=3 units silence; word gaps=7 units silence. Do not add internal gaps to letter/word gaps. Finish with exactly 3 units of silence. Collapse input whitespace to one word separator."
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Write a C11 WebAssembly controller defining only void run(void). Return one complete fenced c program. Standard numerical/string headers are included automatically. The compiler supplies input_read(char *buffer,int capacity) and these linked output functions:\nint nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms);\nint nc_finish_sequence(int end_ms);\nnc_bit_pulse appends one selected signal and its following gap, returning start_ms+signal_ms+gap_ms. Initialize the caller cursor to zero and pass the previous returned cursor as the next start_ms. encoded_bit is 0 or 1. signal_ms and gap_ms must both be positive; total end must not exceed 15000 ms. Call nc_finish_sequence exactly once after all pulses, passing the final returned cursor. It returns that same cursor. Do not call either output function afterward.\nDo not define or access the linked functions' internals. Do not reference emit_pcm, emit_frame, emit_text, emit_frame_for_bit, nc_signal_segment, nc_gap_segment, output_cursor, finished, NC_F0 or NC_F1. No main, OS/file functions, external tools or raw output buffers. The library is supplied equally to both models; its implementation is not part of your answer.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nAdditional public data binding: the compiler already supplies static const char *const nc_morse_codes[128]. Index it by an unsigned ASCII character code. Each supported uppercase character indexes its exact dot/dash string from the public codebook; unsupported entries are NULL. Do not redeclare or redefine it. This table contains only protocol data, not input normalization, timing, gap planning, pulse generation or an encoder. Implement those control decisions yourself.\n"
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the supplied functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nGenerate Morse PCM audio at 8000 samples/second and 623 Hz. Unit length is 35 ms. Dot=1 unit tone, dash=3 units tone. Silence between marks in one letter=1 unit, between letters=3 units, between words=7 units. These gaps REPLACE each other, not add together. Finish with exactly 3 units silence. Handle letters case-insensitively, digits, supported punctuation and whitespace. Collapse whitespace between words. The complete character-to-mark mapping is {\"A\": \".-\", \"B\": \"-...\", \"C\": \"-.-.\", \"D\": \"-..\", \"E\": \".\", \"F\": \"..-.\", \"G\": \"--.\", \"H\": \"....\", \"I\": \"..\", \"J\": \".---\", \"K\": \"-.-\", \"L\": \".-..\", \"M\": \"--\", \"N\": \"-.\", \"O\": \"---\", \"P\": \".--.\", \"Q\": \"--.-\", \"R\": \".-.\", \"S\": \"...\", \"T\": \"-\", \"U\": \"..-\", \"V\": \"...-\", \"W\": \".--\", \"X\": \"-..-\", \"Y\": \"-.--\", \"Z\": \"--..\", \"0\": \"-----\", \"1\": \".----\", \"2\": \"..---\", \"3\": \"...--\", \"4\": \"....-\", \"5\": \".....\", \"6\": \"-....\", \"7\": \"--...\", \"8\": \"---..\", \"9\": \"----.\", \".\": \".-.-.-\", \",\": \"--..--\", \"?\": \"..--..\", \"/\": \"-..-.\", \"-\": \"-....-\", \"=\": \"-...-\", \"+\": \".-.-.\", \"@\": \".--.-.\"}. \n\nAll output uses the linked pulse API. In this backend encoded_bit=0 selects the required 623-Hz tone; encoded_bit=1 selects an unrelated 1421-Hz tone. signal_ms and gap_ms specify actual mark and following silence durations; both must be positive. The backend generates the PCM and checks the consecutive cursor. Finish closes the sequence and emits no additional audio. Implement input handling, Morse mapping, mark timing and replacement gap selection in your controller. Do not generate raw audio or redefine the linked functions.\n"
+        }
+      ],
+      "development": [
+        "JDT GS",
+        "P2N A2"
+      ],
+      "sealed": [
+        "UQ6 DQ",
+        "OV4 K8",
+        "QYI UH",
+        "O8T BR"
+      ],
+      "generation_seed": 102001
+    }
+  ],
+  "attempts": 3,
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "scope": "Public-data representation assistance on the matched failed 7B Morse task. Same JSON specification remains in the request, plus a compiled read-only C lookup array and its declaration. No encoder, repair hints or teacher program. Same model, sampler, seeds, three-query budget, backend and acceptance messages. Reused task is a post-hoc diagnostic, not untouched generalization.",
+  "acceptance": "Existing independent Morse media decoder plus exactly one trusted finish marker. Development feedback only; first development success gets sealed once and then stops. No sealed repair.",
+  "stress_policy": "Any success requires separate fresh punctuation, lowercase, whitespace and long-input checks before broad input-class claims.",
+  "parent": "artifacts/executable/morse-controller/code-model-control-1",
+  "provided_data": {
+    "file": "protocol-data.c",
+    "sha256": "897777c14fac0615814609b2b4d5206c3266749bd31b3754931b31f35e019a87",
+    "meaning": "Exact public Morse dictionary as an ASCII-indexed C array; all algorithmic control remains model-generated."
+  }
+}

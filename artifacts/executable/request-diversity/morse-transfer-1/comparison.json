@@ -1,0 +1,155 @@
+{
+  "complete": true,
+  "policies": 7,
+  "success": 0,
+  "compiled": 1,
+  "truncated": 3,
+  "rows": [
+    {
+      "actor": "base",
+      "success": false,
+      "generated_tokens": 3208,
+      "hit_token_cap": false,
+      "compiled": false,
+      "error": null,
+      "development_errors": [],
+      "sealed_errors": [],
+      "stress_controllers_audited": 0,
+      "stress_passed": 0,
+      "stress_total": 0,
+      "generation_sha256": "0077ee3e46c9230caf273ce72ca4a421e5d7d6f64c21a54d7e56db9d03f42347",
+      "metrics_sha256": "5d9f6e5cebcc1580772f9b451ad80c43a96bf17f5f918143a7f499d52bc34f28"
+    },
+    {
+      "actor": "single-7101",
+      "success": false,
+      "generated_tokens": 3600,
+      "hit_token_cap": true,
+      "compiled": false,
+      "error": "Return a complete fenced C or WAT program",
+      "development_errors": [],
+      "sealed_errors": [],
+      "stress_controllers_audited": 0,
+      "stress_passed": 0,
+      "stress_total": 0,
+      "generation_sha256": "084fa3246709d5121d5176eb5d717bf90a4d2221a54942dd471887e9642d615e",
+      "metrics_sha256": "a6e8fe41699e552653b4f8e4ad9dd9232e6d4d7a26a4b0de7610fb281c7c393a"
+    },
+    {
+      "actor": "alternating-7101",
+      "success": false,
+      "generated_tokens": 3600,
+      "hit_token_cap": true,
+      "compiled": false,
+      "error": "Return a complete fenced C or WAT program",
+      "development_errors": [],
+      "sealed_errors": [],
+      "stress_controllers_audited": 0,
+      "stress_passed": 0,
+      "stress_total": 0,
+      "generation_sha256": "a9535e16d4882ad310a8aacca29ccd1990be858381a4eb7acb69027a22f8e46e",
+      "metrics_sha256": "993838049227e5a4e62d4a2f719728eecdca3289318b94e9e944f926271d61d6"
+    },
+    {
+      "actor": "single-7102",
+      "success": false,
+      "generated_tokens": 283,
+      "hit_token_cap": false,
+      "compiled": true,
+      "error": null,
+      "development_errors": [
+        "Expected exactly one observed finish call; Execution failed: error while executing at wasm backtrace:\n    0:   0x1603 - program.wasm!nc_bit_pulse\n    1:   0x193b - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "Expected exactly one observed finish call; Execution failed: error while executing at wasm backtrace:\n    0:   0x1603 - program.wasm!nc_bit_pulse\n    1:   0x193b - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n"
+      ],
+      "sealed_errors": [],
+      "stress_controllers_audited": 0,
+      "stress_passed": 0,
+      "stress_total": 0,
+      "generation_sha256": "34ac7f827c065dc9832ce87c64586a05b33fafc543399bdca1971d243a3f82fb",
+      "metrics_sha256": "83faa50ebc089f8bf3cd139981116a246a310bb9371dbe54ff9dd947968da8a0"
+    },
+    {
+      "actor": "alternating-7102",
+      "success": false,
+      "generated_tokens": 362,
+      "hit_token_cap": false,
+      "compiled": false,
+      "error": null,
+      "development_errors": [],
+      "sealed_errors": [],
+      "stress_controllers_audited": 0,
+      "stress_passed": 0,
+      "stress_total": 0,
+      "generation_sha256": "fbef4e1132d040cecdc0b3308eeaff63c675ce773f7db33891573e528b0acdc5",
+      "metrics_sha256": "9498466672b01d6206e6dad2310dd89e7c3330eea44bb0fe3efbbec1ef27c896"
+    },
+    {
+      "actor": "aligned-7101",
+      "success": false,
+      "generated_tokens": 3600,
+      "hit_token_cap": true,
+      "compiled": false,
+      "error": "Return a complete fenced C or WAT program",
+      "development_errors": [],
+      "sealed_errors": [],
+      "stress_controllers_audited": 0,
+      "stress_passed": 0,
+      "stress_total": 0,
+      "generation_sha256": "b631c012b2c9b45d50aa1baa847e2938cac87608cba9ff913b8fc524a3b44f0a",
+      "metrics_sha256": "4f926ad520fde2e6db842fa6b4113a0900366ced57ae8f98886106d2b33e78ff"
+    },
+    {
+      "actor": "aligned-7102",
+      "success": false,
+      "generated_tokens": 379,
+      "hit_token_cap": false,
+      "compiled": false,
+      "error": null,
+      "development_errors": [],
+      "sealed_errors": [],
+      "stress_controllers_audited": 0,
+      "stress_passed": 0,
+      "stress_total": 0,
+      "generation_sha256": "4166960f7de14ffb271033a608a247e3103b0ad69a7fdcedbe0a698795fdcb6a",
+      "metrics_sha256": "721eb85c21c3c10374cc47bd70287cbabac27d0090cadda20671dd2e3cc085b7"
+    }
+  ],
+  "matched_input_checks": [
+    {
+      "actor": "base",
+      "identical_inputs_and_prompt_ids": true,
+      "registered_actor_and_sampler": true
+    },
+    {
+      "actor": "single-7101",
+      "identical_inputs_and_prompt_ids": true,
+      "registered_actor_and_sampler": true
+    },
+    {
+      "actor": "alternating-7101",
+      "identical_inputs_and_prompt_ids": true,
+      "registered_actor_and_sampler": true
+    },
+    {
+      "actor": "single-7102",
+      "identical_inputs_and_prompt_ids": true,
+      "registered_actor_and_sampler": true
+    },
+    {
+      "actor": "alternating-7102",
+      "identical_inputs_and_prompt_ids": true,
+      "registered_actor_and_sampler": true
+    },
+    {
+      "actor": "aligned-7101",
+      "identical_inputs_and_prompt_ids": true,
+      "registered_actor_and_sampler": true
+    },
+    {
+      "actor": "aligned-7102",
+      "identical_inputs_and_prompt_ids": true,
+      "registered_actor_and_sampler": true
+    }
+  ],
+  "scope": "One reused known Morse task, one greedy candidate per policy, public lookup data and provided native audio backend. No repair or Morse training targets. No accepted controller means zero stress coverage, not successful validation of the61-message input class. This structural diagnostic also changes protocol, normalization and request form relative to the fixed-three-bit study; it does not isolate one structural factor."
+}

@@ -1,0 +1,110 @@
+{
+  "conversion_revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+  "upstream_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+  "original_template_sha256": "40c21f34cf67d8c760ef72f8ad3ae5afad514299d4b06e91dd9a8d705af7b541",
+  "upstream_template_sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+  "all_20_initial_generation_prefixes_identical": true,
+  "rows": [
+    {
+      "prefix_unchanged": true,
+      "original_target_prefix": "<think>\n\n</think>\n\n```c\n#",
+      "upstream_target_prefix": "```c\n#include <math.h>\n#i"
+    },
+    {
+      "prefix_unchanged": true,
+      "original_target_prefix": "<think>\n\n</think>\n\n```c\n#",
+      "upstream_target_prefix": "```c\n#include <math.h>\n#i"
+    },
+    {
+      "prefix_unchanged": true,
+      "original_target_prefix": "<think>\n\n</think>\n\n```c\n#",
+      "upstream_target_prefix": "```c\n#include <math.h>\n#i"
+    },
+    {
+      "prefix_unchanged": true,
+      "original_target_prefix": "<think>\n\n</think>\n\n```c\n#",
+      "upstream_target_prefix": "```c\n#include <math.h>\n#i"
+    },
+    {
+      "prefix_unchanged": true,
+      "original_target_prefix": "<think>\n\n</think>\n\n```c\n#",
+      "upstream_target_prefix": "```c\n#include <math.h>\n#i"
+    },
+    {
+      "prefix_unchanged": true,
+      "original_target_prefix": "<think>\n\n</think>\n\n```c\n#",
+      "upstream_target_prefix": "```c\n#include <math.h>\n#i"
+    },
+    {
+      "prefix_unchanged": true,
+      "original_target_prefix": "<think>\n\n</think>\n\n```c\n#",
+      "upstream_target_prefix": "```c\n#include <math.h>\n#i"
+    },
+    {
+      "prefix_unchanged": true,
+      "original_target_prefix": "<think>\n\n</think>\n\n```c\n#",
+      "upstream_target_prefix": "```c\n#include <math.h>\n#i"
+    },
+    {
+      "prefix_unchanged": true,
+      "original_target_prefix": "<think>\n\n</think>\n\n```c\n#",
+      "upstream_target_prefix": "```c\n#include <math.h>\n#i"
+    },
+    {
+      "prefix_unchanged": true,
+      "original_target_prefix": "<think>\n\n</think>\n\n```c\n#",
+      "upstream_target_prefix": "```c\n#include <math.h>\n#i"
+    },
+    {
+      "prefix_unchanged": true,
+      "original_target_prefix": "<think>\n\n</think>\n\n```c\n#",
+      "upstream_target_prefix": "```c\n#include <math.h>\n#i"
+    },
+    {
+      "prefix_unchanged": true,
+      "original_target_prefix": "<think>\n\n</think>\n\n```c\n#",
+      "upstream_target_prefix": "```c\n#include <math.h>\n#i"
+    },
+    {
+      "prefix_unchanged": true,
+      "original_target_prefix": "<think>\n\n</think>\n\n```c\n#",
+      "upstream_target_prefix": "```c\n#include <math.h>\n#i"
+    },
+    {
+      "prefix_unchanged": true,
+      "original_target_prefix": "<think>\n\n</think>\n\n```c\n#",
+      "upstream_target_prefix": "```c\n#include <math.h>\n#i"
+    },
+    {
+      "prefix_unchanged": true,
+      "original_target_prefix": "<think>\n\n</think>\n\n```c\n#",
+      "upstream_target_prefix": "```c\n#include <math.h>\n#i"
+    },
+    {
+      "prefix_unchanged": true,
+      "original_target_prefix": "<think>\n\n</think>\n\n```c\n#",
+      "upstream_target_prefix": "```c\n#include <math.h>\n#i"
+    },
+    {
+      "prefix_unchanged": true,
+      "original_target_prefix": "<think>\n\n</think>\n\n```c\n#",
+      "upstream_target_prefix": "```c\n#include <math.h>\n#i"
+    },
+    {
+      "prefix_unchanged": true,
+      "original_target_prefix": "<think>\n\n</think>\n\n```c\n#",
+      "upstream_target_prefix": "```c\n#include <math.h>\n#i"
+    },
+    {
+      "prefix_unchanged": true,
+      "original_target_prefix": "<think>\n\n</think>\n\n```c\n#",
+      "upstream_target_prefix": "```c\n#include <math.h>\n#i"
+    },
+    {
+      "prefix_unchanged": true,
+      "original_target_prefix": "<think>\n\n</think>\n\n```c\n#",
+      "upstream_target_prefix": "```c\n#include <math.h>\n#i"
+    }
+  ],
+  "scope": "Pinned conversion template inserts empty reasoning markers into assistant training targets. Official non-thinking upstream template does not. This establishes a serialization discrepancy; its causal effect on the failed adapter requires a controlled follow-up."
+}

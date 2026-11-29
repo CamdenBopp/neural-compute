@@ -1,0 +1,17 @@
+{
+  "utc": "2026-11-24T23:16:30.378308+00:00",
+  "observations": 104,
+  "unique_raw_modules": 104,
+  "unique_without_debug_modules": 16,
+  "unique_core_section_modules": 16,
+  "identical_source_abi_replicate_groups": 18,
+  "identical_source_groups_with_distinct_raw_modules": 18,
+  "replicated_core_and_input_groups": 16,
+  "replicated_core_input_media_consistent": 16,
+  "modules_containing_absolute_trial_path": 104,
+  "total_raw_bytes": 1661942,
+  "total_without_debug_bytes": 478234,
+  "total_core_section_bytes": 434418,
+  "reference": "https://webassembly.github.io/spec/core/binary/modules.html#custom-section",
+  "scope": "Post-hoc read-only audit of published controller successes. Fingerprints omit .debug_* custom sections or all custom sections in memory only. Raw executables, canonical library IDs, metrics, prompts, models, training data, compiler flags and scoring remain unchanged. Core-section identity is a byte identity criterion, not a count of distinct algorithms; different fingerprints can still implement the same behavior. Existing media equality is finite evidence on recorded inputs, not a new replay or proof over all inputs. The section reader frames lengths/names and is not a full WebAssembly validator."
+}

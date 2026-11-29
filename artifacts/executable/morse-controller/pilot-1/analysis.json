@@ -1,0 +1,104 @@
+{
+  "complete": true,
+  "success": 0,
+  "trials": 3,
+  "proposals": 9,
+  "compiled": 1,
+  "truncated": 6,
+  "total_generated_tokens": 26192,
+  "details": [
+    {
+      "job": "6201",
+      "attempt": 0,
+      "tokens": 3600,
+      "hit_token_cap": true,
+      "compiled": false,
+      "parse_or_interface_error": "Return a complete fenced C or WAT program",
+      "development_passed": false,
+      "development_errors": []
+    },
+    {
+      "job": "6201",
+      "attempt": 1,
+      "tokens": 2431,
+      "hit_token_cap": false,
+      "compiled": false,
+      "parse_or_interface_error": null,
+      "development_passed": false,
+      "development_errors": []
+    },
+    {
+      "job": "6201",
+      "attempt": 2,
+      "tokens": 3600,
+      "hit_token_cap": true,
+      "compiled": false,
+      "parse_or_interface_error": "Return a complete fenced C or WAT program",
+      "development_passed": false,
+      "development_errors": []
+    },
+    {
+      "job": "6202",
+      "attempt": 0,
+      "tokens": 1099,
+      "hit_token_cap": false,
+      "compiled": false,
+      "parse_or_interface_error": null,
+      "development_passed": false,
+      "development_errors": []
+    },
+    {
+      "job": "6202",
+      "attempt": 1,
+      "tokens": 1062,
+      "hit_token_cap": false,
+      "compiled": true,
+      "parse_or_interface_error": null,
+      "development_passed": false,
+      "development_errors": [
+        "Signal does not match a permitted carrier (explained energy 0.000)",
+        "Signal does not match a permitted carrier (explained energy 0.000)"
+      ]
+    },
+    {
+      "job": "6202",
+      "attempt": 2,
+      "tokens": 3600,
+      "hit_token_cap": true,
+      "compiled": false,
+      "parse_or_interface_error": "Return a complete fenced C or WAT program",
+      "development_passed": false,
+      "development_errors": []
+    },
+    {
+      "job": "6203",
+      "attempt": 0,
+      "tokens": 3600,
+      "hit_token_cap": true,
+      "compiled": false,
+      "parse_or_interface_error": "Return a complete fenced C or WAT program",
+      "development_passed": false,
+      "development_errors": []
+    },
+    {
+      "job": "6203",
+      "attempt": 1,
+      "tokens": 3600,
+      "hit_token_cap": true,
+      "compiled": false,
+      "parse_or_interface_error": "Return a complete fenced C or WAT program",
+      "development_passed": false,
+      "development_errors": []
+    },
+    {
+      "job": "6203",
+      "attempt": 2,
+      "tokens": 3600,
+      "hit_token_cap": true,
+      "compiled": false,
+      "parse_or_interface_error": "Return a complete fenced C or WAT program",
+      "development_passed": false,
+      "development_errors": []
+    }
+  ]
+}

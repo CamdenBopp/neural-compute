@@ -1,0 +1,54 @@
+{
+  "label_audit": {
+    "rows": 4565,
+    "imitation": 296,
+    "reachable": 878,
+    "shortest": 310
+  },
+  "results": {
+    "imitation": {
+      "b64": 11,
+      "b256": 46,
+      "seeds": [
+        14,
+        15,
+        17
+      ],
+      "unique_vs_imitation": 0,
+      "lost_vs_imitation": 0
+    },
+    "reachable": {
+      "b64": 10,
+      "b256": 47,
+      "seeds": [
+        18,
+        16,
+        13
+      ],
+      "unique_vs_imitation": 14,
+      "lost_vs_imitation": 13
+    },
+    "shortest": {
+      "b64": 11,
+      "b256": 46,
+      "seeds": [
+        14,
+        16,
+        16
+      ],
+      "unique_vs_imitation": 3,
+      "lost_vs_imitation": 3
+    },
+    "frequency": {
+      "b64": 9,
+      "b256": 69,
+      "seeds": [
+        23,
+        23,
+        23
+      ],
+      "unique_vs_imitation": 31,
+      "lost_vs_imitation": 8
+    }
+  }
+}

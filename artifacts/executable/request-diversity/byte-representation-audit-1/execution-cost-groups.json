@@ -1,0 +1,543 @@
+{
+  "selected_fields": [
+    "ok",
+    "fuel_used",
+    "fuel_limit",
+    "sample_rate",
+    "counts",
+    "simulated_ms"
+  ],
+  "repeated_core_and_input_groups": 16,
+  "groups_with_identical_fuel_counts_and_state": 16,
+  "groups": [
+    {
+      "core_sections_sha256": "81cb1c7601328587f07bc9b9a7297858e461487d1b912be08beb830099deb316",
+      "observations": 9,
+      "stable_execution_fingerprints": 1,
+      "members": [
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7101/adapted/new-visual-17000",
+          "fingerprint": "e0a4cefba4ce66c31eb8a97995f87d3bd1aa2276b5463fba02c37b0c6a72f8fd"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7101/adapted/original-visual-17000",
+          "fingerprint": "e0a4cefba4ce66c31eb8a97995f87d3bd1aa2276b5463fba02c37b0c6a72f8fd"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/single-7102/adapted/original-visual-17000",
+          "fingerprint": "e0a4cefba4ce66c31eb8a97995f87d3bd1aa2276b5463fba02c37b0c6a72f8fd"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7102/adapted/new-visual-17000",
+          "fingerprint": "e0a4cefba4ce66c31eb8a97995f87d3bd1aa2276b5463fba02c37b0c6a72f8fd"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7102/adapted/original-visual-17000",
+          "fingerprint": "e0a4cefba4ce66c31eb8a97995f87d3bd1aa2276b5463fba02c37b0c6a72f8fd"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7101/adapted/new-visual-17000",
+          "fingerprint": "e0a4cefba4ce66c31eb8a97995f87d3bd1aa2276b5463fba02c37b0c6a72f8fd"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7101/adapted/original-visual-17000",
+          "fingerprint": "e0a4cefba4ce66c31eb8a97995f87d3bd1aa2276b5463fba02c37b0c6a72f8fd"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7102/adapted/new-visual-17000",
+          "fingerprint": "e0a4cefba4ce66c31eb8a97995f87d3bd1aa2276b5463fba02c37b0c6a72f8fd"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7102/adapted/original-visual-17000",
+          "fingerprint": "e0a4cefba4ce66c31eb8a97995f87d3bd1aa2276b5463fba02c37b0c6a72f8fd"
+        }
+      ]
+    },
+    {
+      "core_sections_sha256": "afe7f0b0c4a4c481574d1487d62a89dc5f50477b0811408a82dfb42282a6bd33",
+      "observations": 4,
+      "stable_execution_fingerprints": 1,
+      "members": [
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7101/adapted/new-audio-17000",
+          "fingerprint": "a8569e912242b0ecae9ae1708160aeac0b6c439d1abede5211dfd889f279c835"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7102/adapted/new-audio-17000",
+          "fingerprint": "a8569e912242b0ecae9ae1708160aeac0b6c439d1abede5211dfd889f279c835"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7101/adapted/new-audio-17000",
+          "fingerprint": "a8569e912242b0ecae9ae1708160aeac0b6c439d1abede5211dfd889f279c835"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7102/adapted/new-audio-17000",
+          "fingerprint": "a8569e912242b0ecae9ae1708160aeac0b6c439d1abede5211dfd889f279c835"
+        }
+      ]
+    },
+    {
+      "core_sections_sha256": "d164aaae5f195b82703189a02596fcc2aa13f7cf70658168c13e3da541dfc63d",
+      "observations": 9,
+      "stable_execution_fingerprints": 1,
+      "members": [
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7101/adapted/new-visual-17001",
+          "fingerprint": "4549bf0b6df7ef068f41d6134139a1093d3ef7740d434a893e5f2df1746ca13e"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7101/adapted/original-visual-17001",
+          "fingerprint": "4549bf0b6df7ef068f41d6134139a1093d3ef7740d434a893e5f2df1746ca13e"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/single-7102/adapted/original-visual-17001",
+          "fingerprint": "4549bf0b6df7ef068f41d6134139a1093d3ef7740d434a893e5f2df1746ca13e"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7102/adapted/new-visual-17001",
+          "fingerprint": "4549bf0b6df7ef068f41d6134139a1093d3ef7740d434a893e5f2df1746ca13e"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7102/adapted/original-visual-17001",
+          "fingerprint": "4549bf0b6df7ef068f41d6134139a1093d3ef7740d434a893e5f2df1746ca13e"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7101/adapted/new-visual-17001",
+          "fingerprint": "4549bf0b6df7ef068f41d6134139a1093d3ef7740d434a893e5f2df1746ca13e"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7101/adapted/original-visual-17001",
+          "fingerprint": "4549bf0b6df7ef068f41d6134139a1093d3ef7740d434a893e5f2df1746ca13e"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7102/adapted/new-visual-17001",
+          "fingerprint": "4549bf0b6df7ef068f41d6134139a1093d3ef7740d434a893e5f2df1746ca13e"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7102/adapted/original-visual-17001",
+          "fingerprint": "4549bf0b6df7ef068f41d6134139a1093d3ef7740d434a893e5f2df1746ca13e"
+        }
+      ]
+    },
+    {
+      "core_sections_sha256": "a918a2a5c6ae97688feb103c4e9a4a4207704a3ec0630ba7f05041f5ca8e4b9b",
+      "observations": 4,
+      "stable_execution_fingerprints": 1,
+      "members": [
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7101/adapted/new-audio-17001",
+          "fingerprint": "79ab33f8324592b357f8656ffa0014ad4be8371cd92a5be926c0b54253d644bd"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7102/adapted/new-audio-17001",
+          "fingerprint": "79ab33f8324592b357f8656ffa0014ad4be8371cd92a5be926c0b54253d644bd"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7101/adapted/new-audio-17001",
+          "fingerprint": "79ab33f8324592b357f8656ffa0014ad4be8371cd92a5be926c0b54253d644bd"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7102/adapted/new-audio-17001",
+          "fingerprint": "79ab33f8324592b357f8656ffa0014ad4be8371cd92a5be926c0b54253d644bd"
+        }
+      ]
+    },
+    {
+      "core_sections_sha256": "ec8776ebf8522b8aada1dcbfaee4d6905a89984a25633e78679f5a8b6e7281cd",
+      "observations": 9,
+      "stable_execution_fingerprints": 1,
+      "members": [
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7101/adapted/new-visual-17002",
+          "fingerprint": "06d529c631574af55b047f7e43bfe3dd5808cf28ce05436d0d499835a0bb632e"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7101/adapted/original-visual-17002",
+          "fingerprint": "06d529c631574af55b047f7e43bfe3dd5808cf28ce05436d0d499835a0bb632e"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/single-7102/adapted/original-visual-17002",
+          "fingerprint": "06d529c631574af55b047f7e43bfe3dd5808cf28ce05436d0d499835a0bb632e"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7102/adapted/new-visual-17002",
+          "fingerprint": "06d529c631574af55b047f7e43bfe3dd5808cf28ce05436d0d499835a0bb632e"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7102/adapted/original-visual-17002",
+          "fingerprint": "06d529c631574af55b047f7e43bfe3dd5808cf28ce05436d0d499835a0bb632e"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7101/adapted/new-visual-17002",
+          "fingerprint": "06d529c631574af55b047f7e43bfe3dd5808cf28ce05436d0d499835a0bb632e"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7101/adapted/original-visual-17002",
+          "fingerprint": "06d529c631574af55b047f7e43bfe3dd5808cf28ce05436d0d499835a0bb632e"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7102/adapted/new-visual-17002",
+          "fingerprint": "06d529c631574af55b047f7e43bfe3dd5808cf28ce05436d0d499835a0bb632e"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7102/adapted/original-visual-17002",
+          "fingerprint": "06d529c631574af55b047f7e43bfe3dd5808cf28ce05436d0d499835a0bb632e"
+        }
+      ]
+    },
+    {
+      "core_sections_sha256": "30e6d63daac6d9a6a733d55ed28127cb67c09e78d7b514cdf2643ea02012e461",
+      "observations": 4,
+      "stable_execution_fingerprints": 1,
+      "members": [
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7101/adapted/new-audio-17002",
+          "fingerprint": "ac0cee2b50c81cd0d76a7dd04b620372cfb73959ebd61a84431d1f75b413f0ed"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7102/adapted/new-audio-17002",
+          "fingerprint": "ac0cee2b50c81cd0d76a7dd04b620372cfb73959ebd61a84431d1f75b413f0ed"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7101/adapted/new-audio-17002",
+          "fingerprint": "ac0cee2b50c81cd0d76a7dd04b620372cfb73959ebd61a84431d1f75b413f0ed"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7102/adapted/new-audio-17002",
+          "fingerprint": "ac0cee2b50c81cd0d76a7dd04b620372cfb73959ebd61a84431d1f75b413f0ed"
+        }
+      ]
+    },
+    {
+      "core_sections_sha256": "1ad3104b4f32b5c8e5a65a044554c9dbd98329031d5ddbb6d16223603ca444d7",
+      "observations": 9,
+      "stable_execution_fingerprints": 1,
+      "members": [
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7101/adapted/new-visual-17003",
+          "fingerprint": "cdcd83d9a7fc99dad4e36ff013a9655786a48993ab9eb62dff6b5ce83b0ad8a1"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7101/adapted/original-visual-17003",
+          "fingerprint": "cdcd83d9a7fc99dad4e36ff013a9655786a48993ab9eb62dff6b5ce83b0ad8a1"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/single-7102/adapted/original-visual-17003",
+          "fingerprint": "cdcd83d9a7fc99dad4e36ff013a9655786a48993ab9eb62dff6b5ce83b0ad8a1"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7102/adapted/new-visual-17003",
+          "fingerprint": "cdcd83d9a7fc99dad4e36ff013a9655786a48993ab9eb62dff6b5ce83b0ad8a1"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7102/adapted/original-visual-17003",
+          "fingerprint": "cdcd83d9a7fc99dad4e36ff013a9655786a48993ab9eb62dff6b5ce83b0ad8a1"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7101/adapted/new-visual-17003",
+          "fingerprint": "cdcd83d9a7fc99dad4e36ff013a9655786a48993ab9eb62dff6b5ce83b0ad8a1"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7101/adapted/original-visual-17003",
+          "fingerprint": "cdcd83d9a7fc99dad4e36ff013a9655786a48993ab9eb62dff6b5ce83b0ad8a1"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7102/adapted/new-visual-17003",
+          "fingerprint": "cdcd83d9a7fc99dad4e36ff013a9655786a48993ab9eb62dff6b5ce83b0ad8a1"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7102/adapted/original-visual-17003",
+          "fingerprint": "cdcd83d9a7fc99dad4e36ff013a9655786a48993ab9eb62dff6b5ce83b0ad8a1"
+        }
+      ]
+    },
+    {
+      "core_sections_sha256": "ac6948c8779e957f402253bde7304df778a94fe0372e1f13dcc1eef0df031a9b",
+      "observations": 4,
+      "stable_execution_fingerprints": 1,
+      "members": [
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7101/adapted/new-audio-17003",
+          "fingerprint": "3fdf1aca81118d632043392b957436e9b8c043ebc428f11c2f5131ef7ca58cf1"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7102/adapted/new-audio-17003",
+          "fingerprint": "3fdf1aca81118d632043392b957436e9b8c043ebc428f11c2f5131ef7ca58cf1"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7101/adapted/new-audio-17003",
+          "fingerprint": "3fdf1aca81118d632043392b957436e9b8c043ebc428f11c2f5131ef7ca58cf1"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7102/adapted/new-audio-17003",
+          "fingerprint": "3fdf1aca81118d632043392b957436e9b8c043ebc428f11c2f5131ef7ca58cf1"
+        }
+      ]
+    },
+    {
+      "core_sections_sha256": "b30582713cada53437b147805dad4d0ba74ddad508bb1c4c7bbaad37b86716d0",
+      "observations": 9,
+      "stable_execution_fingerprints": 1,
+      "members": [
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7101/adapted/new-visual-17004",
+          "fingerprint": "17c8557411ba05a3426e3fb696aab9c314291b5668702849c89d8b814fd333da"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7101/adapted/original-visual-17004",
+          "fingerprint": "17c8557411ba05a3426e3fb696aab9c314291b5668702849c89d8b814fd333da"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/single-7102/adapted/original-visual-17004",
+          "fingerprint": "17c8557411ba05a3426e3fb696aab9c314291b5668702849c89d8b814fd333da"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7102/adapted/new-visual-17004",
+          "fingerprint": "17c8557411ba05a3426e3fb696aab9c314291b5668702849c89d8b814fd333da"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7102/adapted/original-visual-17004",
+          "fingerprint": "17c8557411ba05a3426e3fb696aab9c314291b5668702849c89d8b814fd333da"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7101/adapted/new-visual-17004",
+          "fingerprint": "17c8557411ba05a3426e3fb696aab9c314291b5668702849c89d8b814fd333da"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7101/adapted/original-visual-17004",
+          "fingerprint": "17c8557411ba05a3426e3fb696aab9c314291b5668702849c89d8b814fd333da"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7102/adapted/new-visual-17004",
+          "fingerprint": "17c8557411ba05a3426e3fb696aab9c314291b5668702849c89d8b814fd333da"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7102/adapted/original-visual-17004",
+          "fingerprint": "17c8557411ba05a3426e3fb696aab9c314291b5668702849c89d8b814fd333da"
+        }
+      ]
+    },
+    {
+      "core_sections_sha256": "27129d83dc15446c8d9710b8f29872fca3883b24f8f57c88a408b78053af9841",
+      "observations": 4,
+      "stable_execution_fingerprints": 1,
+      "members": [
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7101/adapted/new-audio-17004",
+          "fingerprint": "d2392ae8e30d20fa5966ca2348d276249896480735e0ecb18c335f1f12077926"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7102/adapted/new-audio-17004",
+          "fingerprint": "d2392ae8e30d20fa5966ca2348d276249896480735e0ecb18c335f1f12077926"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7101/adapted/new-audio-17004",
+          "fingerprint": "d2392ae8e30d20fa5966ca2348d276249896480735e0ecb18c335f1f12077926"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7102/adapted/new-audio-17004",
+          "fingerprint": "d2392ae8e30d20fa5966ca2348d276249896480735e0ecb18c335f1f12077926"
+        }
+      ]
+    },
+    {
+      "core_sections_sha256": "6f6be691bc6238ff627baeda9160cbddb77748e633f5b575062fb5403437c119",
+      "observations": 9,
+      "stable_execution_fingerprints": 1,
+      "members": [
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7101/adapted/new-visual-17005",
+          "fingerprint": "8e2eb3065b6c1f791b7368113ff3ea94a13b3d61dd2fb7ed0358b0f3f1332dec"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7101/adapted/original-visual-17005",
+          "fingerprint": "8e2eb3065b6c1f791b7368113ff3ea94a13b3d61dd2fb7ed0358b0f3f1332dec"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/single-7102/adapted/original-visual-17005",
+          "fingerprint": "8e2eb3065b6c1f791b7368113ff3ea94a13b3d61dd2fb7ed0358b0f3f1332dec"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7102/adapted/new-visual-17005",
+          "fingerprint": "8e2eb3065b6c1f791b7368113ff3ea94a13b3d61dd2fb7ed0358b0f3f1332dec"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7102/adapted/original-visual-17005",
+          "fingerprint": "8e2eb3065b6c1f791b7368113ff3ea94a13b3d61dd2fb7ed0358b0f3f1332dec"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7101/adapted/new-visual-17005",
+          "fingerprint": "8e2eb3065b6c1f791b7368113ff3ea94a13b3d61dd2fb7ed0358b0f3f1332dec"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7101/adapted/original-visual-17005",
+          "fingerprint": "8e2eb3065b6c1f791b7368113ff3ea94a13b3d61dd2fb7ed0358b0f3f1332dec"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7102/adapted/new-visual-17005",
+          "fingerprint": "8e2eb3065b6c1f791b7368113ff3ea94a13b3d61dd2fb7ed0358b0f3f1332dec"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7102/adapted/original-visual-17005",
+          "fingerprint": "8e2eb3065b6c1f791b7368113ff3ea94a13b3d61dd2fb7ed0358b0f3f1332dec"
+        }
+      ]
+    },
+    {
+      "core_sections_sha256": "1b242f138b6f9de7b41684dd3f9f10b69154605e824401ae9f33897dd2d61e36",
+      "observations": 4,
+      "stable_execution_fingerprints": 1,
+      "members": [
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7101/adapted/new-audio-17005",
+          "fingerprint": "c4d1b2e8e24e7c20ebc783b317ff0a8b0a92e17168c9cb11832735ca7f47ceb7"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7102/adapted/new-audio-17005",
+          "fingerprint": "c4d1b2e8e24e7c20ebc783b317ff0a8b0a92e17168c9cb11832735ca7f47ceb7"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7101/adapted/new-audio-17005",
+          "fingerprint": "c4d1b2e8e24e7c20ebc783b317ff0a8b0a92e17168c9cb11832735ca7f47ceb7"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7102/adapted/new-audio-17005",
+          "fingerprint": "c4d1b2e8e24e7c20ebc783b317ff0a8b0a92e17168c9cb11832735ca7f47ceb7"
+        }
+      ]
+    },
+    {
+      "core_sections_sha256": "4a298a96a1feff01fbbbbb68a0806528b32f5beabb13e787a64baa95c40f91bc",
+      "observations": 9,
+      "stable_execution_fingerprints": 1,
+      "members": [
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7101/adapted/new-visual-17006",
+          "fingerprint": "c5f6f6dfb06b88c793f34c66a3635c561f2365f85d5206ad69118f7d4c45605c"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7101/adapted/original-visual-17006",
+          "fingerprint": "c5f6f6dfb06b88c793f34c66a3635c561f2365f85d5206ad69118f7d4c45605c"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/single-7102/adapted/original-visual-17006",
+          "fingerprint": "c5f6f6dfb06b88c793f34c66a3635c561f2365f85d5206ad69118f7d4c45605c"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7102/adapted/new-visual-17006",
+          "fingerprint": "c5f6f6dfb06b88c793f34c66a3635c561f2365f85d5206ad69118f7d4c45605c"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7102/adapted/original-visual-17006",
+          "fingerprint": "c5f6f6dfb06b88c793f34c66a3635c561f2365f85d5206ad69118f7d4c45605c"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7101/adapted/new-visual-17006",
+          "fingerprint": "c5f6f6dfb06b88c793f34c66a3635c561f2365f85d5206ad69118f7d4c45605c"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7101/adapted/original-visual-17006",
+          "fingerprint": "c5f6f6dfb06b88c793f34c66a3635c561f2365f85d5206ad69118f7d4c45605c"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7102/adapted/new-visual-17006",
+          "fingerprint": "c5f6f6dfb06b88c793f34c66a3635c561f2365f85d5206ad69118f7d4c45605c"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7102/adapted/original-visual-17006",
+          "fingerprint": "c5f6f6dfb06b88c793f34c66a3635c561f2365f85d5206ad69118f7d4c45605c"
+        }
+      ]
+    },
+    {
+      "core_sections_sha256": "9a012a5d5fc215c1ff3b24a0b7b137b32cf326f179970495e9220842b8185dfd",
+      "observations": 4,
+      "stable_execution_fingerprints": 1,
+      "members": [
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7101/adapted/new-audio-17006",
+          "fingerprint": "bbe8af96afbbc5c53abcc4f13bbe4aa838ae80374650186a4e6b1286cfc61e41"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7102/adapted/new-audio-17006",
+          "fingerprint": "bbe8af96afbbc5c53abcc4f13bbe4aa838ae80374650186a4e6b1286cfc61e41"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7101/adapted/new-audio-17006",
+          "fingerprint": "bbe8af96afbbc5c53abcc4f13bbe4aa838ae80374650186a4e6b1286cfc61e41"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7102/adapted/new-audio-17006",
+          "fingerprint": "bbe8af96afbbc5c53abcc4f13bbe4aa838ae80374650186a4e6b1286cfc61e41"
+        }
+      ]
+    },
+    {
+      "core_sections_sha256": "9b267bc219be3563de7921f3072ddbc0c3ad98de42ffe4c75a47aa79dd94c0b7",
+      "observations": 9,
+      "stable_execution_fingerprints": 1,
+      "members": [
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7101/adapted/new-visual-17007",
+          "fingerprint": "26ee801a60c945788e9029d5dec95c054f7d2d711f14cc66e93ad66d12211c8c"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7101/adapted/original-visual-17007",
+          "fingerprint": "26ee801a60c945788e9029d5dec95c054f7d2d711f14cc66e93ad66d12211c8c"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/single-7102/adapted/original-visual-17007",
+          "fingerprint": "26ee801a60c945788e9029d5dec95c054f7d2d711f14cc66e93ad66d12211c8c"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7102/adapted/new-visual-17007",
+          "fingerprint": "26ee801a60c945788e9029d5dec95c054f7d2d711f14cc66e93ad66d12211c8c"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7102/adapted/original-visual-17007",
+          "fingerprint": "26ee801a60c945788e9029d5dec95c054f7d2d711f14cc66e93ad66d12211c8c"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7101/adapted/new-visual-17007",
+          "fingerprint": "26ee801a60c945788e9029d5dec95c054f7d2d711f14cc66e93ad66d12211c8c"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7101/adapted/original-visual-17007",
+          "fingerprint": "26ee801a60c945788e9029d5dec95c054f7d2d711f14cc66e93ad66d12211c8c"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7102/adapted/new-visual-17007",
+          "fingerprint": "26ee801a60c945788e9029d5dec95c054f7d2d711f14cc66e93ad66d12211c8c"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7102/adapted/original-visual-17007",
+          "fingerprint": "26ee801a60c945788e9029d5dec95c054f7d2d711f14cc66e93ad66d12211c8c"
+        }
+      ]
+    },
+    {
+      "core_sections_sha256": "b380383130d3036abb7645017c2e5b888f08f029f68745cb8fc2c265e1556925",
+      "observations": 4,
+      "stable_execution_fingerprints": 1,
+      "members": [
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7101/adapted/new-audio-17007",
+          "fingerprint": "581740538434b4eceee4ef13bc0113c7be7d312beb1b930192ca7bcb713d8d98"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/pilot-1/diagnostic/mixed-7102/adapted/new-audio-17007",
+          "fingerprint": "581740538434b4eceee4ef13bc0113c7be7d312beb1b930192ca7bcb713d8d98"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7101/adapted/new-audio-17007",
+          "fingerprint": "581740538434b4eceee4ef13bc0113c7be7d312beb1b930192ca7bcb713d8d98"
+        },
+        {
+          "trial": "artifacts/executable/request-diversity/order-control-1/diagnostic/mixed-7102/adapted/new-audio-17007",
+          "fingerprint": "581740538434b4eceee4ef13bc0113c7be7d312beb1b930192ca7bcb713d8d98"
+        }
+      ]
+    }
+  ],
+  "scope": "Supplementary post-hoc audit of existing recorded executions only. Select fuel, logical output/input/random counters, sample rate and simulated clock; physical elapsed times are deliberately not treated as execution identities. No replay, compiler modification or timing comparison is performed."
+}

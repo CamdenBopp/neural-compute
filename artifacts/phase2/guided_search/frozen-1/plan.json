@@ -1,0 +1,156 @@
+{
+  "registered_utc": "2026-11-29T05:37:09.304767+00:00",
+  "actors": [
+    {
+      "id": "uniform-101",
+      "method": "uniform",
+      "seed": 101,
+      "checkpoint": null
+    },
+    {
+      "id": "residual-101",
+      "method": "residual",
+      "seed": 101,
+      "checkpoint": null
+    },
+    {
+      "id": "recurrent-101",
+      "method": "neural",
+      "seed": 101,
+      "recurrent": true,
+      "checkpoint": "artifacts/phase2/adaptive_controller/20261124T115617491791Z/free-seed-101-recurrent.safetensors",
+      "checkpoint_sha256": "70c64c08a1594f2d51e7b8b22f9ae44fe55be2fcf18dde824dbf690d40aecdae"
+    },
+    {
+      "id": "state_only-101",
+      "method": "neural",
+      "seed": 101,
+      "recurrent": false,
+      "checkpoint": "artifacts/phase2/adaptive_controller/20261124T115617491791Z/free-seed-101-state_only.safetensors",
+      "checkpoint_sha256": "24655109a895e75c97f2e57c07b6988f89be09cbb71c3f409520fc641cc9083b"
+    },
+    {
+      "id": "uniform-202",
+      "method": "uniform",
+      "seed": 202,
+      "checkpoint": null
+    },
+    {
+      "id": "residual-202",
+      "method": "residual",
+      "seed": 202,
+      "checkpoint": null
+    },
+    {
+      "id": "recurrent-202",
+      "method": "neural",
+      "seed": 202,
+      "recurrent": true,
+      "checkpoint": "artifacts/phase2/adaptive_controller/20261124T115617491791Z/free-seed-202-recurrent.safetensors",
+      "checkpoint_sha256": "aa73dbb9b4c2553b92fd3387b8e64d50553854db3207bccbfbded121ee0d916c"
+    },
+    {
+      "id": "state_only-202",
+      "method": "neural",
+      "seed": 202,
+      "recurrent": false,
+      "checkpoint": "artifacts/phase2/adaptive_controller/20261124T115617491791Z/free-seed-202-state_only.safetensors",
+      "checkpoint_sha256": "e08664cad02750f8985dac73954ff605c35b97c8f77cf3fc6631919a1a35cd41"
+    },
+    {
+      "id": "uniform-303",
+      "method": "uniform",
+      "seed": 303,
+      "checkpoint": null
+    },
+    {
+      "id": "residual-303",
+      "method": "residual",
+      "seed": 303,
+      "checkpoint": null
+    },
+    {
+      "id": "recurrent-303",
+      "method": "neural",
+      "seed": 303,
+      "recurrent": true,
+      "checkpoint": "artifacts/phase2/adaptive_controller/20261124T115617491791Z/free-seed-303-recurrent.safetensors",
+      "checkpoint_sha256": "a805b86474953514d4583e9bb9465d31348d76bd9a6f13edd181f21a32f6c4c2"
+    },
+    {
+      "id": "state_only-303",
+      "method": "neural",
+      "seed": 303,
+      "recurrent": false,
+      "checkpoint": "artifacts/phase2/adaptive_controller/20261124T115617491791Z/free-seed-303-state_only.safetensors",
+      "checkpoint_sha256": "1f6ec99a320b4001bab0e122070ab09ca94d3ea1e3887ddf5a5fceb4488dfd2f"
+    }
+  ],
+  "budgets": [
+    64,
+    256
+  ],
+  "max_operations": 3,
+  "support_max_tolerance": 1e-07,
+  "query_max_tolerance": 1e-05,
+  "families": {
+    "iid": 110,
+    "combinations": 58,
+    "balanced": 14,
+    "long_4": 16,
+    "long_6": 16
+  },
+  "coordinate_seed_rule": [
+    29001,
+    "original_training_seed",
+    "family_index",
+    "task_index"
+  ],
+  "source_sha256": {
+    "phase2/test_rollout_state_audit.py": "c97e14fe3895854656d46fad1b7751a460d2b4eed356c1decbdcf6f9435c74b7",
+    "phase2/benchmark.py": "dccbd5b12e571bafdf2356a33f1136555ca63510e99189d0a66ad9845afb2ed7",
+    "phase2/control_training.py": "3eb14fd8712935d9b6157fc891be4be50f479240315ba56015a322e10b3bf5c6",
+    "phase2/core_experiment.py": "990e0c0be8db3f40e860995ce6068995dae4b63d37ffe4991293e9fe0cef1e17",
+    "phase2/rollout_state_audit.py": "4cc422f0ddf7cb9112ca7211423275803bb97ad9866b2d827c179915b0df96f4",
+    "phase2/test_search_experiment.py": "f5d73e08d69ceacb0b96b88835b9171c01c7a50174aa0b9cf0c4c953bb02f8ef",
+    "phase2/test_core.py": "77a3fd5ae04157f43575c1bde50e0f3ddea5d218322b40a8604f4c0a38ce027f",
+    "phase2/test_guided_search.py": "f39e6def78f13802bfee4da6f99fc0e8019ec1af9d96a1c7f18cf68d3b81233d",
+    "phase2/control_env.py": "24a5a57b0c2d0491e856a358417bdb9798566c1d77e75880af9edf476e310e3b",
+    "phase2/__init__.py": "040f8f0b5b6ec229d50a13a9abbc379e446c90a6f2482488541ba29f7fb98511",
+    "phase2/core.py": "ccd84779ccd10e2231a2408ffee9d92463da5892fb3edd4f751ee0f50f3ee8ef",
+    "phase2/guided_search.py": "6c1cbf9eab40b08a43a89f630db4079515567589408e5fa7efe7faf8129f0c2a",
+    "phase2/test_control.py": "c5aea6b5cc1a5e2461d7b121c5f80ef6fcd741f45cc3feb574c9cc8cf413203d",
+    "phase2/adaptive.py": "aa763a806cfa47f2c0adc226764798f1e6be188da9b718d9bd945259a0a4b9f8",
+    "phase2/common.py": "6ec858c3b7e3f9a41188a7e3bb6eb3b71e50c021acce190b354e5507675a3a07",
+    "phase2/control_tasks.py": "d45df9d41d6274a944b837576702742ccca5151f9b2278cd5620eb0b25923c39",
+    "phase2/control_audit.py": "a457942695349a19c57e6eec622b7d6910cf3b28a94b190f0a9504182814a9df",
+    "phase2/dataset_audit.py": "27618c0d3479fb02c0cba3fc27fd0f24fc20980095371c4206be27774cd9b97e",
+    "phase2/routing_modes.py": "20c014cbaf38c4f232f2c9ab8b4c7e7505a5e416e086facd8942ee1a6edd8100",
+    "phase2/search_experiment.py": "20ad1823e8e2592530b11da94b18a3d9762faddd3c77b066d1de36e13a029e6c",
+    "phase2/transfer_experiment.py": "9f9e0914c30494faefc6665717853d8c71a3ce88169b4fa994e97a91a8f8ee11",
+    "phase2/control_experiment.py": "6d92f2bdee4c302870924e4606959650e51dd325179d237e2aaccfa9639ca288"
+  },
+  "parent_metrics_sha256": "30b5f587eabb2047ec29f6b85c4e4d66ffeef1a4bbe7271eaaf02183fe01ed61",
+  "historical_source_checks": [
+    {
+      "source": "phase2/adaptive.py",
+      "sha256": "aa763a806cfa47f2c0adc226764798f1e6be188da9b718d9bd945259a0a4b9f8"
+    },
+    {
+      "source": "phase2/control_env.py",
+      "sha256": "24a5a57b0c2d0491e856a358417bdb9798566c1d77e75880af9edf476e310e3b"
+    },
+    {
+      "source": "phase2/control_tasks.py",
+      "sha256": "d45df9d41d6274a944b837576702742ccca5151f9b2278cd5620eb0b25923c39"
+    }
+  ],
+  "shortcut_audit": "artifacts/phase2/controller_benchmark_audit/20261124T115321359925Z/metrics.json",
+  "shortcut_audit_sha256": "c6022fe1d3d55fc24a252de2be28a40fbc5c64b213a7ed62cecf775ff123fe15",
+  "after_study": "artifacts/executable/morse-controller/role-binding-1",
+  "hypothesis": "Do frozen operation/operand priors improve bounded native search beyond uniform or residual ordering on the unchanged H1 task families?",
+  "controls": "Same free-register grammar through three operations, support/query coordinates and primitive-call budgets. Every appended candidate costs one native operation, including unselected children. Recurrent and state-only checkpoints stay frozen. Native controls are run once per coordinate seed and not recounted as new independent samples for each neural policy.",
+  "stop": "First support max-error<=1e-7 triggers independent query evaluation once and ends the search even if query fails. Budget exhaustion produces no program. No target program or query values enter search/prior ranking.",
+  "scope": "Software search and support stopping are provided, replacing learned STOP/UNDO for this separately labeled guidance study. No new model architecture, weight update or autonomous repair-learning claim. Conditioning neural heads on the four append actions discards STOP/UNDO mass explicitly.",
+  "limitations": "Two nested budgets share a single search prefix; they are not independent trials. Primitive-call budgets match, neural inference/comparisons/time do not. Long4/6 targets can exceed the three-operation grammar. Balanced semantic shortcuts are retained and stratified using the original bounded audit. All case histories are preserved."
+}

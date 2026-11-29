@@ -1,0 +1,592 @@
+{
+  "experiment": "matched_machine_code_conditioning_ablation",
+  "environment": {
+    "python": "3.15.2",
+    "platform": "macOS-27.2-arm64-arm-64bit-Mach-O",
+    "mlx": "0.32.4",
+    "numpy": "2.5.5",
+    "pillow": "13.0.0"
+  },
+  "seed": 42,
+  "steps_per_variant": 5000,
+  "minibatch_size": 128,
+  "support_examples": 4,
+  "training_program_names": [
+    "program000",
+    "program001",
+    "program002",
+    "program004",
+    "program005",
+    "program007",
+    "program009",
+    "program010",
+    "program011",
+    "program012",
+    "program013",
+    "program014",
+    "program015",
+    "program016",
+    "program017",
+    "program018",
+    "program019",
+    "program020",
+    "program023",
+    "program025",
+    "program026",
+    "program027",
+    "program028",
+    "program029",
+    "program030",
+    "program031",
+    "program032",
+    "program033",
+    "program034",
+    "program037",
+    "program038",
+    "program039",
+    "program040",
+    "program042",
+    "program044",
+    "program045",
+    "program046",
+    "program048",
+    "program049",
+    "program050",
+    "program051",
+    "program052",
+    "program054",
+    "program055",
+    "program056",
+    "program058",
+    "program059",
+    "program061",
+    "program063",
+    "program064",
+    "program065",
+    "program066",
+    "program067",
+    "program068",
+    "program069",
+    "program070",
+    "program071",
+    "program072",
+    "program073",
+    "program074",
+    "program077",
+    "program079",
+    "program080",
+    "program081",
+    "program082",
+    "program083",
+    "program084",
+    "program085",
+    "program086",
+    "program087",
+    "program088",
+    "program091",
+    "program092",
+    "program093",
+    "program094",
+    "program096",
+    "program098",
+    "program099",
+    "program100",
+    "program102",
+    "program103",
+    "program104",
+    "program105",
+    "program106"
+  ],
+  "held_out_program_names": [
+    "program003",
+    "program006",
+    "program008",
+    "program021",
+    "program022",
+    "program024",
+    "program035",
+    "program036",
+    "program041",
+    "program043",
+    "program047",
+    "program053",
+    "program057",
+    "program060",
+    "program062",
+    "program075",
+    "program076",
+    "program078",
+    "program089",
+    "program090",
+    "program095",
+    "program097",
+    "program101",
+    "program107"
+  ],
+  "training_coordinate_values": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24,
+    26,
+    28,
+    30
+  ],
+  "corpus_sha256": "b07a5ba3b4c6780431c548bb29a97e31d3b2780bef416b3b54cc41c8bb011f50",
+  "output_normalization": 6000.0,
+  "results": {
+    "io-only": {
+      "evaluations": {
+        "seen_programs_even_inputs": {
+          "programs": 84,
+          "queries_per_program": 12,
+          "normalized": {
+            "rmse": 0.0111032105488618,
+            "max_absolute_error": 0.0491330623626709
+          },
+          "integer_units": {
+            "rmse": 66.61926662469716,
+            "max_absolute_error": 294.79833984375
+          },
+          "zero_predictor_rmse_normalized": 0.20580045878887177,
+          "families_by_polynomial_power": {
+            "1": {
+              "normalized": {
+                "rmse": 0.0040557617806823215,
+                "max_absolute_error": 0.01093699224293232
+              },
+              "integer_units": {
+                "rmse": 24.334570539077646,
+                "max_absolute_error": 65.6219482421875
+              }
+            },
+            "2": {
+              "normalized": {
+                "rmse": 0.015169487973002533,
+                "max_absolute_error": 0.0491330623626709
+              },
+              "integer_units": {
+                "rmse": 91.0169327537664,
+                "max_absolute_error": 294.79833984375
+              }
+            }
+          }
+        },
+        "seen_programs_odd_inputs": {
+          "programs": 84,
+          "queries_per_program": 16,
+          "normalized": {
+            "rmse": 0.011278821584563763,
+            "max_absolute_error": 0.05369532108306885
+          },
+          "integer_units": {
+            "rmse": 67.6729307789216,
+            "max_absolute_error": 322.171875
+          },
+          "zero_predictor_rmse_normalized": 0.20816896855831146,
+          "families_by_polynomial_power": {
+            "1": {
+              "normalized": {
+                "rmse": 0.004196168008831069,
+                "max_absolute_error": 0.0137096606194973
+              },
+              "integer_units": {
+                "rmse": 25.17700785101363,
+                "max_absolute_error": 82.25796508789062
+              }
+            },
+            "2": {
+              "normalized": {
+                "rmse": 0.015388820835740002,
+                "max_absolute_error": 0.05369532108306885
+              },
+              "integer_units": {
+                "rmse": 92.33292693339374,
+                "max_absolute_error": 322.171875
+              }
+            }
+          }
+        },
+        "held_out_programs_even_inputs": {
+          "programs": 24,
+          "queries_per_program": 12,
+          "normalized": {
+            "rmse": 0.011828197074678713,
+            "max_absolute_error": 0.05047720670700073
+          },
+          "integer_units": {
+            "rmse": 70.96918540113742,
+            "max_absolute_error": 302.86328125
+          },
+          "zero_predictor_rmse_normalized": 0.2138727903366089,
+          "families_by_polynomial_power": {
+            "1": {
+              "normalized": {
+                "rmse": 0.004008798102485416,
+                "max_absolute_error": 0.011590337380766869
+              },
+              "integer_units": {
+                "rmse": 24.052788673131097,
+                "max_absolute_error": 69.54202270507812
+              }
+            },
+            "2": {
+              "normalized": {
+                "rmse": 0.016240136386384982,
+                "max_absolute_error": 0.05047720670700073
+              },
+              "integer_units": {
+                "rmse": 97.44082260555751,
+                "max_absolute_error": 302.86328125
+              }
+            }
+          }
+        },
+        "held_out_programs_odd_inputs": {
+          "programs": 24,
+          "queries_per_program": 16,
+          "normalized": {
+            "rmse": 0.011949475175400815,
+            "max_absolute_error": 0.055095553398132324
+          },
+          "integer_units": {
+            "rmse": 71.69683625300885,
+            "max_absolute_error": 330.5732421875
+          },
+          "zero_predictor_rmse_normalized": 0.21633270382881165,
+          "families_by_polynomial_power": {
+            "1": {
+              "normalized": {
+                "rmse": 0.004179706864713685,
+                "max_absolute_error": 0.014417260885238647
+              },
+              "integer_units": {
+                "rmse": 25.078241256635433,
+                "max_absolute_error": 86.50357055664062
+              }
+            },
+            "2": {
+              "normalized": {
+                "rmse": 0.01637406377354461,
+                "max_absolute_error": 0.055095553398132324
+              },
+              "integer_units": {
+                "rmse": 98.24436102319318,
+                "max_absolute_error": 330.5732421875
+              }
+            }
+          }
+        }
+      },
+      "training_seconds": 5.181916624773294,
+      "parameters": 51785,
+      "checkpoint_reload_max_error": 0.0
+    },
+    "code-only": {
+      "evaluations": {
+        "seen_programs_even_inputs": {
+          "programs": 84,
+          "queries_per_program": 12,
+          "normalized": {
+            "rmse": 0.00568958289815792,
+            "max_absolute_error": 0.025232434272766113
+          },
+          "integer_units": {
+            "rmse": 34.137495965198106,
+            "max_absolute_error": 151.39453125
+          },
+          "zero_predictor_rmse_normalized": 0.20580045878887177,
+          "families_by_polynomial_power": {
+            "1": {
+              "normalized": {
+                "rmse": 0.0045940837553208125,
+                "max_absolute_error": 0.010640047490596771
+              },
+              "integer_units": {
+                "rmse": 27.56450230916462,
+                "max_absolute_error": 63.840288162231445
+              }
+            },
+            "2": {
+              "normalized": {
+                "rmse": 0.006605838444824363,
+                "max_absolute_error": 0.025232434272766113
+              },
+              "integer_units": {
+                "rmse": 39.63502837132695,
+                "max_absolute_error": 151.39453125
+              }
+            }
+          }
+        },
+        "seen_programs_odd_inputs": {
+          "programs": 84,
+          "queries_per_program": 16,
+          "normalized": {
+            "rmse": 0.006403249486538921,
+            "max_absolute_error": 0.03246277570724487
+          },
+          "integer_units": {
+            "rmse": 38.41949858343332,
+            "max_absolute_error": 194.77685546875
+          },
+          "zero_predictor_rmse_normalized": 0.20816896855831146,
+          "families_by_polynomial_power": {
+            "1": {
+              "normalized": {
+                "rmse": 0.004671875314598349,
+                "max_absolute_error": 0.012878715991973877
+              },
+              "integer_units": {
+                "rmse": 28.03125180312707,
+                "max_absolute_error": 77.27229309082031
+              }
+            },
+            "2": {
+              "normalized": {
+                "rmse": 0.007757369980771091,
+                "max_absolute_error": 0.03246277570724487
+              },
+              "integer_units": {
+                "rmse": 46.5442226828911,
+                "max_absolute_error": 194.77685546875
+              }
+            }
+          }
+        },
+        "held_out_programs_even_inputs": {
+          "programs": 24,
+          "queries_per_program": 12,
+          "normalized": {
+            "rmse": 0.03417655293158234,
+            "max_absolute_error": 0.27242882549762726
+          },
+          "integer_units": {
+            "rmse": 205.05931742307735,
+            "max_absolute_error": 1634.572998046875
+          },
+          "zero_predictor_rmse_normalized": 0.2138727903366089,
+          "families_by_polynomial_power": {
+            "1": {
+              "normalized": {
+                "rmse": 0.005034963972028192,
+                "max_absolute_error": 0.01560350600630045
+              },
+              "integer_units": {
+                "rmse": 30.209783612051176,
+                "max_absolute_error": 93.62103271484375
+              }
+            },
+            "2": {
+              "normalized": {
+                "rmse": 0.04806997689172397,
+                "max_absolute_error": 0.27242882549762726
+              },
+              "integer_units": {
+                "rmse": 288.4198611367633,
+                "max_absolute_error": 1634.572998046875
+              }
+            }
+          }
+        },
+        "held_out_programs_odd_inputs": {
+          "programs": 24,
+          "queries_per_program": 16,
+          "normalized": {
+            "rmse": 0.03491766184235319,
+            "max_absolute_error": 0.29807494580745697
+          },
+          "integer_units": {
+            "rmse": 209.5059685428703,
+            "max_absolute_error": 1788.44970703125
+          },
+          "zero_predictor_rmse_normalized": 0.21633270382881165,
+          "families_by_polynomial_power": {
+            "1": {
+              "normalized": {
+                "rmse": 0.005136740739416707,
+                "max_absolute_error": 0.01815776899456978
+              },
+              "integer_units": {
+                "rmse": 30.820444267023607,
+                "max_absolute_error": 108.94660949707031
+              }
+            },
+            "2": {
+              "normalized": {
+                "rmse": 0.04911313583604566,
+                "max_absolute_error": 0.29807494580745697
+              },
+              "integer_units": {
+                "rmse": 294.6788114631855,
+                "max_absolute_error": 1788.44970703125
+              }
+            }
+          }
+        }
+      },
+      "training_seconds": 4.749436375219375,
+      "parameters": 51785,
+      "checkpoint_reload_max_error": 0.0
+    },
+    "code-and-io": {
+      "evaluations": {
+        "seen_programs_even_inputs": {
+          "programs": 84,
+          "queries_per_program": 12,
+          "normalized": {
+            "rmse": 0.004933677236003358,
+            "max_absolute_error": 0.027630329132080078
+          },
+          "integer_units": {
+            "rmse": 29.60205987986228,
+            "max_absolute_error": 165.78173828125
+          },
+          "zero_predictor_rmse_normalized": 0.20580045878887177,
+          "families_by_polynomial_power": {
+            "1": {
+              "normalized": {
+                "rmse": 0.0012999362611161034,
+                "max_absolute_error": 0.0036178212612867355
+              },
+              "integer_units": {
+                "rmse": 7.7996177887687645,
+                "max_absolute_error": 21.706924438476562
+              }
+            },
+            "2": {
+              "normalized": {
+                "rmse": 0.006855108157801083,
+                "max_absolute_error": 0.027630329132080078
+              },
+              "integer_units": {
+                "rmse": 41.130643814691574,
+                "max_absolute_error": 165.78173828125
+              }
+            }
+          }
+        },
+        "seen_programs_odd_inputs": {
+          "programs": 84,
+          "queries_per_program": 16,
+          "normalized": {
+            "rmse": 0.005470525304217281,
+            "max_absolute_error": 0.03915750980377197
+          },
+          "integer_units": {
+            "rmse": 32.82314950826121,
+            "max_absolute_error": 234.94482421875
+          },
+          "zero_predictor_rmse_normalized": 0.20816896855831146,
+          "families_by_polynomial_power": {
+            "1": {
+              "normalized": {
+                "rmse": 0.0013134435447019026,
+                "max_absolute_error": 0.0038116874056868255
+              },
+              "integer_units": {
+                "rmse": 7.880661188721228,
+                "max_absolute_error": 22.87012481689453
+              }
+            },
+            "2": {
+              "normalized": {
+                "rmse": 0.007624182596386583,
+                "max_absolute_error": 0.03915750980377197
+              },
+              "integer_units": {
+                "rmse": 45.745092266951644,
+                "max_absolute_error": 234.94482421875
+              }
+            }
+          }
+        },
+        "held_out_programs_even_inputs": {
+          "programs": 24,
+          "queries_per_program": 12,
+          "normalized": {
+            "rmse": 0.01633763134068235,
+            "max_absolute_error": 0.13661547005176544
+          },
+          "integer_units": {
+            "rmse": 98.025784078752,
+            "max_absolute_error": 819.6927490234375
+          },
+          "zero_predictor_rmse_normalized": 0.2138727903366089,
+          "families_by_polynomial_power": {
+            "1": {
+              "normalized": {
+                "rmse": 0.0021655509165192776,
+                "max_absolute_error": 0.009385759942233562
+              },
+              "integer_units": {
+                "rmse": 12.993305375660835,
+                "max_absolute_error": 56.31455993652344
+              }
+            },
+            "2": {
+              "normalized": {
+                "rmse": 0.023003190754242224,
+                "max_absolute_error": 0.13661547005176544
+              },
+              "integer_units": {
+                "rmse": 138.01913890443979,
+                "max_absolute_error": 819.6927490234375
+              }
+            }
+          }
+        },
+        "held_out_programs_odd_inputs": {
+          "programs": 24,
+          "queries_per_program": 16,
+          "normalized": {
+            "rmse": 0.01669485217735923,
+            "max_absolute_error": 0.14583493769168854
+          },
+          "integer_units": {
+            "rmse": 100.1691134603066,
+            "max_absolute_error": 875.0096435546875
+          },
+          "zero_predictor_rmse_normalized": 0.21633270382881165,
+          "families_by_polynomial_power": {
+            "1": {
+              "normalized": {
+                "rmse": 0.002194332982596439,
+                "max_absolute_error": 0.009941278025507927
+              },
+              "integer_units": {
+                "rmse": 13.165997919967428,
+                "max_absolute_error": 59.647666931152344
+              }
+            },
+            "2": {
+              "normalized": {
+                "rmse": 0.023507894019015013,
+                "max_absolute_error": 0.14583493769168854
+              },
+              "integer_units": {
+                "rmse": 141.04736467449143,
+                "max_absolute_error": 875.0096435546875
+              }
+            }
+          }
+        }
+      },
+      "training_seconds": 4.904247208032757,
+      "parameters": 51785,
+      "checkpoint_reload_max_error": 0.0
+    }
+  },
+  "code_and_io_to_io_only_rmse_ratio": 1.397120118859048,
+  "machine_code_helped_this_run": false,
+  "limits": "Raw bytes condition a regressor on a small compiler-specific affine/quadratic corpus. All variants have identical parameter counts, initialization, sample schedule and optimizer budget; inactive modalities are zero-masked. I/O supports are provided for held-out programs, so this is few-shot task adaptation, not zero-shot whole-program generalization. Intermediate traces are collected and verified but not used as supervision here. No instruction emulation or exact integer arithmetic is claimed during neural inference."
+}

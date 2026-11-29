@@ -1,0 +1,149 @@
+{
+  "checks": [
+    {
+      "arm": "base",
+      "job": "visual-17000",
+      "same_specification": true,
+      "same_evaluation_manifest": true,
+      "same_actor_sampler": true,
+      "same_backend": true,
+      "request_changed": true
+    },
+    {
+      "arm": "base",
+      "job": "visual-17001",
+      "same_specification": true,
+      "same_evaluation_manifest": true,
+      "same_actor_sampler": true,
+      "same_backend": true,
+      "request_changed": true
+    },
+    {
+      "arm": "base",
+      "job": "visual-17002",
+      "same_specification": true,
+      "same_evaluation_manifest": true,
+      "same_actor_sampler": true,
+      "same_backend": true,
+      "request_changed": true
+    },
+    {
+      "arm": "base",
+      "job": "visual-17003",
+      "same_specification": true,
+      "same_evaluation_manifest": true,
+      "same_actor_sampler": true,
+      "same_backend": true,
+      "request_changed": true
+    },
+    {
+      "arm": "base",
+      "job": "visual-17004",
+      "same_specification": true,
+      "same_evaluation_manifest": true,
+      "same_actor_sampler": true,
+      "same_backend": true,
+      "request_changed": true
+    },
+    {
+      "arm": "base",
+      "job": "visual-17005",
+      "same_specification": true,
+      "same_evaluation_manifest": true,
+      "same_actor_sampler": true,
+      "same_backend": true,
+      "request_changed": true
+    },
+    {
+      "arm": "base",
+      "job": "visual-17006",
+      "same_specification": true,
+      "same_evaluation_manifest": true,
+      "same_actor_sampler": true,
+      "same_backend": true,
+      "request_changed": true
+    },
+    {
+      "arm": "base",
+      "job": "visual-17007",
+      "same_specification": true,
+      "same_evaluation_manifest": true,
+      "same_actor_sampler": true,
+      "same_backend": true,
+      "request_changed": true
+    },
+    {
+      "arm": "adapted",
+      "job": "visual-17000",
+      "same_specification": true,
+      "same_evaluation_manifest": true,
+      "same_actor_sampler": true,
+      "same_backend": true,
+      "request_changed": true
+    },
+    {
+      "arm": "adapted",
+      "job": "visual-17001",
+      "same_specification": true,
+      "same_evaluation_manifest": true,
+      "same_actor_sampler": true,
+      "same_backend": true,
+      "request_changed": true
+    },
+    {
+      "arm": "adapted",
+      "job": "visual-17002",
+      "same_specification": true,
+      "same_evaluation_manifest": true,
+      "same_actor_sampler": true,
+      "same_backend": true,
+      "request_changed": true
+    },
+    {
+      "arm": "adapted",
+      "job": "visual-17003",
+      "same_specification": true,
+      "same_evaluation_manifest": true,
+      "same_actor_sampler": true,
+      "same_backend": true,
+      "request_changed": true
+    },
+    {
+      "arm": "adapted",
+      "job": "visual-17004",
+      "same_specification": true,
+      "same_evaluation_manifest": true,
+      "same_actor_sampler": true,
+      "same_backend": true,
+      "request_changed": true
+    },
+    {
+      "arm": "adapted",
+      "job": "visual-17005",
+      "same_specification": true,
+      "same_evaluation_manifest": true,
+      "same_actor_sampler": true,
+      "same_backend": true,
+      "request_changed": true
+    },
+    {
+      "arm": "adapted",
+      "job": "visual-17006",
+      "same_specification": true,
+      "same_evaluation_manifest": true,
+      "same_actor_sampler": true,
+      "same_backend": true,
+      "request_changed": true
+    },
+    {
+      "arm": "adapted",
+      "job": "visual-17007",
+      "same_specification": true,
+      "same_evaluation_manifest": true,
+      "same_actor_sampler": true,
+      "same_backend": true,
+      "request_changed": true
+    }
+  ],
+  "scope": "Same observed task, actor, backend and acceptance; initial request formulation differs. This is not an untouched task cohort or a comparison of single words."
+}

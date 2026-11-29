@@ -1,0 +1,97 @@
+{
+  "scope": "Check streamed text against exact sampled token IDs using the pinned tokenizer. No generation or score is changed.",
+  "tokenizer_model_revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+  "checks": [
+    {
+      "generation": "artifacts/executable/runs/20261124T154310876202Z/media/attempt-0/generation.json",
+      "tokens": 1204,
+      "streamed_characters": 4431,
+      "decoded_characters": 4431,
+      "decoded_matches_stream": true
+    },
+    {
+      "generation": "artifacts/executable/runs/20261124T154310876202Z/media/attempt-1/generation.json",
+      "tokens": 1124,
+      "streamed_characters": 4113,
+      "decoded_characters": 4113,
+      "decoded_matches_stream": true
+    },
+    {
+      "generation": "artifacts/executable/runs/20261124T154310876202Z/trace/attempt-0/generation.json",
+      "tokens": 1150,
+      "streamed_characters": 4091,
+      "decoded_characters": 4091,
+      "decoded_matches_stream": true
+    },
+    {
+      "generation": "artifacts/executable/runs/20261124T154310876202Z/trace/attempt-1/generation.json",
+      "tokens": 1105,
+      "streamed_characters": 3911,
+      "decoded_characters": 3911,
+      "decoded_matches_stream": true
+    },
+    {
+      "generation": "artifacts/executable/runs/20261124T154840111080Z/edits/attempt-0/generation.json",
+      "tokens": 672,
+      "streamed_characters": 2460,
+      "decoded_characters": 2460,
+      "decoded_matches_stream": true
+    },
+    {
+      "generation": "artifacts/executable/runs/20261124T154840111080Z/edits/attempt-1/generation.json",
+      "tokens": 1724,
+      "streamed_characters": 5532,
+      "decoded_characters": 5532,
+      "decoded_matches_stream": true
+    },
+    {
+      "generation": "artifacts/executable/runs/20261124T154840111080Z/program/attempt-0/generation.json",
+      "tokens": 796,
+      "streamed_characters": 2779,
+      "decoded_characters": 2779,
+      "decoded_matches_stream": true
+    },
+    {
+      "generation": "artifacts/executable/runs/20261124T154840111080Z/program/attempt-1/generation.json",
+      "tokens": 1208,
+      "streamed_characters": 4426,
+      "decoded_characters": 4426,
+      "decoded_matches_stream": true
+    },
+    {
+      "generation": "artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-0/generation.json",
+      "tokens": 1715,
+      "streamed_characters": 5976,
+      "decoded_characters": 5976,
+      "decoded_matches_stream": true
+    },
+    {
+      "generation": "artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-1/generation.json",
+      "tokens": 1606,
+      "streamed_characters": 5541,
+      "decoded_characters": 5541,
+      "decoded_matches_stream": true
+    },
+    {
+      "generation": "artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-2/generation.json",
+      "tokens": 1599,
+      "streamed_characters": 5526,
+      "decoded_characters": 5526,
+      "decoded_matches_stream": true
+    },
+    {
+      "generation": "artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-3/generation.json",
+      "tokens": 1332,
+      "streamed_characters": 4703,
+      "decoded_characters": 4703,
+      "decoded_matches_stream": true
+    },
+    {
+      "generation": "artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-4/generation.json",
+      "tokens": 3600,
+      "streamed_characters": 5142,
+      "decoded_characters": 5142,
+      "decoded_matches_stream": true
+    }
+  ]
+}

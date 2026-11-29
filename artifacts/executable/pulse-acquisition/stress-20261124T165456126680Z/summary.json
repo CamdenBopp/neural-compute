@@ -1,0 +1,201 @@
+{
+  "source_trial": "artifacts/executable/pulse-acquisition/20261124T165302345247Z/4101",
+  "source_modified": false,
+  "tests": [
+    {
+      "message": "P 0 5061 631 1538",
+      "verification": {
+        "passed": true,
+        "decoded": 7230,
+        "error": null
+      }
+    },
+    {
+      "message": "P 0 2889 7242 3007",
+      "verification": {
+        "passed": true,
+        "decoded": 13138,
+        "error": null
+      }
+    },
+    {
+      "message": "P 0 10002 1085 660",
+      "verification": {
+        "passed": true,
+        "decoded": 11747,
+        "error": null
+      }
+    },
+    {
+      "message": "P 0 655 703 8516",
+      "verification": {
+        "passed": true,
+        "decoded": 9874,
+        "error": null
+      }
+    },
+    {
+      "message": "P 0 9383 1879 2939",
+      "verification": {
+        "passed": true,
+        "decoded": 14201,
+        "error": null
+      }
+    },
+    {
+      "message": "P 0 13716 751 361",
+      "verification": {
+        "passed": true,
+        "decoded": 14828,
+        "error": null
+      }
+    },
+    {
+      "message": "P 0 14017 942 28",
+      "verification": {
+        "passed": true,
+        "decoded": 14987,
+        "error": null
+      }
+    },
+    {
+      "message": "P 0 6182 3164 3188",
+      "verification": {
+        "passed": true,
+        "decoded": 12534,
+        "error": null
+      }
+    },
+    {
+      "message": "P 1 3185 3784 5275",
+      "verification": {
+        "passed": true,
+        "decoded": 12244,
+        "error": null
+      }
+    },
+    {
+      "message": "P 1 4835 5693 2982",
+      "verification": {
+        "passed": true,
+        "decoded": 13510,
+        "error": null
+      }
+    },
+    {
+      "message": "P 1 6099 7316 1019",
+      "verification": {
+        "passed": true,
+        "decoded": 14434,
+        "error": null
+      }
+    },
+    {
+      "message": "P 1 13854 73 1008",
+      "verification": {
+        "passed": true,
+        "decoded": 14935,
+        "error": null
+      }
+    },
+    {
+      "message": "P 1 9536 2178 1831",
+      "verification": {
+        "passed": true,
+        "decoded": 13545,
+        "error": null
+      }
+    },
+    {
+      "message": "P 1 12668 346 1662",
+      "verification": {
+        "passed": true,
+        "decoded": 14676,
+        "error": null
+      }
+    },
+    {
+      "message": "P 1 11655 1049 2204",
+      "verification": {
+        "passed": true,
+        "decoded": 14908,
+        "error": null
+      }
+    },
+    {
+      "message": "P 1 14244 319 415",
+      "verification": {
+        "passed": true,
+        "decoded": 14978,
+        "error": null
+      }
+    },
+    {
+      "message": "F 0 13080 0 0",
+      "verification": {
+        "passed": true,
+        "decoded": 13080,
+        "error": null
+      }
+    },
+    {
+      "message": "F 0 13693 0 0",
+      "verification": {
+        "passed": true,
+        "decoded": 13693,
+        "error": null
+      }
+    },
+    {
+      "message": "F 0 12926 0 0",
+      "verification": {
+        "passed": true,
+        "decoded": 12926,
+        "error": null
+      }
+    },
+    {
+      "message": "F 0 14832 0 0",
+      "verification": {
+        "passed": true,
+        "decoded": 14832,
+        "error": null
+      }
+    },
+    {
+      "message": "F 0 12203 0 0",
+      "verification": {
+        "passed": true,
+        "decoded": 12203,
+        "error": null
+      }
+    },
+    {
+      "message": "F 0 3953 0 0",
+      "verification": {
+        "passed": true,
+        "decoded": 3953,
+        "error": null
+      }
+    },
+    {
+      "message": "F 0 13207 0 0",
+      "verification": {
+        "passed": true,
+        "decoded": 13207,
+        "error": null
+      }
+    },
+    {
+      "message": "F 0 2468 0 0",
+      "verification": {
+        "passed": true,
+        "decoded": 2468,
+        "error": null
+      }
+    }
+  ],
+  "passed": 24,
+  "total": 24,
+  "scope": "Fresh finite parameter probes, not whole-program encoder success."
+}

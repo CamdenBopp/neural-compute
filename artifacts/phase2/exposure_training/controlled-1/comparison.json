@@ -1,0 +1,5825 @@
+{
+  "complete": true,
+  "rows": [
+    {
+      "actor": {
+        "id": "clean-recurrent-101",
+        "curriculum": "clean",
+        "seed": 101,
+        "recurrent": true
+      },
+      "summary": {
+        "iid": {
+          "learned_stop": {
+            "tasks": 110,
+            "query_successes": 40,
+            "false_stops": 70,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.018181818181818,
+            "mean_undos": 0.0
+          },
+          "no_revision": {
+            "tasks": 110,
+            "query_successes": 40,
+            "false_stops": 70,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.018181818181818,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 110,
+            "query_successes": 16,
+            "false_stops": 85,
+            "budget_exhaustions": 9,
+            "mean_native_operations": 6.7727272727272725,
+            "mean_undos": 0.6909090909090909
+          },
+          "oracle_stop": {
+            "tasks": 110,
+            "query_successes": 40,
+            "false_stops": 0,
+            "budget_exhaustions": 70,
+            "mean_native_operations": 11.063636363636364,
+            "mean_undos": 5.1
+          },
+          "supplied_length": {
+            "tasks": 110,
+            "query_successes": 40,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.690909090909091,
+            "mean_undos": 0.0
+          }
+        },
+        "combinations": {
+          "learned_stop": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 58,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.6551724137931036,
+            "mean_undos": 0.0
+          },
+          "no_revision": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 58,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.6551724137931036,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 48,
+            "budget_exhaustions": 10,
+            "mean_native_operations": 8.517241379310345,
+            "mean_undos": 1.3793103448275863
+          },
+          "oracle_stop": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 58,
+            "mean_native_operations": 16.0,
+            "mean_undos": 8.0
+          },
+          "supplied_length": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.896551724137931,
+            "mean_undos": 0.0
+          }
+        },
+        "balanced": {
+          "learned_stop": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 14,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.2142857142857144,
+            "mean_undos": 0.0
+          },
+          "no_revision": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 14,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.2142857142857144,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 13,
+            "budget_exhaustions": 1,
+            "mean_native_operations": 8.071428571428571,
+            "mean_undos": 0.6428571428571429
+          },
+          "oracle_stop": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 14,
+            "mean_native_operations": 16.0,
+            "mean_undos": 8.0
+          },
+          "supplied_length": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.0,
+            "mean_undos": 0.0
+          }
+        },
+        "long_4": {
+          "learned_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.75,
+            "mean_undos": 0.0
+          },
+          "no_revision": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.75,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 16,
+            "query_successes": 1,
+            "false_stops": 13,
+            "budget_exhaustions": 2,
+            "mean_native_operations": 8.25,
+            "mean_undos": 1.0
+          },
+          "oracle_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 16,
+            "mean_native_operations": 16.0,
+            "mean_undos": 8.0
+          },
+          "supplied_length": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.0,
+            "mean_undos": 0.0
+          }
+        },
+        "long_6": {
+          "learned_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.875,
+            "mean_undos": 0.0
+          },
+          "no_revision": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.875,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 13,
+            "budget_exhaustions": 3,
+            "mean_native_operations": 7.625,
+            "mean_undos": 1.5
+          },
+          "oracle_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 16,
+            "mean_native_operations": 16.0,
+            "mean_undos": 8.0
+          },
+          "supplied_length": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 6.0,
+            "mean_undos": 0.0
+          }
+        }
+      },
+      "balanced_without_known_shortcut": {
+        "learned_stop": {
+          "cases": 9,
+          "successes": 0
+        },
+        "no_revision": {
+          "cases": 9,
+          "successes": 0
+        },
+        "reset_memory": {
+          "cases": 9,
+          "successes": 0
+        },
+        "oracle_stop": {
+          "cases": 9,
+          "successes": 0
+        },
+        "supplied_length": {
+          "cases": 9,
+          "successes": 0
+        }
+      },
+      "training": {
+        "seconds": 32.96506025036797,
+        "updates": 2000,
+        "episodes": 32000,
+        "statistics": {
+          "policy_calls": 0,
+          "policy_choices": 0,
+          "rejected_policy_choices": 0,
+          "native_commits": 86020,
+          "undo_commits": 0,
+          "expert_behavior_choices": 118020,
+          "states": 118020,
+          "stop_labels": 32000,
+          "undo_labels": 0,
+          "max_computed_depth": 3,
+          "fingerprint_cache_hits": 117993,
+          "fingerprint_cache_misses": 27,
+          "terminated_episodes": 32000,
+          "exhausted_episodes": 0
+        },
+        "loss_curve": [
+          {
+            "update": 0,
+            "loss": 2.9164774417877197,
+            "seconds": 0.14803237514570355
+          },
+          {
+            "update": 200,
+            "loss": 0.845097541809082,
+            "seconds": 3.02909866720438
+          },
+          {
+            "update": 400,
+            "loss": 0.6786806583404541,
+            "seconds": 6.219455209095031
+          },
+          {
+            "update": 600,
+            "loss": 0.6391751170158386,
+            "seconds": 8.991873166989535
+          },
+          {
+            "update": 800,
+            "loss": 0.521953284740448,
+            "seconds": 12.045455791987479
+          },
+          {
+            "update": 1000,
+            "loss": 0.5679541230201721,
+            "seconds": 15.494339250028133
+          },
+          {
+            "update": 1200,
+            "loss": 0.477252334356308,
+            "seconds": 18.946131375152618
+          },
+          {
+            "update": 1400,
+            "loss": 0.4367169141769409,
+            "seconds": 22.39715841691941
+          },
+          {
+            "update": 1600,
+            "loss": 0.4905165433883667,
+            "seconds": 25.854910166934133
+          },
+          {
+            "update": 1800,
+            "loss": 0.42733967304229736,
+            "seconds": 29.40740237524733
+          },
+          {
+            "update": 1999,
+            "loss": 0.3650941550731659,
+            "seconds": 32.96289058402181
+          }
+        ],
+        "optimizer": "Adam .001",
+        "scope": "Updates, task episodes, input coordinates, shape and loss match. Active labels and collection cost vary and are counted. No claim of equal total FLOPs or expert information."
+      },
+      "complete_sha256": "f44bcf5a06dddb2289db570730078da9b187147dfeacc001f40af277b4cd2e31"
+    },
+    {
+      "actor": {
+        "id": "random-recurrent-101",
+        "curriculum": "random",
+        "seed": 101,
+        "recurrent": true
+      },
+      "summary": {
+        "iid": {
+          "learned_stop": {
+            "tasks": 110,
+            "query_successes": 42,
+            "false_stops": 45,
+            "budget_exhaustions": 23,
+            "mean_native_operations": 4.845454545454546,
+            "mean_undos": 2.5090909090909093
+          },
+          "no_revision": {
+            "tasks": 110,
+            "query_successes": 42,
+            "false_stops": 68,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.272727272727273,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 110,
+            "query_successes": 18,
+            "false_stops": 42,
+            "budget_exhaustions": 50,
+            "mean_native_operations": 8.963636363636363,
+            "mean_undos": 4.372727272727273
+          },
+          "oracle_stop": {
+            "tasks": 110,
+            "query_successes": 44,
+            "false_stops": 0,
+            "budget_exhaustions": 66,
+            "mean_native_operations": 8.7,
+            "mean_undos": 6.8090909090909095
+          },
+          "supplied_length": {
+            "tasks": 110,
+            "query_successes": 42,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.690909090909091,
+            "mean_undos": 0.0
+          }
+        },
+        "combinations": {
+          "learned_stop": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 17,
+            "budget_exhaustions": 41,
+            "mean_native_operations": 9.844827586206897,
+            "mean_undos": 8.568965517241379
+          },
+          "no_revision": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 58,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.775862068965517,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 15,
+            "budget_exhaustions": 43,
+            "mean_native_operations": 11.844827586206897,
+            "mean_undos": 7.189655172413793
+          },
+          "oracle_stop": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 58,
+            "mean_native_operations": 12.551724137931034,
+            "mean_undos": 11.448275862068966
+          },
+          "supplied_length": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.896551724137931,
+            "mean_undos": 0.0
+          }
+        },
+        "balanced": {
+          "learned_stop": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 8,
+            "budget_exhaustions": 6,
+            "mean_native_operations": 7.142857142857143,
+            "mean_undos": 4.857142857142857
+          },
+          "no_revision": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 14,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.7857142857142856,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 6,
+            "budget_exhaustions": 8,
+            "mean_native_operations": 11.5,
+            "mean_undos": 5.0
+          },
+          "oracle_stop": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 14,
+            "mean_native_operations": 12.714285714285714,
+            "mean_undos": 11.285714285714286
+          },
+          "supplied_length": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.0,
+            "mean_undos": 0.0
+          }
+        },
+        "long_4": {
+          "learned_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 11,
+            "budget_exhaustions": 5,
+            "mean_native_operations": 6.125,
+            "mean_undos": 3.5625
+          },
+          "no_revision": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.0,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 7,
+            "budget_exhaustions": 9,
+            "mean_native_operations": 10.8125,
+            "mean_undos": 5.9375
+          },
+          "oracle_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 16,
+            "mean_native_operations": 12.75,
+            "mean_undos": 11.25
+          },
+          "supplied_length": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.0,
+            "mean_undos": 0.0
+          }
+        },
+        "long_6": {
+          "learned_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 12,
+            "budget_exhaustions": 4,
+            "mean_native_operations": 5.6875,
+            "mean_undos": 3.25
+          },
+          "no_revision": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.5625,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 9,
+            "budget_exhaustions": 7,
+            "mean_native_operations": 9.5625,
+            "mean_undos": 5.0
+          },
+          "oracle_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 16,
+            "mean_native_operations": 12.9375,
+            "mean_undos": 11.0625
+          },
+          "supplied_length": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 6.0,
+            "mean_undos": 0.0
+          }
+        }
+      },
+      "balanced_without_known_shortcut": {
+        "learned_stop": {
+          "cases": 9,
+          "successes": 0
+        },
+        "no_revision": {
+          "cases": 9,
+          "successes": 0
+        },
+        "reset_memory": {
+          "cases": 9,
+          "successes": 0
+        },
+        "oracle_stop": {
+          "cases": 9,
+          "successes": 0
+        },
+        "supplied_length": {
+          "cases": 9,
+          "successes": 0
+        }
+      },
+      "training": {
+        "seconds": 38.829549457877874,
+        "updates": 2000,
+        "episodes": 32000,
+        "statistics": {
+          "policy_calls": 0,
+          "policy_choices": 0,
+          "rejected_policy_choices": 0,
+          "native_commits": 116347,
+          "undo_commits": 30327,
+          "expert_behavior_choices": 118020,
+          "states": 148347,
+          "stop_labels": 32000,
+          "undo_labels": 30327,
+          "max_computed_depth": 3,
+          "fingerprint_cache_hits": 784781,
+          "fingerprint_cache_misses": 565,
+          "terminated_episodes": 32000,
+          "exhausted_episodes": 0
+        },
+        "loss_curve": [
+          {
+            "update": 0,
+            "loss": 2.9256033897399902,
+            "seconds": 0.021349832881242037
+          },
+          {
+            "update": 200,
+            "loss": 0.9262110590934753,
+            "seconds": 3.820674582850188
+          },
+          {
+            "update": 400,
+            "loss": 0.7521092891693115,
+            "seconds": 7.767659874632955
+          },
+          {
+            "update": 600,
+            "loss": 0.7025560736656189,
+            "seconds": 11.594610082916915
+          },
+          {
+            "update": 800,
+            "loss": 0.5672115087509155,
+            "seconds": 15.540493624750525
+          },
+          {
+            "update": 1000,
+            "loss": 0.6275198459625244,
+            "seconds": 19.508300374727696
+          },
+          {
+            "update": 1200,
+            "loss": 0.6733577251434326,
+            "seconds": 23.58711470803246
+          },
+          {
+            "update": 1400,
+            "loss": 0.6398956775665283,
+            "seconds": 27.332629499956965
+          },
+          {
+            "update": 1600,
+            "loss": 0.5530989766120911,
+            "seconds": 31.218249207828194
+          },
+          {
+            "update": 1800,
+            "loss": 0.6185019612312317,
+            "seconds": 35.04488137504086
+          },
+          {
+            "update": 1999,
+            "loss": 0.4736272394657135,
+            "seconds": 38.82811537478119
+          }
+        ],
+        "optimizer": "Adam .001",
+        "scope": "Updates, task episodes, input coordinates, shape and loss match. Active labels and collection cost vary and are counted. No claim of equal total FLOPs or expert information."
+      },
+      "complete_sha256": "4d016748d824f5c00a1822533d27e0b1fe99a970d00e42153e38c884565a524e"
+    },
+    {
+      "actor": {
+        "id": "on_policy-recurrent-101",
+        "curriculum": "on_policy",
+        "seed": 101,
+        "recurrent": true
+      },
+      "summary": {
+        "iid": {
+          "learned_stop": {
+            "tasks": 110,
+            "query_successes": 35,
+            "false_stops": 5,
+            "budget_exhaustions": 70,
+            "mean_native_operations": 9.272727272727273,
+            "mean_undos": 7.836363636363636
+          },
+          "no_revision": {
+            "tasks": 110,
+            "query_successes": 25,
+            "false_stops": 85,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.2727272727272725,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 110,
+            "query_successes": 19,
+            "false_stops": 8,
+            "budget_exhaustions": 83,
+            "mean_native_operations": 10.181818181818182,
+            "mean_undos": 8.527272727272727
+          },
+          "oracle_stop": {
+            "tasks": 110,
+            "query_successes": 40,
+            "false_stops": 0,
+            "budget_exhaustions": 70,
+            "mean_native_operations": 9.245454545454546,
+            "mean_undos": 7.818181818181818
+          },
+          "supplied_length": {
+            "tasks": 110,
+            "query_successes": 28,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.690909090909091,
+            "mean_undos": 0.0
+          }
+        },
+        "combinations": {
+          "learned_stop": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 6,
+            "budget_exhaustions": 52,
+            "mean_native_operations": 11.206896551724139,
+            "mean_undos": 10.827586206896552
+          },
+          "no_revision": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 58,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 5.827586206896552,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 3,
+            "budget_exhaustions": 55,
+            "mean_native_operations": 12.017241379310345,
+            "mean_undos": 10.793103448275861
+          },
+          "oracle_stop": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 58,
+            "mean_native_operations": 12.10344827586207,
+            "mean_undos": 11.89655172413793
+          },
+          "supplied_length": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.896551724137931,
+            "mean_undos": 0.0
+          }
+        },
+        "balanced": {
+          "learned_stop": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 14,
+            "mean_native_operations": 12.428571428571429,
+            "mean_undos": 11.571428571428571
+          },
+          "no_revision": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 14,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 5.142857142857143,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 1,
+            "budget_exhaustions": 13,
+            "mean_native_operations": 12.214285714285714,
+            "mean_undos": 10.5
+          },
+          "oracle_stop": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 14,
+            "mean_native_operations": 12.428571428571429,
+            "mean_undos": 11.571428571428571
+          },
+          "supplied_length": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.0,
+            "mean_undos": 0.0
+          }
+        },
+        "long_4": {
+          "learned_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 6,
+            "budget_exhaustions": 10,
+            "mean_native_operations": 9.1875,
+            "mean_undos": 7.4375
+          },
+          "no_revision": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 5.0,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 4,
+            "budget_exhaustions": 12,
+            "mean_native_operations": 10.125,
+            "mean_undos": 8.5625
+          },
+          "oracle_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 16,
+            "mean_native_operations": 12.5,
+            "mean_undos": 11.5
+          },
+          "supplied_length": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.0,
+            "mean_undos": 0.0
+          }
+        },
+        "long_6": {
+          "learned_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 5,
+            "budget_exhaustions": 11,
+            "mean_native_operations": 10.25,
+            "mean_undos": 8.9375
+          },
+          "no_revision": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.3125,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 16,
+            "mean_native_operations": 12.6875,
+            "mean_undos": 11.3125
+          },
+          "oracle_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 16,
+            "mean_native_operations": 12.375,
+            "mean_undos": 11.625
+          },
+          "supplied_length": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 6.0,
+            "mean_undos": 0.0
+          }
+        }
+      },
+      "balanced_without_known_shortcut": {
+        "learned_stop": {
+          "cases": 9,
+          "successes": 0
+        },
+        "no_revision": {
+          "cases": 9,
+          "successes": 0
+        },
+        "reset_memory": {
+          "cases": 9,
+          "successes": 0
+        },
+        "oracle_stop": {
+          "cases": 9,
+          "successes": 0
+        },
+        "supplied_length": {
+          "cases": 9,
+          "successes": 0
+        }
+      },
+      "training": {
+        "seconds": 319.78411000035703,
+        "updates": 2000,
+        "episodes": 32000,
+        "statistics": {
+          "policy_calls": 195554,
+          "policy_choices": 97793,
+          "rejected_policy_choices": 380,
+          "native_commits": 122773,
+          "undo_commits": 43970,
+          "expert_behavior_choices": 98141,
+          "states": 195554,
+          "stop_labels": 26664,
+          "undo_labels": 39613,
+          "max_computed_depth": 3,
+          "fingerprint_cache_hits": 253713,
+          "fingerprint_cache_misses": 141,
+          "terminated_episodes": 28811,
+          "exhausted_episodes": 3189
+        },
+        "loss_curve": [
+          {
+            "update": 0,
+            "loss": 2.9016101360321045,
+            "seconds": 0.23546266602352262
+          },
+          {
+            "update": 200,
+            "loss": 1.2553683519363403,
+            "seconds": 35.0255337911658
+          },
+          {
+            "update": 400,
+            "loss": 1.2371822595596313,
+            "seconds": 73.17670087516308
+          },
+          {
+            "update": 600,
+            "loss": 1.086936116218567,
+            "seconds": 107.66763483313844
+          },
+          {
+            "update": 800,
+            "loss": 1.1469553709030151,
+            "seconds": 142.12748420797288
+          },
+          {
+            "update": 1000,
+            "loss": 1.0776183605194092,
+            "seconds": 176.68129874998704
+          },
+          {
+            "update": 1200,
+            "loss": 0.8172398209571838,
+            "seconds": 210.00418087514117
+          },
+          {
+            "update": 1400,
+            "loss": 0.9541913866996765,
+            "seconds": 239.46370837511495
+          },
+          {
+            "update": 1600,
+            "loss": 1.0100029706954956,
+            "seconds": 269.55814800038934
+          },
+          {
+            "update": 1800,
+            "loss": 0.7701703310012817,
+            "seconds": 298.3932630000636
+          },
+          {
+            "update": 1999,
+            "loss": 0.7975938320159912,
+            "seconds": 319.7829281659797
+          }
+        ],
+        "optimizer": "Adam .001",
+        "scope": "Updates, task episodes, input coordinates, shape and loss match. Active labels and collection cost vary and are counted. No claim of equal total FLOPs or expert information."
+      },
+      "complete_sha256": "8162deb141f75f06445b69bc3278a9e30fcf4090fb87a7783931815b61f0cc7f"
+    },
+    {
+      "actor": {
+        "id": "clean-state_only-101",
+        "curriculum": "clean",
+        "seed": 101,
+        "recurrent": false
+      },
+      "summary": {
+        "iid": {
+          "learned_stop": {
+            "tasks": 110,
+            "query_successes": 29,
+            "false_stops": 81,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.3181818181818183,
+            "mean_undos": 0.0
+          },
+          "no_revision": {
+            "tasks": 110,
+            "query_successes": 29,
+            "false_stops": 81,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.3181818181818183,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 110,
+            "query_successes": 29,
+            "false_stops": 81,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.3181818181818183,
+            "mean_undos": 0.0
+          },
+          "oracle_stop": {
+            "tasks": 110,
+            "query_successes": 31,
+            "false_stops": 0,
+            "budget_exhaustions": 79,
+            "mean_native_operations": 12.0,
+            "mean_undos": 5.9
+          },
+          "supplied_length": {
+            "tasks": 110,
+            "query_successes": 31,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.690909090909091,
+            "mean_undos": 0.0
+          }
+        },
+        "combinations": {
+          "learned_stop": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 58,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.706896551724138,
+            "mean_undos": 0.0
+          },
+          "no_revision": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 58,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.706896551724138,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 58,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.706896551724138,
+            "mean_undos": 0.0
+          },
+          "oracle_stop": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 58,
+            "mean_native_operations": 15.89655172413793,
+            "mean_undos": 8.10344827586207
+          },
+          "supplied_length": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.896551724137931,
+            "mean_undos": 0.0
+          }
+        },
+        "balanced": {
+          "learned_stop": {
+            "tasks": 14,
+            "query_successes": 1,
+            "false_stops": 13,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.5,
+            "mean_undos": 0.0
+          },
+          "no_revision": {
+            "tasks": 14,
+            "query_successes": 1,
+            "false_stops": 13,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.5,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 14,
+            "query_successes": 1,
+            "false_stops": 13,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.5,
+            "mean_undos": 0.0
+          },
+          "oracle_stop": {
+            "tasks": 14,
+            "query_successes": 1,
+            "false_stops": 0,
+            "budget_exhaustions": 13,
+            "mean_native_operations": 15.071428571428571,
+            "mean_undos": 7.428571428571429
+          },
+          "supplied_length": {
+            "tasks": 14,
+            "query_successes": 1,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.0,
+            "mean_undos": 0.0
+          }
+        },
+        "long_4": {
+          "learned_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.5,
+            "mean_undos": 0.0
+          },
+          "no_revision": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.5,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.5,
+            "mean_undos": 0.0
+          },
+          "oracle_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 16,
+            "mean_native_operations": 15.8125,
+            "mean_undos": 8.1875
+          },
+          "supplied_length": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.0,
+            "mean_undos": 0.0
+          }
+        },
+        "long_6": {
+          "learned_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.0625,
+            "mean_undos": 0.0
+          },
+          "no_revision": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.0625,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.0625,
+            "mean_undos": 0.0
+          },
+          "oracle_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 16,
+            "mean_native_operations": 15.6875,
+            "mean_undos": 8.3125
+          },
+          "supplied_length": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 6.0,
+            "mean_undos": 0.0
+          }
+        }
+      },
+      "balanced_without_known_shortcut": {
+        "learned_stop": {
+          "cases": 9,
+          "successes": 0
+        },
+        "no_revision": {
+          "cases": 9,
+          "successes": 0
+        },
+        "reset_memory": {
+          "cases": 9,
+          "successes": 0
+        },
+        "oracle_stop": {
+          "cases": 9,
+          "successes": 0
+        },
+        "supplied_length": {
+          "cases": 9,
+          "successes": 0
+        }
+      },
+      "training": {
+        "seconds": 14.017189082689583,
+        "updates": 2000,
+        "episodes": 32000,
+        "statistics": {
+          "policy_calls": 0,
+          "policy_choices": 0,
+          "rejected_policy_choices": 0,
+          "native_commits": 86020,
+          "undo_commits": 0,
+          "expert_behavior_choices": 118020,
+          "states": 118020,
+          "stop_labels": 32000,
+          "undo_labels": 0,
+          "max_computed_depth": 3,
+          "fingerprint_cache_hits": 117993,
+          "fingerprint_cache_misses": 27,
+          "terminated_episodes": 32000,
+          "exhausted_episodes": 0
+        },
+        "loss_curve": [
+          {
+            "update": 0,
+            "loss": 2.893037796020508,
+            "seconds": 0.011282832827419043
+          },
+          {
+            "update": 200,
+            "loss": 0.8235060572624207,
+            "seconds": 1.4847812908701599
+          },
+          {
+            "update": 400,
+            "loss": 0.7341548800468445,
+            "seconds": 2.8419762500561774
+          },
+          {
+            "update": 600,
+            "loss": 0.6942771077156067,
+            "seconds": 4.228487707674503
+          },
+          {
+            "update": 800,
+            "loss": 0.5360154509544373,
+            "seconds": 5.703822082839906
+          },
+          {
+            "update": 1000,
+            "loss": 0.6245453357696533,
+            "seconds": 7.067351665813476
+          },
+          {
+            "update": 1200,
+            "loss": 0.5475557446479797,
+            "seconds": 8.429262165911496
+          },
+          {
+            "update": 1400,
+            "loss": 0.5371114611625671,
+            "seconds": 9.79599883267656
+          },
+          {
+            "update": 1600,
+            "loss": 0.5990482568740845,
+            "seconds": 11.258701124694198
+          },
+          {
+            "update": 1800,
+            "loss": 0.5180416107177734,
+            "seconds": 12.626228249631822
+          },
+          {
+            "update": 1999,
+            "loss": 0.4644395411014557,
+            "seconds": 14.016129707917571
+          }
+        ],
+        "optimizer": "Adam .001",
+        "scope": "Updates, task episodes, input coordinates, shape and loss match. Active labels and collection cost vary and are counted. No claim of equal total FLOPs or expert information."
+      },
+      "complete_sha256": "eb48fd29f57cd5f43b6c3cc5b9f681ac7428505b9803e0970a8e193dbace8bcc"
+    },
+    {
+      "actor": {
+        "id": "random-state_only-101",
+        "curriculum": "random",
+        "seed": 101,
+        "recurrent": false
+      },
+      "summary": {
+        "iid": {
+          "learned_stop": {
+            "tasks": 110,
+            "query_successes": 32,
+            "false_stops": 55,
+            "budget_exhaustions": 23,
+            "mean_native_operations": 5.581818181818182,
+            "mean_undos": 2.809090909090909
+          },
+          "no_revision": {
+            "tasks": 110,
+            "query_successes": 31,
+            "false_stops": 79,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.8454545454545452,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 110,
+            "query_successes": 32,
+            "false_stops": 55,
+            "budget_exhaustions": 23,
+            "mean_native_operations": 5.581818181818182,
+            "mean_undos": 2.809090909090909
+          },
+          "oracle_stop": {
+            "tasks": 110,
+            "query_successes": 36,
+            "false_stops": 0,
+            "budget_exhaustions": 74,
+            "mean_native_operations": 10.154545454545454,
+            "mean_undos": 6.963636363636364
+          },
+          "supplied_length": {
+            "tasks": 110,
+            "query_successes": 33,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.690909090909091,
+            "mean_undos": 0.0
+          }
+        },
+        "combinations": {
+          "learned_stop": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 29,
+            "budget_exhaustions": 29,
+            "mean_native_operations": 9.206896551724139,
+            "mean_undos": 6.068965517241379
+          },
+          "no_revision": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 58,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 5.5,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 29,
+            "budget_exhaustions": 29,
+            "mean_native_operations": 9.206896551724139,
+            "mean_undos": 6.068965517241379
+          },
+          "oracle_stop": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 58,
+            "mean_native_operations": 13.724137931034482,
+            "mean_undos": 10.275862068965518
+          },
+          "supplied_length": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.896551724137931,
+            "mean_undos": 0.0
+          }
+        },
+        "balanced": {
+          "learned_stop": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 11,
+            "budget_exhaustions": 3,
+            "mean_native_operations": 7.357142857142857,
+            "mean_undos": 3.7857142857142856
+          },
+          "no_revision": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 14,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.571428571428571,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 11,
+            "budget_exhaustions": 3,
+            "mean_native_operations": 7.357142857142857,
+            "mean_undos": 3.7857142857142856
+          },
+          "oracle_stop": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 14,
+            "mean_native_operations": 13.857142857142858,
+            "mean_undos": 10.142857142857142
+          },
+          "supplied_length": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.0,
+            "mean_undos": 0.0
+          }
+        },
+        "long_4": {
+          "learned_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 9,
+            "budget_exhaustions": 7,
+            "mean_native_operations": 8.3125,
+            "mean_undos": 5.0
+          },
+          "no_revision": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.9375,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 9,
+            "budget_exhaustions": 7,
+            "mean_native_operations": 8.3125,
+            "mean_undos": 5.0
+          },
+          "oracle_stop": {
+            "tasks": 16,
+            "query_successes": 1,
+            "false_stops": 0,
+            "budget_exhaustions": 15,
+            "mean_native_operations": 13.25,
+            "mean_undos": 9.625
+          },
+          "supplied_length": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.0,
+            "mean_undos": 0.0
+          }
+        },
+        "long_6": {
+          "learned_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 13,
+            "budget_exhaustions": 3,
+            "mean_native_operations": 5.1875,
+            "mean_undos": 2.25
+          },
+          "no_revision": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.5,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 13,
+            "budget_exhaustions": 3,
+            "mean_native_operations": 5.1875,
+            "mean_undos": 2.25
+          },
+          "oracle_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 16,
+            "mean_native_operations": 13.9375,
+            "mean_undos": 10.0625
+          },
+          "supplied_length": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 6.0,
+            "mean_undos": 0.0
+          }
+        }
+      },
+      "balanced_without_known_shortcut": {
+        "learned_stop": {
+          "cases": 9,
+          "successes": 0
+        },
+        "no_revision": {
+          "cases": 9,
+          "successes": 0
+        },
+        "reset_memory": {
+          "cases": 9,
+          "successes": 0
+        },
+        "oracle_stop": {
+          "cases": 9,
+          "successes": 0
+        },
+        "supplied_length": {
+          "cases": 9,
+          "successes": 0
+        }
+      },
+      "training": {
+        "seconds": 19.10010429099202,
+        "updates": 2000,
+        "episodes": 32000,
+        "statistics": {
+          "policy_calls": 0,
+          "policy_choices": 0,
+          "rejected_policy_choices": 0,
+          "native_commits": 116347,
+          "undo_commits": 30327,
+          "expert_behavior_choices": 118020,
+          "states": 148347,
+          "stop_labels": 32000,
+          "undo_labels": 30327,
+          "max_computed_depth": 3,
+          "fingerprint_cache_hits": 784781,
+          "fingerprint_cache_misses": 565,
+          "terminated_episodes": 32000,
+          "exhausted_episodes": 0
+        },
+        "loss_curve": [
+          {
+            "update": 0,
+            "loss": 2.893575668334961,
+            "seconds": 0.013692415785044432
+          },
+          {
+            "update": 200,
+            "loss": 0.897935688495636,
+            "seconds": 1.9120661248452961
+          },
+          {
+            "update": 400,
+            "loss": 0.8471274375915527,
+            "seconds": 3.920480083208531
+          },
+          {
+            "update": 600,
+            "loss": 0.8321393132209778,
+            "seconds": 5.9075714577920735
+          },
+          {
+            "update": 800,
+            "loss": 0.6917919516563416,
+            "seconds": 7.815037291031331
+          },
+          {
+            "update": 1000,
+            "loss": 0.6729575395584106,
+            "seconds": 9.709697290789336
+          },
+          {
+            "update": 1200,
+            "loss": 0.7111658453941345,
+            "seconds": 11.59215616621077
+          },
+          {
+            "update": 1400,
+            "loss": 0.7289436459541321,
+            "seconds": 13.508548166137189
+          },
+          {
+            "update": 1600,
+            "loss": 0.5747186541557312,
+            "seconds": 15.364599124994129
+          },
+          {
+            "update": 1800,
+            "loss": 0.7201693654060364,
+            "seconds": 17.221980665810406
+          },
+          {
+            "update": 1999,
+            "loss": 0.5055541396141052,
+            "seconds": 19.098581416066736
+          }
+        ],
+        "optimizer": "Adam .001",
+        "scope": "Updates, task episodes, input coordinates, shape and loss match. Active labels and collection cost vary and are counted. No claim of equal total FLOPs or expert information."
+      },
+      "complete_sha256": "3e3ac86e48f47716add594eb469ee1e547f85bbb0a0ffd353a61542c38b92ae1"
+    },
+    {
+      "actor": {
+        "id": "on_policy-state_only-101",
+        "curriculum": "on_policy",
+        "seed": 101,
+        "recurrent": false
+      },
+      "summary": {
+        "iid": {
+          "learned_stop": {
+            "tasks": 110,
+            "query_successes": 23,
+            "false_stops": 2,
+            "budget_exhaustions": 85,
+            "mean_native_operations": 10.218181818181819,
+            "mean_undos": 9.027272727272727
+          },
+          "no_revision": {
+            "tasks": 110,
+            "query_successes": 27,
+            "false_stops": 83,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.181818181818182,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 110,
+            "query_successes": 23,
+            "false_stops": 2,
+            "budget_exhaustions": 85,
+            "mean_native_operations": 10.218181818181819,
+            "mean_undos": 9.027272727272727
+          },
+          "oracle_stop": {
+            "tasks": 110,
+            "query_successes": 23,
+            "false_stops": 0,
+            "budget_exhaustions": 87,
+            "mean_native_operations": 10.409090909090908,
+            "mean_undos": 9.227272727272727
+          },
+          "supplied_length": {
+            "tasks": 110,
+            "query_successes": 28,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.690909090909091,
+            "mean_undos": 0.0
+          }
+        },
+        "combinations": {
+          "learned_stop": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 6,
+            "budget_exhaustions": 52,
+            "mean_native_operations": 11.344827586206897,
+            "mean_undos": 10.39655172413793
+          },
+          "no_revision": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 58,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 5.706896551724138,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 6,
+            "budget_exhaustions": 52,
+            "mean_native_operations": 11.344827586206897,
+            "mean_undos": 10.39655172413793
+          },
+          "oracle_stop": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 58,
+            "mean_native_operations": 12.413793103448276,
+            "mean_undos": 11.586206896551724
+          },
+          "supplied_length": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.896551724137931,
+            "mean_undos": 0.0
+          }
+        },
+        "balanced": {
+          "learned_stop": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 1,
+            "budget_exhaustions": 13,
+            "mean_native_operations": 11.928571428571429,
+            "mean_undos": 10.571428571428571
+          },
+          "no_revision": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 14,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.5,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 1,
+            "budget_exhaustions": 13,
+            "mean_native_operations": 11.928571428571429,
+            "mean_undos": 10.571428571428571
+          },
+          "oracle_stop": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 14,
+            "mean_native_operations": 12.642857142857142,
+            "mean_undos": 11.357142857142858
+          },
+          "supplied_length": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.0,
+            "mean_undos": 0.0
+          }
+        },
+        "long_4": {
+          "learned_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 1,
+            "budget_exhaustions": 15,
+            "mean_native_operations": 12.125,
+            "mean_undos": 10.625
+          },
+          "no_revision": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 5.25,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 1,
+            "budget_exhaustions": 15,
+            "mean_native_operations": 12.125,
+            "mean_undos": 10.625
+          },
+          "oracle_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 16,
+            "mean_native_operations": 12.75,
+            "mean_undos": 11.25
+          },
+          "supplied_length": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.0,
+            "mean_undos": 0.0
+          }
+        },
+        "long_6": {
+          "learned_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 2,
+            "budget_exhaustions": 14,
+            "mean_native_operations": 11.1875,
+            "mean_undos": 10.375
+          },
+          "no_revision": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.125,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 2,
+            "budget_exhaustions": 14,
+            "mean_native_operations": 11.1875,
+            "mean_undos": 10.375
+          },
+          "oracle_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 16,
+            "mean_native_operations": 12.375,
+            "mean_undos": 11.625
+          },
+          "supplied_length": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 6.0,
+            "mean_undos": 0.0
+          }
+        }
+      },
+      "balanced_without_known_shortcut": {
+        "learned_stop": {
+          "cases": 9,
+          "successes": 0
+        },
+        "no_revision": {
+          "cases": 9,
+          "successes": 0
+        },
+        "reset_memory": {
+          "cases": 9,
+          "successes": 0
+        },
+        "oracle_stop": {
+          "cases": 9,
+          "successes": 0
+        },
+        "supplied_length": {
+          "cases": 9,
+          "successes": 0
+        }
+      },
+      "training": {
+        "seconds": 151.36439937492833,
+        "updates": 2000,
+        "episodes": 32000,
+        "statistics": {
+          "policy_calls": 207810,
+          "policy_choices": 104190,
+          "rejected_policy_choices": 635,
+          "native_commits": 128197,
+          "undo_commits": 52180,
+          "expert_behavior_choices": 104255,
+          "states": 207810,
+          "stop_labels": 24929,
+          "undo_labels": 45184,
+          "max_computed_depth": 3,
+          "fingerprint_cache_hits": 267301,
+          "fingerprint_cache_misses": 128,
+          "terminated_episodes": 27433,
+          "exhausted_episodes": 4567
+        },
+        "loss_curve": [
+          {
+            "update": 0,
+            "loss": 2.754035472869873,
+            "seconds": 0.040193125139921904
+          },
+          {
+            "update": 200,
+            "loss": 1.3185237646102905,
+            "seconds": 15.337372167035937
+          },
+          {
+            "update": 400,
+            "loss": 1.3803719282150269,
+            "seconds": 31.08021999988705
+          },
+          {
+            "update": 600,
+            "loss": 1.1333284378051758,
+            "seconds": 47.27570916712284
+          },
+          {
+            "update": 800,
+            "loss": 1.0518920421600342,
+            "seconds": 63.76446041697636
+          },
+          {
+            "update": 1000,
+            "loss": 1.1088409423828125,
+            "seconds": 78.8334574168548
+          },
+          {
+            "update": 1200,
+            "loss": 1.0771385431289673,
+            "seconds": 93.68098474992439
+          },
+          {
+            "update": 1400,
+            "loss": 1.0563030242919922,
+            "seconds": 108.27669958397746
+          },
+          {
+            "update": 1600,
+            "loss": 1.015944480895996,
+            "seconds": 122.96691091684625
+          },
+          {
+            "update": 1800,
+            "loss": 0.9312623739242554,
+            "seconds": 137.30190112488344
+          },
+          {
+            "update": 1999,
+            "loss": 0.8109673857688904,
+            "seconds": 151.36317166686058
+          }
+        ],
+        "optimizer": "Adam .001",
+        "scope": "Updates, task episodes, input coordinates, shape and loss match. Active labels and collection cost vary and are counted. No claim of equal total FLOPs or expert information."
+      },
+      "complete_sha256": "017914f4cf1e06ec6d03412ac5d5c3d3d29576444833272953552e9ddc5c3db1"
+    },
+    {
+      "actor": {
+        "id": "clean-recurrent-202",
+        "curriculum": "clean",
+        "seed": 202,
+        "recurrent": true
+      },
+      "summary": {
+        "iid": {
+          "learned_stop": {
+            "tasks": 110,
+            "query_successes": 36,
+            "false_stops": 74,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.1636363636363636,
+            "mean_undos": 0.0
+          },
+          "no_revision": {
+            "tasks": 110,
+            "query_successes": 36,
+            "false_stops": 74,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.1636363636363636,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 110,
+            "query_successes": 9,
+            "false_stops": 99,
+            "budget_exhaustions": 2,
+            "mean_native_operations": 7.536363636363636,
+            "mean_undos": 0.14545454545454545
+          },
+          "oracle_stop": {
+            "tasks": 110,
+            "query_successes": 38,
+            "false_stops": 0,
+            "budget_exhaustions": 72,
+            "mean_native_operations": 11.336363636363636,
+            "mean_undos": 5.263636363636364
+          },
+          "supplied_length": {
+            "tasks": 110,
+            "query_successes": 38,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.690909090909091,
+            "mean_undos": 0.0
+          }
+        },
+        "combinations": {
+          "learned_stop": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 58,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.810344827586207,
+            "mean_undos": 0.0
+          },
+          "no_revision": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 58,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.810344827586207,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 57,
+            "budget_exhaustions": 1,
+            "mean_native_operations": 8.0,
+            "mean_undos": 0.13793103448275862
+          },
+          "oracle_stop": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 58,
+            "mean_native_operations": 16.0,
+            "mean_undos": 8.0
+          },
+          "supplied_length": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.896551724137931,
+            "mean_undos": 0.0
+          }
+        },
+        "balanced": {
+          "learned_stop": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 14,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.357142857142857,
+            "mean_undos": 0.0
+          },
+          "no_revision": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 14,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.357142857142857,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 14,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 8.0,
+            "mean_undos": 0.0
+          },
+          "oracle_stop": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 14,
+            "mean_native_operations": 16.0,
+            "mean_undos": 8.0
+          },
+          "supplied_length": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.0,
+            "mean_undos": 0.0
+          }
+        },
+        "long_4": {
+          "learned_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.5625,
+            "mean_undos": 0.0
+          },
+          "no_revision": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.5625,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 8.4375,
+            "mean_undos": 0.4375
+          },
+          "oracle_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 16,
+            "mean_native_operations": 15.8125,
+            "mean_undos": 8.1875
+          },
+          "supplied_length": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.0,
+            "mean_undos": 0.0
+          }
+        },
+        "long_6": {
+          "learned_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.9375,
+            "mean_undos": 0.0
+          },
+          "no_revision": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.9375,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 15,
+            "budget_exhaustions": 1,
+            "mean_native_operations": 8.25,
+            "mean_undos": 0.5
+          },
+          "oracle_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 16,
+            "mean_native_operations": 15.875,
+            "mean_undos": 8.125
+          },
+          "supplied_length": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 6.0,
+            "mean_undos": 0.0
+          }
+        }
+      },
+      "balanced_without_known_shortcut": {
+        "learned_stop": {
+          "cases": 9,
+          "successes": 0
+        },
+        "no_revision": {
+          "cases": 9,
+          "successes": 0
+        },
+        "reset_memory": {
+          "cases": 9,
+          "successes": 0
+        },
+        "oracle_stop": {
+          "cases": 9,
+          "successes": 0
+        },
+        "supplied_length": {
+          "cases": 9,
+          "successes": 0
+        }
+      },
+      "training": {
+        "seconds": 16.139010916929692,
+        "updates": 2000,
+        "episodes": 32000,
+        "statistics": {
+          "policy_calls": 0,
+          "policy_choices": 0,
+          "rejected_policy_choices": 0,
+          "native_commits": 86194,
+          "undo_commits": 0,
+          "expert_behavior_choices": 118194,
+          "states": 118194,
+          "stop_labels": 32000,
+          "undo_labels": 0,
+          "max_computed_depth": 3,
+          "fingerprint_cache_hits": 118173,
+          "fingerprint_cache_misses": 21,
+          "terminated_episodes": 32000,
+          "exhausted_episodes": 0
+        },
+        "loss_curve": [
+          {
+            "update": 0,
+            "loss": 2.953409194946289,
+            "seconds": 0.012150666676461697
+          },
+          {
+            "update": 200,
+            "loss": 0.7278757691383362,
+            "seconds": 1.6162915830500424
+          },
+          {
+            "update": 400,
+            "loss": 0.5906842350959778,
+            "seconds": 3.2556474576704204
+          },
+          {
+            "update": 600,
+            "loss": 0.5720614790916443,
+            "seconds": 4.850927082821727
+          },
+          {
+            "update": 800,
+            "loss": 0.5088274478912354,
+            "seconds": 6.466487332712859
+          },
+          {
+            "update": 1000,
+            "loss": 0.38113242387771606,
+            "seconds": 8.0667395000346
+          },
+          {
+            "update": 1200,
+            "loss": 0.4983200430870056,
+            "seconds": 9.666437916923314
+          },
+          {
+            "update": 1400,
+            "loss": 0.3625788390636444,
+            "seconds": 11.293176874984056
+          },
+          {
+            "update": 1600,
+            "loss": 0.39448022842407227,
+            "seconds": 12.930392457637936
+          },
+          {
+            "update": 1800,
+            "loss": 0.3672921359539032,
+            "seconds": 14.540862957946956
+          },
+          {
+            "update": 1999,
+            "loss": 0.3880147635936737,
+            "seconds": 16.13765462487936
+          }
+        ],
+        "optimizer": "Adam .001",
+        "scope": "Updates, task episodes, input coordinates, shape and loss match. Active labels and collection cost vary and are counted. No claim of equal total FLOPs or expert information."
+      },
+      "complete_sha256": "ef58e40a4a2a537fdceb3eb4b61f9b0949f424754530656a397df91e0f2f5be9"
+    },
+    {
+      "actor": {
+        "id": "random-recurrent-202",
+        "curriculum": "random",
+        "seed": 202,
+        "recurrent": true
+      },
+      "summary": {
+        "iid": {
+          "learned_stop": {
+            "tasks": 110,
+            "query_successes": 39,
+            "false_stops": 32,
+            "budget_exhaustions": 39,
+            "mean_native_operations": 6.3,
+            "mean_undos": 4.081818181818182
+          },
+          "no_revision": {
+            "tasks": 110,
+            "query_successes": 38,
+            "false_stops": 72,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.7181818181818183,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 110,
+            "query_successes": 12,
+            "false_stops": 29,
+            "budget_exhaustions": 69,
+            "mean_native_operations": 11.381818181818181,
+            "mean_undos": 5.954545454545454
+          },
+          "oracle_stop": {
+            "tasks": 110,
+            "query_successes": 41,
+            "false_stops": 0,
+            "budget_exhaustions": 69,
+            "mean_native_operations": 9.063636363636364,
+            "mean_undos": 6.972727272727273
+          },
+          "supplied_length": {
+            "tasks": 110,
+            "query_successes": 40,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.690909090909091,
+            "mean_undos": 0.0
+          }
+        },
+        "combinations": {
+          "learned_stop": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 17,
+            "budget_exhaustions": 41,
+            "mean_native_operations": 9.862068965517242,
+            "mean_undos": 8.327586206896552
+          },
+          "no_revision": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 58,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 5.603448275862069,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 9,
+            "budget_exhaustions": 49,
+            "mean_native_operations": 13.96551724137931,
+            "mean_undos": 8.172413793103448
+          },
+          "oracle_stop": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 58,
+            "mean_native_operations": 12.672413793103448,
+            "mean_undos": 11.327586206896552
+          },
+          "supplied_length": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.896551724137931,
+            "mean_undos": 0.0
+          }
+        },
+        "balanced": {
+          "learned_stop": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 8,
+            "budget_exhaustions": 6,
+            "mean_native_operations": 7.142857142857143,
+            "mean_undos": 5.285714285714286
+          },
+          "no_revision": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 14,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.571428571428571,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 5,
+            "budget_exhaustions": 9,
+            "mean_native_operations": 12.857142857142858,
+            "mean_undos": 5.571428571428571
+          },
+          "oracle_stop": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 14,
+            "mean_native_operations": 12.714285714285714,
+            "mean_undos": 11.285714285714286
+          },
+          "supplied_length": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.0,
+            "mean_undos": 0.0
+          }
+        },
+        "long_4": {
+          "learned_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 6,
+            "budget_exhaustions": 10,
+            "mean_native_operations": 9.25,
+            "mean_undos": 6.875
+          },
+          "no_revision": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 5.1875,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 3,
+            "budget_exhaustions": 13,
+            "mean_native_operations": 13.5,
+            "mean_undos": 7.625
+          },
+          "oracle_stop": {
+            "tasks": 16,
+            "query_successes": 1,
+            "false_stops": 0,
+            "budget_exhaustions": 15,
+            "mean_native_operations": 12.75,
+            "mean_undos": 10.625
+          },
+          "supplied_length": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.0,
+            "mean_undos": 0.0
+          }
+        },
+        "long_6": {
+          "learned_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 11,
+            "budget_exhaustions": 5,
+            "mean_native_operations": 6.125,
+            "mean_undos": 3.4375
+          },
+          "no_revision": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.4375,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 7,
+            "budget_exhaustions": 9,
+            "mean_native_operations": 10.6875,
+            "mean_undos": 5.5625
+          },
+          "oracle_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 16,
+            "mean_native_operations": 13.1875,
+            "mean_undos": 10.8125
+          },
+          "supplied_length": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 6.0,
+            "mean_undos": 0.0
+          }
+        }
+      },
+      "balanced_without_known_shortcut": {
+        "learned_stop": {
+          "cases": 9,
+          "successes": 0
+        },
+        "no_revision": {
+          "cases": 9,
+          "successes": 0
+        },
+        "reset_memory": {
+          "cases": 9,
+          "successes": 0
+        },
+        "oracle_stop": {
+          "cases": 9,
+          "successes": 0
+        },
+        "supplied_length": {
+          "cases": 9,
+          "successes": 0
+        }
+      },
+      "training": {
+        "seconds": 21.91800070879981,
+        "updates": 2000,
+        "episodes": 32000,
+        "statistics": {
+          "policy_calls": 0,
+          "policy_choices": 0,
+          "rejected_policy_choices": 0,
+          "native_commits": 116389,
+          "undo_commits": 30195,
+          "expert_behavior_choices": 118194,
+          "states": 148389,
+          "stop_labels": 32000,
+          "undo_labels": 30195,
+          "max_computed_depth": 3,
+          "fingerprint_cache_hits": 781858,
+          "fingerprint_cache_misses": 558,
+          "terminated_episodes": 32000,
+          "exhausted_episodes": 0
+        },
+        "loss_curve": [
+          {
+            "update": 0,
+            "loss": 2.9485068321228027,
+            "seconds": 0.014484874904155731
+          },
+          {
+            "update": 200,
+            "loss": 0.8605244159698486,
+            "seconds": 2.1749635417945683
+          },
+          {
+            "update": 400,
+            "loss": 0.7484164237976074,
+            "seconds": 4.332663124892861
+          },
+          {
+            "update": 600,
+            "loss": 0.6251164674758911,
+            "seconds": 6.517351208720356
+          },
+          {
+            "update": 800,
+            "loss": 0.5825966000556946,
+            "seconds": 8.822883208747953
+          },
+          {
+            "update": 1000,
+            "loss": 0.4975450336933136,
+            "seconds": 11.024150416720659
+          },
+          {
+            "update": 1200,
+            "loss": 0.5417456030845642,
+            "seconds": 13.158638250082731
+          },
+          {
+            "update": 1400,
+            "loss": 0.49313080310821533,
+            "seconds": 15.310098916757852
+          },
+          {
+            "update": 1600,
+            "loss": 0.44875216484069824,
+            "seconds": 17.458781541790813
+          },
+          {
+            "update": 1800,
+            "loss": 0.4313019812107086,
+            "seconds": 19.713375417049974
+          },
+          {
+            "update": 1999,
+            "loss": 0.5221034288406372,
+            "seconds": 21.916354875080287
+          }
+        ],
+        "optimizer": "Adam .001",
+        "scope": "Updates, task episodes, input coordinates, shape and loss match. Active labels and collection cost vary and are counted. No claim of equal total FLOPs or expert information."
+      },
+      "complete_sha256": "c6f0f66822dd7e910b7425be9b50233f72cad29b5b91e5ea1dc96ee4a8cd1b4b"
+    },
+    {
+      "actor": {
+        "id": "on_policy-recurrent-202",
+        "curriculum": "on_policy",
+        "seed": 202,
+        "recurrent": true
+      },
+      "summary": {
+        "iid": {
+          "learned_stop": {
+            "tasks": 110,
+            "query_successes": 55,
+            "false_stops": 25,
+            "budget_exhaustions": 30,
+            "mean_native_operations": 5.927272727272728,
+            "mean_undos": 3.9454545454545453
+          },
+          "no_revision": {
+            "tasks": 110,
+            "query_successes": 36,
+            "false_stops": 74,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.7181818181818183,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 110,
+            "query_successes": 22,
+            "false_stops": 10,
+            "budget_exhaustions": 78,
+            "mean_native_operations": 9.736363636363636,
+            "mean_undos": 7.890909090909091
+          },
+          "oracle_stop": {
+            "tasks": 110,
+            "query_successes": 56,
+            "false_stops": 0,
+            "budget_exhaustions": 54,
+            "mean_native_operations": 8.00909090909091,
+            "mean_undos": 6.363636363636363
+          },
+          "supplied_length": {
+            "tasks": 110,
+            "query_successes": 37,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.690909090909091,
+            "mean_undos": 0.0
+          }
+        },
+        "combinations": {
+          "learned_stop": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 13,
+            "budget_exhaustions": 45,
+            "mean_native_operations": 10.46551724137931,
+            "mean_undos": 9.689655172413794
+          },
+          "no_revision": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 58,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 5.706896551724138,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 10,
+            "budget_exhaustions": 48,
+            "mean_native_operations": 11.224137931034482,
+            "mean_undos": 9.155172413793103
+          },
+          "oracle_stop": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 58,
+            "mean_native_operations": 12.137931034482758,
+            "mean_undos": 11.862068965517242
+          },
+          "supplied_length": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.896551724137931,
+            "mean_undos": 0.0
+          }
+        },
+        "balanced": {
+          "learned_stop": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 5,
+            "budget_exhaustions": 9,
+            "mean_native_operations": 9.642857142857142,
+            "mean_undos": 7.428571428571429
+          },
+          "no_revision": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 14,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.9285714285714284,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 1,
+            "budget_exhaustions": 13,
+            "mean_native_operations": 11.714285714285714,
+            "mean_undos": 10.714285714285714
+          },
+          "oracle_stop": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 14,
+            "mean_native_operations": 12.714285714285714,
+            "mean_undos": 11.285714285714286
+          },
+          "supplied_length": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.0,
+            "mean_undos": 0.0
+          }
+        },
+        "long_4": {
+          "learned_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 6,
+            "budget_exhaustions": 10,
+            "mean_native_operations": 9.5625,
+            "mean_undos": 8.0625
+          },
+          "no_revision": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 5.25,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 2,
+            "budget_exhaustions": 14,
+            "mean_native_operations": 12.0,
+            "mean_undos": 9.375
+          },
+          "oracle_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 16,
+            "mean_native_operations": 12.375,
+            "mean_undos": 11.625
+          },
+          "supplied_length": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.0,
+            "mean_undos": 0.0
+          }
+        },
+        "long_6": {
+          "learned_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 10,
+            "budget_exhaustions": 6,
+            "mean_native_operations": 6.6875,
+            "mean_undos": 4.8125
+          },
+          "no_revision": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.75,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 5,
+            "budget_exhaustions": 11,
+            "mean_native_operations": 9.8125,
+            "mean_undos": 7.4375
+          },
+          "oracle_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 16,
+            "mean_native_operations": 12.25,
+            "mean_undos": 11.75
+          },
+          "supplied_length": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 6.0,
+            "mean_undos": 0.0
+          }
+        }
+      },
+      "balanced_without_known_shortcut": {
+        "learned_stop": {
+          "cases": 9,
+          "successes": 0
+        },
+        "no_revision": {
+          "cases": 9,
+          "successes": 0
+        },
+        "reset_memory": {
+          "cases": 9,
+          "successes": 0
+        },
+        "oracle_stop": {
+          "cases": 9,
+          "successes": 0
+        },
+        "supplied_length": {
+          "cases": 9,
+          "successes": 0
+        }
+      },
+      "training": {
+        "seconds": 189.95463479217142,
+        "updates": 2000,
+        "episodes": 32000,
+        "statistics": {
+          "policy_calls": 188590,
+          "policy_choices": 94422,
+          "rejected_policy_choices": 353,
+          "native_commits": 119305,
+          "undo_commits": 40233,
+          "expert_behavior_choices": 94521,
+          "states": 188590,
+          "stop_labels": 26649,
+          "undo_labels": 37615,
+          "max_computed_depth": 3,
+          "fingerprint_cache_hits": 245584,
+          "fingerprint_cache_misses": 126,
+          "terminated_episodes": 29052,
+          "exhausted_episodes": 2948
+        },
+        "loss_curve": [
+          {
+            "update": 0,
+            "loss": 2.890103816986084,
+            "seconds": 0.09857416711747646
+          },
+          {
+            "update": 200,
+            "loss": 1.198293685913086,
+            "seconds": 16.766465333290398
+          },
+          {
+            "update": 400,
+            "loss": 1.1946505308151245,
+            "seconds": 45.07096904190257
+          },
+          {
+            "update": 600,
+            "loss": 1.0616180896759033,
+            "seconds": 72.67418987490237
+          },
+          {
+            "update": 800,
+            "loss": 1.1181150674819946,
+            "seconds": 89.6022062082775
+          },
+          {
+            "update": 1000,
+            "loss": 0.7493047714233398,
+            "seconds": 105.68876291718334
+          },
+          {
+            "update": 1200,
+            "loss": 0.8999783396720886,
+            "seconds": 120.99985375022516
+          },
+          {
+            "update": 1400,
+            "loss": 0.6512289047241211,
+            "seconds": 137.01938337506726
+          },
+          {
+            "update": 1600,
+            "loss": 0.7903605103492737,
+            "seconds": 152.28577670827508
+          },
+          {
+            "update": 1800,
+            "loss": 0.672825038433075,
+            "seconds": 170.0736600002274
+          },
+          {
+            "update": 1999,
+            "loss": 0.8103148341178894,
+            "seconds": 189.95345270819962
+          }
+        ],
+        "optimizer": "Adam .001",
+        "scope": "Updates, task episodes, input coordinates, shape and loss match. Active labels and collection cost vary and are counted. No claim of equal total FLOPs or expert information."
+      },
+      "complete_sha256": "6b89299831cfb12bc6b7bfa251128a93d4b98ec0a9cd680c6e0de3f5260ef82a"
+    },
+    {
+      "actor": {
+        "id": "clean-state_only-202",
+        "curriculum": "clean",
+        "seed": 202,
+        "recurrent": false
+      },
+      "summary": {
+        "iid": {
+          "learned_stop": {
+            "tasks": 110,
+            "query_successes": 34,
+            "false_stops": 76,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.618181818181818,
+            "mean_undos": 0.0
+          },
+          "no_revision": {
+            "tasks": 110,
+            "query_successes": 34,
+            "false_stops": 76,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.618181818181818,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 110,
+            "query_successes": 34,
+            "false_stops": 76,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.618181818181818,
+            "mean_undos": 0.0
+          },
+          "oracle_stop": {
+            "tasks": 110,
+            "query_successes": 36,
+            "false_stops": 0,
+            "budget_exhaustions": 74,
+            "mean_native_operations": 11.572727272727272,
+            "mean_undos": 5.381818181818182
+          },
+          "supplied_length": {
+            "tasks": 110,
+            "query_successes": 36,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.690909090909091,
+            "mean_undos": 0.0
+          }
+        },
+        "combinations": {
+          "learned_stop": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 58,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 5.379310344827586,
+            "mean_undos": 0.0
+          },
+          "no_revision": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 58,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 5.379310344827586,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 58,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 5.379310344827586,
+            "mean_undos": 0.0
+          },
+          "oracle_stop": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 58,
+            "mean_native_operations": 16.0,
+            "mean_undos": 8.0
+          },
+          "supplied_length": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.896551724137931,
+            "mean_undos": 0.0
+          }
+        },
+        "balanced": {
+          "learned_stop": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 14,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.9285714285714284,
+            "mean_undos": 0.0
+          },
+          "no_revision": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 14,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.9285714285714284,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 14,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.9285714285714284,
+            "mean_undos": 0.0
+          },
+          "oracle_stop": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 14,
+            "mean_native_operations": 16.0,
+            "mean_undos": 8.0
+          },
+          "supplied_length": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.0,
+            "mean_undos": 0.0
+          }
+        },
+        "long_4": {
+          "learned_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 5.125,
+            "mean_undos": 0.0
+          },
+          "no_revision": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 5.125,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 5.125,
+            "mean_undos": 0.0
+          },
+          "oracle_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 16,
+            "mean_native_operations": 16.0,
+            "mean_undos": 8.0
+          },
+          "supplied_length": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.0,
+            "mean_undos": 0.0
+          }
+        },
+        "long_6": {
+          "learned_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.5625,
+            "mean_undos": 0.0
+          },
+          "no_revision": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.5625,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.5625,
+            "mean_undos": 0.0
+          },
+          "oracle_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 16,
+            "mean_native_operations": 16.0,
+            "mean_undos": 8.0
+          },
+          "supplied_length": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 6.0,
+            "mean_undos": 0.0
+          }
+        }
+      },
+      "balanced_without_known_shortcut": {
+        "learned_stop": {
+          "cases": 9,
+          "successes": 0
+        },
+        "no_revision": {
+          "cases": 9,
+          "successes": 0
+        },
+        "reset_memory": {
+          "cases": 9,
+          "successes": 0
+        },
+        "oracle_stop": {
+          "cases": 9,
+          "successes": 0
+        },
+        "supplied_length": {
+          "cases": 9,
+          "successes": 0
+        }
+      },
+      "training": {
+        "seconds": 16.286335207987577,
+        "updates": 2000,
+        "episodes": 32000,
+        "statistics": {
+          "policy_calls": 0,
+          "policy_choices": 0,
+          "rejected_policy_choices": 0,
+          "native_commits": 86194,
+          "undo_commits": 0,
+          "expert_behavior_choices": 118194,
+          "states": 118194,
+          "stop_labels": 32000,
+          "undo_labels": 0,
+          "max_computed_depth": 3,
+          "fingerprint_cache_hits": 118173,
+          "fingerprint_cache_misses": 21,
+          "terminated_episodes": 32000,
+          "exhausted_episodes": 0
+        },
+        "loss_curve": [
+          {
+            "update": 0,
+            "loss": 2.9326767921447754,
+            "seconds": 0.010092792101204395
+          },
+          {
+            "update": 200,
+            "loss": 0.7257305383682251,
+            "seconds": 1.6556860832497478
+          },
+          {
+            "update": 400,
+            "loss": 0.6374038457870483,
+            "seconds": 3.285524624865502
+          },
+          {
+            "update": 600,
+            "loss": 0.6697688698768616,
+            "seconds": 4.9056882918812335
+          },
+          {
+            "update": 800,
+            "loss": 0.5396726131439209,
+            "seconds": 6.507861916907132
+          },
+          {
+            "update": 1000,
+            "loss": 0.47746434807777405,
+            "seconds": 8.160626458004117
+          },
+          {
+            "update": 1200,
+            "loss": 0.5877786874771118,
+            "seconds": 9.773934833239764
+          },
+          {
+            "update": 1400,
+            "loss": 0.47619250416755676,
+            "seconds": 11.381087916903198
+          },
+          {
+            "update": 1600,
+            "loss": 0.5202913880348206,
+            "seconds": 13.02674233308062
+          },
+          {
+            "update": 1800,
+            "loss": 0.4603523313999176,
+            "seconds": 14.657852250151336
+          },
+          {
+            "update": 1999,
+            "loss": 0.519066572189331,
+            "seconds": 16.285192917101085
+          }
+        ],
+        "optimizer": "Adam .001",
+        "scope": "Updates, task episodes, input coordinates, shape and loss match. Active labels and collection cost vary and are counted. No claim of equal total FLOPs or expert information."
+      },
+      "complete_sha256": "c4f29d61958ff6a6fc4975d93ce1bd402014c3af740ca45d86d206fc3b099c16"
+    },
+    {
+      "actor": {
+        "id": "random-state_only-202",
+        "curriculum": "random",
+        "seed": 202,
+        "recurrent": false
+      },
+      "summary": {
+        "iid": {
+          "learned_stop": {
+            "tasks": 110,
+            "query_successes": 36,
+            "false_stops": 52,
+            "budget_exhaustions": 22,
+            "mean_native_operations": 5.3090909090909095,
+            "mean_undos": 2.5545454545454547
+          },
+          "no_revision": {
+            "tasks": 110,
+            "query_successes": 36,
+            "false_stops": 74,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.590909090909091,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 110,
+            "query_successes": 36,
+            "false_stops": 52,
+            "budget_exhaustions": 22,
+            "mean_native_operations": 5.3090909090909095,
+            "mean_undos": 2.5545454545454547
+          },
+          "oracle_stop": {
+            "tasks": 110,
+            "query_successes": 39,
+            "false_stops": 0,
+            "budget_exhaustions": 71,
+            "mean_native_operations": 9.918181818181818,
+            "mean_undos": 6.5
+          },
+          "supplied_length": {
+            "tasks": 110,
+            "query_successes": 38,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.690909090909091,
+            "mean_undos": 0.0
+          }
+        },
+        "combinations": {
+          "learned_stop": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 30,
+            "budget_exhaustions": 28,
+            "mean_native_operations": 8.827586206896552,
+            "mean_undos": 5.724137931034483
+          },
+          "no_revision": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 58,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 5.206896551724138,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 30,
+            "budget_exhaustions": 28,
+            "mean_native_operations": 8.827586206896552,
+            "mean_undos": 5.724137931034483
+          },
+          "oracle_stop": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 58,
+            "mean_native_operations": 13.793103448275861,
+            "mean_undos": 10.206896551724139
+          },
+          "supplied_length": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.896551724137931,
+            "mean_undos": 0.0
+          }
+        },
+        "balanced": {
+          "learned_stop": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 11,
+            "budget_exhaustions": 3,
+            "mean_native_operations": 6.714285714285714,
+            "mean_undos": 2.857142857142857
+          },
+          "no_revision": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 14,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.5,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 11,
+            "budget_exhaustions": 3,
+            "mean_native_operations": 6.714285714285714,
+            "mean_undos": 2.857142857142857
+          },
+          "oracle_stop": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 14,
+            "mean_native_operations": 14.5,
+            "mean_undos": 9.5
+          },
+          "supplied_length": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.0,
+            "mean_undos": 0.0
+          }
+        },
+        "long_4": {
+          "learned_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 10,
+            "budget_exhaustions": 6,
+            "mean_native_operations": 7.375,
+            "mean_undos": 4.25
+          },
+          "no_revision": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 5.1875,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 10,
+            "budget_exhaustions": 6,
+            "mean_native_operations": 7.375,
+            "mean_undos": 4.25
+          },
+          "oracle_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 16,
+            "mean_native_operations": 13.9375,
+            "mean_undos": 10.0625
+          },
+          "supplied_length": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.0,
+            "mean_undos": 0.0
+          }
+        },
+        "long_6": {
+          "learned_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 13,
+            "budget_exhaustions": 3,
+            "mean_native_operations": 4.8125,
+            "mean_undos": 2.0625
+          },
+          "no_revision": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.375,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 13,
+            "budget_exhaustions": 3,
+            "mean_native_operations": 4.8125,
+            "mean_undos": 2.0625
+          },
+          "oracle_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 16,
+            "mean_native_operations": 14.0,
+            "mean_undos": 10.0
+          },
+          "supplied_length": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 6.0,
+            "mean_undos": 0.0
+          }
+        }
+      },
+      "balanced_without_known_shortcut": {
+        "learned_stop": {
+          "cases": 9,
+          "successes": 0
+        },
+        "no_revision": {
+          "cases": 9,
+          "successes": 0
+        },
+        "reset_memory": {
+          "cases": 9,
+          "successes": 0
+        },
+        "oracle_stop": {
+          "cases": 9,
+          "successes": 0
+        },
+        "supplied_length": {
+          "cases": 9,
+          "successes": 0
+        }
+      },
+      "training": {
+        "seconds": 20.199741208925843,
+        "updates": 2000,
+        "episodes": 32000,
+        "statistics": {
+          "policy_calls": 0,
+          "policy_choices": 0,
+          "rejected_policy_choices": 0,
+          "native_commits": 116389,
+          "undo_commits": 30195,
+          "expert_behavior_choices": 118194,
+          "states": 148389,
+          "stop_labels": 32000,
+          "undo_labels": 30195,
+          "max_computed_depth": 3,
+          "fingerprint_cache_hits": 781858,
+          "fingerprint_cache_misses": 558,
+          "terminated_episodes": 32000,
+          "exhausted_episodes": 0
+        },
+        "loss_curve": [
+          {
+            "update": 0,
+            "loss": 2.9279444217681885,
+            "seconds": 0.0136828338727355
+          },
+          {
+            "update": 200,
+            "loss": 0.8186365962028503,
+            "seconds": 1.9993173340335488
+          },
+          {
+            "update": 400,
+            "loss": 0.8253072500228882,
+            "seconds": 3.988381292205304
+          },
+          {
+            "update": 600,
+            "loss": 0.6930816769599915,
+            "seconds": 5.996225624810904
+          },
+          {
+            "update": 800,
+            "loss": 0.6462897658348083,
+            "seconds": 8.00875287503004
+          },
+          {
+            "update": 1000,
+            "loss": 0.5764473080635071,
+            "seconds": 10.032324249856174
+          },
+          {
+            "update": 1200,
+            "loss": 0.6490212082862854,
+            "seconds": 12.072347458917648
+          },
+          {
+            "update": 1400,
+            "loss": 0.627953052520752,
+            "seconds": 14.159338166937232
+          },
+          {
+            "update": 1600,
+            "loss": 0.6048678159713745,
+            "seconds": 16.220428542234004
+          },
+          {
+            "update": 1800,
+            "loss": 0.5416661500930786,
+            "seconds": 18.22442162502557
+          },
+          {
+            "update": 1999,
+            "loss": 0.6680418848991394,
+            "seconds": 20.198265166953206
+          }
+        ],
+        "optimizer": "Adam .001",
+        "scope": "Updates, task episodes, input coordinates, shape and loss match. Active labels and collection cost vary and are counted. No claim of equal total FLOPs or expert information."
+      },
+      "complete_sha256": "f87573b50a2d6d5c35acf83a7c6c38fe31552b62c15414591f1187882ca81ebb"
+    },
+    {
+      "actor": {
+        "id": "on_policy-state_only-202",
+        "curriculum": "on_policy",
+        "seed": 202,
+        "recurrent": false
+      },
+      "summary": {
+        "iid": {
+          "learned_stop": {
+            "tasks": 110,
+            "query_successes": 19,
+            "false_stops": 23,
+            "budget_exhaustions": 68,
+            "mean_native_operations": 8.5,
+            "mean_undos": 7.172727272727273
+          },
+          "no_revision": {
+            "tasks": 110,
+            "query_successes": 26,
+            "false_stops": 84,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.6272727272727274,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 110,
+            "query_successes": 19,
+            "false_stops": 23,
+            "budget_exhaustions": 68,
+            "mean_native_operations": 8.5,
+            "mean_undos": 7.172727272727273
+          },
+          "oracle_stop": {
+            "tasks": 110,
+            "query_successes": 23,
+            "false_stops": 0,
+            "budget_exhaustions": 87,
+            "mean_native_operations": 10.418181818181818,
+            "mean_undos": 9.072727272727272
+          },
+          "supplied_length": {
+            "tasks": 110,
+            "query_successes": 30,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.690909090909091,
+            "mean_undos": 0.0
+          }
+        },
+        "combinations": {
+          "learned_stop": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 12,
+            "budget_exhaustions": 46,
+            "mean_native_operations": 10.379310344827585,
+            "mean_undos": 9.086206896551724
+          },
+          "no_revision": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 58,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 5.017241379310345,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 12,
+            "budget_exhaustions": 46,
+            "mean_native_operations": 10.379310344827585,
+            "mean_undos": 9.086206896551724
+          },
+          "oracle_stop": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 58,
+            "mean_native_operations": 12.672413793103448,
+            "mean_undos": 11.327586206896552
+          },
+          "supplied_length": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.896551724137931,
+            "mean_undos": 0.0
+          }
+        },
+        "balanced": {
+          "learned_stop": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 6,
+            "budget_exhaustions": 8,
+            "mean_native_operations": 8.285714285714286,
+            "mean_undos": 6.5
+          },
+          "no_revision": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 14,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.7857142857142856,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 6,
+            "budget_exhaustions": 8,
+            "mean_native_operations": 8.285714285714286,
+            "mean_undos": 6.5
+          },
+          "oracle_stop": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 14,
+            "mean_native_operations": 12.785714285714286,
+            "mean_undos": 11.214285714285714
+          },
+          "supplied_length": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.0,
+            "mean_undos": 0.0
+          }
+        },
+        "long_4": {
+          "learned_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 5,
+            "budget_exhaustions": 11,
+            "mean_native_operations": 9.625,
+            "mean_undos": 7.8125
+          },
+          "no_revision": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.5,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 5,
+            "budget_exhaustions": 11,
+            "mean_native_operations": 9.625,
+            "mean_undos": 7.8125
+          },
+          "oracle_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 16,
+            "mean_native_operations": 12.8125,
+            "mean_undos": 11.1875
+          },
+          "supplied_length": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.0,
+            "mean_undos": 0.0
+          }
+        },
+        "long_6": {
+          "learned_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 8,
+            "budget_exhaustions": 8,
+            "mean_native_operations": 7.3125,
+            "mean_undos": 5.875
+          },
+          "no_revision": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.6875,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 8,
+            "budget_exhaustions": 8,
+            "mean_native_operations": 7.3125,
+            "mean_undos": 5.875
+          },
+          "oracle_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 16,
+            "mean_native_operations": 12.75,
+            "mean_undos": 11.25
+          },
+          "supplied_length": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 6.0,
+            "mean_undos": 0.0
+          }
+        }
+      },
+      "balanced_without_known_shortcut": {
+        "learned_stop": {
+          "cases": 9,
+          "successes": 0
+        },
+        "no_revision": {
+          "cases": 9,
+          "successes": 0
+        },
+        "reset_memory": {
+          "cases": 9,
+          "successes": 0
+        },
+        "oracle_stop": {
+          "cases": 9,
+          "successes": 0
+        },
+        "supplied_length": {
+          "cases": 9,
+          "successes": 0
+        }
+      },
+      "training": {
+        "seconds": 167.26798462495208,
+        "updates": 2000,
+        "episodes": 32000,
+        "statistics": {
+          "policy_calls": 202742,
+          "policy_choices": 101438,
+          "rejected_policy_choices": 602,
+          "native_commits": 125770,
+          "undo_commits": 49102,
+          "expert_behavior_choices": 101906,
+          "states": 202742,
+          "stop_labels": 25087,
+          "undo_labels": 44125,
+          "max_computed_depth": 3,
+          "fingerprint_cache_hits": 261561,
+          "fingerprint_cache_misses": 122,
+          "terminated_episodes": 27870,
+          "exhausted_episodes": 4130
+        },
+        "loss_curve": [
+          {
+            "update": 0,
+            "loss": 2.925389051437378,
+            "seconds": 0.1336094168946147
+          },
+          {
+            "update": 200,
+            "loss": 1.220324158668518,
+            "seconds": 16.124097207561135
+          },
+          {
+            "update": 400,
+            "loss": 1.206725001335144,
+            "seconds": 32.82247770763934
+          },
+          {
+            "update": 600,
+            "loss": 1.1324816942214966,
+            "seconds": 49.20331920776516
+          },
+          {
+            "update": 800,
+            "loss": 1.0372792482376099,
+            "seconds": 66.17318420764059
+          },
+          {
+            "update": 1000,
+            "loss": 0.8775928020477295,
+            "seconds": 83.47172037465498
+          },
+          {
+            "update": 1200,
+            "loss": 0.9310914874076843,
+            "seconds": 100.58082483289763
+          },
+          {
+            "update": 1400,
+            "loss": 0.8522965312004089,
+            "seconds": 117.53254174999893
+          },
+          {
+            "update": 1600,
+            "loss": 0.9518554210662842,
+            "seconds": 135.0964091666974
+          },
+          {
+            "update": 1800,
+            "loss": 0.7941619157791138,
+            "seconds": 151.70592887466773
+          },
+          {
+            "update": 1999,
+            "loss": 1.1166167259216309,
+            "seconds": 167.26660649990663
+          }
+        ],
+        "optimizer": "Adam .001",
+        "scope": "Updates, task episodes, input coordinates, shape and loss match. Active labels and collection cost vary and are counted. No claim of equal total FLOPs or expert information."
+      },
+      "complete_sha256": "d82b8b0277ac053db307b67782f9af1e81198c36f26f3d54e49a40d8a5c567a8"
+    },
+    {
+      "actor": {
+        "id": "clean-recurrent-303",
+        "curriculum": "clean",
+        "seed": 303,
+        "recurrent": true
+      },
+      "summary": {
+        "iid": {
+          "learned_stop": {
+            "tasks": 110,
+            "query_successes": 42,
+            "false_stops": 68,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.036363636363636,
+            "mean_undos": 0.0
+          },
+          "no_revision": {
+            "tasks": 110,
+            "query_successes": 42,
+            "false_stops": 68,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.036363636363636,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 110,
+            "query_successes": 12,
+            "false_stops": 90,
+            "budget_exhaustions": 8,
+            "mean_native_operations": 7.618181818181818,
+            "mean_undos": 0.6272727272727273
+          },
+          "oracle_stop": {
+            "tasks": 110,
+            "query_successes": 45,
+            "false_stops": 0,
+            "budget_exhaustions": 65,
+            "mean_native_operations": 10.49090909090909,
+            "mean_undos": 4.7272727272727275
+          },
+          "supplied_length": {
+            "tasks": 110,
+            "query_successes": 45,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.690909090909091,
+            "mean_undos": 0.0
+          }
+        },
+        "combinations": {
+          "learned_stop": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 58,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.5689655172413794,
+            "mean_undos": 0.0
+          },
+          "no_revision": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 58,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.5689655172413794,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 53,
+            "budget_exhaustions": 5,
+            "mean_native_operations": 8.706896551724139,
+            "mean_undos": 0.8448275862068966
+          },
+          "oracle_stop": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 58,
+            "mean_native_operations": 16.0,
+            "mean_undos": 8.0
+          },
+          "supplied_length": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.896551724137931,
+            "mean_undos": 0.0
+          }
+        },
+        "balanced": {
+          "learned_stop": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 14,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.357142857142857,
+            "mean_undos": 0.0
+          },
+          "no_revision": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 14,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.357142857142857,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 12,
+            "budget_exhaustions": 2,
+            "mean_native_operations": 8.714285714285714,
+            "mean_undos": 1.1428571428571428
+          },
+          "oracle_stop": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 14,
+            "mean_native_operations": 16.0,
+            "mean_undos": 8.0
+          },
+          "supplied_length": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.0,
+            "mean_undos": 0.0
+          }
+        },
+        "long_4": {
+          "learned_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.25,
+            "mean_undos": 0.0
+          },
+          "no_revision": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.25,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 15,
+            "budget_exhaustions": 1,
+            "mean_native_operations": 7.9375,
+            "mean_undos": 0.5
+          },
+          "oracle_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 16,
+            "mean_native_operations": 16.0,
+            "mean_undos": 8.0
+          },
+          "supplied_length": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.0,
+            "mean_undos": 0.0
+          }
+        },
+        "long_6": {
+          "learned_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.5,
+            "mean_undos": 0.0
+          },
+          "no_revision": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.5,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 15,
+            "budget_exhaustions": 1,
+            "mean_native_operations": 8.125,
+            "mean_undos": 0.5
+          },
+          "oracle_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 16,
+            "mean_native_operations": 16.0,
+            "mean_undos": 8.0
+          },
+          "supplied_length": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 6.0,
+            "mean_undos": 0.0
+          }
+        }
+      },
+      "balanced_without_known_shortcut": {
+        "learned_stop": {
+          "cases": 9,
+          "successes": 0
+        },
+        "no_revision": {
+          "cases": 9,
+          "successes": 0
+        },
+        "reset_memory": {
+          "cases": 9,
+          "successes": 0
+        },
+        "oracle_stop": {
+          "cases": 9,
+          "successes": 0
+        },
+        "supplied_length": {
+          "cases": 9,
+          "successes": 0
+        }
+      },
+      "training": {
+        "seconds": 18.296185499988496,
+        "updates": 2000,
+        "episodes": 32000,
+        "statistics": {
+          "policy_calls": 0,
+          "policy_choices": 0,
+          "rejected_policy_choices": 0,
+          "native_commits": 86018,
+          "undo_commits": 0,
+          "expert_behavior_choices": 118018,
+          "states": 118018,
+          "stop_labels": 32000,
+          "undo_labels": 0,
+          "max_computed_depth": 3,
+          "fingerprint_cache_hits": 117995,
+          "fingerprint_cache_misses": 23,
+          "terminated_episodes": 32000,
+          "exhausted_episodes": 0
+        },
+        "loss_curve": [
+          {
+            "update": 0,
+            "loss": 2.8768768310546875,
+            "seconds": 0.012817957904189825
+          },
+          {
+            "update": 200,
+            "loss": 0.9443699717521667,
+            "seconds": 1.937936957925558
+          },
+          {
+            "update": 400,
+            "loss": 0.6238320469856262,
+            "seconds": 3.730520083103329
+          },
+          {
+            "update": 600,
+            "loss": 0.5873603224754333,
+            "seconds": 5.538865082897246
+          },
+          {
+            "update": 800,
+            "loss": 0.4910637438297272,
+            "seconds": 7.335047415923327
+          },
+          {
+            "update": 1000,
+            "loss": 0.4967459440231323,
+            "seconds": 9.161340916063637
+          },
+          {
+            "update": 1200,
+            "loss": 0.5608342885971069,
+            "seconds": 10.968305749818683
+          },
+          {
+            "update": 1400,
+            "loss": 0.4510502219200134,
+            "seconds": 12.897159332875162
+          },
+          {
+            "update": 1600,
+            "loss": 0.4248615503311157,
+            "seconds": 14.696457332931459
+          },
+          {
+            "update": 1800,
+            "loss": 0.4212498366832733,
+            "seconds": 16.479655458126217
+          },
+          {
+            "update": 1999,
+            "loss": 0.3310667872428894,
+            "seconds": 18.29536304110661
+          }
+        ],
+        "optimizer": "Adam .001",
+        "scope": "Updates, task episodes, input coordinates, shape and loss match. Active labels and collection cost vary and are counted. No claim of equal total FLOPs or expert information."
+      },
+      "complete_sha256": "0c238fc158b88a7f31de4f3ee680d37f9db09b18b1a95c126acb6c44cbcafc7c"
+    },
+    {
+      "actor": {
+        "id": "random-recurrent-303",
+        "curriculum": "random",
+        "seed": 303,
+        "recurrent": true
+      },
+      "summary": {
+        "iid": {
+          "learned_stop": {
+            "tasks": 110,
+            "query_successes": 34,
+            "false_stops": 37,
+            "budget_exhaustions": 39,
+            "mean_native_operations": 6.254545454545455,
+            "mean_undos": 4.118181818181818
+          },
+          "no_revision": {
+            "tasks": 110,
+            "query_successes": 36,
+            "false_stops": 74,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.6545454545454548,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 110,
+            "query_successes": 23,
+            "false_stops": 31,
+            "budget_exhaustions": 56,
+            "mean_native_operations": 9.3,
+            "mean_undos": 4.845454545454546
+          },
+          "oracle_stop": {
+            "tasks": 110,
+            "query_successes": 36,
+            "false_stops": 0,
+            "budget_exhaustions": 74,
+            "mean_native_operations": 9.472727272727273,
+            "mean_undos": 7.5
+          },
+          "supplied_length": {
+            "tasks": 110,
+            "query_successes": 38,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.690909090909091,
+            "mean_undos": 0.0
+          }
+        },
+        "combinations": {
+          "learned_stop": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 22,
+            "budget_exhaustions": 36,
+            "mean_native_operations": 9.137931034482758,
+            "mean_undos": 7.241379310344827
+          },
+          "no_revision": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 58,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.9655172413793105,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 12,
+            "budget_exhaustions": 46,
+            "mean_native_operations": 13.120689655172415,
+            "mean_undos": 7.551724137931035
+          },
+          "oracle_stop": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 58,
+            "mean_native_operations": 12.844827586206897,
+            "mean_undos": 11.155172413793103
+          },
+          "supplied_length": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.896551724137931,
+            "mean_undos": 0.0
+          }
+        },
+        "balanced": {
+          "learned_stop": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 6,
+            "budget_exhaustions": 8,
+            "mean_native_operations": 8.642857142857142,
+            "mean_undos": 6.785714285714286
+          },
+          "no_revision": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 14,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.642857142857143,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 5,
+            "budget_exhaustions": 9,
+            "mean_native_operations": 11.285714285714286,
+            "mean_undos": 6.428571428571429
+          },
+          "oracle_stop": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 14,
+            "mean_native_operations": 12.785714285714286,
+            "mean_undos": 11.214285714285714
+          },
+          "supplied_length": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.0,
+            "mean_undos": 0.0
+          }
+        },
+        "long_4": {
+          "learned_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 9,
+            "budget_exhaustions": 7,
+            "mean_native_operations": 7.5,
+            "mean_undos": 5.5
+          },
+          "no_revision": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.5625,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 5,
+            "budget_exhaustions": 11,
+            "mean_native_operations": 12.1875,
+            "mean_undos": 6.5
+          },
+          "oracle_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 16,
+            "mean_native_operations": 12.875,
+            "mean_undos": 11.125
+          },
+          "supplied_length": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.0,
+            "mean_undos": 0.0
+          }
+        },
+        "long_6": {
+          "learned_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 12,
+            "budget_exhaustions": 4,
+            "mean_native_operations": 5.5625,
+            "mean_undos": 3.1875
+          },
+          "no_revision": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.5,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 7,
+            "budget_exhaustions": 9,
+            "mean_native_operations": 10.125,
+            "mean_undos": 5.5
+          },
+          "oracle_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 16,
+            "mean_native_operations": 13.0625,
+            "mean_undos": 10.9375
+          },
+          "supplied_length": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 6.0,
+            "mean_undos": 0.0
+          }
+        }
+      },
+      "balanced_without_known_shortcut": {
+        "learned_stop": {
+          "cases": 9,
+          "successes": 0
+        },
+        "no_revision": {
+          "cases": 9,
+          "successes": 0
+        },
+        "reset_memory": {
+          "cases": 9,
+          "successes": 0
+        },
+        "oracle_stop": {
+          "cases": 9,
+          "successes": 0
+        },
+        "supplied_length": {
+          "cases": 9,
+          "successes": 0
+        }
+      },
+      "training": {
+        "seconds": 25.87193812476471,
+        "updates": 2000,
+        "episodes": 32000,
+        "statistics": {
+          "policy_calls": 0,
+          "policy_choices": 0,
+          "rejected_policy_choices": 0,
+          "native_commits": 116144,
+          "undo_commits": 30126,
+          "expert_behavior_choices": 118018,
+          "states": 148144,
+          "stop_labels": 32000,
+          "undo_labels": 30126,
+          "max_computed_depth": 3,
+          "fingerprint_cache_hits": 780223,
+          "fingerprint_cache_misses": 566,
+          "terminated_episodes": 32000,
+          "exhausted_episodes": 0
+        },
+        "loss_curve": [
+          {
+            "update": 0,
+            "loss": 2.883896827697754,
+            "seconds": 0.013830041978508234
+          },
+          {
+            "update": 200,
+            "loss": 1.1205615997314453,
+            "seconds": 2.5880409590899944
+          },
+          {
+            "update": 400,
+            "loss": 0.7639185786247253,
+            "seconds": 5.305761166848242
+          },
+          {
+            "update": 600,
+            "loss": 0.7945246696472168,
+            "seconds": 7.952292958740145
+          },
+          {
+            "update": 800,
+            "loss": 0.720767617225647,
+            "seconds": 10.535288500133902
+          },
+          {
+            "update": 1000,
+            "loss": 0.6168133616447449,
+            "seconds": 12.998462249990553
+          },
+          {
+            "update": 1200,
+            "loss": 0.7596238851547241,
+            "seconds": 15.560009459033608
+          },
+          {
+            "update": 1400,
+            "loss": 0.5899018049240112,
+            "seconds": 18.21058304188773
+          },
+          {
+            "update": 1600,
+            "loss": 0.6054755449295044,
+            "seconds": 20.782314292155206
+          },
+          {
+            "update": 1800,
+            "loss": 0.5197139978408813,
+            "seconds": 23.368521667085588
+          },
+          {
+            "update": 1999,
+            "loss": 0.503044605255127,
+            "seconds": 25.870357874780893
+          }
+        ],
+        "optimizer": "Adam .001",
+        "scope": "Updates, task episodes, input coordinates, shape and loss match. Active labels and collection cost vary and are counted. No claim of equal total FLOPs or expert information."
+      },
+      "complete_sha256": "b30a9eb813eb7b5403121c53849d2c1c66240865937777bc6e73a186c2ae1174"
+    },
+    {
+      "actor": {
+        "id": "on_policy-recurrent-303",
+        "curriculum": "on_policy",
+        "seed": 303,
+        "recurrent": true
+      },
+      "summary": {
+        "iid": {
+          "learned_stop": {
+            "tasks": 110,
+            "query_successes": 46,
+            "false_stops": 32,
+            "budget_exhaustions": 32,
+            "mean_native_operations": 5.754545454545455,
+            "mean_undos": 3.8454545454545452
+          },
+          "no_revision": {
+            "tasks": 110,
+            "query_successes": 30,
+            "false_stops": 80,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.045454545454546,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 110,
+            "query_successes": 19,
+            "false_stops": 8,
+            "budget_exhaustions": 83,
+            "mean_native_operations": 10.118181818181819,
+            "mean_undos": 8.645454545454545
+          },
+          "oracle_stop": {
+            "tasks": 110,
+            "query_successes": 49,
+            "false_stops": 0,
+            "budget_exhaustions": 61,
+            "mean_native_operations": 8.3,
+            "mean_undos": 7.0
+          },
+          "supplied_length": {
+            "tasks": 110,
+            "query_successes": 31,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.690909090909091,
+            "mean_undos": 0.0
+          }
+        },
+        "combinations": {
+          "learned_stop": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 23,
+            "budget_exhaustions": 35,
+            "mean_native_operations": 8.60344827586207,
+            "mean_undos": 7.413793103448276
+          },
+          "no_revision": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 58,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 5.137931034482759,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 5,
+            "budget_exhaustions": 53,
+            "mean_native_operations": 11.620689655172415,
+            "mean_undos": 10.46551724137931
+          },
+          "oracle_stop": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 58,
+            "mean_native_operations": 12.241379310344827,
+            "mean_undos": 11.758620689655173
+          },
+          "supplied_length": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.896551724137931,
+            "mean_undos": 0.0
+          }
+        },
+        "balanced": {
+          "learned_stop": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 6,
+            "budget_exhaustions": 8,
+            "mean_native_operations": 8.857142857142858,
+            "mean_undos": 6.857142857142857
+          },
+          "no_revision": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 14,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.571428571428571,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 3,
+            "budget_exhaustions": 11,
+            "mean_native_operations": 10.642857142857142,
+            "mean_undos": 8.642857142857142
+          },
+          "oracle_stop": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 14,
+            "mean_native_operations": 12.642857142857142,
+            "mean_undos": 11.357142857142858
+          },
+          "supplied_length": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.0,
+            "mean_undos": 0.0
+          }
+        },
+        "long_4": {
+          "learned_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 8,
+            "budget_exhaustions": 8,
+            "mean_native_operations": 8.375,
+            "mean_undos": 6.625
+          },
+          "no_revision": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 5.25,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 4,
+            "budget_exhaustions": 12,
+            "mean_native_operations": 10.125,
+            "mean_undos": 8.4375
+          },
+          "oracle_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 16,
+            "mean_native_operations": 12.375,
+            "mean_undos": 11.625
+          },
+          "supplied_length": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.0,
+            "mean_undos": 0.0
+          }
+        },
+        "long_6": {
+          "learned_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 9,
+            "budget_exhaustions": 7,
+            "mean_native_operations": 7.25,
+            "mean_undos": 5.5
+          },
+          "no_revision": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.0,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 1,
+            "budget_exhaustions": 15,
+            "mean_native_operations": 11.9375,
+            "mean_undos": 10.75
+          },
+          "oracle_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 16,
+            "mean_native_operations": 12.0625,
+            "mean_undos": 11.9375
+          },
+          "supplied_length": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 6.0,
+            "mean_undos": 0.0
+          }
+        }
+      },
+      "balanced_without_known_shortcut": {
+        "learned_stop": {
+          "cases": 9,
+          "successes": 0
+        },
+        "no_revision": {
+          "cases": 9,
+          "successes": 0
+        },
+        "reset_memory": {
+          "cases": 9,
+          "successes": 0
+        },
+        "oracle_stop": {
+          "cases": 9,
+          "successes": 0
+        },
+        "supplied_length": {
+          "cases": 9,
+          "successes": 0
+        }
+      },
+      "training": {
+        "seconds": 188.19949291599914,
+        "updates": 2000,
+        "episodes": 32000,
+        "statistics": {
+          "policy_calls": 196491,
+          "policy_choices": 98353,
+          "rejected_policy_choices": 329,
+          "native_commits": 123084,
+          "undo_commits": 44791,
+          "expert_behavior_choices": 98467,
+          "states": 196491,
+          "stop_labels": 26458,
+          "undo_labels": 40099,
+          "max_computed_depth": 3,
+          "fingerprint_cache_hits": 254754,
+          "fingerprint_cache_misses": 124,
+          "terminated_episodes": 28616,
+          "exhausted_episodes": 3384
+        },
+        "loss_curve": [
+          {
+            "update": 0,
+            "loss": 2.7634572982788086,
+            "seconds": 0.06295599974691868
+          },
+          {
+            "update": 200,
+            "loss": 1.5594497919082642,
+            "seconds": 18.492296957876533
+          },
+          {
+            "update": 400,
+            "loss": 1.1771771907806396,
+            "seconds": 38.272637540940195
+          },
+          {
+            "update": 600,
+            "loss": 1.0949721336364746,
+            "seconds": 58.75851899990812
+          },
+          {
+            "update": 800,
+            "loss": 1.0572806596755981,
+            "seconds": 78.05847108270973
+          },
+          {
+            "update": 1000,
+            "loss": 1.0198944807052612,
+            "seconds": 97.43858262477443
+          },
+          {
+            "update": 1200,
+            "loss": 1.1250280141830444,
+            "seconds": 116.08266233280301
+          },
+          {
+            "update": 1400,
+            "loss": 0.9588695764541626,
+            "seconds": 134.741852207575
+          },
+          {
+            "update": 1600,
+            "loss": 0.9925649762153625,
+            "seconds": 153.68063441570848
+          },
+          {
+            "update": 1800,
+            "loss": 1.0146909952163696,
+            "seconds": 171.28287875000387
+          },
+          {
+            "update": 1999,
+            "loss": 0.7167109251022339,
+            "seconds": 188.19804004067555
+          }
+        ],
+        "optimizer": "Adam .001",
+        "scope": "Updates, task episodes, input coordinates, shape and loss match. Active labels and collection cost vary and are counted. No claim of equal total FLOPs or expert information."
+      },
+      "complete_sha256": "b94364e60d2402628d9abc1826ded6200333330df9f05f99c536e291475d0a19"
+    },
+    {
+      "actor": {
+        "id": "clean-state_only-303",
+        "curriculum": "clean",
+        "seed": 303,
+        "recurrent": false
+      },
+      "summary": {
+        "iid": {
+          "learned_stop": {
+            "tasks": 110,
+            "query_successes": 35,
+            "false_stops": 75,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.5272727272727273,
+            "mean_undos": 0.0
+          },
+          "no_revision": {
+            "tasks": 110,
+            "query_successes": 35,
+            "false_stops": 75,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.5272727272727273,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 110,
+            "query_successes": 35,
+            "false_stops": 75,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.5272727272727273,
+            "mean_undos": 0.0
+          },
+          "oracle_stop": {
+            "tasks": 110,
+            "query_successes": 37,
+            "false_stops": 0,
+            "budget_exhaustions": 73,
+            "mean_native_operations": 11.190909090909091,
+            "mean_undos": 5.5636363636363635
+          },
+          "supplied_length": {
+            "tasks": 110,
+            "query_successes": 37,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.690909090909091,
+            "mean_undos": 0.0
+          }
+        },
+        "combinations": {
+          "learned_stop": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 58,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 5.344827586206897,
+            "mean_undos": 0.0
+          },
+          "no_revision": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 58,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 5.344827586206897,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 58,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 5.344827586206897,
+            "mean_undos": 0.0
+          },
+          "oracle_stop": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 58,
+            "mean_native_operations": 15.931034482758621,
+            "mean_undos": 8.068965517241379
+          },
+          "supplied_length": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.896551724137931,
+            "mean_undos": 0.0
+          }
+        },
+        "balanced": {
+          "learned_stop": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 14,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.642857142857143,
+            "mean_undos": 0.0
+          },
+          "no_revision": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 14,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.642857142857143,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 14,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.642857142857143,
+            "mean_undos": 0.0
+          },
+          "oracle_stop": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 14,
+            "mean_native_operations": 15.357142857142858,
+            "mean_undos": 8.642857142857142
+          },
+          "supplied_length": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.0,
+            "mean_undos": 0.0
+          }
+        },
+        "long_4": {
+          "learned_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.75,
+            "mean_undos": 0.0
+          },
+          "no_revision": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.75,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.75,
+            "mean_undos": 0.0
+          },
+          "oracle_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 16,
+            "mean_native_operations": 15.6875,
+            "mean_undos": 8.3125
+          },
+          "supplied_length": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.0,
+            "mean_undos": 0.0
+          }
+        },
+        "long_6": {
+          "learned_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.8125,
+            "mean_undos": 0.0
+          },
+          "no_revision": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.8125,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.8125,
+            "mean_undos": 0.0
+          },
+          "oracle_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 16,
+            "mean_native_operations": 15.75,
+            "mean_undos": 8.25
+          },
+          "supplied_length": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 6.0,
+            "mean_undos": 0.0
+          }
+        }
+      },
+      "balanced_without_known_shortcut": {
+        "learned_stop": {
+          "cases": 9,
+          "successes": 0
+        },
+        "no_revision": {
+          "cases": 9,
+          "successes": 0
+        },
+        "reset_memory": {
+          "cases": 9,
+          "successes": 0
+        },
+        "oracle_stop": {
+          "cases": 9,
+          "successes": 0
+        },
+        "supplied_length": {
+          "cases": 9,
+          "successes": 0
+        }
+      },
+      "training": {
+        "seconds": 14.274495082907379,
+        "updates": 2000,
+        "episodes": 32000,
+        "statistics": {
+          "policy_calls": 0,
+          "policy_choices": 0,
+          "rejected_policy_choices": 0,
+          "native_commits": 86018,
+          "undo_commits": 0,
+          "expert_behavior_choices": 118018,
+          "states": 118018,
+          "stop_labels": 32000,
+          "undo_labels": 0,
+          "max_computed_depth": 3,
+          "fingerprint_cache_hits": 117995,
+          "fingerprint_cache_misses": 23,
+          "terminated_episodes": 32000,
+          "exhausted_episodes": 0
+        },
+        "loss_curve": [
+          {
+            "update": 0,
+            "loss": 2.902500629425049,
+            "seconds": 0.01172112487256527
+          },
+          {
+            "update": 200,
+            "loss": 1.1461751461029053,
+            "seconds": 1.3993811248801649
+          },
+          {
+            "update": 400,
+            "loss": 0.7859652638435364,
+            "seconds": 2.8541666655801237
+          },
+          {
+            "update": 600,
+            "loss": 0.6804134249687195,
+            "seconds": 4.250875207595527
+          },
+          {
+            "update": 800,
+            "loss": 0.65789395570755,
+            "seconds": 5.656394332647324
+          },
+          {
+            "update": 1000,
+            "loss": 0.5723605155944824,
+            "seconds": 7.052885374985635
+          },
+          {
+            "update": 1200,
+            "loss": 0.6794482469558716,
+            "seconds": 8.460551290772855
+          },
+          {
+            "update": 1400,
+            "loss": 0.5540752410888672,
+            "seconds": 9.895116582978517
+          },
+          {
+            "update": 1600,
+            "loss": 0.5525078177452087,
+            "seconds": 11.323601832613349
+          },
+          {
+            "update": 1800,
+            "loss": 0.4900982677936554,
+            "seconds": 12.854859582614154
+          },
+          {
+            "update": 1999,
+            "loss": 0.4626293480396271,
+            "seconds": 14.27329258294776
+          }
+        ],
+        "optimizer": "Adam .001",
+        "scope": "Updates, task episodes, input coordinates, shape and loss match. Active labels and collection cost vary and are counted. No claim of equal total FLOPs or expert information."
+      },
+      "complete_sha256": "386e99da6e94ca813119e44095f97de5ec3959b32a9811e82f6720e639e6263a"
+    },
+    {
+      "actor": {
+        "id": "random-state_only-303",
+        "curriculum": "random",
+        "seed": 303,
+        "recurrent": false
+      },
+      "summary": {
+        "iid": {
+          "learned_stop": {
+            "tasks": 110,
+            "query_successes": 37,
+            "false_stops": 47,
+            "budget_exhaustions": 26,
+            "mean_native_operations": 5.9363636363636365,
+            "mean_undos": 3.227272727272727
+          },
+          "no_revision": {
+            "tasks": 110,
+            "query_successes": 36,
+            "false_stops": 74,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.8727272727272726,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 110,
+            "query_successes": 37,
+            "false_stops": 47,
+            "budget_exhaustions": 26,
+            "mean_native_operations": 5.9363636363636365,
+            "mean_undos": 3.227272727272727
+          },
+          "oracle_stop": {
+            "tasks": 110,
+            "query_successes": 39,
+            "false_stops": 0,
+            "budget_exhaustions": 71,
+            "mean_native_operations": 9.754545454545454,
+            "mean_undos": 6.754545454545455
+          },
+          "supplied_length": {
+            "tasks": 110,
+            "query_successes": 38,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.690909090909091,
+            "mean_undos": 0.0
+          }
+        },
+        "combinations": {
+          "learned_stop": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 31,
+            "budget_exhaustions": 27,
+            "mean_native_operations": 9.258620689655173,
+            "mean_undos": 6.120689655172414
+          },
+          "no_revision": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 58,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 5.620689655172414,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 31,
+            "budget_exhaustions": 27,
+            "mean_native_operations": 9.258620689655173,
+            "mean_undos": 6.120689655172414
+          },
+          "oracle_stop": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 58,
+            "mean_native_operations": 13.741379310344827,
+            "mean_undos": 10.258620689655173
+          },
+          "supplied_length": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.896551724137931,
+            "mean_undos": 0.0
+          }
+        },
+        "balanced": {
+          "learned_stop": {
+            "tasks": 14,
+            "query_successes": 1,
+            "false_stops": 9,
+            "budget_exhaustions": 4,
+            "mean_native_operations": 6.714285714285714,
+            "mean_undos": 3.4285714285714284
+          },
+          "no_revision": {
+            "tasks": 14,
+            "query_successes": 1,
+            "false_stops": 13,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.5,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 14,
+            "query_successes": 1,
+            "false_stops": 9,
+            "budget_exhaustions": 4,
+            "mean_native_operations": 6.714285714285714,
+            "mean_undos": 3.4285714285714284
+          },
+          "oracle_stop": {
+            "tasks": 14,
+            "query_successes": 1,
+            "false_stops": 0,
+            "budget_exhaustions": 13,
+            "mean_native_operations": 13.428571428571429,
+            "mean_undos": 9.071428571428571
+          },
+          "supplied_length": {
+            "tasks": 14,
+            "query_successes": 1,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.0,
+            "mean_undos": 0.0
+          }
+        },
+        "long_4": {
+          "learned_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 9,
+            "budget_exhaustions": 7,
+            "mean_native_operations": 7.75,
+            "mean_undos": 5.125
+          },
+          "no_revision": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.75,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 9,
+            "budget_exhaustions": 7,
+            "mean_native_operations": 7.75,
+            "mean_undos": 5.125
+          },
+          "oracle_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 16,
+            "mean_native_operations": 13.875,
+            "mean_undos": 10.125
+          },
+          "supplied_length": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.0,
+            "mean_undos": 0.0
+          }
+        },
+        "long_6": {
+          "learned_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 12,
+            "budget_exhaustions": 4,
+            "mean_native_operations": 6.1875,
+            "mean_undos": 3.25
+          },
+          "no_revision": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.0,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 12,
+            "budget_exhaustions": 4,
+            "mean_native_operations": 6.1875,
+            "mean_undos": 3.25
+          },
+          "oracle_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 16,
+            "mean_native_operations": 13.875,
+            "mean_undos": 10.125
+          },
+          "supplied_length": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 6.0,
+            "mean_undos": 0.0
+          }
+        }
+      },
+      "balanced_without_known_shortcut": {
+        "learned_stop": {
+          "cases": 9,
+          "successes": 0
+        },
+        "no_revision": {
+          "cases": 9,
+          "successes": 0
+        },
+        "reset_memory": {
+          "cases": 9,
+          "successes": 0
+        },
+        "oracle_stop": {
+          "cases": 9,
+          "successes": 0
+        },
+        "supplied_length": {
+          "cases": 9,
+          "successes": 0
+        }
+      },
+      "training": {
+        "seconds": 19.701052290853113,
+        "updates": 2000,
+        "episodes": 32000,
+        "statistics": {
+          "policy_calls": 0,
+          "policy_choices": 0,
+          "rejected_policy_choices": 0,
+          "native_commits": 116144,
+          "undo_commits": 30126,
+          "expert_behavior_choices": 118018,
+          "states": 148144,
+          "stop_labels": 32000,
+          "undo_labels": 30126,
+          "max_computed_depth": 3,
+          "fingerprint_cache_hits": 780223,
+          "fingerprint_cache_misses": 566,
+          "terminated_episodes": 32000,
+          "exhausted_episodes": 0
+        },
+        "loss_curve": [
+          {
+            "update": 0,
+            "loss": 2.9011149406433105,
+            "seconds": 0.01377795822918415
+          },
+          {
+            "update": 200,
+            "loss": 1.215334177017212,
+            "seconds": 1.986749708186835
+          },
+          {
+            "update": 400,
+            "loss": 0.7639551758766174,
+            "seconds": 3.935919875279069
+          },
+          {
+            "update": 600,
+            "loss": 0.8579283356666565,
+            "seconds": 5.895297790877521
+          },
+          {
+            "update": 800,
+            "loss": 0.7723536491394043,
+            "seconds": 7.861578333191574
+          },
+          {
+            "update": 1000,
+            "loss": 0.7102035284042358,
+            "seconds": 9.823276041075587
+          },
+          {
+            "update": 1200,
+            "loss": 0.7499098777770996,
+            "seconds": 11.84997387509793
+          },
+          {
+            "update": 1400,
+            "loss": 0.6303381323814392,
+            "seconds": 13.831425208132714
+          },
+          {
+            "update": 1600,
+            "loss": 0.6442101001739502,
+            "seconds": 15.788901458028704
+          },
+          {
+            "update": 1800,
+            "loss": 0.5751907825469971,
+            "seconds": 17.75915104104206
+          },
+          {
+            "update": 1999,
+            "loss": 0.5032511949539185,
+            "seconds": 19.699586582835764
+          }
+        ],
+        "optimizer": "Adam .001",
+        "scope": "Updates, task episodes, input coordinates, shape and loss match. Active labels and collection cost vary and are counted. No claim of equal total FLOPs or expert information."
+      },
+      "complete_sha256": "1eedc0265874010b5ab9b11965df4a0b91b8a803b38151c82514970e3a5e70c8"
+    },
+    {
+      "actor": {
+        "id": "on_policy-state_only-303",
+        "curriculum": "on_policy",
+        "seed": 303,
+        "recurrent": false
+      },
+      "summary": {
+        "iid": {
+          "learned_stop": {
+            "tasks": 110,
+            "query_successes": 25,
+            "false_stops": 7,
+            "budget_exhaustions": 78,
+            "mean_native_operations": 9.518181818181818,
+            "mean_undos": 8.327272727272728
+          },
+          "no_revision": {
+            "tasks": 110,
+            "query_successes": 32,
+            "false_stops": 78,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.918181818181818,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 110,
+            "query_successes": 25,
+            "false_stops": 7,
+            "budget_exhaustions": 78,
+            "mean_native_operations": 9.518181818181818,
+            "mean_undos": 8.327272727272728
+          },
+          "oracle_stop": {
+            "tasks": 110,
+            "query_successes": 26,
+            "false_stops": 0,
+            "budget_exhaustions": 84,
+            "mean_native_operations": 10.063636363636364,
+            "mean_undos": 8.927272727272728
+          },
+          "supplied_length": {
+            "tasks": 110,
+            "query_successes": 34,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.690909090909091,
+            "mean_undos": 0.0
+          }
+        },
+        "combinations": {
+          "learned_stop": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 8,
+            "budget_exhaustions": 50,
+            "mean_native_operations": 10.948275862068966,
+            "mean_undos": 10.086206896551724
+          },
+          "no_revision": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 58,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 5.689655172413793,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 8,
+            "budget_exhaustions": 50,
+            "mean_native_operations": 10.948275862068966,
+            "mean_undos": 10.086206896551724
+          },
+          "oracle_stop": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 58,
+            "mean_native_operations": 12.39655172413793,
+            "mean_undos": 11.60344827586207
+          },
+          "supplied_length": {
+            "tasks": 58,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 2.896551724137931,
+            "mean_undos": 0.0
+          }
+        },
+        "balanced": {
+          "learned_stop": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 1,
+            "budget_exhaustions": 13,
+            "mean_native_operations": 11.714285714285714,
+            "mean_undos": 10.785714285714286
+          },
+          "no_revision": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 14,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.428571428571429,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 1,
+            "budget_exhaustions": 13,
+            "mean_native_operations": 11.714285714285714,
+            "mean_undos": 10.785714285714286
+          },
+          "oracle_stop": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 14,
+            "mean_native_operations": 12.428571428571429,
+            "mean_undos": 11.571428571428571
+          },
+          "supplied_length": {
+            "tasks": 14,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 3.0,
+            "mean_undos": 0.0
+          }
+        },
+        "long_4": {
+          "learned_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 3,
+            "budget_exhaustions": 13,
+            "mean_native_operations": 10.625,
+            "mean_undos": 9.4375
+          },
+          "no_revision": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 5.5,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 3,
+            "budget_exhaustions": 13,
+            "mean_native_operations": 10.625,
+            "mean_undos": 9.4375
+          },
+          "oracle_stop": {
+            "tasks": 16,
+            "query_successes": 1,
+            "false_stops": 0,
+            "budget_exhaustions": 15,
+            "mean_native_operations": 11.9375,
+            "mean_undos": 10.8125
+          },
+          "supplied_length": {
+            "tasks": 16,
+            "query_successes": 1,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.0,
+            "mean_undos": 0.0
+          }
+        },
+        "long_6": {
+          "learned_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 3,
+            "budget_exhaustions": 13,
+            "mean_native_operations": 10.5,
+            "mean_undos": 9.625
+          },
+          "no_revision": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 16,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 4.0,
+            "mean_undos": 0.0
+          },
+          "reset_memory": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 3,
+            "budget_exhaustions": 13,
+            "mean_native_operations": 10.5,
+            "mean_undos": 9.625
+          },
+          "oracle_stop": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 16,
+            "mean_native_operations": 12.3125,
+            "mean_undos": 11.6875
+          },
+          "supplied_length": {
+            "tasks": 16,
+            "query_successes": 0,
+            "false_stops": 0,
+            "budget_exhaustions": 0,
+            "mean_native_operations": 6.0,
+            "mean_undos": 0.0
+          }
+        }
+      },
+      "balanced_without_known_shortcut": {
+        "learned_stop": {
+          "cases": 9,
+          "successes": 0
+        },
+        "no_revision": {
+          "cases": 9,
+          "successes": 0
+        },
+        "reset_memory": {
+          "cases": 9,
+          "successes": 0
+        },
+        "oracle_stop": {
+          "cases": 9,
+          "successes": 0
+        },
+        "supplied_length": {
+          "cases": 9,
+          "successes": 0
+        }
+      },
+      "training": {
+        "seconds": 160.74670037487522,
+        "updates": 2000,
+        "episodes": 32000,
+        "statistics": {
+          "policy_calls": 209250,
+          "policy_choices": 104848,
+          "rejected_policy_choices": 706,
+          "native_commits": 128909,
+          "undo_commits": 52976,
+          "expert_behavior_choices": 105108,
+          "states": 209250,
+          "stop_labels": 24881,
+          "undo_labels": 45814,
+          "max_computed_depth": 3,
+          "fingerprint_cache_hits": 269046,
+          "fingerprint_cache_misses": 120,
+          "terminated_episodes": 27365,
+          "exhausted_episodes": 4635
+        },
+        "loss_curve": [
+          {
+            "update": 0,
+            "loss": 2.857455015182495,
+            "seconds": 0.05947308288887143
+          },
+          {
+            "update": 200,
+            "loss": 1.539915919303894,
+            "seconds": 17.143917582929134
+          },
+          {
+            "update": 400,
+            "loss": 1.2713137865066528,
+            "seconds": 34.188652582932264
+          },
+          {
+            "update": 600,
+            "loss": 1.140300989151001,
+            "seconds": 50.396225665695965
+          },
+          {
+            "update": 800,
+            "loss": 1.2036606073379517,
+            "seconds": 66.93121854076162
+          },
+          {
+            "update": 1000,
+            "loss": 1.177215337753296,
+            "seconds": 83.57084716577083
+          },
+          {
+            "update": 1200,
+            "loss": 1.1164898872375488,
+            "seconds": 99.44106879085302
+          },
+          {
+            "update": 1400,
+            "loss": 1.0587183237075806,
+            "seconds": 114.78536566579714
+          },
+          {
+            "update": 1600,
+            "loss": 1.1285735368728638,
+            "seconds": 129.59999991580844
+          },
+          {
+            "update": 1800,
+            "loss": 0.9825264811515808,
+            "seconds": 145.18564545782283
+          },
+          {
+            "update": 1999,
+            "loss": 0.7506678700447083,
+            "seconds": 160.74568379065022
+          }
+        ],
+        "optimizer": "Adam .001",
+        "scope": "Updates, task episodes, input coordinates, shape and loss match. Active labels and collection cost vary and are counted. No claim of equal total FLOPs or expert information."
+      },
+      "complete_sha256": "e63874cc4090f150504774dd5339870ab54aeca171fd5a71a40353d61a15f219"
+    }
+  ],
+  "scope": "Controlled training-context intervention, no architectural redesign or new computational vocabulary. Native arithmetic, semantic filters and canonical corrections remain supplied. Corpus candidates rejected by semantic filters are not committed model observations; full proposals, cache probe counts and execution histories are preserved.",
+  "matching": "Same architecture/parameter count, initialization seed, training target draws, support points,2000Adam updates,batch16,padded12-observation tensors, loss and final checkpoint rule. Active labels, recovery events, rollout lengths and collection compute vary and are reported; not an equal-information or equal-total-compute comparison.",
+  "limitations": "Expert correction prefers a canonical program and may undo alternate valid prefixes. On-policy training uses a50/50expert mixture rather than pure autonomous rollouts. Strict filters remove forbidden edges/independent joins/held semantics from training; long and no-shortcut families remain genuine extrapolation tests. An improvement alone cannot separate state distribution from changed active-label counts or extra collection compute.",
+  "initial_checkpoints_identical_within_seed_architecture": true,
+  "training_episodes": 576000,
+  "evaluation_rollouts": 19260
+}

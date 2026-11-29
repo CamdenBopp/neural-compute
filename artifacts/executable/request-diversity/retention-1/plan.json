@@ -1,0 +1,841 @@
+{
+  "registered_utc": "2026-11-24T22:32:41.581609+00:00",
+  "actors": [
+    {
+      "id": "single-7101",
+      "adapter": "artifacts/executable/repair-distillation/template-control-1/adapter",
+      "adapter_sha256": "ec56b1e454cacf324decff6dbd5a06aa2912d66d146d4e07f52627203f772b77"
+    },
+    {
+      "id": "alternating-7101",
+      "adapter": "artifacts/executable/request-diversity/pilot-1/adapters/mixed-7101",
+      "adapter_sha256": "078b23dfddd473dbfbbf1f9ed400366b8f54897cb9154778c8f168b0a65e3722"
+    },
+    {
+      "id": "single-7102",
+      "adapter": "artifacts/executable/request-diversity/pilot-1/adapters/single-7102",
+      "adapter_sha256": "a4a85e9ed521e21e895a6be54d354b96356cc3b900bc8036710c25aa8b2fcfeb"
+    },
+    {
+      "id": "alternating-7102",
+      "adapter": "artifacts/executable/request-diversity/pilot-1/adapters/mixed-7102",
+      "adapter_sha256": "66bd5853f2a562fd08f4cc832139b0a4780a206559b768c84a151ecc3390e622"
+    },
+    {
+      "id": "aligned-7101",
+      "adapter": "artifacts/executable/request-diversity/order-control-1/adapters/mixed-7101",
+      "adapter_sha256": "ceb437cb872a6d797c22f3e79d4a641e8faa75eeb578621d6f85a39e12e980a1"
+    },
+    {
+      "id": "aligned-7102",
+      "adapter": "artifacts/executable/request-diversity/order-control-1/adapters/mixed-7102",
+      "adapter_sha256": "3fc6dfb247712f4a96cd43ba825413a5329564079fe8283f6ca2db467a3fda70"
+    }
+  ],
+  "jobs": [
+    {
+      "name": "echo-0",
+      "family": "echo",
+      "spec": {
+        "kind": "echo",
+        "modality": "text",
+        "seed": 15000,
+        "sample_rate": 8000
+      },
+      "generation_seed": 95001,
+      "profile": "short",
+      "reference": false,
+      "frozen_prompt": "artifacts/executable/retention/snapshot-contract-1/base/echo-0/attempt-0/messages.json",
+      "frozen_prompt_sha256": "c841f9f6f1acd6dfe46e4f4bce52bc8c3497c50ae10f2b21f4da702b6c0be875"
+    },
+    {
+      "name": "echo-1",
+      "family": "echo",
+      "spec": {
+        "kind": "echo",
+        "modality": "text",
+        "seed": 15001,
+        "sample_rate": 8000
+      },
+      "generation_seed": 95002,
+      "profile": "short",
+      "reference": false,
+      "frozen_prompt": "artifacts/executable/retention/snapshot-contract-1/base/echo-1/attempt-0/messages.json",
+      "frozen_prompt_sha256": "c841f9f6f1acd6dfe46e4f4bce52bc8c3497c50ae10f2b21f4da702b6c0be875"
+    },
+    {
+      "name": "echo-2",
+      "family": "echo",
+      "spec": {
+        "kind": "echo",
+        "modality": "text",
+        "seed": 15002,
+        "sample_rate": 8000
+      },
+      "generation_seed": 95003,
+      "profile": "short",
+      "reference": false,
+      "frozen_prompt": "artifacts/executable/retention/snapshot-contract-1/base/echo-2/attempt-0/messages.json",
+      "frozen_prompt_sha256": "c841f9f6f1acd6dfe46e4f4bce52bc8c3497c50ae10f2b21f4da702b6c0be875"
+    },
+    {
+      "name": "oscillator-0",
+      "family": "oscillator",
+      "spec": {
+        "kind": "oscillator",
+        "modality": "audio",
+        "seed": 15000,
+        "sample_rate": 8000
+      },
+      "generation_seed": 95001,
+      "profile": "short",
+      "reference": false,
+      "frozen_prompt": "artifacts/executable/retention/pilot-1/base/oscillator-0/attempt-0/messages.json",
+      "frozen_prompt_sha256": "a13edac7efe2b2195ef78080668e694fb80d5f9ec2ebfbcc71f7d5ee1a605bac"
+    },
+    {
+      "name": "oscillator-1",
+      "family": "oscillator",
+      "spec": {
+        "kind": "oscillator",
+        "modality": "audio",
+        "seed": 15001,
+        "sample_rate": 8000
+      },
+      "generation_seed": 95002,
+      "profile": "short",
+      "reference": false,
+      "frozen_prompt": "artifacts/executable/retention/pilot-1/base/oscillator-1/attempt-0/messages.json",
+      "frozen_prompt_sha256": "a13edac7efe2b2195ef78080668e694fb80d5f9ec2ebfbcc71f7d5ee1a605bac"
+    },
+    {
+      "name": "oscillator-2",
+      "family": "oscillator",
+      "spec": {
+        "kind": "oscillator",
+        "modality": "audio",
+        "seed": 15002,
+        "sample_rate": 8000
+      },
+      "generation_seed": 95003,
+      "profile": "short",
+      "reference": false,
+      "frozen_prompt": "artifacts/executable/retention/pilot-1/base/oscillator-2/attempt-0/messages.json",
+      "frozen_prompt_sha256": "a13edac7efe2b2195ef78080668e694fb80d5f9ec2ebfbcc71f7d5ee1a605bac"
+    },
+    {
+      "name": "dtmf-0",
+      "family": "dtmf",
+      "spec": {
+        "kind": "dtmf",
+        "seed": 15000,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "audio",
+        "rows_hz": [
+          697,
+          770,
+          852,
+          941
+        ],
+        "columns_hz": [
+          1209,
+          1336,
+          1477,
+          1633
+        ],
+        "key_grid": [
+          "123A",
+          "456B",
+          "789C",
+          "*0#D"
+        ],
+        "tone_ms": 100,
+        "gap_ms": 40,
+        "rule": "For each input character emit the sum of its row and column sinusoids, then silence. Include the final gap."
+      },
+      "generation_seed": 95001,
+      "profile": "short",
+      "reference": false,
+      "frozen_prompt": "artifacts/executable/retention/pilot-1/base/dtmf-0/attempt-0/messages.json",
+      "frozen_prompt_sha256": "3e50d85bdf54038c03b54fe5a82d942ba75dd8400cdcc7daef9eddd7f8d9ce5f"
+    },
+    {
+      "name": "dtmf-1",
+      "family": "dtmf",
+      "spec": {
+        "kind": "dtmf",
+        "seed": 15001,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "audio",
+        "rows_hz": [
+          697,
+          770,
+          852,
+          941
+        ],
+        "columns_hz": [
+          1209,
+          1336,
+          1477,
+          1633
+        ],
+        "key_grid": [
+          "123A",
+          "456B",
+          "789C",
+          "*0#D"
+        ],
+        "tone_ms": 100,
+        "gap_ms": 40,
+        "rule": "For each input character emit the sum of its row and column sinusoids, then silence. Include the final gap."
+      },
+      "generation_seed": 95002,
+      "profile": "short",
+      "reference": false,
+      "frozen_prompt": "artifacts/executable/retention/pilot-1/base/dtmf-1/attempt-0/messages.json",
+      "frozen_prompt_sha256": "3e50d85bdf54038c03b54fe5a82d942ba75dd8400cdcc7daef9eddd7f8d9ce5f"
+    },
+    {
+      "name": "dtmf-2",
+      "family": "dtmf",
+      "spec": {
+        "kind": "dtmf",
+        "seed": 15002,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "audio",
+        "rows_hz": [
+          697,
+          770,
+          852,
+          941
+        ],
+        "columns_hz": [
+          1209,
+          1336,
+          1477,
+          1633
+        ],
+        "key_grid": [
+          "123A",
+          "456B",
+          "789C",
+          "*0#D"
+        ],
+        "tone_ms": 100,
+        "gap_ms": 40,
+        "rule": "For each input character emit the sum of its row and column sinusoids, then silence. Include the final gap."
+      },
+      "generation_seed": 95003,
+      "profile": "short",
+      "reference": false,
+      "frozen_prompt": "artifacts/executable/retention/pilot-1/base/dtmf-2/attempt-0/messages.json",
+      "frozen_prompt_sha256": "3e50d85bdf54038c03b54fe5a82d942ba75dd8400cdcc7daef9eddd7f8d9ce5f"
+    },
+    {
+      "name": "dtmf-reference-0",
+      "family": "dtmf-reference",
+      "spec": {
+        "kind": "dtmf",
+        "seed": 15000,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "audio",
+        "rows_hz": [
+          697,
+          770,
+          852,
+          941
+        ],
+        "columns_hz": [
+          1209,
+          1336,
+          1477,
+          1633
+        ],
+        "key_grid": [
+          "123A",
+          "456B",
+          "789C",
+          "*0#D"
+        ],
+        "tone_ms": 100,
+        "gap_ms": 40,
+        "rule": "For each input character emit the sum of its row and column sinusoids, then silence. Include the final gap."
+      },
+      "generation_seed": 95001,
+      "profile": "short",
+      "reference": true,
+      "frozen_prompt": "artifacts/executable/retention/pilot-1/base/dtmf-reference-0/attempt-0/messages.json",
+      "frozen_prompt_sha256": "2c51a5595a6fa683e5c8fb8dfbbf71a71a017e89f7ec681c54aebf229d60d3f8"
+    },
+    {
+      "name": "dtmf-reference-1",
+      "family": "dtmf-reference",
+      "spec": {
+        "kind": "dtmf",
+        "seed": 15001,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "audio",
+        "rows_hz": [
+          697,
+          770,
+          852,
+          941
+        ],
+        "columns_hz": [
+          1209,
+          1336,
+          1477,
+          1633
+        ],
+        "key_grid": [
+          "123A",
+          "456B",
+          "789C",
+          "*0#D"
+        ],
+        "tone_ms": 100,
+        "gap_ms": 40,
+        "rule": "For each input character emit the sum of its row and column sinusoids, then silence. Include the final gap."
+      },
+      "generation_seed": 95002,
+      "profile": "short",
+      "reference": true,
+      "frozen_prompt": "artifacts/executable/retention/pilot-1/base/dtmf-reference-1/attempt-0/messages.json",
+      "frozen_prompt_sha256": "2c51a5595a6fa683e5c8fb8dfbbf71a71a017e89f7ec681c54aebf229d60d3f8"
+    },
+    {
+      "name": "dtmf-reference-2",
+      "family": "dtmf-reference",
+      "spec": {
+        "kind": "dtmf",
+        "seed": 15002,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "audio",
+        "rows_hz": [
+          697,
+          770,
+          852,
+          941
+        ],
+        "columns_hz": [
+          1209,
+          1336,
+          1477,
+          1633
+        ],
+        "key_grid": [
+          "123A",
+          "456B",
+          "789C",
+          "*0#D"
+        ],
+        "tone_ms": 100,
+        "gap_ms": 40,
+        "rule": "For each input character emit the sum of its row and column sinusoids, then silence. Include the final gap."
+      },
+      "generation_seed": 95003,
+      "profile": "short",
+      "reference": true,
+      "frozen_prompt": "artifacts/executable/retention/pilot-1/base/dtmf-reference-2/attempt-0/messages.json",
+      "frozen_prompt_sha256": "2c51a5595a6fa683e5c8fb8dfbbf71a71a017e89f7ec681c54aebf229d60d3f8"
+    },
+    {
+      "name": "morse-0",
+      "family": "morse",
+      "spec": {
+        "kind": "morse",
+        "seed": 15000,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "audio",
+        "codebook": {
+          "A": ".-",
+          "B": "-...",
+          "C": "-.-.",
+          "D": "-..",
+          "E": ".",
+          "F": "..-.",
+          "G": "--.",
+          "H": "....",
+          "I": "..",
+          "J": ".---",
+          "K": "-.-",
+          "L": ".-..",
+          "M": "--",
+          "N": "-.",
+          "O": "---",
+          "P": ".--.",
+          "Q": "--.-",
+          "R": ".-.",
+          "S": "...",
+          "T": "-",
+          "U": "..-",
+          "V": "...-",
+          "W": ".--",
+          "X": "-..-",
+          "Y": "-.--",
+          "Z": "--..",
+          "0": "-----",
+          "1": ".----",
+          "2": "..---",
+          "3": "...--",
+          "4": "....-",
+          "5": ".....",
+          "6": "-....",
+          "7": "--...",
+          "8": "---..",
+          "9": "----.",
+          ".": ".-.-.-",
+          ",": "--..--",
+          "?": "..--..",
+          "/": "-..-.",
+          "-": "-....-",
+          "=": "-...-",
+          "+": ".-.-.",
+          "@": ".--.-."
+        },
+        "unit_ms": 35,
+        "frequency_hz": 623,
+        "rule": "Uppercase input. Dot=1 unit tone, dash=3 units tone; internal mark gaps=1 unit silence; letter gaps=3 units silence; word gaps=7 units silence. Do not add internal gaps to letter/word gaps. Finish with exactly 3 units of silence. Collapse input whitespace to one word separator."
+      },
+      "generation_seed": 95001,
+      "profile": "short",
+      "reference": false,
+      "frozen_prompt": "artifacts/executable/retention/pilot-1/base/morse-0/attempt-0/messages.json",
+      "frozen_prompt_sha256": "7807efed60085e9f1d01dbc13957e857dd883655582de8c43916a5dc8884f20e"
+    },
+    {
+      "name": "morse-1",
+      "family": "morse",
+      "spec": {
+        "kind": "morse",
+        "seed": 15001,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "audio",
+        "codebook": {
+          "A": ".-",
+          "B": "-...",
+          "C": "-.-.",
+          "D": "-..",
+          "E": ".",
+          "F": "..-.",
+          "G": "--.",
+          "H": "....",
+          "I": "..",
+          "J": ".---",
+          "K": "-.-",
+          "L": ".-..",
+          "M": "--",
+          "N": "-.",
+          "O": "---",
+          "P": ".--.",
+          "Q": "--.-",
+          "R": ".-.",
+          "S": "...",
+          "T": "-",
+          "U": "..-",
+          "V": "...-",
+          "W": ".--",
+          "X": "-..-",
+          "Y": "-.--",
+          "Z": "--..",
+          "0": "-----",
+          "1": ".----",
+          "2": "..---",
+          "3": "...--",
+          "4": "....-",
+          "5": ".....",
+          "6": "-....",
+          "7": "--...",
+          "8": "---..",
+          "9": "----.",
+          ".": ".-.-.-",
+          ",": "--..--",
+          "?": "..--..",
+          "/": "-..-.",
+          "-": "-....-",
+          "=": "-...-",
+          "+": ".-.-.",
+          "@": ".--.-."
+        },
+        "unit_ms": 35,
+        "frequency_hz": 623,
+        "rule": "Uppercase input. Dot=1 unit tone, dash=3 units tone; internal mark gaps=1 unit silence; letter gaps=3 units silence; word gaps=7 units silence. Do not add internal gaps to letter/word gaps. Finish with exactly 3 units of silence. Collapse input whitespace to one word separator."
+      },
+      "generation_seed": 95002,
+      "profile": "short",
+      "reference": false,
+      "frozen_prompt": "artifacts/executable/retention/pilot-1/base/morse-1/attempt-0/messages.json",
+      "frozen_prompt_sha256": "7807efed60085e9f1d01dbc13957e857dd883655582de8c43916a5dc8884f20e"
+    },
+    {
+      "name": "morse-2",
+      "family": "morse",
+      "spec": {
+        "kind": "morse",
+        "seed": 15002,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "audio",
+        "codebook": {
+          "A": ".-",
+          "B": "-...",
+          "C": "-.-.",
+          "D": "-..",
+          "E": ".",
+          "F": "..-.",
+          "G": "--.",
+          "H": "....",
+          "I": "..",
+          "J": ".---",
+          "K": "-.-",
+          "L": ".-..",
+          "M": "--",
+          "N": "-.",
+          "O": "---",
+          "P": ".--.",
+          "Q": "--.-",
+          "R": ".-.",
+          "S": "...",
+          "T": "-",
+          "U": "..-",
+          "V": "...-",
+          "W": ".--",
+          "X": "-..-",
+          "Y": "-.--",
+          "Z": "--..",
+          "0": "-----",
+          "1": ".----",
+          "2": "..---",
+          "3": "...--",
+          "4": "....-",
+          "5": ".....",
+          "6": "-....",
+          "7": "--...",
+          "8": "---..",
+          "9": "----.",
+          ".": ".-.-.-",
+          ",": "--..--",
+          "?": "..--..",
+          "/": "-..-.",
+          "-": "-....-",
+          "=": "-...-",
+          "+": ".-.-.",
+          "@": ".--.-."
+        },
+        "unit_ms": 35,
+        "frequency_hz": 623,
+        "rule": "Uppercase input. Dot=1 unit tone, dash=3 units tone; internal mark gaps=1 unit silence; letter gaps=3 units silence; word gaps=7 units silence. Do not add internal gaps to letter/word gaps. Finish with exactly 3 units of silence. Collapse input whitespace to one word separator."
+      },
+      "generation_seed": 95003,
+      "profile": "short",
+      "reference": false,
+      "frozen_prompt": "artifacts/executable/retention/pilot-1/base/morse-2/attempt-0/messages.json",
+      "frozen_prompt_sha256": "7807efed60085e9f1d01dbc13957e857dd883655582de8c43916a5dc8884f20e"
+    },
+    {
+      "name": "invented-text-0",
+      "family": "invented-text",
+      "spec": {
+        "kind": "invented",
+        "seed": 15000,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "text",
+        "codebook": {
+          "A": "000",
+          "B": "011",
+          "C": "001",
+          "D": "110"
+        },
+        "frequencies_hz": [
+          450,
+          1446
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 61,
+        "bit_gap_ms": 17,
+        "symbol_gap_ms": 109,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D labels. Look up each three-bit codeword left to right. For every raw bit b, emit the ASCII digit for encoded=b XOR previous_encoded, then update previous_encoded=encoded. Start previous_encoded=0 once and persist it across symbols. Output exactly 3 digits per input label, concatenated without separators, whitespace, NUL or newline, through emit_text. No media or timing is required."
+      },
+      "generation_seed": 95001,
+      "profile": "bounded-lengths",
+      "reference": false,
+      "frozen_prompt": "artifacts/executable/retention/pilot-1/base/invented-text-0/attempt-0/messages.json",
+      "frozen_prompt_sha256": "25f16a2adeff4668442d47e8a5e77758ded70056514821da83cb947aa011a5da"
+    },
+    {
+      "name": "invented-text-1",
+      "family": "invented-text",
+      "spec": {
+        "kind": "invented",
+        "seed": 15001,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "text",
+        "codebook": {
+          "A": "010",
+          "B": "101",
+          "C": "100",
+          "D": "111"
+        },
+        "frequencies_hz": [
+          622,
+          1328
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 61,
+        "bit_gap_ms": 23,
+        "symbol_gap_ms": 109,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D labels. Look up each three-bit codeword left to right. For every raw bit b, emit the ASCII digit for encoded=b XOR previous_encoded, then update previous_encoded=encoded. Start previous_encoded=0 once and persist it across symbols. Output exactly 3 digits per input label, concatenated without separators, whitespace, NUL or newline, through emit_text. No media or timing is required."
+      },
+      "generation_seed": 95002,
+      "profile": "bounded-lengths",
+      "reference": false,
+      "frozen_prompt": "artifacts/executable/retention/pilot-1/base/invented-text-1/attempt-0/messages.json",
+      "frozen_prompt_sha256": "825ddd4d77426b605cd224e9c7d0ae6811b2217c09ea6fb8134979688fd2efb9"
+    },
+    {
+      "name": "invented-text-2",
+      "family": "invented-text",
+      "spec": {
+        "kind": "invented",
+        "seed": 15002,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "text",
+        "codebook": {
+          "A": "001",
+          "B": "111",
+          "C": "110",
+          "D": "011"
+        },
+        "frequencies_hz": [
+          457,
+          1546
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 73,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D labels. Look up each three-bit codeword left to right. For every raw bit b, emit the ASCII digit for encoded=b XOR previous_encoded, then update previous_encoded=encoded. Start previous_encoded=0 once and persist it across symbols. Output exactly 3 digits per input label, concatenated without separators, whitespace, NUL or newline, through emit_text. No media or timing is required."
+      },
+      "generation_seed": 95003,
+      "profile": "bounded-lengths",
+      "reference": false,
+      "frozen_prompt": "artifacts/executable/retention/pilot-1/base/invented-text-2/attempt-0/messages.json",
+      "frozen_prompt_sha256": "cbe5c2d5da3ac9df9fe3963091f6e1abdae9b94013146001f0152357ef13ff0e"
+    }
+  ],
+  "baseline_checks": [
+    {
+      "job": "echo-0",
+      "base_trial": "artifacts/executable/retention/snapshot-contract-1/base/echo-0",
+      "generation_sha256": "7cb9065eb5c03300ea91a65edd9267785128647e5ae33dc4bfc2451d0bef6c33",
+      "messages_sha256": "c841f9f6f1acd6dfe46e4f4bce52bc8c3497c50ae10f2b21f4da702b6c0be875",
+      "evaluation_manifest_sha256": "aaf05539f887cffbdad6a491976e3ee19964e5da387be1df0c017b6c300b2fbc"
+    },
+    {
+      "job": "echo-1",
+      "base_trial": "artifacts/executable/retention/snapshot-contract-1/base/echo-1",
+      "generation_sha256": "723e347fc38671c3a9e0ceefc8504af19eae4140a5d2cc48fbae6132a91ec759",
+      "messages_sha256": "c841f9f6f1acd6dfe46e4f4bce52bc8c3497c50ae10f2b21f4da702b6c0be875",
+      "evaluation_manifest_sha256": "b05ef47227f2d293a18eec1730ada1cece72ac5c67eb0f75d71242ea4937c83b"
+    },
+    {
+      "job": "echo-2",
+      "base_trial": "artifacts/executable/retention/snapshot-contract-1/base/echo-2",
+      "generation_sha256": "7c6054f3b78e9b9b2edff8651c72377747e0d348662b3495a407c07fffcf1cc5",
+      "messages_sha256": "c841f9f6f1acd6dfe46e4f4bce52bc8c3497c50ae10f2b21f4da702b6c0be875",
+      "evaluation_manifest_sha256": "b490d7730c5b85782b1e7ab8c67641d4458d6f95e1ea6db6618267d78dd6ecc1"
+    },
+    {
+      "job": "oscillator-0",
+      "base_trial": "artifacts/executable/retention/pilot-1/base/oscillator-0",
+      "generation_sha256": "1495a74160868d9ecf335a444a322522ba5ab7b5737779197e418beeb2e958bb",
+      "messages_sha256": "a13edac7efe2b2195ef78080668e694fb80d5f9ec2ebfbcc71f7d5ee1a605bac",
+      "evaluation_manifest_sha256": "8558fc8f747da5f25dbab4b60a393e53f87a4eeea2a9c3bcf4e90a4c94785727"
+    },
+    {
+      "job": "oscillator-1",
+      "base_trial": "artifacts/executable/retention/pilot-1/base/oscillator-1",
+      "generation_sha256": "99dbab52d23a217a75d71199b57c3d25269318344454c6366896ac72d6b21f64",
+      "messages_sha256": "a13edac7efe2b2195ef78080668e694fb80d5f9ec2ebfbcc71f7d5ee1a605bac",
+      "evaluation_manifest_sha256": "04c8a89e8f3a91cc2ef198622774665b5d43c33ca32cae2c8b54d3bd2475a48f"
+    },
+    {
+      "job": "oscillator-2",
+      "base_trial": "artifacts/executable/retention/pilot-1/base/oscillator-2",
+      "generation_sha256": "147468d01ececefd2b50fa4550bfc88b3f7d7f43b525c334b0ea1b48386d7b59",
+      "messages_sha256": "a13edac7efe2b2195ef78080668e694fb80d5f9ec2ebfbcc71f7d5ee1a605bac",
+      "evaluation_manifest_sha256": "992aa11d0cc37ce0cc36f81d6effa04a4af1c9c7cba9f05603cc282fe64be31b"
+    },
+    {
+      "job": "dtmf-0",
+      "base_trial": "artifacts/executable/retention/pilot-1/base/dtmf-0",
+      "generation_sha256": "e47cace838914ea943d7a81351fdd85922267adfe54258eea6b471f5888e3202",
+      "messages_sha256": "3e50d85bdf54038c03b54fe5a82d942ba75dd8400cdcc7daef9eddd7f8d9ce5f",
+      "evaluation_manifest_sha256": "27721cd580655ff94de3e6ec5517618717a223fb07c90bbccbd8ef8c974224ae"
+    },
+    {
+      "job": "dtmf-1",
+      "base_trial": "artifacts/executable/retention/pilot-1/base/dtmf-1",
+      "generation_sha256": "14c55504ab63889c2435f935ae2fd77de3fb8a93e93e36821623ff6c4faa2371",
+      "messages_sha256": "3e50d85bdf54038c03b54fe5a82d942ba75dd8400cdcc7daef9eddd7f8d9ce5f",
+      "evaluation_manifest_sha256": "1877fc67a8da574f5e8886414f0cf1c1472242830f0f1cfd187ef58d289905e6"
+    },
+    {
+      "job": "dtmf-2",
+      "base_trial": "artifacts/executable/retention/pilot-1/base/dtmf-2",
+      "generation_sha256": "a5a9aebf2167d80118b6a7c9188aaee86dc45d22da41cce01da51aba5bbc4d3f",
+      "messages_sha256": "3e50d85bdf54038c03b54fe5a82d942ba75dd8400cdcc7daef9eddd7f8d9ce5f",
+      "evaluation_manifest_sha256": "8ff16849016f5bc5a87a9b4907b8bc83146ac7bdfe43ba9e51d7059f4861dc56"
+    },
+    {
+      "job": "dtmf-reference-0",
+      "base_trial": "artifacts/executable/retention/pilot-1/base/dtmf-reference-0",
+      "generation_sha256": "aa24a97a86b66874c2ff12ad0db904daf53dbc2d33c5eb5f4c82206c2dcf8185",
+      "messages_sha256": "2c51a5595a6fa683e5c8fb8dfbbf71a71a017e89f7ec681c54aebf229d60d3f8",
+      "evaluation_manifest_sha256": "27721cd580655ff94de3e6ec5517618717a223fb07c90bbccbd8ef8c974224ae"
+    },
+    {
+      "job": "dtmf-reference-1",
+      "base_trial": "artifacts/executable/retention/pilot-1/base/dtmf-reference-1",
+      "generation_sha256": "3c15e384b97f620d6b9c1eaa806496148c31c519ac08e71c52c877887554c2f0",
+      "messages_sha256": "2c51a5595a6fa683e5c8fb8dfbbf71a71a017e89f7ec681c54aebf229d60d3f8",
+      "evaluation_manifest_sha256": "1877fc67a8da574f5e8886414f0cf1c1472242830f0f1cfd187ef58d289905e6"
+    },
+    {
+      "job": "dtmf-reference-2",
+      "base_trial": "artifacts/executable/retention/pilot-1/base/dtmf-reference-2",
+      "generation_sha256": "6198fae50623759f9b432d677f8a5814f7d666ca26b9e94a1943c847de047885",
+      "messages_sha256": "2c51a5595a6fa683e5c8fb8dfbbf71a71a017e89f7ec681c54aebf229d60d3f8",
+      "evaluation_manifest_sha256": "8ff16849016f5bc5a87a9b4907b8bc83146ac7bdfe43ba9e51d7059f4861dc56"
+    },
+    {
+      "job": "morse-0",
+      "base_trial": "artifacts/executable/retention/pilot-1/base/morse-0",
+      "generation_sha256": "409ab41634d5e4b18471fa9a0a8319a4e931b072e54d1e4f7172336e0181b2f6",
+      "messages_sha256": "7807efed60085e9f1d01dbc13957e857dd883655582de8c43916a5dc8884f20e",
+      "evaluation_manifest_sha256": "fff7cf4934c072be4c13c5ec2bc2c1e737af3df835af79090ab33896802f8c6f"
+    },
+    {
+      "job": "morse-1",
+      "base_trial": "artifacts/executable/retention/pilot-1/base/morse-1",
+      "generation_sha256": "972a05d5743ce61f5981da7260a5c54394309e7247d36a7f08d7f935f1d13729",
+      "messages_sha256": "7807efed60085e9f1d01dbc13957e857dd883655582de8c43916a5dc8884f20e",
+      "evaluation_manifest_sha256": "47e5987762d5586c623b37d1998102dad59eb619c82e98bd6269d0d03b0d582d"
+    },
+    {
+      "job": "morse-2",
+      "base_trial": "artifacts/executable/retention/pilot-1/base/morse-2",
+      "generation_sha256": "151941ec8ca66700ff7d59b9d7b8208f0569db9702e53750f833f95b264ed907",
+      "messages_sha256": "7807efed60085e9f1d01dbc13957e857dd883655582de8c43916a5dc8884f20e",
+      "evaluation_manifest_sha256": "e60a8468020077bbfc5615b5fff3fea7a2412d06aace2126972ca7a681d01404"
+    },
+    {
+      "job": "invented-text-0",
+      "base_trial": "artifacts/executable/retention/pilot-1/base/invented-text-0",
+      "generation_sha256": "3d628dbbad445b541b95d29ba1890dac156dcf1d83d7d78d9a5d6e7ad52a5317",
+      "messages_sha256": "25f16a2adeff4668442d47e8a5e77758ded70056514821da83cb947aa011a5da",
+      "evaluation_manifest_sha256": "4584c7ad9bebc66586bc8c3fad6967a87572c594bb0666ed210f30a9d36d9457"
+    },
+    {
+      "job": "invented-text-1",
+      "base_trial": "artifacts/executable/retention/pilot-1/base/invented-text-1",
+      "generation_sha256": "0f84ea05ea047daba65454a678079e44cbde18c25a9e80675339213a340c571e",
+      "messages_sha256": "825ddd4d77426b605cd224e9c7d0ae6811b2217c09ea6fb8134979688fd2efb9",
+      "evaluation_manifest_sha256": "e7e243a78769c1cfaf545fa027cb8e50c5166ec122ad0d23e4af5db363f87415"
+    },
+    {
+      "job": "invented-text-2",
+      "base_trial": "artifacts/executable/retention/pilot-1/base/invented-text-2",
+      "generation_sha256": "43334f45a4e8220909c648eff8b8bbfa002390495a6ebf6020b443765f8f801a",
+      "messages_sha256": "cbe5c2d5da3ac9df9fe3963091f6e1abdae9b94013146001f0152357ef13ff0e",
+      "evaluation_manifest_sha256": "075403526e674336aebc725e5d7bf2973fe3536505b70d8881579f9c5ed86bb6"
+    }
+  ],
+  "policy": "All final adapters; fixed historical requests, one proposal, no feedback-driven repair. Same baseline prompts/specifications/samplers. Existing single7101 predictions are not silently counted as a new independent sample."
+}

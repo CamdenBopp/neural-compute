@@ -1,0 +1,17 @@
+{
+  "command": [
+    "ditto",
+    "--noclone",
+    "--hfsCompression"
+  ],
+  "sha256_matches": true,
+  "mmap_reads_match": true,
+  "source_bytes": 688128,
+  "source_blocks": 1344,
+  "target_blocks": 16,
+  "target_flags": 32,
+  "target_xattrs": [
+    "com.apple.provenance"
+  ],
+  "scope": "Second new-fixture probe explicitly disables APFS cloning, per installed ditto manual. Research artifacts and all weights remain untouched."
+}

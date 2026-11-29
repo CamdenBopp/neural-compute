@@ -1,0 +1,466 @@
+[
+  {
+    "seed": 221000,
+    "medium": "visual",
+    "winner": "audio",
+    "checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "attempts": [
+      {
+        "proposal": "visual",
+        "tokens": 761,
+        "development": [
+          false,
+          false
+        ],
+        "sha256": "e613030afe8f8b26301b8d57c0b22345f2ff350fb88dfef697778345ed317bd5",
+        "status": "executed"
+      },
+      {
+        "proposal": "audio",
+        "tokens": 797,
+        "development": [
+          true,
+          true
+        ],
+        "sha256": "158ea1a67a9fa777e825373b4489bc3cbb965badb5a1f05ffc03806e2fab34d6",
+        "status": "executed"
+      }
+    ]
+  },
+  {
+    "seed": 221001,
+    "medium": "visual",
+    "winner": "audio",
+    "checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "attempts": [
+      {
+        "proposal": "visual",
+        "tokens": 798,
+        "development": [],
+        "sha256": "f9bc0d107f57f8794e89e73dfcab708ebc6a0afc96ac5283014b8168edfa261f",
+        "status": "no executable"
+      },
+      {
+        "proposal": "audio",
+        "tokens": 797,
+        "development": [
+          true,
+          true
+        ],
+        "sha256": "aa756b177900619cba3e389c9b32f5a3c91b2b6beb15f85e90dec775b1741593",
+        "status": "executed"
+      }
+    ]
+  },
+  {
+    "seed": 221002,
+    "medium": "visual",
+    "winner": "visual",
+    "checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "attempts": [
+      {
+        "proposal": "visual",
+        "tokens": 797,
+        "development": [
+          true,
+          true
+        ],
+        "sha256": "59e17c6bb09a0d66d1a3baf1cd9a8c8e6108c4ad02c80e6091f872ee3cb5aa2b",
+        "status": "executed"
+      }
+    ]
+  },
+  {
+    "seed": 221011,
+    "medium": "visual",
+    "winner": null,
+    "checks": [],
+    "attempts": [
+      {
+        "proposal": "visual",
+        "tokens": 758,
+        "development": [
+          false,
+          false
+        ],
+        "sha256": "418816610416a522290319572e658a7bacaefcc5700e0eb5ab3e6d03c3f10255",
+        "status": "executed"
+      },
+      {
+        "proposal": "audio",
+        "tokens": 797,
+        "development": [
+          false,
+          false
+        ],
+        "sha256": "62762d08eee33d58a8636ab0b60116bbec6c0835deca415d13836ddee8ee1209",
+        "status": "executed"
+      }
+    ]
+  },
+  {
+    "seed": 222000,
+    "medium": "visual",
+    "winner": "visual",
+    "checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "attempts": [
+      {
+        "proposal": "visual",
+        "tokens": 726,
+        "development": [
+          true,
+          true
+        ],
+        "sha256": "0cdb9e00715106d3305ec2cfd4e9c0b9e2604c35b977befc3ec60333812f531c",
+        "status": "executed"
+      }
+    ]
+  },
+  {
+    "seed": 222001,
+    "medium": "visual",
+    "winner": "visual",
+    "checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "attempts": [
+      {
+        "proposal": "visual",
+        "tokens": 726,
+        "development": [
+          true,
+          true
+        ],
+        "sha256": "1f1d6f2e526d8bff08278bdde470bee5cfb6cfea125d083f5d49ba4311b0308a",
+        "status": "executed"
+      }
+    ]
+  },
+  {
+    "seed": 222007,
+    "medium": "visual",
+    "winner": null,
+    "checks": [],
+    "attempts": [
+      {
+        "proposal": "visual",
+        "tokens": 722,
+        "development": [
+          false,
+          false
+        ],
+        "sha256": "612c1d90c15a279d866e5ff67f5a10b5a292fbaa17ffa99f2df50afbd5a937d7",
+        "status": "executed"
+      },
+      {
+        "proposal": "audio",
+        "tokens": 810,
+        "development": [],
+        "sha256": "09e5d93dba82084cf69965bfb75e275f788f292475fc325fa6de5bef0ce5a593",
+        "status": "compile failed"
+      }
+    ]
+  },
+  {
+    "seed": 222012,
+    "medium": "visual",
+    "winner": "audio",
+    "checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "attempts": [
+      {
+        "proposal": "visual",
+        "tokens": 722,
+        "development": [
+          false,
+          false
+        ],
+        "sha256": "f0ee10812df63a50a59d16f5b85eb3c7cb9a66bb1f80c15dd28451e91b6c4c4b",
+        "status": "executed"
+      },
+      {
+        "proposal": "audio",
+        "tokens": 759,
+        "development": [
+          true,
+          true
+        ],
+        "sha256": "74135951dee6547ba4ca767d36631b59cb4142df1d2fb2abb14b73f81a298d00",
+        "status": "executed"
+      }
+    ]
+  },
+  {
+    "seed": 221000,
+    "medium": "audio",
+    "winner": "audio",
+    "checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "attempts": [
+      {
+        "proposal": "audio",
+        "tokens": 797,
+        "development": [
+          true,
+          true
+        ],
+        "sha256": "158ea1a67a9fa777e825373b4489bc3cbb965badb5a1f05ffc03806e2fab34d6",
+        "status": "executed"
+      }
+    ]
+  },
+  {
+    "seed": 221001,
+    "medium": "audio",
+    "winner": "audio",
+    "checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "attempts": [
+      {
+        "proposal": "audio",
+        "tokens": 797,
+        "development": [
+          true,
+          true
+        ],
+        "sha256": "aa756b177900619cba3e389c9b32f5a3c91b2b6beb15f85e90dec775b1741593",
+        "status": "executed"
+      }
+    ]
+  },
+  {
+    "seed": 221002,
+    "medium": "audio",
+    "winner": "audio",
+    "checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "attempts": [
+      {
+        "proposal": "audio",
+        "tokens": 797,
+        "development": [
+          true,
+          true
+        ],
+        "sha256": "59e17c6bb09a0d66d1a3baf1cd9a8c8e6108c4ad02c80e6091f872ee3cb5aa2b",
+        "status": "executed"
+      }
+    ]
+  },
+  {
+    "seed": 221011,
+    "medium": "audio",
+    "winner": null,
+    "checks": [],
+    "attempts": [
+      {
+        "proposal": "audio",
+        "tokens": 797,
+        "development": [
+          false,
+          false
+        ],
+        "sha256": "62762d08eee33d58a8636ab0b60116bbec6c0835deca415d13836ddee8ee1209",
+        "status": "executed"
+      },
+      {
+        "proposal": "visual",
+        "tokens": 758,
+        "development": [
+          false,
+          false
+        ],
+        "sha256": "418816610416a522290319572e658a7bacaefcc5700e0eb5ab3e6d03c3f10255",
+        "status": "executed"
+      }
+    ]
+  },
+  {
+    "seed": 222000,
+    "medium": "audio",
+    "winner": "visual",
+    "checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "attempts": [
+      {
+        "proposal": "audio",
+        "tokens": 761,
+        "development": [],
+        "sha256": "8a419990e1f4a8f049ad16a196efc233a38a55a2af5516746bcc0eeeb444ae0c",
+        "status": "no executable"
+      },
+      {
+        "proposal": "visual",
+        "tokens": 726,
+        "development": [
+          true,
+          true
+        ],
+        "sha256": "0cdb9e00715106d3305ec2cfd4e9c0b9e2604c35b977befc3ec60333812f531c",
+        "status": "executed"
+      }
+    ]
+  },
+  {
+    "seed": 222001,
+    "medium": "audio",
+    "winner": "audio",
+    "checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "attempts": [
+      {
+        "proposal": "audio",
+        "tokens": 763,
+        "development": [
+          true,
+          true
+        ],
+        "sha256": "b545f971bb0978ed38403ea275c0e61b02a41c3cdcc2dadb9665a8b1492cf145",
+        "status": "executed"
+      }
+    ]
+  },
+  {
+    "seed": 222007,
+    "medium": "audio",
+    "winner": null,
+    "checks": [],
+    "attempts": [
+      {
+        "proposal": "audio",
+        "tokens": 810,
+        "development": [],
+        "sha256": "09e5d93dba82084cf69965bfb75e275f788f292475fc325fa6de5bef0ce5a593",
+        "status": "no executable"
+      },
+      {
+        "proposal": "visual",
+        "tokens": 722,
+        "development": [
+          false,
+          false
+        ],
+        "sha256": "612c1d90c15a279d866e5ff67f5a10b5a292fbaa17ffa99f2df50afbd5a937d7",
+        "status": "executed"
+      }
+    ]
+  },
+  {
+    "seed": 222012,
+    "medium": "audio",
+    "winner": "audio",
+    "checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "attempts": [
+      {
+        "proposal": "audio",
+        "tokens": 759,
+        "development": [
+          true,
+          true
+        ],
+        "sha256": "74135951dee6547ba4ca767d36631b59cb4142df1d2fb2abb14b73f81a298d00",
+        "status": "executed"
+      }
+    ]
+  }
+]

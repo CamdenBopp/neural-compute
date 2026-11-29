@@ -1,0 +1,240 @@
+[
+  {
+    "seed": 22,
+    "kind": "oscillator",
+    "modality": "audio",
+    "library_access": false,
+    "repair_strategy": "diagnose",
+    "temperature": 0.7,
+    "repair_temperature": null,
+    "adapter": null,
+    "model_revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+    "model_id": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+    "success": false,
+    "pass_at_one": false,
+    "attempts": [
+      {
+        "attempt": 0,
+        "development_passed": false,
+        "generated_tokens": 630,
+        "generation_seconds": 18.944266917183995,
+        "wasm_bytes": null,
+        "feedback": {
+          "compilation": {
+            "ok": false,
+            "language": "c",
+            "profile": "standard-c-sdk-v1",
+            "commands": [
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/auxiliary/20261124T125757155935Z/22-oscillator/attempt-0/device_abi.h",
+                "-S",
+                "./artifacts/executable/auxiliary/20261124T125757155935Z/22-oscillator/attempt-0/program.c",
+                "-o",
+                "./artifacts/executable/auxiliary/20261124T125757155935Z/22-oscillator/attempt-0/program.s"
+              ]
+            ],
+            "diagnostics": "./artifacts/executable/auxiliary/20261124T125757155935Z/22-oscillator/attempt-0/program.c:36:30: error: call to undeclared library function 'malloc' with type 'void *(unsigned long)'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n   36 |     float *samples = (float*)malloc(total_samples * sizeof(float));\n      |                              ^\n./artifacts/executable/auxiliary/20261124T125757155935Z/22-oscillator/attempt-0/program.c:36:30: note: include the header <stdlib.h> or explicitly provide a declaration for 'malloc'\n./artifacts/executable/auxiliary/20261124T125757155935Z/22-oscillator/attempt-0/program.c:59:5: error: call to undeclared library function 'free' with type 'void (void *)'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n   59 |     free(samples);\n      |     ^\n./artifacts/executable/auxiliary/20261124T125757155935Z/22-oscillator/attempt-0/program.c:59:5: note: include the header <stdlib.h> or explicitly provide a declaration for 'free'\n2 errors generated.\n",
+            "error": "C SDK compilation failed",
+            "compile_seconds": 0.5562061667442322
+          }
+        }
+      },
+      {
+        "attempt": 1,
+        "development_passed": false,
+        "generated_tokens": 517,
+        "generation_seconds": 19.401735791936517,
+        "wasm_bytes": null,
+        "feedback": {
+          "compilation": {
+            "ok": false,
+            "language": "c",
+            "profile": "standard-c-sdk-v1",
+            "commands": [
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/auxiliary/20261124T125757155935Z/22-oscillator/attempt-1/device_abi.h",
+                "-S",
+                "./artifacts/executable/auxiliary/20261124T125757155935Z/22-oscillator/attempt-1/program.c",
+                "-o",
+                "./artifacts/executable/auxiliary/20261124T125757155935Z/22-oscillator/attempt-1/program.s"
+              ]
+            ],
+            "diagnostics": "./artifacts/executable/auxiliary/20261124T125757155935Z/22-oscillator/attempt-1/program.c:37:27: error: use of undeclared identifier 'M_PI'\n   37 |         float phase = 2 * M_PI * frequency * t;\n      |                           ^\n./artifacts/executable/auxiliary/20261124T125757155935Z/22-oscillator/attempt-1/program.c:38:30: error: call to undeclared library function 'sinf' with type 'float (float)'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n   38 |         samples[i] = 0.25f * sinf(phase);\n      |                              ^\n./artifacts/executable/auxiliary/20261124T125757155935Z/22-oscillator/attempt-1/program.c:38:30: note: include the header <math.h> or explicitly provide a declaration for 'sinf'\n2 errors generated.\n",
+            "error": "C SDK compilation failed",
+            "compile_seconds": 0.3086494579911232
+          }
+        }
+      },
+      {
+        "attempt": 2,
+        "development_passed": false,
+        "generated_tokens": 925,
+        "generation_seconds": 35.22511995816603,
+        "wasm_bytes": null,
+        "feedback": {
+          "compilation": {
+            "ok": false,
+            "language": "c",
+            "profile": "standard-c-sdk-v1",
+            "commands": [
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/auxiliary/20261124T125757155935Z/22-oscillator/attempt-2/device_abi.h",
+                "-S",
+                "./artifacts/executable/auxiliary/20261124T125757155935Z/22-oscillator/attempt-2/program.c",
+                "-o",
+                "./artifacts/executable/auxiliary/20261124T125757155935Z/22-oscillator/attempt-2/program.s"
+              ]
+            ],
+            "diagnostics": "./artifacts/executable/auxiliary/20261124T125757155935Z/22-oscillator/attempt-2/program.c:38:30: error: call to undeclared library function 'sinf' with type 'float (float)'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n   38 |         samples[i] = 0.25f * sinf(phase);\n      |                              ^\n./artifacts/executable/auxiliary/20261124T125757155935Z/22-oscillator/attempt-2/program.c:38:30: note: include the header <math.h> or explicitly provide a declaration for 'sinf'\n1 error generated.\n",
+            "error": "C SDK compilation failed",
+            "compile_seconds": 0.3020480405539274
+          }
+        }
+      }
+    ],
+    "total_generated_tokens": 2072
+  },
+  {
+    "seed": 33,
+    "kind": "oscillator",
+    "modality": "audio",
+    "library_access": false,
+    "repair_strategy": "diagnose",
+    "temperature": 0.7,
+    "repair_temperature": null,
+    "adapter": null,
+    "model_revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+    "model_id": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+    "success": false,
+    "pass_at_one": false,
+    "attempts": [
+      {
+        "attempt": 0,
+        "development_passed": false,
+        "generated_tokens": 595,
+        "generation_seconds": 20.31705716671422,
+        "wasm_bytes": null,
+        "feedback": {
+          "compilation": {
+            "ok": false,
+            "language": "c",
+            "profile": "standard-c-sdk-v1",
+            "commands": [
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/auxiliary/20261124T125757155935Z/33-oscillator/attempt-0/device_abi.h",
+                "-S",
+                "./artifacts/executable/auxiliary/20261124T125757155935Z/33-oscillator/attempt-0/program.c",
+                "-o",
+                "./artifacts/executable/auxiliary/20261124T125757155935Z/33-oscillator/attempt-0/program.s"
+              ]
+            ],
+            "diagnostics": "./artifacts/executable/auxiliary/20261124T125757155935Z/33-oscillator/attempt-0/program.c:30:30: error: call to undeclared library function 'malloc' with type 'void *(unsigned long)'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n   30 |     float *samples = (float*)malloc(total_samples * sizeof(float));\n      |                              ^\n./artifacts/executable/auxiliary/20261124T125757155935Z/33-oscillator/attempt-0/program.c:30:30: note: include the header <stdlib.h> or explicitly provide a declaration for 'malloc'\n./artifacts/executable/auxiliary/20261124T125757155935Z/33-oscillator/attempt-0/program.c:52:5: error: call to undeclared library function 'free' with type 'void (void *)'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n   52 |     free(samples);\n      |     ^\n./artifacts/executable/auxiliary/20261124T125757155935Z/33-oscillator/attempt-0/program.c:52:5: note: include the header <stdlib.h> or explicitly provide a declaration for 'free'\n2 errors generated.\n",
+            "error": "C SDK compilation failed",
+            "compile_seconds": 2.361385708209127
+          }
+        }
+      },
+      {
+        "attempt": 1,
+        "development_passed": false,
+        "generated_tokens": 505,
+        "generation_seconds": 31.044459416996688,
+        "wasm_bytes": null,
+        "feedback": {
+          "compilation": {
+            "ok": false,
+            "language": "c",
+            "profile": "standard-c-sdk-v1",
+            "commands": [
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/auxiliary/20261124T125757155935Z/33-oscillator/attempt-1/device_abi.h",
+                "-S",
+                "./artifacts/executable/auxiliary/20261124T125757155935Z/33-oscillator/attempt-1/program.c",
+                "-o",
+                "./artifacts/executable/auxiliary/20261124T125757155935Z/33-oscillator/attempt-1/program.s"
+              ]
+            ],
+            "diagnostics": "./artifacts/executable/auxiliary/20261124T125757155935Z/33-oscillator/attempt-1/program.c:33:30: error: use of undeclared identifier 'M_PI'\n   33 |         float phase = 2.0f * M_PI * freq * t;\n      |                              ^\n./artifacts/executable/auxiliary/20261124T125757155935Z/33-oscillator/attempt-1/program.c:34:30: error: call to undeclared library function 'sinf' with type 'float (float)'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n   34 |         samples[i] = 0.25f * sinf(phase);\n      |                              ^\n./artifacts/executable/auxiliary/20261124T125757155935Z/33-oscillator/attempt-1/program.c:34:30: note: include the header <math.h> or explicitly provide a declaration for 'sinf'\n2 errors generated.\n",
+            "error": "C SDK compilation failed",
+            "compile_seconds": 0.3175094588659704
+          }
+        }
+      },
+      {
+        "attempt": 2,
+        "development_passed": false,
+        "generated_tokens": 481,
+        "generation_seconds": 21.082078624982387,
+        "wasm_bytes": null,
+        "feedback": {
+          "compilation": {
+            "ok": false,
+            "language": "c",
+            "profile": "standard-c-sdk-v1",
+            "commands": [
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/auxiliary/20261124T125757155935Z/33-oscillator/attempt-2/device_abi.h",
+                "-S",
+                "./artifacts/executable/auxiliary/20261124T125757155935Z/33-oscillator/attempt-2/program.c",
+                "-o",
+                "./artifacts/executable/auxiliary/20261124T125757155935Z/33-oscillator/attempt-2/program.s"
+              ]
+            ],
+            "diagnostics": "./artifacts/executable/auxiliary/20261124T125757155935Z/33-oscillator/attempt-2/program.c:33:30: error: use of undeclared identifier 'M_PI'\n   33 |         float phase = 2.0f * M_PI * freq * t;\n      |                              ^\n./artifacts/executable/auxiliary/20261124T125757155935Z/33-oscillator/attempt-2/program.c:34:30: error: call to undeclared library function 'sinf' with type 'float (float)'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n   34 |         samples[i] = 0.25f * sinf(phase);\n      |                              ^\n./artifacts/executable/auxiliary/20261124T125757155935Z/33-oscillator/attempt-2/program.c:34:30: note: include the header <math.h> or explicitly provide a declaration for 'sinf'\n2 errors generated.\n",
+            "error": "C SDK compilation failed",
+            "compile_seconds": 0.3080467083491385
+          }
+        }
+      }
+    ],
+    "total_generated_tokens": 1581
+  }
+]

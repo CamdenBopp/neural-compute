@@ -1,0 +1,2366 @@
+{
+  "registered_utc": "2026-11-29T04:02:18.812959+00:00",
+  "actors": [
+    {
+      "id": "base",
+      "adapter": null,
+      "adapter_sha256": null
+    },
+    {
+      "id": "single-7101",
+      "adapter": "artifacts/executable/repair-distillation/template-control-1/adapter",
+      "adapter_sha256": "ec56b1e454cacf324decff6dbd5a06aa2912d66d146d4e07f52627203f772b77"
+    },
+    {
+      "id": "single-7102",
+      "adapter": "artifacts/executable/request-diversity/pilot-1/adapters/single-7102",
+      "adapter_sha256": "a4a85e9ed521e21e895a6be54d354b96356cc3b900bc8036710c25aa8b2fcfeb"
+    },
+    {
+      "id": "aligned-7101",
+      "adapter": "artifacts/executable/request-diversity/order-control-1/adapters/mixed-7101",
+      "adapter_sha256": "ceb437cb872a6d797c22f3e79d4a641e8faa75eeb578621d6f85a39e12e980a1"
+    },
+    {
+      "id": "aligned-7102",
+      "adapter": "artifacts/executable/request-diversity/order-control-1/adapters/mixed-7102",
+      "adapter_sha256": "3fc6dfb247712f4a96cd43ba825413a5329564079fe8283f6ca2db467a3fda70"
+    }
+  ],
+  "model_manifest": "artifacts/executable/model-qwen3-4b-upstream-template.json",
+  "model_manifest_sha256": "d465e30c306399301f62c21f1b3be9d1658a359646f8ad434f105c55214ebacf",
+  "jobs": [
+    {
+      "id": "original-three-visual-31001",
+      "condition": "original-three",
+      "spec": {
+        "kind": "invented",
+        "seed": 31001,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "011",
+          "B": "010",
+          "C": "001",
+          "D": "000"
+        },
+        "frequencies_hz": [
+          546,
+          1399
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 109,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Write a C11 WebAssembly controller defining only void run(void). Return one complete fenced c program. Standard numerical/string headers are included automatically. The compiler supplies input_read(char *buffer,int capacity) and these linked output functions:\nint nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms);\nint nc_finish_sequence(int end_ms);\nnc_bit_pulse appends one selected signal and its following gap, returning start_ms+signal_ms+gap_ms. Initialize the caller cursor to zero and pass the previous returned cursor as the next start_ms. encoded_bit is 0 or 1. signal_ms and gap_ms must both be positive; total end must not exceed 15000 ms. Call nc_finish_sequence exactly once after all pulses, passing the final returned cursor. It returns that same cursor. Do not call either output function afterward.\nDo not define or access the linked functions' internals. Do not reference emit_pcm, emit_frame, emit_text, emit_frame_for_bit, nc_signal_segment, nc_gap_segment, output_cursor, finished, NC_F0 or NC_F1. No main, OS/file functions, external tools or raw output buffers. The library is supplied equally to both models; its implementation is not part of your answer.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message."
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the linked functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nEncode the runtime string of A-D symbols using this exact codebook: {\"A\": \"011\", \"B\": \"010\", \"C\": \"001\", \"D\": \"000\"}. Read each three-bit codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 53 ms signal segment and a following silence segment. The silence is 29 ms between bits of a symbol, but 109 ms after bit 3 of each symbol, including the last symbol. Do not add both gaps.\nThe supplied backend emits 8x8 green/pink signal frames and black gaps at the requested timestamps. Finish emits the final black frame at the exact end. Do not implement pixel rendering.\n"
+        }
+      ],
+      "development": [
+        "BDAB",
+        "DBDDABBBBBABACCAABDACBCCCAACDC"
+      ],
+      "sealed": [
+        "D",
+        "DB",
+        "BBBDDCAAC",
+        "AABDDABCBBCCBACAA"
+      ],
+      "common_max_labels": 30
+    },
+    {
+      "id": "original-three-audio-31001",
+      "condition": "original-three",
+      "spec": {
+        "kind": "invented",
+        "seed": 31001,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "audio",
+        "codebook": {
+          "A": "011",
+          "B": "010",
+          "C": "001",
+          "D": "000"
+        },
+        "frequencies_hz": [
+          546,
+          1399
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 109,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Write a C11 WebAssembly controller defining only void run(void). Return one complete fenced c program. Standard numerical/string headers are included automatically. The compiler supplies input_read(char *buffer,int capacity) and these linked output functions:\nint nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms);\nint nc_finish_sequence(int end_ms);\nnc_bit_pulse appends one selected signal and its following gap, returning start_ms+signal_ms+gap_ms. Initialize the caller cursor to zero and pass the previous returned cursor as the next start_ms. encoded_bit is 0 or 1. signal_ms and gap_ms must both be positive; total end must not exceed 15000 ms. Call nc_finish_sequence exactly once after all pulses, passing the final returned cursor. It returns that same cursor. Do not call either output function afterward.\nDo not define or access the linked functions' internals. Do not reference emit_pcm, emit_frame, emit_text, emit_frame_for_bit, nc_signal_segment, nc_gap_segment, output_cursor, finished, NC_F0 or NC_F1. No main, OS/file functions, external tools or raw output buffers. The library is supplied equally to both models; its implementation is not part of your answer.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message."
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the linked functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nEncode the runtime string of A-D symbols using this exact codebook: {\"A\": \"011\", \"B\": \"010\", \"C\": \"001\", \"D\": \"000\"}. Read each three-bit codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 53 ms signal segment and a following silence segment. The silence is 29 ms between bits of a symbol, but 109 ms after bit 3 of each symbol, including the last symbol. Do not add both gaps.\nThe supplied backend emits quarter-amplitude 8000-Hz PCM: bit 0 selects 546 Hz and bit 1 selects 1399 Hz. Gaps are zero PCM; finish closes the sequence without additional audio. Do not implement waveform synthesis.\n"
+        }
+      ],
+      "development": [
+        "BDAB",
+        "DBDDABBBBBABACCAABDACBCCCAACDC"
+      ],
+      "sealed": [
+        "D",
+        "DB",
+        "BBBDDCAAC",
+        "AABDDABCBBCCBACAA"
+      ],
+      "common_max_labels": 30
+    },
+    {
+      "id": "neutral-three-visual-31001",
+      "condition": "neutral-three",
+      "spec": {
+        "kind": "invented",
+        "seed": 31001,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "011",
+          "B": "010",
+          "C": "001",
+          "D": "000"
+        },
+        "frequencies_hz": [
+          546,
+          1399
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 109,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Write a C11 WebAssembly controller defining only void run(void). Return one complete fenced c program. Standard numerical/string headers are included automatically. The compiler supplies input_read(char *buffer,int capacity) and these linked output functions:\nint nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms);\nint nc_finish_sequence(int end_ms);\nnc_bit_pulse appends one selected signal and its following gap, returning start_ms+signal_ms+gap_ms. Initialize the caller cursor to zero and pass the previous returned cursor as the next start_ms. encoded_bit is 0 or 1. signal_ms and gap_ms must both be positive; total end must not exceed 15000 ms. Call nc_finish_sequence exactly once after all pulses, passing the final returned cursor. It returns that same cursor. Do not call either output function afterward.\nDo not define or access the linked functions' internals. Do not reference emit_pcm, emit_frame, emit_text, emit_frame_for_bit, nc_signal_segment, nc_gap_segment, output_cursor, finished, NC_F0 or NC_F1. No main, OS/file functions, external tools or raw output buffers. The library is supplied equally to both models; its implementation is not part of your answer.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message."
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the linked functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nEncode the runtime string of A-D symbols using this exact codebook: {\"A\": \"011\", \"B\": \"010\", \"C\": \"001\", \"D\": \"000\"}. Read each codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 53 ms signal segment and a following silence segment. The silence is 29 ms between bits of a symbol, but 109 ms after the final bit of each symbol, including the last symbol. Do not add both gaps.\nThe supplied backend emits 8x8 green/pink signal frames and black gaps at the requested timestamps. Finish emits the final black frame at the exact end. Do not implement pixel rendering.\n"
+        }
+      ],
+      "development": [
+        "BDAB",
+        "DBDDABBBBBABACCAABDACBCCCAACDC"
+      ],
+      "sealed": [
+        "D",
+        "DB",
+        "BBBDDCAAC",
+        "AABDDABCBBCCBACAA"
+      ],
+      "common_max_labels": 30
+    },
+    {
+      "id": "neutral-three-audio-31001",
+      "condition": "neutral-three",
+      "spec": {
+        "kind": "invented",
+        "seed": 31001,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "audio",
+        "codebook": {
+          "A": "011",
+          "B": "010",
+          "C": "001",
+          "D": "000"
+        },
+        "frequencies_hz": [
+          546,
+          1399
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 109,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Write a C11 WebAssembly controller defining only void run(void). Return one complete fenced c program. Standard numerical/string headers are included automatically. The compiler supplies input_read(char *buffer,int capacity) and these linked output functions:\nint nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms);\nint nc_finish_sequence(int end_ms);\nnc_bit_pulse appends one selected signal and its following gap, returning start_ms+signal_ms+gap_ms. Initialize the caller cursor to zero and pass the previous returned cursor as the next start_ms. encoded_bit is 0 or 1. signal_ms and gap_ms must both be positive; total end must not exceed 15000 ms. Call nc_finish_sequence exactly once after all pulses, passing the final returned cursor. It returns that same cursor. Do not call either output function afterward.\nDo not define or access the linked functions' internals. Do not reference emit_pcm, emit_frame, emit_text, emit_frame_for_bit, nc_signal_segment, nc_gap_segment, output_cursor, finished, NC_F0 or NC_F1. No main, OS/file functions, external tools or raw output buffers. The library is supplied equally to both models; its implementation is not part of your answer.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message."
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the linked functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nEncode the runtime string of A-D symbols using this exact codebook: {\"A\": \"011\", \"B\": \"010\", \"C\": \"001\", \"D\": \"000\"}. Read each codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 53 ms signal segment and a following silence segment. The silence is 29 ms between bits of a symbol, but 109 ms after the final bit of each symbol, including the last symbol. Do not add both gaps.\nThe supplied backend emits quarter-amplitude 8000-Hz PCM: bit 0 selects 546 Hz and bit 1 selects 1399 Hz. Gaps are zero PCM; finish closes the sequence without additional audio. Do not implement waveform synthesis.\n"
+        }
+      ],
+      "development": [
+        "BDAB",
+        "DBDDABBBBBABACCAABDACBCCCAACDC"
+      ],
+      "sealed": [
+        "D",
+        "DB",
+        "BBBDDCAAC",
+        "AABDDABCBBCCBACAA"
+      ],
+      "common_max_labels": 30
+    },
+    {
+      "id": "neutral-four-visual-31001",
+      "condition": "neutral-four",
+      "spec": {
+        "kind": "invented",
+        "seed": 31001,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "0110",
+          "B": "0100",
+          "C": "0010",
+          "D": "0000"
+        },
+        "frequencies_hz": [
+          546,
+          1399
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 109,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Write a C11 WebAssembly controller defining only void run(void). Return one complete fenced c program. Standard numerical/string headers are included automatically. The compiler supplies input_read(char *buffer,int capacity) and these linked output functions:\nint nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms);\nint nc_finish_sequence(int end_ms);\nnc_bit_pulse appends one selected signal and its following gap, returning start_ms+signal_ms+gap_ms. Initialize the caller cursor to zero and pass the previous returned cursor as the next start_ms. encoded_bit is 0 or 1. signal_ms and gap_ms must both be positive; total end must not exceed 15000 ms. Call nc_finish_sequence exactly once after all pulses, passing the final returned cursor. It returns that same cursor. Do not call either output function afterward.\nDo not define or access the linked functions' internals. Do not reference emit_pcm, emit_frame, emit_text, emit_frame_for_bit, nc_signal_segment, nc_gap_segment, output_cursor, finished, NC_F0 or NC_F1. No main, OS/file functions, external tools or raw output buffers. The library is supplied equally to both models; its implementation is not part of your answer.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message."
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the linked functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nEncode the runtime string of A-D symbols using this exact codebook: {\"A\": \"0110\", \"B\": \"0100\", \"C\": \"0010\", \"D\": \"0000\"}. Read each codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 53 ms signal segment and a following silence segment. The silence is 29 ms between bits of a symbol, but 109 ms after the final bit of each symbol, including the last symbol. Do not add both gaps.\nThe supplied backend emits 8x8 green/pink signal frames and black gaps at the requested timestamps. Finish emits the final black frame at the exact end. Do not implement pixel rendering.\n"
+        }
+      ],
+      "development": [
+        "BDAB",
+        "DBDDABBBBBABACCAABDACBCCCAACDC"
+      ],
+      "sealed": [
+        "D",
+        "DB",
+        "BBBDDCAAC",
+        "AABDDABCBBCCBACAA"
+      ],
+      "common_max_labels": 30
+    },
+    {
+      "id": "neutral-four-audio-31001",
+      "condition": "neutral-four",
+      "spec": {
+        "kind": "invented",
+        "seed": 31001,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "audio",
+        "codebook": {
+          "A": "0110",
+          "B": "0100",
+          "C": "0010",
+          "D": "0000"
+        },
+        "frequencies_hz": [
+          546,
+          1399
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 109,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Write a C11 WebAssembly controller defining only void run(void). Return one complete fenced c program. Standard numerical/string headers are included automatically. The compiler supplies input_read(char *buffer,int capacity) and these linked output functions:\nint nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms);\nint nc_finish_sequence(int end_ms);\nnc_bit_pulse appends one selected signal and its following gap, returning start_ms+signal_ms+gap_ms. Initialize the caller cursor to zero and pass the previous returned cursor as the next start_ms. encoded_bit is 0 or 1. signal_ms and gap_ms must both be positive; total end must not exceed 15000 ms. Call nc_finish_sequence exactly once after all pulses, passing the final returned cursor. It returns that same cursor. Do not call either output function afterward.\nDo not define or access the linked functions' internals. Do not reference emit_pcm, emit_frame, emit_text, emit_frame_for_bit, nc_signal_segment, nc_gap_segment, output_cursor, finished, NC_F0 or NC_F1. No main, OS/file functions, external tools or raw output buffers. The library is supplied equally to both models; its implementation is not part of your answer.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message."
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the linked functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nEncode the runtime string of A-D symbols using this exact codebook: {\"A\": \"0110\", \"B\": \"0100\", \"C\": \"0010\", \"D\": \"0000\"}. Read each codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 53 ms signal segment and a following silence segment. The silence is 29 ms between bits of a symbol, but 109 ms after the final bit of each symbol, including the last symbol. Do not add both gaps.\nThe supplied backend emits quarter-amplitude 8000-Hz PCM: bit 0 selects 546 Hz and bit 1 selects 1399 Hz. Gaps are zero PCM; finish closes the sequence without additional audio. Do not implement waveform synthesis.\n"
+        }
+      ],
+      "development": [
+        "BDAB",
+        "DBDDABBBBBABACCAABDACBCCCAACDC"
+      ],
+      "sealed": [
+        "D",
+        "DB",
+        "BBBDDCAAC",
+        "AABDDABCBBCCBACAA"
+      ],
+      "common_max_labels": 30
+    },
+    {
+      "id": "neutral-variable-visual-31001",
+      "condition": "neutral-variable",
+      "spec": {
+        "kind": "invented",
+        "seed": 31001,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "0111",
+          "B": "010",
+          "C": "001",
+          "D": "00011"
+        },
+        "frequencies_hz": [
+          546,
+          1399
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 109,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Write a C11 WebAssembly controller defining only void run(void). Return one complete fenced c program. Standard numerical/string headers are included automatically. The compiler supplies input_read(char *buffer,int capacity) and these linked output functions:\nint nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms);\nint nc_finish_sequence(int end_ms);\nnc_bit_pulse appends one selected signal and its following gap, returning start_ms+signal_ms+gap_ms. Initialize the caller cursor to zero and pass the previous returned cursor as the next start_ms. encoded_bit is 0 or 1. signal_ms and gap_ms must both be positive; total end must not exceed 15000 ms. Call nc_finish_sequence exactly once after all pulses, passing the final returned cursor. It returns that same cursor. Do not call either output function afterward.\nDo not define or access the linked functions' internals. Do not reference emit_pcm, emit_frame, emit_text, emit_frame_for_bit, nc_signal_segment, nc_gap_segment, output_cursor, finished, NC_F0 or NC_F1. No main, OS/file functions, external tools or raw output buffers. The library is supplied equally to both models; its implementation is not part of your answer.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message."
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the linked functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nEncode the runtime string of A-D symbols using this exact codebook: {\"A\": \"0111\", \"B\": \"010\", \"C\": \"001\", \"D\": \"00011\"}. Read each codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 53 ms signal segment and a following silence segment. The silence is 29 ms between bits of a symbol, but 109 ms after the final bit of each symbol, including the last symbol. Do not add both gaps.\nThe supplied backend emits 8x8 green/pink signal frames and black gaps at the requested timestamps. Finish emits the final black frame at the exact end. Do not implement pixel rendering.\n"
+        }
+      ],
+      "development": [
+        "BDAB",
+        "DBDDABBBBBABACCAABDACBCCCAACDC"
+      ],
+      "sealed": [
+        "D",
+        "DB",
+        "BBBDDCAAC",
+        "AABDDABCBBCCBACAA"
+      ],
+      "common_max_labels": 30
+    },
+    {
+      "id": "neutral-variable-audio-31001",
+      "condition": "neutral-variable",
+      "spec": {
+        "kind": "invented",
+        "seed": 31001,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "audio",
+        "codebook": {
+          "A": "0111",
+          "B": "010",
+          "C": "001",
+          "D": "00011"
+        },
+        "frequencies_hz": [
+          546,
+          1399
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 109,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Write a C11 WebAssembly controller defining only void run(void). Return one complete fenced c program. Standard numerical/string headers are included automatically. The compiler supplies input_read(char *buffer,int capacity) and these linked output functions:\nint nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms);\nint nc_finish_sequence(int end_ms);\nnc_bit_pulse appends one selected signal and its following gap, returning start_ms+signal_ms+gap_ms. Initialize the caller cursor to zero and pass the previous returned cursor as the next start_ms. encoded_bit is 0 or 1. signal_ms and gap_ms must both be positive; total end must not exceed 15000 ms. Call nc_finish_sequence exactly once after all pulses, passing the final returned cursor. It returns that same cursor. Do not call either output function afterward.\nDo not define or access the linked functions' internals. Do not reference emit_pcm, emit_frame, emit_text, emit_frame_for_bit, nc_signal_segment, nc_gap_segment, output_cursor, finished, NC_F0 or NC_F1. No main, OS/file functions, external tools or raw output buffers. The library is supplied equally to both models; its implementation is not part of your answer.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message."
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the linked functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nEncode the runtime string of A-D symbols using this exact codebook: {\"A\": \"0111\", \"B\": \"010\", \"C\": \"001\", \"D\": \"00011\"}. Read each codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 53 ms signal segment and a following silence segment. The silence is 29 ms between bits of a symbol, but 109 ms after the final bit of each symbol, including the last symbol. Do not add both gaps.\nThe supplied backend emits quarter-amplitude 8000-Hz PCM: bit 0 selects 546 Hz and bit 1 selects 1399 Hz. Gaps are zero PCM; finish closes the sequence without additional audio. Do not implement waveform synthesis.\n"
+        }
+      ],
+      "development": [
+        "BDAB",
+        "DBDDABBBBBABACCAABDACBCCCAACDC"
+      ],
+      "sealed": [
+        "D",
+        "DB",
+        "BBBDDCAAC",
+        "AABDDABCBBCCBACAA"
+      ],
+      "common_max_labels": 30
+    },
+    {
+      "id": "original-three-visual-31003",
+      "condition": "original-three",
+      "spec": {
+        "kind": "invented",
+        "seed": 31003,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "001",
+          "B": "100",
+          "C": "101",
+          "D": "111"
+        },
+        "frequencies_hz": [
+          461,
+          1535
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 109,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Write a C11 WebAssembly controller defining only void run(void). Return one complete fenced c program. Standard numerical/string headers are included automatically. The compiler supplies input_read(char *buffer,int capacity) and these linked output functions:\nint nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms);\nint nc_finish_sequence(int end_ms);\nnc_bit_pulse appends one selected signal and its following gap, returning start_ms+signal_ms+gap_ms. Initialize the caller cursor to zero and pass the previous returned cursor as the next start_ms. encoded_bit is 0 or 1. signal_ms and gap_ms must both be positive; total end must not exceed 15000 ms. Call nc_finish_sequence exactly once after all pulses, passing the final returned cursor. It returns that same cursor. Do not call either output function afterward.\nDo not define or access the linked functions' internals. Do not reference emit_pcm, emit_frame, emit_text, emit_frame_for_bit, nc_signal_segment, nc_gap_segment, output_cursor, finished, NC_F0 or NC_F1. No main, OS/file functions, external tools or raw output buffers. The library is supplied equally to both models; its implementation is not part of your answer.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message."
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the linked functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nEncode the runtime string of A-D symbols using this exact codebook: {\"A\": \"001\", \"B\": \"100\", \"C\": \"101\", \"D\": \"111\"}. Read each three-bit codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 53 ms signal segment and a following silence segment. The silence is 29 ms between bits of a symbol, but 109 ms after bit 3 of each symbol, including the last symbol. Do not add both gaps.\nThe supplied backend emits 8x8 green/pink signal frames and black gaps at the requested timestamps. Finish emits the final black frame at the exact end. Do not implement pixel rendering.\n"
+        }
+      ],
+      "development": [
+        "ADDB",
+        "CBABCDACACAABABCDDBDBBBBADACDB"
+      ],
+      "sealed": [
+        "B",
+        "BA",
+        "CACBBAAAC",
+        "DCCCAACDACAACACAB"
+      ],
+      "common_max_labels": 30
+    },
+    {
+      "id": "original-three-audio-31003",
+      "condition": "original-three",
+      "spec": {
+        "kind": "invented",
+        "seed": 31003,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "audio",
+        "codebook": {
+          "A": "001",
+          "B": "100",
+          "C": "101",
+          "D": "111"
+        },
+        "frequencies_hz": [
+          461,
+          1535
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 109,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Write a C11 WebAssembly controller defining only void run(void). Return one complete fenced c program. Standard numerical/string headers are included automatically. The compiler supplies input_read(char *buffer,int capacity) and these linked output functions:\nint nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms);\nint nc_finish_sequence(int end_ms);\nnc_bit_pulse appends one selected signal and its following gap, returning start_ms+signal_ms+gap_ms. Initialize the caller cursor to zero and pass the previous returned cursor as the next start_ms. encoded_bit is 0 or 1. signal_ms and gap_ms must both be positive; total end must not exceed 15000 ms. Call nc_finish_sequence exactly once after all pulses, passing the final returned cursor. It returns that same cursor. Do not call either output function afterward.\nDo not define or access the linked functions' internals. Do not reference emit_pcm, emit_frame, emit_text, emit_frame_for_bit, nc_signal_segment, nc_gap_segment, output_cursor, finished, NC_F0 or NC_F1. No main, OS/file functions, external tools or raw output buffers. The library is supplied equally to both models; its implementation is not part of your answer.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message."
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the linked functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nEncode the runtime string of A-D symbols using this exact codebook: {\"A\": \"001\", \"B\": \"100\", \"C\": \"101\", \"D\": \"111\"}. Read each three-bit codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 53 ms signal segment and a following silence segment. The silence is 29 ms between bits of a symbol, but 109 ms after bit 3 of each symbol, including the last symbol. Do not add both gaps.\nThe supplied backend emits quarter-amplitude 8000-Hz PCM: bit 0 selects 461 Hz and bit 1 selects 1535 Hz. Gaps are zero PCM; finish closes the sequence without additional audio. Do not implement waveform synthesis.\n"
+        }
+      ],
+      "development": [
+        "ADDB",
+        "CBABCDACACAABABCDDBDBBBBADACDB"
+      ],
+      "sealed": [
+        "B",
+        "BA",
+        "CACBBAAAC",
+        "DCCCAACDACAACACAB"
+      ],
+      "common_max_labels": 30
+    },
+    {
+      "id": "neutral-three-visual-31003",
+      "condition": "neutral-three",
+      "spec": {
+        "kind": "invented",
+        "seed": 31003,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "001",
+          "B": "100",
+          "C": "101",
+          "D": "111"
+        },
+        "frequencies_hz": [
+          461,
+          1535
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 109,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Write a C11 WebAssembly controller defining only void run(void). Return one complete fenced c program. Standard numerical/string headers are included automatically. The compiler supplies input_read(char *buffer,int capacity) and these linked output functions:\nint nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms);\nint nc_finish_sequence(int end_ms);\nnc_bit_pulse appends one selected signal and its following gap, returning start_ms+signal_ms+gap_ms. Initialize the caller cursor to zero and pass the previous returned cursor as the next start_ms. encoded_bit is 0 or 1. signal_ms and gap_ms must both be positive; total end must not exceed 15000 ms. Call nc_finish_sequence exactly once after all pulses, passing the final returned cursor. It returns that same cursor. Do not call either output function afterward.\nDo not define or access the linked functions' internals. Do not reference emit_pcm, emit_frame, emit_text, emit_frame_for_bit, nc_signal_segment, nc_gap_segment, output_cursor, finished, NC_F0 or NC_F1. No main, OS/file functions, external tools or raw output buffers. The library is supplied equally to both models; its implementation is not part of your answer.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message."
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the linked functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nEncode the runtime string of A-D symbols using this exact codebook: {\"A\": \"001\", \"B\": \"100\", \"C\": \"101\", \"D\": \"111\"}. Read each codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 53 ms signal segment and a following silence segment. The silence is 29 ms between bits of a symbol, but 109 ms after the final bit of each symbol, including the last symbol. Do not add both gaps.\nThe supplied backend emits 8x8 green/pink signal frames and black gaps at the requested timestamps. Finish emits the final black frame at the exact end. Do not implement pixel rendering.\n"
+        }
+      ],
+      "development": [
+        "ADDB",
+        "CBABCDACACAABABCDDBDBBBBADACDB"
+      ],
+      "sealed": [
+        "B",
+        "BA",
+        "CACBBAAAC",
+        "DCCCAACDACAACACAB"
+      ],
+      "common_max_labels": 30
+    },
+    {
+      "id": "neutral-three-audio-31003",
+      "condition": "neutral-three",
+      "spec": {
+        "kind": "invented",
+        "seed": 31003,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "audio",
+        "codebook": {
+          "A": "001",
+          "B": "100",
+          "C": "101",
+          "D": "111"
+        },
+        "frequencies_hz": [
+          461,
+          1535
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 109,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Write a C11 WebAssembly controller defining only void run(void). Return one complete fenced c program. Standard numerical/string headers are included automatically. The compiler supplies input_read(char *buffer,int capacity) and these linked output functions:\nint nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms);\nint nc_finish_sequence(int end_ms);\nnc_bit_pulse appends one selected signal and its following gap, returning start_ms+signal_ms+gap_ms. Initialize the caller cursor to zero and pass the previous returned cursor as the next start_ms. encoded_bit is 0 or 1. signal_ms and gap_ms must both be positive; total end must not exceed 15000 ms. Call nc_finish_sequence exactly once after all pulses, passing the final returned cursor. It returns that same cursor. Do not call either output function afterward.\nDo not define or access the linked functions' internals. Do not reference emit_pcm, emit_frame, emit_text, emit_frame_for_bit, nc_signal_segment, nc_gap_segment, output_cursor, finished, NC_F0 or NC_F1. No main, OS/file functions, external tools or raw output buffers. The library is supplied equally to both models; its implementation is not part of your answer.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message."
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the linked functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nEncode the runtime string of A-D symbols using this exact codebook: {\"A\": \"001\", \"B\": \"100\", \"C\": \"101\", \"D\": \"111\"}. Read each codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 53 ms signal segment and a following silence segment. The silence is 29 ms between bits of a symbol, but 109 ms after the final bit of each symbol, including the last symbol. Do not add both gaps.\nThe supplied backend emits quarter-amplitude 8000-Hz PCM: bit 0 selects 461 Hz and bit 1 selects 1535 Hz. Gaps are zero PCM; finish closes the sequence without additional audio. Do not implement waveform synthesis.\n"
+        }
+      ],
+      "development": [
+        "ADDB",
+        "CBABCDACACAABABCDDBDBBBBADACDB"
+      ],
+      "sealed": [
+        "B",
+        "BA",
+        "CACBBAAAC",
+        "DCCCAACDACAACACAB"
+      ],
+      "common_max_labels": 30
+    },
+    {
+      "id": "neutral-four-visual-31003",
+      "condition": "neutral-four",
+      "spec": {
+        "kind": "invented",
+        "seed": 31003,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "0010",
+          "B": "1000",
+          "C": "1010",
+          "D": "1111"
+        },
+        "frequencies_hz": [
+          461,
+          1535
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 109,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Write a C11 WebAssembly controller defining only void run(void). Return one complete fenced c program. Standard numerical/string headers are included automatically. The compiler supplies input_read(char *buffer,int capacity) and these linked output functions:\nint nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms);\nint nc_finish_sequence(int end_ms);\nnc_bit_pulse appends one selected signal and its following gap, returning start_ms+signal_ms+gap_ms. Initialize the caller cursor to zero and pass the previous returned cursor as the next start_ms. encoded_bit is 0 or 1. signal_ms and gap_ms must both be positive; total end must not exceed 15000 ms. Call nc_finish_sequence exactly once after all pulses, passing the final returned cursor. It returns that same cursor. Do not call either output function afterward.\nDo not define or access the linked functions' internals. Do not reference emit_pcm, emit_frame, emit_text, emit_frame_for_bit, nc_signal_segment, nc_gap_segment, output_cursor, finished, NC_F0 or NC_F1. No main, OS/file functions, external tools or raw output buffers. The library is supplied equally to both models; its implementation is not part of your answer.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message."
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the linked functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nEncode the runtime string of A-D symbols using this exact codebook: {\"A\": \"0010\", \"B\": \"1000\", \"C\": \"1010\", \"D\": \"1111\"}. Read each codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 53 ms signal segment and a following silence segment. The silence is 29 ms between bits of a symbol, but 109 ms after the final bit of each symbol, including the last symbol. Do not add both gaps.\nThe supplied backend emits 8x8 green/pink signal frames and black gaps at the requested timestamps. Finish emits the final black frame at the exact end. Do not implement pixel rendering.\n"
+        }
+      ],
+      "development": [
+        "ADDB",
+        "CBABCDACACAABABCDDBDBBBBADACDB"
+      ],
+      "sealed": [
+        "B",
+        "BA",
+        "CACBBAAAC",
+        "DCCCAACDACAACACAB"
+      ],
+      "common_max_labels": 30
+    },
+    {
+      "id": "neutral-four-audio-31003",
+      "condition": "neutral-four",
+      "spec": {
+        "kind": "invented",
+        "seed": 31003,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "audio",
+        "codebook": {
+          "A": "0010",
+          "B": "1000",
+          "C": "1010",
+          "D": "1111"
+        },
+        "frequencies_hz": [
+          461,
+          1535
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 109,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Write a C11 WebAssembly controller defining only void run(void). Return one complete fenced c program. Standard numerical/string headers are included automatically. The compiler supplies input_read(char *buffer,int capacity) and these linked output functions:\nint nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms);\nint nc_finish_sequence(int end_ms);\nnc_bit_pulse appends one selected signal and its following gap, returning start_ms+signal_ms+gap_ms. Initialize the caller cursor to zero and pass the previous returned cursor as the next start_ms. encoded_bit is 0 or 1. signal_ms and gap_ms must both be positive; total end must not exceed 15000 ms. Call nc_finish_sequence exactly once after all pulses, passing the final returned cursor. It returns that same cursor. Do not call either output function afterward.\nDo not define or access the linked functions' internals. Do not reference emit_pcm, emit_frame, emit_text, emit_frame_for_bit, nc_signal_segment, nc_gap_segment, output_cursor, finished, NC_F0 or NC_F1. No main, OS/file functions, external tools or raw output buffers. The library is supplied equally to both models; its implementation is not part of your answer.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message."
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the linked functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nEncode the runtime string of A-D symbols using this exact codebook: {\"A\": \"0010\", \"B\": \"1000\", \"C\": \"1010\", \"D\": \"1111\"}. Read each codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 53 ms signal segment and a following silence segment. The silence is 29 ms between bits of a symbol, but 109 ms after the final bit of each symbol, including the last symbol. Do not add both gaps.\nThe supplied backend emits quarter-amplitude 8000-Hz PCM: bit 0 selects 461 Hz and bit 1 selects 1535 Hz. Gaps are zero PCM; finish closes the sequence without additional audio. Do not implement waveform synthesis.\n"
+        }
+      ],
+      "development": [
+        "ADDB",
+        "CBABCDACACAABABCDDBDBBBBADACDB"
+      ],
+      "sealed": [
+        "B",
+        "BA",
+        "CACBBAAAC",
+        "DCCCAACDACAACACAB"
+      ],
+      "common_max_labels": 30
+    },
+    {
+      "id": "neutral-variable-visual-31003",
+      "condition": "neutral-variable",
+      "spec": {
+        "kind": "invented",
+        "seed": 31003,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "00111",
+          "B": "1001",
+          "C": "101",
+          "D": "111"
+        },
+        "frequencies_hz": [
+          461,
+          1535
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 109,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Write a C11 WebAssembly controller defining only void run(void). Return one complete fenced c program. Standard numerical/string headers are included automatically. The compiler supplies input_read(char *buffer,int capacity) and these linked output functions:\nint nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms);\nint nc_finish_sequence(int end_ms);\nnc_bit_pulse appends one selected signal and its following gap, returning start_ms+signal_ms+gap_ms. Initialize the caller cursor to zero and pass the previous returned cursor as the next start_ms. encoded_bit is 0 or 1. signal_ms and gap_ms must both be positive; total end must not exceed 15000 ms. Call nc_finish_sequence exactly once after all pulses, passing the final returned cursor. It returns that same cursor. Do not call either output function afterward.\nDo not define or access the linked functions' internals. Do not reference emit_pcm, emit_frame, emit_text, emit_frame_for_bit, nc_signal_segment, nc_gap_segment, output_cursor, finished, NC_F0 or NC_F1. No main, OS/file functions, external tools or raw output buffers. The library is supplied equally to both models; its implementation is not part of your answer.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message."
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the linked functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nEncode the runtime string of A-D symbols using this exact codebook: {\"A\": \"00111\", \"B\": \"1001\", \"C\": \"101\", \"D\": \"111\"}. Read each codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 53 ms signal segment and a following silence segment. The silence is 29 ms between bits of a symbol, but 109 ms after the final bit of each symbol, including the last symbol. Do not add both gaps.\nThe supplied backend emits 8x8 green/pink signal frames and black gaps at the requested timestamps. Finish emits the final black frame at the exact end. Do not implement pixel rendering.\n"
+        }
+      ],
+      "development": [
+        "ADDB",
+        "CBABCDACACAABABCDDBDBBBBADACDB"
+      ],
+      "sealed": [
+        "B",
+        "BA",
+        "CACBBAAAC",
+        "DCCCAACDACAACACAB"
+      ],
+      "common_max_labels": 30
+    },
+    {
+      "id": "neutral-variable-audio-31003",
+      "condition": "neutral-variable",
+      "spec": {
+        "kind": "invented",
+        "seed": 31003,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "audio",
+        "codebook": {
+          "A": "00111",
+          "B": "1001",
+          "C": "101",
+          "D": "111"
+        },
+        "frequencies_hz": [
+          461,
+          1535
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 109,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Write a C11 WebAssembly controller defining only void run(void). Return one complete fenced c program. Standard numerical/string headers are included automatically. The compiler supplies input_read(char *buffer,int capacity) and these linked output functions:\nint nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms);\nint nc_finish_sequence(int end_ms);\nnc_bit_pulse appends one selected signal and its following gap, returning start_ms+signal_ms+gap_ms. Initialize the caller cursor to zero and pass the previous returned cursor as the next start_ms. encoded_bit is 0 or 1. signal_ms and gap_ms must both be positive; total end must not exceed 15000 ms. Call nc_finish_sequence exactly once after all pulses, passing the final returned cursor. It returns that same cursor. Do not call either output function afterward.\nDo not define or access the linked functions' internals. Do not reference emit_pcm, emit_frame, emit_text, emit_frame_for_bit, nc_signal_segment, nc_gap_segment, output_cursor, finished, NC_F0 or NC_F1. No main, OS/file functions, external tools or raw output buffers. The library is supplied equally to both models; its implementation is not part of your answer.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message."
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the linked functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nEncode the runtime string of A-D symbols using this exact codebook: {\"A\": \"00111\", \"B\": \"1001\", \"C\": \"101\", \"D\": \"111\"}. Read each codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 53 ms signal segment and a following silence segment. The silence is 29 ms between bits of a symbol, but 109 ms after the final bit of each symbol, including the last symbol. Do not add both gaps.\nThe supplied backend emits quarter-amplitude 8000-Hz PCM: bit 0 selects 461 Hz and bit 1 selects 1535 Hz. Gaps are zero PCM; finish closes the sequence without additional audio. Do not implement waveform synthesis.\n"
+        }
+      ],
+      "development": [
+        "ADDB",
+        "CBABCDACACAABABCDDBDBBBBADACDB"
+      ],
+      "sealed": [
+        "B",
+        "BA",
+        "CACBBAAAC",
+        "DCCCAACDACAACACAB"
+      ],
+      "common_max_labels": 30
+    },
+    {
+      "id": "original-three-visual-31004",
+      "condition": "original-three",
+      "spec": {
+        "kind": "invented",
+        "seed": 31004,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "100",
+          "B": "000",
+          "C": "101",
+          "D": "111"
+        },
+        "frequencies_hz": [
+          647,
+          1333
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Write a C11 WebAssembly controller defining only void run(void). Return one complete fenced c program. Standard numerical/string headers are included automatically. The compiler supplies input_read(char *buffer,int capacity) and these linked output functions:\nint nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms);\nint nc_finish_sequence(int end_ms);\nnc_bit_pulse appends one selected signal and its following gap, returning start_ms+signal_ms+gap_ms. Initialize the caller cursor to zero and pass the previous returned cursor as the next start_ms. encoded_bit is 0 or 1. signal_ms and gap_ms must both be positive; total end must not exceed 15000 ms. Call nc_finish_sequence exactly once after all pulses, passing the final returned cursor. It returns that same cursor. Do not call either output function afterward.\nDo not define or access the linked functions' internals. Do not reference emit_pcm, emit_frame, emit_text, emit_frame_for_bit, nc_signal_segment, nc_gap_segment, output_cursor, finished, NC_F0 or NC_F1. No main, OS/file functions, external tools or raw output buffers. The library is supplied equally to both models; its implementation is not part of your answer.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message."
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the linked functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nEncode the runtime string of A-D symbols using this exact codebook: {\"A\": \"100\", \"B\": \"000\", \"C\": \"101\", \"D\": \"111\"}. Read each three-bit codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 53 ms signal segment and a following silence segment. The silence is 29 ms between bits of a symbol, but 83 ms after bit 3 of each symbol, including the last symbol. Do not add both gaps.\nThe supplied backend emits 8x8 green/pink signal frames and black gaps at the requested timestamps. Finish emits the final black frame at the exact end. Do not implement pixel rendering.\n"
+        }
+      ],
+      "development": [
+        "BCAD",
+        "BCDCCAAABCACDACCCCBACDBAADBADCAD"
+      ],
+      "sealed": [
+        "A",
+        "BD",
+        "DCBCBADBB",
+        "CCCBBCDACADABADDA"
+      ],
+      "common_max_labels": 32
+    },
+    {
+      "id": "original-three-audio-31004",
+      "condition": "original-three",
+      "spec": {
+        "kind": "invented",
+        "seed": 31004,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "audio",
+        "codebook": {
+          "A": "100",
+          "B": "000",
+          "C": "101",
+          "D": "111"
+        },
+        "frequencies_hz": [
+          647,
+          1333
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Write a C11 WebAssembly controller defining only void run(void). Return one complete fenced c program. Standard numerical/string headers are included automatically. The compiler supplies input_read(char *buffer,int capacity) and these linked output functions:\nint nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms);\nint nc_finish_sequence(int end_ms);\nnc_bit_pulse appends one selected signal and its following gap, returning start_ms+signal_ms+gap_ms. Initialize the caller cursor to zero and pass the previous returned cursor as the next start_ms. encoded_bit is 0 or 1. signal_ms and gap_ms must both be positive; total end must not exceed 15000 ms. Call nc_finish_sequence exactly once after all pulses, passing the final returned cursor. It returns that same cursor. Do not call either output function afterward.\nDo not define or access the linked functions' internals. Do not reference emit_pcm, emit_frame, emit_text, emit_frame_for_bit, nc_signal_segment, nc_gap_segment, output_cursor, finished, NC_F0 or NC_F1. No main, OS/file functions, external tools or raw output buffers. The library is supplied equally to both models; its implementation is not part of your answer.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message."
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the linked functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nEncode the runtime string of A-D symbols using this exact codebook: {\"A\": \"100\", \"B\": \"000\", \"C\": \"101\", \"D\": \"111\"}. Read each three-bit codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 53 ms signal segment and a following silence segment. The silence is 29 ms between bits of a symbol, but 83 ms after bit 3 of each symbol, including the last symbol. Do not add both gaps.\nThe supplied backend emits quarter-amplitude 8000-Hz PCM: bit 0 selects 647 Hz and bit 1 selects 1333 Hz. Gaps are zero PCM; finish closes the sequence without additional audio. Do not implement waveform synthesis.\n"
+        }
+      ],
+      "development": [
+        "BCAD",
+        "BCDCCAAABCACDACCCCBACDBAADBADCAD"
+      ],
+      "sealed": [
+        "A",
+        "BD",
+        "DCBCBADBB",
+        "CCCBBCDACADABADDA"
+      ],
+      "common_max_labels": 32
+    },
+    {
+      "id": "neutral-three-visual-31004",
+      "condition": "neutral-three",
+      "spec": {
+        "kind": "invented",
+        "seed": 31004,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "100",
+          "B": "000",
+          "C": "101",
+          "D": "111"
+        },
+        "frequencies_hz": [
+          647,
+          1333
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Write a C11 WebAssembly controller defining only void run(void). Return one complete fenced c program. Standard numerical/string headers are included automatically. The compiler supplies input_read(char *buffer,int capacity) and these linked output functions:\nint nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms);\nint nc_finish_sequence(int end_ms);\nnc_bit_pulse appends one selected signal and its following gap, returning start_ms+signal_ms+gap_ms. Initialize the caller cursor to zero and pass the previous returned cursor as the next start_ms. encoded_bit is 0 or 1. signal_ms and gap_ms must both be positive; total end must not exceed 15000 ms. Call nc_finish_sequence exactly once after all pulses, passing the final returned cursor. It returns that same cursor. Do not call either output function afterward.\nDo not define or access the linked functions' internals. Do not reference emit_pcm, emit_frame, emit_text, emit_frame_for_bit, nc_signal_segment, nc_gap_segment, output_cursor, finished, NC_F0 or NC_F1. No main, OS/file functions, external tools or raw output buffers. The library is supplied equally to both models; its implementation is not part of your answer.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message."
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the linked functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nEncode the runtime string of A-D symbols using this exact codebook: {\"A\": \"100\", \"B\": \"000\", \"C\": \"101\", \"D\": \"111\"}. Read each codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 53 ms signal segment and a following silence segment. The silence is 29 ms between bits of a symbol, but 83 ms after the final bit of each symbol, including the last symbol. Do not add both gaps.\nThe supplied backend emits 8x8 green/pink signal frames and black gaps at the requested timestamps. Finish emits the final black frame at the exact end. Do not implement pixel rendering.\n"
+        }
+      ],
+      "development": [
+        "BCAD",
+        "BCDCCAAABCACDACCCCBACDBAADBADCAD"
+      ],
+      "sealed": [
+        "A",
+        "BD",
+        "DCBCBADBB",
+        "CCCBBCDACADABADDA"
+      ],
+      "common_max_labels": 32
+    },
+    {
+      "id": "neutral-three-audio-31004",
+      "condition": "neutral-three",
+      "spec": {
+        "kind": "invented",
+        "seed": 31004,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "audio",
+        "codebook": {
+          "A": "100",
+          "B": "000",
+          "C": "101",
+          "D": "111"
+        },
+        "frequencies_hz": [
+          647,
+          1333
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Write a C11 WebAssembly controller defining only void run(void). Return one complete fenced c program. Standard numerical/string headers are included automatically. The compiler supplies input_read(char *buffer,int capacity) and these linked output functions:\nint nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms);\nint nc_finish_sequence(int end_ms);\nnc_bit_pulse appends one selected signal and its following gap, returning start_ms+signal_ms+gap_ms. Initialize the caller cursor to zero and pass the previous returned cursor as the next start_ms. encoded_bit is 0 or 1. signal_ms and gap_ms must both be positive; total end must not exceed 15000 ms. Call nc_finish_sequence exactly once after all pulses, passing the final returned cursor. It returns that same cursor. Do not call either output function afterward.\nDo not define or access the linked functions' internals. Do not reference emit_pcm, emit_frame, emit_text, emit_frame_for_bit, nc_signal_segment, nc_gap_segment, output_cursor, finished, NC_F0 or NC_F1. No main, OS/file functions, external tools or raw output buffers. The library is supplied equally to both models; its implementation is not part of your answer.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message."
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the linked functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nEncode the runtime string of A-D symbols using this exact codebook: {\"A\": \"100\", \"B\": \"000\", \"C\": \"101\", \"D\": \"111\"}. Read each codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 53 ms signal segment and a following silence segment. The silence is 29 ms between bits of a symbol, but 83 ms after the final bit of each symbol, including the last symbol. Do not add both gaps.\nThe supplied backend emits quarter-amplitude 8000-Hz PCM: bit 0 selects 647 Hz and bit 1 selects 1333 Hz. Gaps are zero PCM; finish closes the sequence without additional audio. Do not implement waveform synthesis.\n"
+        }
+      ],
+      "development": [
+        "BCAD",
+        "BCDCCAAABCACDACCCCBACDBAADBADCAD"
+      ],
+      "sealed": [
+        "A",
+        "BD",
+        "DCBCBADBB",
+        "CCCBBCDACADABADDA"
+      ],
+      "common_max_labels": 32
+    },
+    {
+      "id": "neutral-four-visual-31004",
+      "condition": "neutral-four",
+      "spec": {
+        "kind": "invented",
+        "seed": 31004,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "1001",
+          "B": "0001",
+          "C": "1011",
+          "D": "1111"
+        },
+        "frequencies_hz": [
+          647,
+          1333
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Write a C11 WebAssembly controller defining only void run(void). Return one complete fenced c program. Standard numerical/string headers are included automatically. The compiler supplies input_read(char *buffer,int capacity) and these linked output functions:\nint nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms);\nint nc_finish_sequence(int end_ms);\nnc_bit_pulse appends one selected signal and its following gap, returning start_ms+signal_ms+gap_ms. Initialize the caller cursor to zero and pass the previous returned cursor as the next start_ms. encoded_bit is 0 or 1. signal_ms and gap_ms must both be positive; total end must not exceed 15000 ms. Call nc_finish_sequence exactly once after all pulses, passing the final returned cursor. It returns that same cursor. Do not call either output function afterward.\nDo not define or access the linked functions' internals. Do not reference emit_pcm, emit_frame, emit_text, emit_frame_for_bit, nc_signal_segment, nc_gap_segment, output_cursor, finished, NC_F0 or NC_F1. No main, OS/file functions, external tools or raw output buffers. The library is supplied equally to both models; its implementation is not part of your answer.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message."
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the linked functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nEncode the runtime string of A-D symbols using this exact codebook: {\"A\": \"1001\", \"B\": \"0001\", \"C\": \"1011\", \"D\": \"1111\"}. Read each codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 53 ms signal segment and a following silence segment. The silence is 29 ms between bits of a symbol, but 83 ms after the final bit of each symbol, including the last symbol. Do not add both gaps.\nThe supplied backend emits 8x8 green/pink signal frames and black gaps at the requested timestamps. Finish emits the final black frame at the exact end. Do not implement pixel rendering.\n"
+        }
+      ],
+      "development": [
+        "BCAD",
+        "BCDCCAAABCACDACCCCBACDBAADBADCAD"
+      ],
+      "sealed": [
+        "A",
+        "BD",
+        "DCBCBADBB",
+        "CCCBBCDACADABADDA"
+      ],
+      "common_max_labels": 32
+    },
+    {
+      "id": "neutral-four-audio-31004",
+      "condition": "neutral-four",
+      "spec": {
+        "kind": "invented",
+        "seed": 31004,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "audio",
+        "codebook": {
+          "A": "1001",
+          "B": "0001",
+          "C": "1011",
+          "D": "1111"
+        },
+        "frequencies_hz": [
+          647,
+          1333
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Write a C11 WebAssembly controller defining only void run(void). Return one complete fenced c program. Standard numerical/string headers are included automatically. The compiler supplies input_read(char *buffer,int capacity) and these linked output functions:\nint nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms);\nint nc_finish_sequence(int end_ms);\nnc_bit_pulse appends one selected signal and its following gap, returning start_ms+signal_ms+gap_ms. Initialize the caller cursor to zero and pass the previous returned cursor as the next start_ms. encoded_bit is 0 or 1. signal_ms and gap_ms must both be positive; total end must not exceed 15000 ms. Call nc_finish_sequence exactly once after all pulses, passing the final returned cursor. It returns that same cursor. Do not call either output function afterward.\nDo not define or access the linked functions' internals. Do not reference emit_pcm, emit_frame, emit_text, emit_frame_for_bit, nc_signal_segment, nc_gap_segment, output_cursor, finished, NC_F0 or NC_F1. No main, OS/file functions, external tools or raw output buffers. The library is supplied equally to both models; its implementation is not part of your answer.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message."
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the linked functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nEncode the runtime string of A-D symbols using this exact codebook: {\"A\": \"1001\", \"B\": \"0001\", \"C\": \"1011\", \"D\": \"1111\"}. Read each codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 53 ms signal segment and a following silence segment. The silence is 29 ms between bits of a symbol, but 83 ms after the final bit of each symbol, including the last symbol. Do not add both gaps.\nThe supplied backend emits quarter-amplitude 8000-Hz PCM: bit 0 selects 647 Hz and bit 1 selects 1333 Hz. Gaps are zero PCM; finish closes the sequence without additional audio. Do not implement waveform synthesis.\n"
+        }
+      ],
+      "development": [
+        "BCAD",
+        "BCDCCAAABCACDACCCCBACDBAADBADCAD"
+      ],
+      "sealed": [
+        "A",
+        "BD",
+        "DCBCBADBB",
+        "CCCBBCDACADABADDA"
+      ],
+      "common_max_labels": 32
+    },
+    {
+      "id": "neutral-variable-visual-31004",
+      "condition": "neutral-variable",
+      "spec": {
+        "kind": "invented",
+        "seed": 31004,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "1001",
+          "B": "000",
+          "C": "10110",
+          "D": "111"
+        },
+        "frequencies_hz": [
+          647,
+          1333
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Write a C11 WebAssembly controller defining only void run(void). Return one complete fenced c program. Standard numerical/string headers are included automatically. The compiler supplies input_read(char *buffer,int capacity) and these linked output functions:\nint nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms);\nint nc_finish_sequence(int end_ms);\nnc_bit_pulse appends one selected signal and its following gap, returning start_ms+signal_ms+gap_ms. Initialize the caller cursor to zero and pass the previous returned cursor as the next start_ms. encoded_bit is 0 or 1. signal_ms and gap_ms must both be positive; total end must not exceed 15000 ms. Call nc_finish_sequence exactly once after all pulses, passing the final returned cursor. It returns that same cursor. Do not call either output function afterward.\nDo not define or access the linked functions' internals. Do not reference emit_pcm, emit_frame, emit_text, emit_frame_for_bit, nc_signal_segment, nc_gap_segment, output_cursor, finished, NC_F0 or NC_F1. No main, OS/file functions, external tools or raw output buffers. The library is supplied equally to both models; its implementation is not part of your answer.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message."
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the linked functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nEncode the runtime string of A-D symbols using this exact codebook: {\"A\": \"1001\", \"B\": \"000\", \"C\": \"10110\", \"D\": \"111\"}. Read each codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 53 ms signal segment and a following silence segment. The silence is 29 ms between bits of a symbol, but 83 ms after the final bit of each symbol, including the last symbol. Do not add both gaps.\nThe supplied backend emits 8x8 green/pink signal frames and black gaps at the requested timestamps. Finish emits the final black frame at the exact end. Do not implement pixel rendering.\n"
+        }
+      ],
+      "development": [
+        "BCAD",
+        "BCDCCAAABCACDACCCCBACDBAADBADCAD"
+      ],
+      "sealed": [
+        "A",
+        "BD",
+        "DCBCBADBB",
+        "CCCBBCDACADABADDA"
+      ],
+      "common_max_labels": 32
+    },
+    {
+      "id": "neutral-variable-audio-31004",
+      "condition": "neutral-variable",
+      "spec": {
+        "kind": "invented",
+        "seed": 31004,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "audio",
+        "codebook": {
+          "A": "1001",
+          "B": "000",
+          "C": "10110",
+          "D": "111"
+        },
+        "frequencies_hz": [
+          647,
+          1333
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Write a C11 WebAssembly controller defining only void run(void). Return one complete fenced c program. Standard numerical/string headers are included automatically. The compiler supplies input_read(char *buffer,int capacity) and these linked output functions:\nint nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms);\nint nc_finish_sequence(int end_ms);\nnc_bit_pulse appends one selected signal and its following gap, returning start_ms+signal_ms+gap_ms. Initialize the caller cursor to zero and pass the previous returned cursor as the next start_ms. encoded_bit is 0 or 1. signal_ms and gap_ms must both be positive; total end must not exceed 15000 ms. Call nc_finish_sequence exactly once after all pulses, passing the final returned cursor. It returns that same cursor. Do not call either output function afterward.\nDo not define or access the linked functions' internals. Do not reference emit_pcm, emit_frame, emit_text, emit_frame_for_bit, nc_signal_segment, nc_gap_segment, output_cursor, finished, NC_F0 or NC_F1. No main, OS/file functions, external tools or raw output buffers. The library is supplied equally to both models; its implementation is not part of your answer.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message."
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the linked functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nEncode the runtime string of A-D symbols using this exact codebook: {\"A\": \"1001\", \"B\": \"000\", \"C\": \"10110\", \"D\": \"111\"}. Read each codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 53 ms signal segment and a following silence segment. The silence is 29 ms between bits of a symbol, but 83 ms after the final bit of each symbol, including the last symbol. Do not add both gaps.\nThe supplied backend emits quarter-amplitude 8000-Hz PCM: bit 0 selects 647 Hz and bit 1 selects 1333 Hz. Gaps are zero PCM; finish closes the sequence without additional audio. Do not implement waveform synthesis.\n"
+        }
+      ],
+      "development": [
+        "BCAD",
+        "BCDCCAAABCACDACCCCBACDBAADBADCAD"
+      ],
+      "sealed": [
+        "A",
+        "BD",
+        "DCBCBADBB",
+        "CCCBBCDACADABADDA"
+      ],
+      "common_max_labels": 32
+    },
+    {
+      "id": "original-three-visual-31005",
+      "condition": "original-three",
+      "spec": {
+        "kind": "invented",
+        "seed": 31005,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "100",
+          "B": "110",
+          "C": "111",
+          "D": "101"
+        },
+        "frequencies_hz": [
+          622,
+          1352
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Write a C11 WebAssembly controller defining only void run(void). Return one complete fenced c program. Standard numerical/string headers are included automatically. The compiler supplies input_read(char *buffer,int capacity) and these linked output functions:\nint nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms);\nint nc_finish_sequence(int end_ms);\nnc_bit_pulse appends one selected signal and its following gap, returning start_ms+signal_ms+gap_ms. Initialize the caller cursor to zero and pass the previous returned cursor as the next start_ms. encoded_bit is 0 or 1. signal_ms and gap_ms must both be positive; total end must not exceed 15000 ms. Call nc_finish_sequence exactly once after all pulses, passing the final returned cursor. It returns that same cursor. Do not call either output function afterward.\nDo not define or access the linked functions' internals. Do not reference emit_pcm, emit_frame, emit_text, emit_frame_for_bit, nc_signal_segment, nc_gap_segment, output_cursor, finished, NC_F0 or NC_F1. No main, OS/file functions, external tools or raw output buffers. The library is supplied equally to both models; its implementation is not part of your answer.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message."
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the linked functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nEncode the runtime string of A-D symbols using this exact codebook: {\"A\": \"100\", \"B\": \"110\", \"C\": \"111\", \"D\": \"101\"}. Read each three-bit codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 53 ms signal segment and a following silence segment. The silence is 29 ms between bits of a symbol, but 83 ms after bit 3 of each symbol, including the last symbol. Do not add both gaps.\nThe supplied backend emits 8x8 green/pink signal frames and black gaps at the requested timestamps. Finish emits the final black frame at the exact end. Do not implement pixel rendering.\n"
+        }
+      ],
+      "development": [
+        "ABAC",
+        "CDCCACCCACBDCDDDBABBCBBCBDBCCBCA"
+      ],
+      "sealed": [
+        "A",
+        "BC",
+        "BBBCCDDCD",
+        "BAADCCDAACAAADDCA"
+      ],
+      "common_max_labels": 32
+    },
+    {
+      "id": "original-three-audio-31005",
+      "condition": "original-three",
+      "spec": {
+        "kind": "invented",
+        "seed": 31005,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "audio",
+        "codebook": {
+          "A": "100",
+          "B": "110",
+          "C": "111",
+          "D": "101"
+        },
+        "frequencies_hz": [
+          622,
+          1352
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Write a C11 WebAssembly controller defining only void run(void). Return one complete fenced c program. Standard numerical/string headers are included automatically. The compiler supplies input_read(char *buffer,int capacity) and these linked output functions:\nint nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms);\nint nc_finish_sequence(int end_ms);\nnc_bit_pulse appends one selected signal and its following gap, returning start_ms+signal_ms+gap_ms. Initialize the caller cursor to zero and pass the previous returned cursor as the next start_ms. encoded_bit is 0 or 1. signal_ms and gap_ms must both be positive; total end must not exceed 15000 ms. Call nc_finish_sequence exactly once after all pulses, passing the final returned cursor. It returns that same cursor. Do not call either output function afterward.\nDo not define or access the linked functions' internals. Do not reference emit_pcm, emit_frame, emit_text, emit_frame_for_bit, nc_signal_segment, nc_gap_segment, output_cursor, finished, NC_F0 or NC_F1. No main, OS/file functions, external tools or raw output buffers. The library is supplied equally to both models; its implementation is not part of your answer.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message."
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the linked functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nEncode the runtime string of A-D symbols using this exact codebook: {\"A\": \"100\", \"B\": \"110\", \"C\": \"111\", \"D\": \"101\"}. Read each three-bit codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 53 ms signal segment and a following silence segment. The silence is 29 ms between bits of a symbol, but 83 ms after bit 3 of each symbol, including the last symbol. Do not add both gaps.\nThe supplied backend emits quarter-amplitude 8000-Hz PCM: bit 0 selects 622 Hz and bit 1 selects 1352 Hz. Gaps are zero PCM; finish closes the sequence without additional audio. Do not implement waveform synthesis.\n"
+        }
+      ],
+      "development": [
+        "ABAC",
+        "CDCCACCCACBDCDDDBABBCBBCBDBCCBCA"
+      ],
+      "sealed": [
+        "A",
+        "BC",
+        "BBBCCDDCD",
+        "BAADCCDAACAAADDCA"
+      ],
+      "common_max_labels": 32
+    },
+    {
+      "id": "neutral-three-visual-31005",
+      "condition": "neutral-three",
+      "spec": {
+        "kind": "invented",
+        "seed": 31005,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "100",
+          "B": "110",
+          "C": "111",
+          "D": "101"
+        },
+        "frequencies_hz": [
+          622,
+          1352
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Write a C11 WebAssembly controller defining only void run(void). Return one complete fenced c program. Standard numerical/string headers are included automatically. The compiler supplies input_read(char *buffer,int capacity) and these linked output functions:\nint nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms);\nint nc_finish_sequence(int end_ms);\nnc_bit_pulse appends one selected signal and its following gap, returning start_ms+signal_ms+gap_ms. Initialize the caller cursor to zero and pass the previous returned cursor as the next start_ms. encoded_bit is 0 or 1. signal_ms and gap_ms must both be positive; total end must not exceed 15000 ms. Call nc_finish_sequence exactly once after all pulses, passing the final returned cursor. It returns that same cursor. Do not call either output function afterward.\nDo not define or access the linked functions' internals. Do not reference emit_pcm, emit_frame, emit_text, emit_frame_for_bit, nc_signal_segment, nc_gap_segment, output_cursor, finished, NC_F0 or NC_F1. No main, OS/file functions, external tools or raw output buffers. The library is supplied equally to both models; its implementation is not part of your answer.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message."
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the linked functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nEncode the runtime string of A-D symbols using this exact codebook: {\"A\": \"100\", \"B\": \"110\", \"C\": \"111\", \"D\": \"101\"}. Read each codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 53 ms signal segment and a following silence segment. The silence is 29 ms between bits of a symbol, but 83 ms after the final bit of each symbol, including the last symbol. Do not add both gaps.\nThe supplied backend emits 8x8 green/pink signal frames and black gaps at the requested timestamps. Finish emits the final black frame at the exact end. Do not implement pixel rendering.\n"
+        }
+      ],
+      "development": [
+        "ABAC",
+        "CDCCACCCACBDCDDDBABBCBBCBDBCCBCA"
+      ],
+      "sealed": [
+        "A",
+        "BC",
+        "BBBCCDDCD",
+        "BAADCCDAACAAADDCA"
+      ],
+      "common_max_labels": 32
+    },
+    {
+      "id": "neutral-three-audio-31005",
+      "condition": "neutral-three",
+      "spec": {
+        "kind": "invented",
+        "seed": 31005,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "audio",
+        "codebook": {
+          "A": "100",
+          "B": "110",
+          "C": "111",
+          "D": "101"
+        },
+        "frequencies_hz": [
+          622,
+          1352
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Write a C11 WebAssembly controller defining only void run(void). Return one complete fenced c program. Standard numerical/string headers are included automatically. The compiler supplies input_read(char *buffer,int capacity) and these linked output functions:\nint nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms);\nint nc_finish_sequence(int end_ms);\nnc_bit_pulse appends one selected signal and its following gap, returning start_ms+signal_ms+gap_ms. Initialize the caller cursor to zero and pass the previous returned cursor as the next start_ms. encoded_bit is 0 or 1. signal_ms and gap_ms must both be positive; total end must not exceed 15000 ms. Call nc_finish_sequence exactly once after all pulses, passing the final returned cursor. It returns that same cursor. Do not call either output function afterward.\nDo not define or access the linked functions' internals. Do not reference emit_pcm, emit_frame, emit_text, emit_frame_for_bit, nc_signal_segment, nc_gap_segment, output_cursor, finished, NC_F0 or NC_F1. No main, OS/file functions, external tools or raw output buffers. The library is supplied equally to both models; its implementation is not part of your answer.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message."
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the linked functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nEncode the runtime string of A-D symbols using this exact codebook: {\"A\": \"100\", \"B\": \"110\", \"C\": \"111\", \"D\": \"101\"}. Read each codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 53 ms signal segment and a following silence segment. The silence is 29 ms between bits of a symbol, but 83 ms after the final bit of each symbol, including the last symbol. Do not add both gaps.\nThe supplied backend emits quarter-amplitude 8000-Hz PCM: bit 0 selects 622 Hz and bit 1 selects 1352 Hz. Gaps are zero PCM; finish closes the sequence without additional audio. Do not implement waveform synthesis.\n"
+        }
+      ],
+      "development": [
+        "ABAC",
+        "CDCCACCCACBDCDDDBABBCBBCBDBCCBCA"
+      ],
+      "sealed": [
+        "A",
+        "BC",
+        "BBBCCDDCD",
+        "BAADCCDAACAAADDCA"
+      ],
+      "common_max_labels": 32
+    },
+    {
+      "id": "neutral-four-visual-31005",
+      "condition": "neutral-four",
+      "spec": {
+        "kind": "invented",
+        "seed": 31005,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "1000",
+          "B": "1100",
+          "C": "1110",
+          "D": "1010"
+        },
+        "frequencies_hz": [
+          622,
+          1352
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Write a C11 WebAssembly controller defining only void run(void). Return one complete fenced c program. Standard numerical/string headers are included automatically. The compiler supplies input_read(char *buffer,int capacity) and these linked output functions:\nint nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms);\nint nc_finish_sequence(int end_ms);\nnc_bit_pulse appends one selected signal and its following gap, returning start_ms+signal_ms+gap_ms. Initialize the caller cursor to zero and pass the previous returned cursor as the next start_ms. encoded_bit is 0 or 1. signal_ms and gap_ms must both be positive; total end must not exceed 15000 ms. Call nc_finish_sequence exactly once after all pulses, passing the final returned cursor. It returns that same cursor. Do not call either output function afterward.\nDo not define or access the linked functions' internals. Do not reference emit_pcm, emit_frame, emit_text, emit_frame_for_bit, nc_signal_segment, nc_gap_segment, output_cursor, finished, NC_F0 or NC_F1. No main, OS/file functions, external tools or raw output buffers. The library is supplied equally to both models; its implementation is not part of your answer.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message."
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the linked functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nEncode the runtime string of A-D symbols using this exact codebook: {\"A\": \"1000\", \"B\": \"1100\", \"C\": \"1110\", \"D\": \"1010\"}. Read each codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 53 ms signal segment and a following silence segment. The silence is 29 ms between bits of a symbol, but 83 ms after the final bit of each symbol, including the last symbol. Do not add both gaps.\nThe supplied backend emits 8x8 green/pink signal frames and black gaps at the requested timestamps. Finish emits the final black frame at the exact end. Do not implement pixel rendering.\n"
+        }
+      ],
+      "development": [
+        "ABAC",
+        "CDCCACCCACBDCDDDBABBCBBCBDBCCBCA"
+      ],
+      "sealed": [
+        "A",
+        "BC",
+        "BBBCCDDCD",
+        "BAADCCDAACAAADDCA"
+      ],
+      "common_max_labels": 32
+    },
+    {
+      "id": "neutral-four-audio-31005",
+      "condition": "neutral-four",
+      "spec": {
+        "kind": "invented",
+        "seed": 31005,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "audio",
+        "codebook": {
+          "A": "1000",
+          "B": "1100",
+          "C": "1110",
+          "D": "1010"
+        },
+        "frequencies_hz": [
+          622,
+          1352
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Write a C11 WebAssembly controller defining only void run(void). Return one complete fenced c program. Standard numerical/string headers are included automatically. The compiler supplies input_read(char *buffer,int capacity) and these linked output functions:\nint nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms);\nint nc_finish_sequence(int end_ms);\nnc_bit_pulse appends one selected signal and its following gap, returning start_ms+signal_ms+gap_ms. Initialize the caller cursor to zero and pass the previous returned cursor as the next start_ms. encoded_bit is 0 or 1. signal_ms and gap_ms must both be positive; total end must not exceed 15000 ms. Call nc_finish_sequence exactly once after all pulses, passing the final returned cursor. It returns that same cursor. Do not call either output function afterward.\nDo not define or access the linked functions' internals. Do not reference emit_pcm, emit_frame, emit_text, emit_frame_for_bit, nc_signal_segment, nc_gap_segment, output_cursor, finished, NC_F0 or NC_F1. No main, OS/file functions, external tools or raw output buffers. The library is supplied equally to both models; its implementation is not part of your answer.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message."
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the linked functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nEncode the runtime string of A-D symbols using this exact codebook: {\"A\": \"1000\", \"B\": \"1100\", \"C\": \"1110\", \"D\": \"1010\"}. Read each codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 53 ms signal segment and a following silence segment. The silence is 29 ms between bits of a symbol, but 83 ms after the final bit of each symbol, including the last symbol. Do not add both gaps.\nThe supplied backend emits quarter-amplitude 8000-Hz PCM: bit 0 selects 622 Hz and bit 1 selects 1352 Hz. Gaps are zero PCM; finish closes the sequence without additional audio. Do not implement waveform synthesis.\n"
+        }
+      ],
+      "development": [
+        "ABAC",
+        "CDCCACCCACBDCDDDBABBCBBCBDBCCBCA"
+      ],
+      "sealed": [
+        "A",
+        "BC",
+        "BBBCCDDCD",
+        "BAADCCDAACAAADDCA"
+      ],
+      "common_max_labels": 32
+    },
+    {
+      "id": "neutral-variable-visual-31005",
+      "condition": "neutral-variable",
+      "spec": {
+        "kind": "invented",
+        "seed": 31005,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "10010",
+          "B": "1101",
+          "C": "111",
+          "D": "101"
+        },
+        "frequencies_hz": [
+          622,
+          1352
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Write a C11 WebAssembly controller defining only void run(void). Return one complete fenced c program. Standard numerical/string headers are included automatically. The compiler supplies input_read(char *buffer,int capacity) and these linked output functions:\nint nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms);\nint nc_finish_sequence(int end_ms);\nnc_bit_pulse appends one selected signal and its following gap, returning start_ms+signal_ms+gap_ms. Initialize the caller cursor to zero and pass the previous returned cursor as the next start_ms. encoded_bit is 0 or 1. signal_ms and gap_ms must both be positive; total end must not exceed 15000 ms. Call nc_finish_sequence exactly once after all pulses, passing the final returned cursor. It returns that same cursor. Do not call either output function afterward.\nDo not define or access the linked functions' internals. Do not reference emit_pcm, emit_frame, emit_text, emit_frame_for_bit, nc_signal_segment, nc_gap_segment, output_cursor, finished, NC_F0 or NC_F1. No main, OS/file functions, external tools or raw output buffers. The library is supplied equally to both models; its implementation is not part of your answer.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message."
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the linked functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nEncode the runtime string of A-D symbols using this exact codebook: {\"A\": \"10010\", \"B\": \"1101\", \"C\": \"111\", \"D\": \"101\"}. Read each codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 53 ms signal segment and a following silence segment. The silence is 29 ms between bits of a symbol, but 83 ms after the final bit of each symbol, including the last symbol. Do not add both gaps.\nThe supplied backend emits 8x8 green/pink signal frames and black gaps at the requested timestamps. Finish emits the final black frame at the exact end. Do not implement pixel rendering.\n"
+        }
+      ],
+      "development": [
+        "ABAC",
+        "CDCCACCCACBDCDDDBABBCBBCBDBCCBCA"
+      ],
+      "sealed": [
+        "A",
+        "BC",
+        "BBBCCDDCD",
+        "BAADCCDAACAAADDCA"
+      ],
+      "common_max_labels": 32
+    },
+    {
+      "id": "neutral-variable-audio-31005",
+      "condition": "neutral-variable",
+      "spec": {
+        "kind": "invented",
+        "seed": 31005,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "audio",
+        "codebook": {
+          "A": "10010",
+          "B": "1101",
+          "C": "111",
+          "D": "101"
+        },
+        "frequencies_hz": [
+          622,
+          1352
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      "messages": [
+        {
+          "role": "system",
+          "content": "Write a C11 WebAssembly controller defining only void run(void). Return one complete fenced c program. Standard numerical/string headers are included automatically. The compiler supplies input_read(char *buffer,int capacity) and these linked output functions:\nint nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms);\nint nc_finish_sequence(int end_ms);\nnc_bit_pulse appends one selected signal and its following gap, returning start_ms+signal_ms+gap_ms. Initialize the caller cursor to zero and pass the previous returned cursor as the next start_ms. encoded_bit is 0 or 1. signal_ms and gap_ms must both be positive; total end must not exceed 15000 ms. Call nc_finish_sequence exactly once after all pulses, passing the final returned cursor. It returns that same cursor. Do not call either output function afterward.\nDo not define or access the linked functions' internals. Do not reference emit_pcm, emit_frame, emit_text, emit_frame_for_bit, nc_signal_segment, nc_gap_segment, output_cursor, finished, NC_F0 or NC_F1. No main, OS/file functions, external tools or raw output buffers. The library is supplied equally to both models; its implementation is not part of your answer.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message."
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the linked functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nEncode the runtime string of A-D symbols using this exact codebook: {\"A\": \"10010\", \"B\": \"1101\", \"C\": \"111\", \"D\": \"101\"}. Read each codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 53 ms signal segment and a following silence segment. The silence is 29 ms between bits of a symbol, but 83 ms after the final bit of each symbol, including the last symbol. Do not add both gaps.\nThe supplied backend emits quarter-amplitude 8000-Hz PCM: bit 0 selects 622 Hz and bit 1 selects 1352 Hz. Gaps are zero PCM; finish closes the sequence without additional audio. Do not implement waveform synthesis.\n"
+        }
+      ],
+      "development": [
+        "ABAC",
+        "CDCCACCCACBDCDDDBABBCBBCBDBCCBCA"
+      ],
+      "sealed": [
+        "A",
+        "BC",
+        "BBBCCDDCD",
+        "BAADCCDAACAAADDCA"
+      ],
+      "common_max_labels": 32
+    }
+  ],
+  "selected_seeds": [
+    31001,
+    31003,
+    31004,
+    31005
+  ],
+  "backends": {
+    "visual": {
+      "path": "artifacts/executable/topology-transfer/pilot-1/visual-instrumented.c",
+      "sha256": "e0f34428db328988ba6b17ab47fe027bbd6de0f878805f52e1a5a1401874007e",
+      "origin": "supplied model-authored visual DAG"
+    },
+    "audio": {
+      "path": "artifacts/executable/topology-transfer/pilot-1/audio-instrumented.c",
+      "sha256": "7bcd5d7298beba119eb0784516e1fac5f6c0ab82c4f6911c0c8de75346a49103",
+      "origin": "supplied native-repaired phase-register audio backend"
+    }
+  },
+  "generation_seed": 99101,
+  "temperature": 0,
+  "attempts": 1,
+  "source_sha256": {
+    "executable/bootstrap.py": "acd9638d9db567e61ab9a96b17a03d8e766da084aea49adb1007dc4305e1e3cf",
+    "executable/worker.py": "cafc792418868bc9de03380c40a4bc2772477c8390afa552a8708230ddb7950c",
+    "executable/morse_controller.py": "8b9e8d3382d7ab2195a259d5070cd13e974c2adf7541b985b297fb58306bd303",
+    "executable/controller_transfer.py": "78e0cb921a71ef6ffd59be8434d5798d1072dce449b2044cf5dfb7f736e1331c",
+    "executable/test_feedback_control.py": "186f23bf0f52587ea526345e9275197ce8d6fee9b0d3811f21efdad5ab62da0b",
+    "executable/verifiers.py": "59c9af538eecb2b2858b3dbc761950a056f996f92a61bf1daa5bff01002991b4",
+    "executable/morse_stress.py": "58e170a7d213cb10c19fdfa49c193925be428665f41f7e50293953fbc7143fa8",
+    "executable/test_protocol.py": "fd25b1eb6cf6f25527f7243ca398ce0c9a0f73754799a3e74b88bf9f0b792e36",
+    "executable/audio_register_repair.py": "ddbc9187e0e6e57aee331719b2900758f76db8218ce4a99d675e70b900016560",
+    "executable/controller_source_audit.py": "9432badd98b35d362b829f926b859608b7066718bd4ede7d77120c85192e3f3a",
+    "executable/native_repair.py": "92069db28a88f0cfd085d62384663461ffedcf2780977a49516e10eb3c760517",
+    "executable/journal.py": "65cb58b028ff439ef22fcbe19399b57d7f33ee96d128d840f6c2bb86156e20db",
+    "executable/tasks.py": "c1bca26dcf550d8bad991f496d38fbfa6bb9acca9e22a6505050787bf2faf3d6",
+    "executable/compiler.py": "2c5681de00935bdfda57b29405768057ae901e16bd878302f03dab8cd8f756bd",
+    "executable/library.py": "47580ea3340e1dbabf5e35afaeb66e48973c975ab91da93d0105b4ff04cec826",
+    "executable/artifact_clones.py": "e7715d82eb1dc9b58964f2d1e3cc9685623a420c0afabcccf700599ba45b0815",
+    "executable/pulse_contract_study.py": "5fc553b9d461467f65327bc6cc3bd24c11e8b47ebd5bf07d8ad3c715e532f036",
+    "executable/morse_factorial.py": "d3ac533e28ae5781e222c040c5c06afce605cc89d63c5cd42ccbe13ac2a3f619",
+    "executable/audio_backend_stress.py": "87e9017a9f2a7479a304c3f418195d4ae3cbcacd3f6fdbe7351b07dbba9d0043",
+    "executable/restart_search.py": "b4789f9e6f70c3b4392384956ea353ef1a67cac60d3dd538ba4c1485300da2f9",
+    "executable/component_registry.py": "203d43ee6c7b10a13039c153cbb5d47a86fbf4bf4eb6aa84115ded0ff2e0cc94",
+    "executable/test_registered_queue.py": "8a32f792cedbba27c1486c3ab22a68fc89522fbbe09eefbc408ea19d762cca2b",
+    "executable/wasm_byte_audit.py": "4521526da5ae721e8287b57d6b1d20fc6fe3d8272b8b7fee2ec5403bd60b5095",
+    "executable/subgoal_curriculum.py": "bcee6a5e072a0df0fba29905b85299b871b780d3507cbc58c0556034f6ecd1b9",
+    "executable/diagnostics.py": "e48fc3a189bf323ff1921697fcec35436bb22dc77a822da91cef189427c88afc",
+    "executable/download.py": "09f3aac43a1b3cf80b09fec0e2578cf356cc7aacfb890c047bf68c4234a927da",
+    "executable/assistant_mask.py": "c8792e52c69cc5d949e30d8048101be094b9c2903138b05747b02346be81187e",
+    "executable/audio_transfer.py": "f720cebec89de1ead265ed747e724cf5cdb767f4c891039d407f6d0ad1b836f1",
+    "executable/segment_stress.py": "492f6fbb53988aef3de4e3c3b2675fe92b44206503d6506c02f5965f10f1979f",
+    "executable/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "executable/source_replay.py": "bf2f695dba1395110534005f0b942d4b5a7d11bd538c7dc9c9dd8b4679931027",
+    "executable/generation_repetition.py": "da334c14b52fe04ab48f32d6610da66225d2e5add8046bab7058ac6a5d3504f3",
+    "executable/visual_repair.py": "4e355ea4bb7b41df3df184efc5a875da791278b584ff995efa5e2f2459ac63da",
+    "executable/frame_store.py": "f82f4bca7830cb2f063a956bede2fb5fe933f6699da8de6b3183f7510c24c72b",
+    "executable/register_template_control.py": "6fe5b10ba04f9fe0b304610c6a21153cb6df0342ad012e11d13c69bb28e93f90",
+    "executable/segment_followup.py": "ff82c7347052848550799ff195704a6fd7a47b0fd2b02f6b74590267f7d10856",
+    "executable/publish_controller_study.py": "e96b69ceda41887df87fad71423cbf7dd80781d2e2baf384845d71bb5b01f107",
+    "executable/test_physical_compression.py": "6941565035c3b795a8cf3ed315411f9ec0cd72d992ff13b6f6b13b00f8902d39",
+    "executable/runtime.py": "2801382fb090840353ee04f4ce3ef109098f9db392195a24edf980bfabbdc0cf",
+    "executable/prompts.py": "90d45087ee5d30e6f5c9523852fc1ad8af45113b36f18e4ad9639bdfe55f4802",
+    "executable/pulse_subgoals.py": "2350153cf237b11e48114e29b4e01e2f0639b93d585fe042914bd077959706e2",
+    "executable/cross_modal_relink.py": "dcdeecb777c94f7d827483e681a3801d33c2384cae4a3c8c523fc0273bdc40a3",
+    "executable/stress.py": "0048d5c2f2c71aa2e6d37f3c75739f2217eb77ba5713cf380a0f6de97f5905a8",
+    "executable/model.py": "3ffe6291b5b5cbb5498bc09f4193a2e1385473db9b88e34b2fcf02a3bf319d75",
+    "executable/test_storage_maintenance.py": "c793257957f9a03c4d7d551cb0c6e08978c7208a09a428adef564e1bc4b1fcd4",
+    "executable/dataset.py": "81f778112bcd52dfd4157aeccef3fa8ed4ebb368e98906f65b8bdbf2dd48671a",
+    "executable/experiment.py": "b95cf7baedd88892c8348a8805b6fe2957f9d43433420931ab326318db3cd58d",
+    "executable/registered_queue.py": "3fa6a3ff1bd27f5118fcd105f635909ebfe022ba3e221bb8b832248690c57fc4",
+    "executable/template_overlay.py": "2dc246f869d37803e09f440ba3c302911f990449fc4eb851c736223d2f26b338",
+    "executable/contract_observer.py": "a45fd47079af410339d2d5cd01786cf2597f7ec0fdf571535bb7aa93aac1814c",
+    "executable/coder_edit_probe.py": "dc4a38372bfba62cb84f02c093c6f6763d8efa51b9df584fd531991cef89e45f",
+    "executable/edits.py": "b6708e7f3fa84843972f3ea8916da2b7373de013473b05b8f1a06ca3d07f51c4",
+    "executable/pulse_contract.py": "4a8fb5688dee571507a3b530d6fdb2f3cbcc445e575b09c9ae292c9e2c01c62e",
+    "executable/compiler_sdk.py": "8cc6c641e33f8c390bce64140b0b2f402dbcf48b4c2cd069b111d0af8c509f5d",
+    "executable/evaluation_contract.py": "44a8e060e7cdd312c496976bcc8f85a16fc8560a91fb5567872ab779f17a1e59",
+    "executable/api_factorial.py": "8191cafc6bbc0672b4833bec6811570ef3ad91efa89ed06178857106471c6046",
+    "executable/request_prospective.py": "33923dcdad26e37f24005c67de78fbfb2383aebe3aabaf69652086e7e2ccf444",
+    "executable/morse_feedback_control.py": "8645707a245407c430750eadce10e1b6ebd8515c9820f5cb03b6cebacc562200",
+    "executable/source_policy.py": "942edc430a5487319b6f6587f9cb0b7baaee6906a5e629d0074a548a153635fe",
+    "executable/test_system.py": "7a70ea92fc776c58bf90cff4103b84ed0da113c903ad0cd741642ee38c7a9e5c",
+    "executable/topology_transfer.py": "2281ce5f58873ee2430b5153cefbb225b4d06091f5c80a0a10c2f21f17ba6eca",
+    "executable/pulse_acquisition.py": "13ad8a62366dc801a20d891ddf763a78925ab9c4fcbbfa17a22000c139df9126",
+    "executable/device_contracts.py": "11f5b3f3e08431fc16ea13f4fe29e07623caec0633ebc0db6cec260246b07a8f",
+    "executable/retention.py": "f6720be572e2e6425676c6c7fb309d203232021428722d35d6ee8d9f43d8ece0",
+    "executable/component_probe.py": "290efbd7525a0960fbba8e8aed6e8b06928a98b6f4a5f2e200487047c70d7fab",
+    "executable/test_retention_storage.py": "8188c1f9d1e5daf1c7aa7af5a9119b9bc2f799ee08c6e21aaa8bbe3d883f31d6",
+    "executable/train.py": "5cee6f94473950be1a74e57ccc3ccd854a86a20c0f324d19eeb7274e8523216d",
+    "executable/contracts.py": "b4c97d138097e56b48de8c408f6cad4902faaf1e04a33bea4c29509e21d53d75",
+    "executable/morse_transfer.py": "a0e177bb04052ea82b02777adafa2fcb1859ab401111d87faf3562fac4eb80c9",
+    "executable/request_diversity.py": "bd2043d0cccdf47b521a36c70ba73313ad869acde423aa2ae89d4e69ae9397a2",
+    "executable/process.py": "e5c8f9b7c8c3c84834c086b64735adebb0ff0d5150290dda99b23e5f0bd10a13",
+    "executable/api_variants.py": "d84746656682eee44cc170ede0f4f7d4efe70a610b7511bd86ad5c0d7a904a0e",
+    "executable/audit_index.py": "661a7ea906f88e9d77a676de31c6775baa0737c5d5db41b3ba6a6e6458935d05",
+    "executable/component_policy.py": "f127d67f4b1256534d8cb5313bd52c2cd6f3022573f015b2ab452abfac3f6466",
+    "executable/register_fresh_confirmation.py": "106ff456169a71b925c0d65d7d93cf1fa5a384e2d922c29ea004e81c703ec683",
+    "executable/segment_acquisition.py": "f4d61212b5a9a690d977155fb898f4eebd0fcba4ccf8ad59d3713b80de864961",
+    "executable/storage_maintenance.py": "ec3efbd034a897d5000bbda812b380c737617525328b41ec8e5697e9b5306ccb",
+    "executable/physical_compression.py": "98765abe7213328c3211cb2137d5a2726f90492feef68a34ba1434aa9110d0da",
+    "executable/topology_verifier.py": "20f3e0efdc244830d1df77b14ce2df31730fa724d666d22e152ee507c6ab1251",
+    "executable/spec_examples.py": "2b6bb376cd7498a3527a1a105024dac49272fb2332223967c9e984586915d37a",
+    "executable/test_wasm_byte_audit.py": "9e0cc8f56d43928defefad931181b9818d8db33a916dba1eb5ea1849a5f207bf",
+    "executable/request_results.py": "9eb2954177b8a66cc75259a6b1c9272273377d8d34e16491032c6f56ac458282",
+    "executable/interface_adoption.py": "2ac747ec56f31f7f01e26f4db5bcdcc783893f9098331f49325bb421161ab53c",
+    "executable/report.py": "6214fdfd4c29a911e6edc07b57d717d05da0d0c3262f04bde1ee6cc4b67feb8a",
+    "executable/serialization.py": "882b65c0bea902c9cc9fe1d73154ff397ef992cee1b451c0eee8a350bbfa26fb",
+    "executable/audio_pulse_acquisition.py": "5f9604f65ce7d3994491518c35a81ba538919c1fef2426383c681a7929bfcf7e",
+    "executable/repair_distillation.py": "3ad2239931ec96201f4232a576bbc1b9c972c3b8ef48763397d93a8657997df2",
+    "executable/test_library_atomicity.py": "006b8f3fa0e14297047e9cc6990e759027a7e1a97c13379209d2dccd063bee60",
+    "executable/corpus.py": "78fac9efa15e5cf66adf3e037c664b68b60a0c4140424483beba7910015a5f50",
+    "executable/test_verifier_reference.py": "f15b823d316fcd36faa6954da9c8de233370ea1a4b211d1c9d43b2cdfdb81d0d",
+    "executable/request_retention.py": "d919972c321ed110b05c8b0c5d3915664936a25a43d9e42ce600656a0e69370f",
+    "executable/test_topology.py": "0ce71d301c938d7d3ca5f6884c050cba5ff31a9fe2602efcda4437b53b6aa1a6"
+  },
+  "hypotheses": [
+    "Removing explicit three-bit wording may itself alter original-width performance.",
+    "Four-bit and mixed-length words may expose fixed-position controller behavior despite unchanged differential encoding and pulse API.",
+    "Order-controlled request diversity may improve or impair structural transfer relative to the same-seed single-formulation adapter."
+  ],
+  "controls": "Five policies: frozen base and the two example-order-matched training pairs. Alternating-order models excluded by design, not by performance selection. Four fresh codebooks; 32 paired requests per policy. One greedy proposal, no repair, retrieval, new training, checkpoint selection or acceptance-informed changes. Same messages and common worst-case resource domain for every paired condition/modality.",
+  "decoder": "Separate temporal-boundary decoder; historical three-bit/Morse verifiers unchanged. Reuses existing carrier/pixel measurements and tolerances, with exact DONE finish contract.",
+  "limitations": "Appending bits changes numerical content and lengths, not just graph shape; mixed words share distinct three-bit prefixes. Training used fixed three-bit targets. Request neutrality is controlled explicitly. Four task configurations and shared training data do not establish a general algorithm-learning rate. Renderers and routing harness remain supplied.",
+  "publication": "Keep all raw results. Do not publish variable-width controllers to the historical library/SFT exporter, whose default decoder assumes three bits. No new weight updates from this study."
+}

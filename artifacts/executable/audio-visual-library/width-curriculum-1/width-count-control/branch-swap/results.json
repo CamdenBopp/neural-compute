@@ -1,0 +1,82 @@
+[
+  {
+    "target": "original",
+    "message": "ACAC",
+    "passed": true
+  },
+  {
+    "target": "original",
+    "message": "ACADCBACCBADBBACDACBBBAABACDAACA",
+    "passed": true
+  },
+  {
+    "target": "original",
+    "message": "D",
+    "passed": true
+  },
+  {
+    "target": "original",
+    "message": "DC",
+    "passed": true
+  },
+  {
+    "target": "original",
+    "message": "AABDADBAD",
+    "passed": true
+  },
+  {
+    "target": "original",
+    "message": "DBBACADCBCABDCADB",
+    "passed": true
+  },
+  {
+    "target": "original",
+    "message": "ABCABCCBACBA",
+    "passed": true
+  },
+  {
+    "target": "original",
+    "message": "ABDCABCCBACDBA",
+    "passed": true
+  },
+  {
+    "target": "revised",
+    "message": "ACAC",
+    "passed": false
+  },
+  {
+    "target": "revised",
+    "message": "ACADCBACCBADBBACDACBBBAABACDAACA",
+    "passed": false
+  },
+  {
+    "target": "revised",
+    "message": "D",
+    "passed": true
+  },
+  {
+    "target": "revised",
+    "message": "DC",
+    "passed": true
+  },
+  {
+    "target": "revised",
+    "message": "AABDADBAD",
+    "passed": false
+  },
+  {
+    "target": "revised",
+    "message": "DBBACADCBCABDCADB",
+    "passed": false
+  },
+  {
+    "target": "revised",
+    "message": "ABCABCCBACBA",
+    "passed": false
+  },
+  {
+    "target": "revised",
+    "message": "ABDCABCCBACDBA",
+    "passed": false
+  }
+]

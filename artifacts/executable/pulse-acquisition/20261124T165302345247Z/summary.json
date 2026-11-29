@@ -1,0 +1,928 @@
+{
+  "results": [
+    {
+      "seed": 4101,
+      "kind": "pulse-functions",
+      "modality": "visual",
+      "library_access": true,
+      "evaluation_profile": "short",
+      "initialization": "fresh",
+      "parent_trial": null,
+      "proposal_format": "program",
+      "generation_seed": 4101,
+      "components": [
+        {
+          "entry": "artifacts/executable/components/0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+          "driver": "trusted argument and return telemetry, not model generated"
+        }
+      ],
+      "feedback_detail": "none",
+      "feedback_paths": "stable",
+      "repair_context": "last",
+      "repair_strategy": "diagnose",
+      "temperature": 0.7,
+      "repair_temperature": null,
+      "adapter": null,
+      "model_revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+      "model_id": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+      "success": true,
+      "pass_at_one": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "development_passed": true,
+          "generated_tokens": 76,
+          "generation_seconds": 1.846013667061925,
+          "wasm_bytes": 612880,
+          "feedback": {
+            "compilation": {
+              "ok": true,
+              "language": "c",
+              "profile": "standard-c-sdk-v2",
+              "commands": [
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4101/attempt-0/device_abi.h",
+                  "-S",
+                  "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4101/attempt-0/program.c",
+                  "-o",
+                  "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4101/attempt-0/program.s"
+                ],
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4101/attempt-0/device_abi.h",
+                  "-S",
+                  "-emit-llvm",
+                  "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4101/attempt-0/program.c",
+                  "-o",
+                  "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4101/attempt-0/program.ll"
+                ],
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4101/attempt-0/device_abi.h",
+                  "-c",
+                  "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4101/attempt-0/program.c",
+                  "-o",
+                  "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4101/attempt-0/program.o"
+                ],
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4101/attempt-0/device_abi.h",
+                  "-mexec-model=reactor",
+                  "-Wl,--no-entry",
+                  "-Wl,--export=run",
+                  "-Wl,--export-memory",
+                  "-Wl,--initial-memory=2097152",
+                  "-Wl,--max-memory=8388608",
+                  "-Wl,-z,stack-size=1048576",
+                  "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4101/attempt-0/program.c",
+                  "-o",
+                  "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4101/attempt-0/program.wasm"
+                ]
+              ],
+              "processes": [
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.1747675407677889,
+                  "stdout_file": "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4101/attempt-0/compile-0.stdout",
+                  "stderr_file": "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4101/attempt-0/compile-0.stderr"
+                },
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.11104491632431746,
+                  "stdout_file": "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4101/attempt-0/compile-1.stdout",
+                  "stderr_file": "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4101/attempt-0/compile-1.stderr"
+                },
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.12927129212766886,
+                  "stdout_file": "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4101/attempt-0/compile-2.stdout",
+                  "stderr_file": "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4101/attempt-0/compile-2.stderr"
+                },
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.19273762498050928,
+                  "stdout_file": "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4101/attempt-0/compile-3.stdout",
+                  "stderr_file": "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4101/attempt-0/compile-3.stderr"
+                }
+              ],
+              "diagnostics": "",
+              "wasm_bytes": 612880,
+              "compile_seconds": 0.6085945419035852
+            },
+            "development": [
+              {
+                "message": "P 0 0 73 29",
+                "execution": {
+                  "ok": true,
+                  "fuel_used": 17673,
+                  "fuel_limit": 30000000,
+                  "sample_rate": 8000,
+                  "counts": {
+                    "output_bytes": 516,
+                    "audio_samples": 1,
+                    "frames": 2,
+                    "text_bytes": 0,
+                    "input_reads": 1,
+                    "random_calls": 0
+                  },
+                  "simulated_ms": 0,
+                  "execution_seconds_including_validation": 0.01277924980968237,
+                  "wall_seconds_including_worker": 0.1016952907666564
+                },
+                "verification": {
+                  "passed": true,
+                  "decoded": 102,
+                  "error": null
+                },
+                "media_observations": null
+              },
+              {
+                "message": "F 0 123 0 0",
+                "execution": {
+                  "ok": true,
+                  "fuel_used": 17552,
+                  "fuel_limit": 30000000,
+                  "sample_rate": 8000,
+                  "counts": {
+                    "output_bytes": 260,
+                    "audio_samples": 1,
+                    "frames": 1,
+                    "text_bytes": 0,
+                    "input_reads": 1,
+                    "random_calls": 0
+                  },
+                  "simulated_ms": 0,
+                  "execution_seconds_including_validation": 0.010357750114053488,
+                  "wall_seconds_including_worker": 0.0952999577857554
+                },
+                "verification": {
+                  "passed": true,
+                  "decoded": 123,
+                  "error": null
+                },
+                "media_observations": null
+              }
+            ]
+          },
+          "sealed": [
+            {
+              "message": "P 1 17 53 83",
+              "execution": {
+                "ok": true,
+                "fuel_used": 17705,
+                "fuel_limit": 30000000,
+                "sample_rate": 8000,
+                "counts": {
+                  "output_bytes": 516,
+                  "audio_samples": 1,
+                  "frames": 2,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.011349708773195744,
+                "wall_seconds_including_worker": 0.09539145790040493
+              },
+              "verification": {
+                "passed": true,
+                "decoded": 153,
+                "error": null
+              }
+            },
+            {
+              "message": "P 0 14900 53 47",
+              "execution": {
+                "ok": true,
+                "fuel_used": 17805,
+                "fuel_limit": 30000000,
+                "sample_rate": 8000,
+                "counts": {
+                  "output_bytes": 516,
+                  "audio_samples": 1,
+                  "frames": 2,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.011164125055074692,
+                "wall_seconds_including_worker": 0.09507687482982874
+              },
+              "verification": {
+                "passed": true,
+                "decoded": 15000,
+                "error": null
+              }
+            },
+            {
+              "message": "F 0 0 0 0",
+              "execution": {
+                "ok": true,
+                "fuel_used": 17486,
+                "fuel_limit": 30000000,
+                "sample_rate": 8000,
+                "counts": {
+                  "output_bytes": 260,
+                  "audio_samples": 1,
+                  "frames": 1,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.010423542000353336,
+                "wall_seconds_including_worker": 0.0933804577216506
+              },
+              "verification": {
+                "passed": true,
+                "decoded": 0,
+                "error": null
+              }
+            },
+            {
+              "message": "F 0 15000 0 0",
+              "execution": {
+                "ok": true,
+                "fuel_used": 17618,
+                "fuel_limit": 30000000,
+                "sample_rate": 8000,
+                "counts": {
+                  "output_bytes": 260,
+                  "audio_samples": 1,
+                  "frames": 1,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.010456542018800974,
+                "wall_seconds_including_worker": 0.09430933324620128
+              },
+              "verification": {
+                "passed": true,
+                "decoded": 15000,
+                "error": null
+              }
+            }
+          ]
+        }
+      ],
+      "total_generated_tokens": 76
+    },
+    {
+      "seed": 4102,
+      "kind": "pulse-functions",
+      "modality": "visual",
+      "library_access": true,
+      "evaluation_profile": "short",
+      "initialization": "fresh",
+      "parent_trial": null,
+      "proposal_format": "program",
+      "generation_seed": 4102,
+      "components": [
+        {
+          "entry": "artifacts/executable/components/0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+          "driver": "trusted argument and return telemetry, not model generated"
+        }
+      ],
+      "feedback_detail": "none",
+      "feedback_paths": "stable",
+      "repair_context": "last",
+      "repair_strategy": "diagnose",
+      "temperature": 0.7,
+      "repair_temperature": null,
+      "adapter": null,
+      "model_revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+      "model_id": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+      "success": true,
+      "pass_at_one": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "development_passed": true,
+          "generated_tokens": 76,
+          "generation_seconds": 1.7901886668987572,
+          "wasm_bytes": 612880,
+          "feedback": {
+            "compilation": {
+              "ok": true,
+              "language": "c",
+              "profile": "standard-c-sdk-v2",
+              "commands": [
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4102/attempt-0/device_abi.h",
+                  "-S",
+                  "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4102/attempt-0/program.c",
+                  "-o",
+                  "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4102/attempt-0/program.s"
+                ],
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4102/attempt-0/device_abi.h",
+                  "-S",
+                  "-emit-llvm",
+                  "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4102/attempt-0/program.c",
+                  "-o",
+                  "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4102/attempt-0/program.ll"
+                ],
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4102/attempt-0/device_abi.h",
+                  "-c",
+                  "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4102/attempt-0/program.c",
+                  "-o",
+                  "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4102/attempt-0/program.o"
+                ],
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4102/attempt-0/device_abi.h",
+                  "-mexec-model=reactor",
+                  "-Wl,--no-entry",
+                  "-Wl,--export=run",
+                  "-Wl,--export-memory",
+                  "-Wl,--initial-memory=2097152",
+                  "-Wl,--max-memory=8388608",
+                  "-Wl,-z,stack-size=1048576",
+                  "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4102/attempt-0/program.c",
+                  "-o",
+                  "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4102/attempt-0/program.wasm"
+                ]
+              ],
+              "processes": [
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.1450849575921893,
+                  "stdout_file": "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4102/attempt-0/compile-0.stdout",
+                  "stderr_file": "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4102/attempt-0/compile-0.stderr"
+                },
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.11413841601461172,
+                  "stdout_file": "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4102/attempt-0/compile-1.stdout",
+                  "stderr_file": "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4102/attempt-0/compile-1.stderr"
+                },
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.1324544157832861,
+                  "stdout_file": "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4102/attempt-0/compile-2.stdout",
+                  "stderr_file": "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4102/attempt-0/compile-2.stderr"
+                },
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.1591735421679914,
+                  "stdout_file": "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4102/attempt-0/compile-3.stdout",
+                  "stderr_file": "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4102/attempt-0/compile-3.stderr"
+                }
+              ],
+              "diagnostics": "",
+              "wasm_bytes": 612880,
+              "compile_seconds": 0.5511262090876698
+            },
+            "development": [
+              {
+                "message": "P 0 0 73 29",
+                "execution": {
+                  "ok": true,
+                  "fuel_used": 17673,
+                  "fuel_limit": 30000000,
+                  "sample_rate": 8000,
+                  "counts": {
+                    "output_bytes": 516,
+                    "audio_samples": 1,
+                    "frames": 2,
+                    "text_bytes": 0,
+                    "input_reads": 1,
+                    "random_calls": 0
+                  },
+                  "simulated_ms": 0,
+                  "execution_seconds_including_validation": 0.010383124928921461,
+                  "wall_seconds_including_worker": 0.09525062469765544
+                },
+                "verification": {
+                  "passed": true,
+                  "decoded": 102,
+                  "error": null
+                },
+                "media_observations": null
+              },
+              {
+                "message": "F 0 123 0 0",
+                "execution": {
+                  "ok": true,
+                  "fuel_used": 17552,
+                  "fuel_limit": 30000000,
+                  "sample_rate": 8000,
+                  "counts": {
+                    "output_bytes": 260,
+                    "audio_samples": 1,
+                    "frames": 1,
+                    "text_bytes": 0,
+                    "input_reads": 1,
+                    "random_calls": 0
+                  },
+                  "simulated_ms": 0,
+                  "execution_seconds_including_validation": 0.011216958053410053,
+                  "wall_seconds_including_worker": 0.09565870789811015
+                },
+                "verification": {
+                  "passed": true,
+                  "decoded": 123,
+                  "error": null
+                },
+                "media_observations": null
+              }
+            ]
+          },
+          "sealed": [
+            {
+              "message": "P 1 17 53 83",
+              "execution": {
+                "ok": true,
+                "fuel_used": 17705,
+                "fuel_limit": 30000000,
+                "sample_rate": 8000,
+                "counts": {
+                  "output_bytes": 516,
+                  "audio_samples": 1,
+                  "frames": 2,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.011040791403502226,
+                "wall_seconds_including_worker": 0.09505308279767632
+              },
+              "verification": {
+                "passed": true,
+                "decoded": 153,
+                "error": null
+              }
+            },
+            {
+              "message": "P 0 14900 53 47",
+              "execution": {
+                "ok": true,
+                "fuel_used": 17805,
+                "fuel_limit": 30000000,
+                "sample_rate": 8000,
+                "counts": {
+                  "output_bytes": 516,
+                  "audio_samples": 1,
+                  "frames": 2,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.010672667063772678,
+                "wall_seconds_including_worker": 0.09455966670066118
+              },
+              "verification": {
+                "passed": true,
+                "decoded": 15000,
+                "error": null
+              }
+            },
+            {
+              "message": "F 0 0 0 0",
+              "execution": {
+                "ok": true,
+                "fuel_used": 17486,
+                "fuel_limit": 30000000,
+                "sample_rate": 8000,
+                "counts": {
+                  "output_bytes": 260,
+                  "audio_samples": 1,
+                  "frames": 1,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.011148208286613226,
+                "wall_seconds_including_worker": 0.094908082857728
+              },
+              "verification": {
+                "passed": true,
+                "decoded": 0,
+                "error": null
+              }
+            },
+            {
+              "message": "F 0 15000 0 0",
+              "execution": {
+                "ok": true,
+                "fuel_used": 17618,
+                "fuel_limit": 30000000,
+                "sample_rate": 8000,
+                "counts": {
+                  "output_bytes": 260,
+                  "audio_samples": 1,
+                  "frames": 1,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.01001083292067051,
+                "wall_seconds_including_worker": 0.09430358372628689
+              },
+              "verification": {
+                "passed": true,
+                "decoded": 15000,
+                "error": null
+              }
+            }
+          ]
+        }
+      ],
+      "total_generated_tokens": 76
+    },
+    {
+      "seed": 4103,
+      "kind": "pulse-functions",
+      "modality": "visual",
+      "library_access": true,
+      "evaluation_profile": "short",
+      "initialization": "fresh",
+      "parent_trial": null,
+      "proposal_format": "program",
+      "generation_seed": 4103,
+      "components": [
+        {
+          "entry": "artifacts/executable/components/0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+          "driver": "trusted argument and return telemetry, not model generated"
+        }
+      ],
+      "feedback_detail": "none",
+      "feedback_paths": "stable",
+      "repair_context": "last",
+      "repair_strategy": "diagnose",
+      "temperature": 0.7,
+      "repair_temperature": null,
+      "adapter": null,
+      "model_revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+      "model_id": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+      "success": true,
+      "pass_at_one": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "development_passed": true,
+          "generated_tokens": 76,
+          "generation_seconds": 1.7974140420556068,
+          "wasm_bytes": 612880,
+          "feedback": {
+            "compilation": {
+              "ok": true,
+              "language": "c",
+              "profile": "standard-c-sdk-v2",
+              "commands": [
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4103/attempt-0/device_abi.h",
+                  "-S",
+                  "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4103/attempt-0/program.c",
+                  "-o",
+                  "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4103/attempt-0/program.s"
+                ],
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4103/attempt-0/device_abi.h",
+                  "-S",
+                  "-emit-llvm",
+                  "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4103/attempt-0/program.c",
+                  "-o",
+                  "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4103/attempt-0/program.ll"
+                ],
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4103/attempt-0/device_abi.h",
+                  "-c",
+                  "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4103/attempt-0/program.c",
+                  "-o",
+                  "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4103/attempt-0/program.o"
+                ],
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4103/attempt-0/device_abi.h",
+                  "-mexec-model=reactor",
+                  "-Wl,--no-entry",
+                  "-Wl,--export=run",
+                  "-Wl,--export-memory",
+                  "-Wl,--initial-memory=2097152",
+                  "-Wl,--max-memory=8388608",
+                  "-Wl,-z,stack-size=1048576",
+                  "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4103/attempt-0/program.c",
+                  "-o",
+                  "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4103/attempt-0/program.wasm"
+                ]
+              ],
+              "processes": [
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.16383287496864796,
+                  "stdout_file": "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4103/attempt-0/compile-0.stdout",
+                  "stderr_file": "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4103/attempt-0/compile-0.stderr"
+                },
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.10644016601145267,
+                  "stdout_file": "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4103/attempt-0/compile-1.stdout",
+                  "stderr_file": "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4103/attempt-0/compile-1.stderr"
+                },
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.1273042499087751,
+                  "stdout_file": "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4103/attempt-0/compile-2.stdout",
+                  "stderr_file": "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4103/attempt-0/compile-2.stderr"
+                },
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.1593690002337098,
+                  "stdout_file": "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4103/attempt-0/compile-3.stdout",
+                  "stderr_file": "./artifacts/executable/pulse-acquisition/20261124T165302345247Z/4103/attempt-0/compile-3.stderr"
+                }
+              ],
+              "diagnostics": "",
+              "wasm_bytes": 612880,
+              "compile_seconds": 0.5576192913576961
+            },
+            "development": [
+              {
+                "message": "P 0 0 73 29",
+                "execution": {
+                  "ok": true,
+                  "fuel_used": 17673,
+                  "fuel_limit": 30000000,
+                  "sample_rate": 8000,
+                  "counts": {
+                    "output_bytes": 516,
+                    "audio_samples": 1,
+                    "frames": 2,
+                    "text_bytes": 0,
+                    "input_reads": 1,
+                    "random_calls": 0
+                  },
+                  "simulated_ms": 0,
+                  "execution_seconds_including_validation": 0.011364792007952929,
+                  "wall_seconds_including_worker": 0.09751679096370935
+                },
+                "verification": {
+                  "passed": true,
+                  "decoded": 102,
+                  "error": null
+                },
+                "media_observations": null
+              },
+              {
+                "message": "F 0 123 0 0",
+                "execution": {
+                  "ok": true,
+                  "fuel_used": 17552,
+                  "fuel_limit": 30000000,
+                  "sample_rate": 8000,
+                  "counts": {
+                    "output_bytes": 260,
+                    "audio_samples": 1,
+                    "frames": 1,
+                    "text_bytes": 0,
+                    "input_reads": 1,
+                    "random_calls": 0
+                  },
+                  "simulated_ms": 0,
+                  "execution_seconds_including_validation": 0.01050224993377924,
+                  "wall_seconds_including_worker": 0.09414962492883205
+                },
+                "verification": {
+                  "passed": true,
+                  "decoded": 123,
+                  "error": null
+                },
+                "media_observations": null
+              }
+            ]
+          },
+          "sealed": [
+            {
+              "message": "P 1 17 53 83",
+              "execution": {
+                "ok": true,
+                "fuel_used": 17705,
+                "fuel_limit": 30000000,
+                "sample_rate": 8000,
+                "counts": {
+                  "output_bytes": 516,
+                  "audio_samples": 1,
+                  "frames": 2,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.010960500221699476,
+                "wall_seconds_including_worker": 0.09455858310684562
+              },
+              "verification": {
+                "passed": true,
+                "decoded": 153,
+                "error": null
+              }
+            },
+            {
+              "message": "P 0 14900 53 47",
+              "execution": {
+                "ok": true,
+                "fuel_used": 17805,
+                "fuel_limit": 30000000,
+                "sample_rate": 8000,
+                "counts": {
+                  "output_bytes": 516,
+                  "audio_samples": 1,
+                  "frames": 2,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.010762458201497793,
+                "wall_seconds_including_worker": 0.09547329181805253
+              },
+              "verification": {
+                "passed": true,
+                "decoded": 15000,
+                "error": null
+              }
+            },
+            {
+              "message": "F 0 0 0 0",
+              "execution": {
+                "ok": true,
+                "fuel_used": 17486,
+                "fuel_limit": 30000000,
+                "sample_rate": 8000,
+                "counts": {
+                  "output_bytes": 260,
+                  "audio_samples": 1,
+                  "frames": 1,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.011950292158871889,
+                "wall_seconds_including_worker": 0.09985033422708511
+              },
+              "verification": {
+                "passed": true,
+                "decoded": 0,
+                "error": null
+              }
+            },
+            {
+              "message": "F 0 15000 0 0",
+              "execution": {
+                "ok": true,
+                "fuel_used": 17618,
+                "fuel_limit": 30000000,
+                "sample_rate": 8000,
+                "counts": {
+                  "output_bytes": 260,
+                  "audio_samples": 1,
+                  "frames": 1,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.010040790773928165,
+                "wall_seconds_including_worker": 0.09397854190319777
+              },
+              "verification": {
+                "passed": true,
+                "decoded": 15000,
+                "error": null
+              }
+            }
+          ]
+        }
+      ],
+      "total_generated_tokens": 76
+    }
+  ],
+  "registered_components": [
+    {
+      "seed": 4101,
+      "entry": "artifacts/executable/components/ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+    },
+    {
+      "seed": 4102,
+      "entry": "artifacts/executable/components/ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+    },
+    {
+      "seed": 4103,
+      "entry": "artifacts/executable/components/ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+    }
+  ],
+  "scope": "Auxiliary function acquisition, not core media benchmark results."
+}

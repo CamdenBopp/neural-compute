@@ -1,0 +1,601 @@
+{
+  "complete": true,
+  "rows": [
+    {
+      "arm": "base",
+      "modality": "visual",
+      "expected": 8,
+      "completed": 8,
+      "success": 1,
+      "tokens": 5272,
+      "truncated": 0,
+      "compiled": 7,
+      "trials": [
+        {
+          "job": "visual-17000",
+          "success": false,
+          "stage": "development",
+          "hit_token_cap": false,
+          "generated_tokens": 399,
+          "error": null,
+          "compiled": true,
+          "development_errors": [
+            "Decoded message mismatch",
+            "Decoded bits outside the new codebook: 011"
+          ],
+          "sealed_errors": []
+        },
+        {
+          "job": "visual-17001",
+          "success": false,
+          "stage": "compilation",
+          "hit_token_cap": false,
+          "generated_tokens": 569,
+          "error": null,
+          "compiled": false,
+          "development_errors": [],
+          "sealed_errors": []
+        },
+        {
+          "job": "visual-17002",
+          "success": false,
+          "stage": "development",
+          "hit_token_cap": false,
+          "generated_tokens": 759,
+          "error": null,
+          "compiled": true,
+          "development_errors": [
+            "Visual signal needs a zero-time frame and a final marker",
+            "Visual signal needs a zero-time frame and a final marker"
+          ],
+          "sealed_errors": []
+        },
+        {
+          "job": "visual-17003",
+          "success": false,
+          "stage": "development",
+          "hit_token_cap": false,
+          "generated_tokens": 718,
+          "error": null,
+          "compiled": true,
+          "development_errors": [
+            "Decoded bits outside the new codebook: 100",
+            "Decoded bits outside the new codebook: 100"
+          ],
+          "sealed_errors": []
+        },
+        {
+          "job": "visual-17004",
+          "success": false,
+          "stage": "development",
+          "hit_token_cap": false,
+          "generated_tokens": 459,
+          "error": null,
+          "compiled": true,
+          "development_errors": [
+            "Decoded bits outside the new codebook: 010",
+            "Decoded bits outside the new codebook: 001"
+          ],
+          "sealed_errors": []
+        },
+        {
+          "job": "visual-17005",
+          "success": false,
+          "stage": "development",
+          "hit_token_cap": false,
+          "generated_tokens": 727,
+          "error": null,
+          "compiled": true,
+          "development_errors": [
+            "Decoded bits outside the new codebook: 100",
+            "Decoded bits outside the new codebook: 100"
+          ],
+          "sealed_errors": []
+        },
+        {
+          "job": "visual-17006",
+          "success": true,
+          "stage": "verified",
+          "hit_token_cap": false,
+          "generated_tokens": 1006,
+          "error": null,
+          "compiled": true,
+          "development_errors": [
+            null,
+            null
+          ],
+          "sealed_errors": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "job": "visual-17007",
+          "success": false,
+          "stage": "development",
+          "hit_token_cap": false,
+          "generated_tokens": 635,
+          "error": null,
+          "compiled": true,
+          "development_errors": [
+            "Decoded message mismatch",
+            "Decoded message mismatch"
+          ],
+          "sealed_errors": []
+        }
+      ]
+    },
+    {
+      "arm": "base",
+      "modality": "audio",
+      "expected": 8,
+      "completed": 8,
+      "success": 0,
+      "tokens": 7436,
+      "truncated": 1,
+      "compiled": 3,
+      "trials": [
+        {
+          "job": "audio-17000",
+          "success": false,
+          "stage": "compilation",
+          "hit_token_cap": false,
+          "generated_tokens": 746,
+          "error": null,
+          "compiled": false,
+          "development_errors": [],
+          "sealed_errors": []
+        },
+        {
+          "job": "audio-17001",
+          "success": false,
+          "stage": "compilation",
+          "hit_token_cap": false,
+          "generated_tokens": 600,
+          "error": null,
+          "compiled": false,
+          "development_errors": [],
+          "sealed_errors": []
+        },
+        {
+          "job": "audio-17002",
+          "success": false,
+          "stage": "compilation",
+          "hit_token_cap": false,
+          "generated_tokens": 593,
+          "error": null,
+          "compiled": false,
+          "development_errors": [],
+          "sealed_errors": []
+        },
+        {
+          "job": "audio-17003",
+          "success": false,
+          "stage": "development",
+          "hit_token_cap": false,
+          "generated_tokens": 379,
+          "error": null,
+          "compiled": true,
+          "development_errors": [
+            "Decoded bits outside the new codebook: 011",
+            "Decoded bits outside the new codebook: 100"
+          ],
+          "sealed_errors": []
+        },
+        {
+          "job": "audio-17004",
+          "success": false,
+          "stage": "development",
+          "hit_token_cap": false,
+          "generated_tokens": 430,
+          "error": null,
+          "compiled": true,
+          "development_errors": [
+            "Decoded bits outside the new codebook: 010",
+            "Decoded bits outside the new codebook: 001"
+          ],
+          "sealed_errors": []
+        },
+        {
+          "job": "audio-17005",
+          "success": false,
+          "stage": "parse_or_interface",
+          "hit_token_cap": true,
+          "generated_tokens": 3600,
+          "error": "Return a complete fenced C or WAT program",
+          "compiled": false,
+          "development_errors": [],
+          "sealed_errors": []
+        },
+        {
+          "job": "audio-17006",
+          "success": false,
+          "stage": "compilation",
+          "hit_token_cap": false,
+          "generated_tokens": 625,
+          "error": null,
+          "compiled": false,
+          "development_errors": [],
+          "sealed_errors": []
+        },
+        {
+          "job": "audio-17007",
+          "success": false,
+          "stage": "development",
+          "hit_token_cap": false,
+          "generated_tokens": 463,
+          "error": null,
+          "compiled": true,
+          "development_errors": [
+            "Decoded message mismatch",
+            "Decoded bits outside the new codebook: 010"
+          ],
+          "sealed_errors": []
+        }
+      ]
+    },
+    {
+      "arm": "adapted",
+      "modality": "visual",
+      "expected": 8,
+      "completed": 8,
+      "success": 1,
+      "tokens": 19719,
+      "truncated": 5,
+      "compiled": 3,
+      "trials": [
+        {
+          "job": "visual-17000",
+          "success": true,
+          "stage": "verified",
+          "hit_token_cap": false,
+          "generated_tokens": 509,
+          "error": null,
+          "compiled": true,
+          "development_errors": [
+            null,
+            null
+          ],
+          "sealed_errors": [
+            null,
+            null,
+            null,
+            null
+          ]
+        },
+        {
+          "job": "visual-17001",
+          "success": false,
+          "stage": "parse_or_interface",
+          "hit_token_cap": true,
+          "generated_tokens": 3600,
+          "error": "Return a complete fenced C or WAT program",
+          "compiled": false,
+          "development_errors": [],
+          "sealed_errors": []
+        },
+        {
+          "job": "visual-17002",
+          "success": false,
+          "stage": "development",
+          "hit_token_cap": false,
+          "generated_tokens": 628,
+          "error": null,
+          "compiled": true,
+          "development_errors": [
+            null,
+            "Expected exactly one observed finish call; Execution failed: Frame timestamps must increase strictly"
+          ],
+          "sealed_errors": []
+        },
+        {
+          "job": "visual-17003",
+          "success": false,
+          "stage": "parse_or_interface",
+          "hit_token_cap": true,
+          "generated_tokens": 3600,
+          "error": "Return a complete fenced C or WAT program",
+          "compiled": false,
+          "development_errors": [],
+          "sealed_errors": []
+        },
+        {
+          "job": "visual-17004",
+          "success": false,
+          "stage": "parse_or_interface",
+          "hit_token_cap": true,
+          "generated_tokens": 3600,
+          "error": "Return a complete fenced C or WAT program",
+          "compiled": false,
+          "development_errors": [],
+          "sealed_errors": []
+        },
+        {
+          "job": "visual-17005",
+          "success": false,
+          "stage": "parse_or_interface",
+          "hit_token_cap": true,
+          "generated_tokens": 3600,
+          "error": "Return a complete fenced C or WAT program",
+          "compiled": false,
+          "development_errors": [],
+          "sealed_errors": []
+        },
+        {
+          "job": "visual-17006",
+          "success": false,
+          "stage": "parse_or_interface",
+          "hit_token_cap": true,
+          "generated_tokens": 3600,
+          "error": "Return a complete fenced C or WAT program",
+          "compiled": false,
+          "development_errors": [],
+          "sealed_errors": []
+        },
+        {
+          "job": "visual-17007",
+          "success": false,
+          "stage": "development",
+          "hit_token_cap": false,
+          "generated_tokens": 582,
+          "error": null,
+          "compiled": true,
+          "development_errors": [
+            "Expected exactly one observed finish call; Execution failed: Frame timestamps must increase strictly",
+            "Expected exactly one observed finish call; Execution failed: Frame timestamps must increase strictly"
+          ],
+          "sealed_errors": []
+        }
+      ]
+    },
+    {
+      "arm": "adapted",
+      "modality": "audio",
+      "expected": 8,
+      "completed": 8,
+      "success": 0,
+      "tokens": 28800,
+      "truncated": 8,
+      "compiled": 0,
+      "trials": [
+        {
+          "job": "audio-17000",
+          "success": false,
+          "stage": "parse_or_interface",
+          "hit_token_cap": true,
+          "generated_tokens": 3600,
+          "error": "Return a complete fenced C or WAT program",
+          "compiled": false,
+          "development_errors": [],
+          "sealed_errors": []
+        },
+        {
+          "job": "audio-17001",
+          "success": false,
+          "stage": "parse_or_interface",
+          "hit_token_cap": true,
+          "generated_tokens": 3600,
+          "error": "Return a complete fenced C or WAT program",
+          "compiled": false,
+          "development_errors": [],
+          "sealed_errors": []
+        },
+        {
+          "job": "audio-17002",
+          "success": false,
+          "stage": "parse_or_interface",
+          "hit_token_cap": true,
+          "generated_tokens": 3600,
+          "error": "Return a complete fenced C or WAT program",
+          "compiled": false,
+          "development_errors": [],
+          "sealed_errors": []
+        },
+        {
+          "job": "audio-17003",
+          "success": false,
+          "stage": "parse_or_interface",
+          "hit_token_cap": true,
+          "generated_tokens": 3600,
+          "error": "Return a complete fenced C or WAT program",
+          "compiled": false,
+          "development_errors": [],
+          "sealed_errors": []
+        },
+        {
+          "job": "audio-17004",
+          "success": false,
+          "stage": "parse_or_interface",
+          "hit_token_cap": true,
+          "generated_tokens": 3600,
+          "error": "Return a complete fenced C or WAT program",
+          "compiled": false,
+          "development_errors": [],
+          "sealed_errors": []
+        },
+        {
+          "job": "audio-17005",
+          "success": false,
+          "stage": "parse_or_interface",
+          "hit_token_cap": true,
+          "generated_tokens": 3600,
+          "error": "Return a complete fenced C or WAT program",
+          "compiled": false,
+          "development_errors": [],
+          "sealed_errors": []
+        },
+        {
+          "job": "audio-17006",
+          "success": false,
+          "stage": "parse_or_interface",
+          "hit_token_cap": true,
+          "generated_tokens": 3600,
+          "error": "Return a complete fenced C or WAT program",
+          "compiled": false,
+          "development_errors": [],
+          "sealed_errors": []
+        },
+        {
+          "job": "audio-17007",
+          "success": false,
+          "stage": "parse_or_interface",
+          "hit_token_cap": true,
+          "generated_tokens": 3600,
+          "error": "Return a complete fenced C or WAT program",
+          "compiled": false,
+          "development_errors": [],
+          "sealed_errors": []
+        }
+      ]
+    }
+  ],
+  "paired_input_checks": [
+    {
+      "job": "visual-17000",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true,
+      "matched_base_and_template": true,
+      "registered_adapter": true
+    },
+    {
+      "job": "audio-17000",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true,
+      "matched_base_and_template": true,
+      "registered_adapter": true
+    },
+    {
+      "job": "visual-17001",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true,
+      "matched_base_and_template": true,
+      "registered_adapter": true
+    },
+    {
+      "job": "audio-17001",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true,
+      "matched_base_and_template": true,
+      "registered_adapter": true
+    },
+    {
+      "job": "visual-17002",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true,
+      "matched_base_and_template": true,
+      "registered_adapter": true
+    },
+    {
+      "job": "audio-17002",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true,
+      "matched_base_and_template": true,
+      "registered_adapter": true
+    },
+    {
+      "job": "visual-17003",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true,
+      "matched_base_and_template": true,
+      "registered_adapter": true
+    },
+    {
+      "job": "audio-17003",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true,
+      "matched_base_and_template": true,
+      "registered_adapter": true
+    },
+    {
+      "job": "visual-17004",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true,
+      "matched_base_and_template": true,
+      "registered_adapter": true
+    },
+    {
+      "job": "audio-17004",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true,
+      "matched_base_and_template": true,
+      "registered_adapter": true
+    },
+    {
+      "job": "visual-17005",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true,
+      "matched_base_and_template": true,
+      "registered_adapter": true
+    },
+    {
+      "job": "audio-17005",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true,
+      "matched_base_and_template": true,
+      "registered_adapter": true
+    },
+    {
+      "job": "visual-17006",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true,
+      "matched_base_and_template": true,
+      "registered_adapter": true
+    },
+    {
+      "job": "audio-17006",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true,
+      "matched_base_and_template": true,
+      "registered_adapter": true
+    },
+    {
+      "job": "visual-17007",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true,
+      "matched_base_and_template": true,
+      "registered_adapter": true
+    },
+    {
+      "job": "audio-17007",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true,
+      "matched_base_and_template": true,
+      "registered_adapter": true
+    }
+  ],
+  "scope": "Controller transfer using supplied common pulse API. Native-assisted audio renderer is not neural acquisition or standalone media generation. No new training, retrieval, repair, or automatic vocabulary discovery. One adaptation seed. New interface prompts require new base controls."
+}

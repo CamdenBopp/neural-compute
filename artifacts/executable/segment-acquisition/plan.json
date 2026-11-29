@@ -1,0 +1,36 @@
+{
+  "registered_utc": "2026-11-24T16:36:48.803435+00:00",
+  "objective": "Acquire segment-emission functions as verified intermediate subgoals before full encoding.",
+  "model_manifest": "artifacts/executable/model-qwen3-4b.json",
+  "seeds": [
+    3101,
+    3102,
+    3103
+  ],
+  "primary_seed": 3101,
+  "attempts": 3,
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "dependency": "artifacts/executable/components/a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+  "signature": "int nc_signal_segment(int encoded_bit,int start_ms,int duration_ms); int nc_gap_segment(int start_ms,int duration_ms);",
+  "cases": {
+    "development": [
+      "S 0 0 73",
+      "G 0 17 83"
+    ],
+    "sealed": [
+      "S 1 123 61",
+      "S 0 14947 53",
+      "G 0 0 0",
+      "G 0 1234 109"
+    ]
+  },
+  "constraints": [
+    "No target implementation or manual correction is supplied. The dependency is unchanged prior model output.",
+    "Trusted wrapper only passes arguments and serializes the returned integer into one exact binary-scaled float telemetry value.",
+    "First dev success triggers four sealed cases once; no retry on sealed failure.",
+    "Only primary seed 3101 may supply the registered primary encoder follow-up; secondary successes cannot silently substitute.",
+    "Acquisition is external source memory, not weight-level learning."
+  ]
+}

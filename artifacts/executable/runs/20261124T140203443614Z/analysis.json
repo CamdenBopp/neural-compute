@@ -1,0 +1,86 @@
+{
+  "run": "artifacts/executable/runs/20261124T140203443614Z",
+  "trials": [
+    {
+      "task": "33-morse",
+      "seed": 33,
+      "kind": "morse",
+      "modality": "audio",
+      "evaluation_profile": "short",
+      "post_trial_stress_audits": [],
+      "initialization": "fresh",
+      "parent_trial": null,
+      "proposal_format": "program",
+      "feedback_detail": "media",
+      "generation_seed": 33,
+      "components": [],
+      "success": false,
+      "pass_at_one": false,
+      "attempts": 5,
+      "attempt_outcomes": [
+        {
+          "attempt": 0,
+          "stage": "extraction_or_harness_failure",
+          "hit_token_cap": true,
+          "finish_reason": "length",
+          "generated_tokens": 3600
+        },
+        {
+          "attempt": 1,
+          "stage": "development_verification_failure",
+          "hit_token_cap": false,
+          "finish_reason": "stop",
+          "generated_tokens": 2645
+        },
+        {
+          "attempt": 2,
+          "stage": "development_verification_failure",
+          "hit_token_cap": false,
+          "finish_reason": "stop",
+          "generated_tokens": 3084
+        },
+        {
+          "attempt": 3,
+          "stage": "extraction_or_harness_failure",
+          "hit_token_cap": true,
+          "finish_reason": "length",
+          "generated_tokens": 3600
+        },
+        {
+          "attempt": 4,
+          "stage": "runtime_failure",
+          "hit_token_cap": false,
+          "finish_reason": "stop",
+          "generated_tokens": 1600
+        }
+      ],
+      "truncated_candidates": 2,
+      "prompt_tokens": 24543,
+      "generated_tokens": 14529,
+      "generation_seconds": 369.69282737374306,
+      "peak_mlx_bytes": 3962549726,
+      "fuel_all_executions": 2785417,
+      "worker_seconds_all_executions": 0.6095805852673948,
+      "compile_seconds_where_recorded": 1.9349249587394297,
+      "sources": [
+        {
+          "bytes": 9619,
+          "sha256": "32493944a6c38f6a960e83a290c34d66ad672906b68f8de1a62a261ed368a30f"
+        },
+        {
+          "bytes": 9575,
+          "sha256": "e1d50ae96cb49e7dd1685b9067c4d93b221c06dd5779d15f8520663ef267efa6"
+        },
+        {
+          "bytes": 3316,
+          "sha256": "b4415fcc50c0cb41ed5645d68ecfc5987f5d8a93bf7ba165f3cc3fc0f078fc0a"
+        }
+      ],
+      "wasm_bytes_final": 26493
+    }
+  ],
+  "completed_trials": 1,
+  "pass_at_one": 0.0,
+  "repair_or_first_success": 0.0,
+  "caution": "Exploratory per-condition counts. No transfer/internalization claim from this aggregate. Historical freestanding compiler timing was not recorded."
+}

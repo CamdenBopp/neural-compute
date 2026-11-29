@@ -1,0 +1,63 @@
+{
+  "package_version": "0.32.2",
+  "trainer_source_sha256": "0b6027fdb11803e951ceee52c83a81f82daa922ea8c6b7ca6888953461064e8e",
+  "length_sorting": {
+    "train": {
+      "single_sorted_rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "mixed_sorted_rows": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14,
+        1,
+        3,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      "same_order_before_rank_shuffle": false,
+      "each_pass_covers_all_rows": true
+    },
+    "valid": {
+      "single_sorted_rows": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "mixed_sorted_rows": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "same_order_before_rank_shuffle": false,
+      "each_pass_covers_all_rows": true
+    }
+  },
+  "scope": "Stock iterate_batches sorts by actual context length before random rank permutations. Corpora have identical row order on disk and identical masked targets per row; optimizer example order may differ. This pilot estimates the whole training-pipeline effect, not a direct semantic-wording effect holding example order fixed. Target counts per complete pass are still equal."
+}

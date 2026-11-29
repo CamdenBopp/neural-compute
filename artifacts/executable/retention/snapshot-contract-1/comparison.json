@@ -1,0 +1,47 @@
+{
+  "complete": true,
+  "rows": [
+    {
+      "family": "echo",
+      "expected": 3,
+      "arms": {
+        "base": {
+          "completed": 3,
+          "success": 3
+        },
+        "adapted": {
+          "completed": 3,
+          "success": 3
+        }
+      },
+      "matched": 3,
+      "base_only_success": 0,
+      "adapted_only_success": 0
+    }
+  ],
+  "paired_input_checks": [
+    {
+      "job": "echo-0",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    },
+    {
+      "job": "echo-1",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    },
+    {
+      "job": "echo-2",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    }
+  ],
+  "scope": "Selected-case diagnostic of omitted input-device repeat-call semantics. Both arms get the same snapshot clarification; same messages, sampler seeds and one-candidate budget as the registered echo trials. Original scores remain unchanged.",
+  "interpretation": "This tests whether complete public API documentation explains the echo gap. It is not a fresh algorithm-learning benchmark or a change to runtime semantics."
+}

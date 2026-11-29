@@ -1,0 +1,15 @@
+{
+  "utc": "2026-11-27T05:34:47.547248+00:00",
+  "previous_plan_sha256": "bb5d13e28b0b8d7258c0228f9ef21f1c8f250aafa60012c0453596181e85f515",
+  "free_bytes": 135763791872,
+  "validated_clean_pause": {
+    "next": "echo-1",
+    "completed": [
+      "echo-0"
+    ],
+    "plan_sha256": "3fcde0232f9a0f3e75dece6f36ad0933056c0a1e59903e0778eef8aa0851400e",
+    "scope": "Before creating or sampling the next request. Completed actions preserved; no partial action may auto-resume."
+  },
+  "user_instruction": "Disk no longer full go",
+  "scope": "Resume unchanged registered jobs after user reports disk space recovered. Run complete idle preflight; skip all completed prospective actions; resume only verified clean retention prefix; then execute the unchanged Morse feedback/restart comparison. No new training, altered scoring, proposal budget or scientific registration."
+}

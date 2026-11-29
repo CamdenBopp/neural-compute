@@ -1,0 +1,319 @@
+{
+  "train": 16,
+  "valid": 4,
+  "trajectories": 0,
+  "inventory": [
+    {
+      "split": "train",
+      "task_seed": 9000,
+      "kind": "invented",
+      "modality": "visual",
+      "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9000",
+      "target_type": "explicit_off_policy_native_teacher_controller",
+      "source_origin": "native-parameterized-repair-teacher",
+      "on_policy_rl_eligible": false,
+      "components": [
+        "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+        "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+        "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+      ]
+    },
+    {
+      "split": "train",
+      "task_seed": 9001,
+      "kind": "invented",
+      "modality": "visual",
+      "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9001",
+      "target_type": "explicit_off_policy_native_teacher_controller",
+      "source_origin": "native-parameterized-repair-teacher",
+      "on_policy_rl_eligible": false,
+      "components": [
+        "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+        "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+        "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+      ]
+    },
+    {
+      "split": "train",
+      "task_seed": 9003,
+      "kind": "invented",
+      "modality": "visual",
+      "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9003",
+      "target_type": "explicit_off_policy_native_teacher_controller",
+      "source_origin": "native-parameterized-repair-teacher",
+      "on_policy_rl_eligible": false,
+      "components": [
+        "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+        "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+        "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+      ]
+    },
+    {
+      "split": "train",
+      "task_seed": 9005,
+      "kind": "invented",
+      "modality": "visual",
+      "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9005",
+      "target_type": "explicit_off_policy_native_teacher_controller",
+      "source_origin": "native-parameterized-repair-teacher",
+      "on_policy_rl_eligible": false,
+      "components": [
+        "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+        "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+        "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+      ]
+    },
+    {
+      "split": "train",
+      "task_seed": 9006,
+      "kind": "invented",
+      "modality": "visual",
+      "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9006",
+      "target_type": "explicit_off_policy_native_teacher_controller",
+      "source_origin": "native-parameterized-repair-teacher",
+      "on_policy_rl_eligible": false,
+      "components": [
+        "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+        "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+        "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+      ]
+    },
+    {
+      "split": "train",
+      "task_seed": 9012,
+      "kind": "invented",
+      "modality": "visual",
+      "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9012",
+      "target_type": "explicit_off_policy_native_teacher_controller",
+      "source_origin": "native-parameterized-repair-teacher",
+      "on_policy_rl_eligible": false,
+      "components": [
+        "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+        "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+        "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+      ]
+    },
+    {
+      "split": "train",
+      "task_seed": 9017,
+      "kind": "invented",
+      "modality": "visual",
+      "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9017",
+      "target_type": "explicit_off_policy_native_teacher_controller",
+      "source_origin": "native-parameterized-repair-teacher",
+      "on_policy_rl_eligible": false,
+      "components": [
+        "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+        "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+        "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+      ]
+    },
+    {
+      "split": "train",
+      "task_seed": 9022,
+      "kind": "invented",
+      "modality": "visual",
+      "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9022",
+      "target_type": "explicit_off_policy_native_teacher_controller",
+      "source_origin": "native-parameterized-repair-teacher",
+      "on_policy_rl_eligible": false,
+      "components": [
+        "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+        "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+        "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+      ]
+    },
+    {
+      "split": "train",
+      "task_seed": 9028,
+      "kind": "invented",
+      "modality": "visual",
+      "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9028",
+      "target_type": "explicit_off_policy_native_teacher_controller",
+      "source_origin": "native-parameterized-repair-teacher",
+      "on_policy_rl_eligible": false,
+      "components": [
+        "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+        "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+        "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+      ]
+    },
+    {
+      "split": "train",
+      "task_seed": 9033,
+      "kind": "invented",
+      "modality": "visual",
+      "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9033",
+      "target_type": "explicit_off_policy_native_teacher_controller",
+      "source_origin": "native-parameterized-repair-teacher",
+      "on_policy_rl_eligible": false,
+      "components": [
+        "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+        "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+        "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+      ]
+    },
+    {
+      "split": "train",
+      "task_seed": 9040,
+      "kind": "invented",
+      "modality": "visual",
+      "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9040",
+      "target_type": "explicit_off_policy_native_teacher_controller",
+      "source_origin": "native-parameterized-repair-teacher",
+      "on_policy_rl_eligible": false,
+      "components": [
+        "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+        "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+        "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+      ]
+    },
+    {
+      "split": "train",
+      "task_seed": 9041,
+      "kind": "invented",
+      "modality": "visual",
+      "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9041",
+      "target_type": "explicit_off_policy_native_teacher_controller",
+      "source_origin": "native-parameterized-repair-teacher",
+      "on_policy_rl_eligible": false,
+      "components": [
+        "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+        "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+        "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+      ]
+    },
+    {
+      "split": "train",
+      "task_seed": 9043,
+      "kind": "invented",
+      "modality": "visual",
+      "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9043",
+      "target_type": "explicit_off_policy_native_teacher_controller",
+      "source_origin": "native-parameterized-repair-teacher",
+      "on_policy_rl_eligible": false,
+      "components": [
+        "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+        "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+        "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+      ]
+    },
+    {
+      "split": "train",
+      "task_seed": 9049,
+      "kind": "invented",
+      "modality": "visual",
+      "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9049",
+      "target_type": "explicit_off_policy_native_teacher_controller",
+      "source_origin": "native-parameterized-repair-teacher",
+      "on_policy_rl_eligible": false,
+      "components": [
+        "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+        "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+        "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+      ]
+    },
+    {
+      "split": "train",
+      "task_seed": 9050,
+      "kind": "invented",
+      "modality": "visual",
+      "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9050",
+      "target_type": "explicit_off_policy_native_teacher_controller",
+      "source_origin": "native-parameterized-repair-teacher",
+      "on_policy_rl_eligible": false,
+      "components": [
+        "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+        "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+        "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+      ]
+    },
+    {
+      "split": "train",
+      "task_seed": 9059,
+      "kind": "invented",
+      "modality": "visual",
+      "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9059",
+      "target_type": "explicit_off_policy_native_teacher_controller",
+      "source_origin": "native-parameterized-repair-teacher",
+      "on_policy_rl_eligible": false,
+      "components": [
+        "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+        "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+        "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+      ]
+    },
+    {
+      "split": "valid",
+      "task_seed": 10004,
+      "kind": "invented",
+      "modality": "visual",
+      "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/valid-10004",
+      "target_type": "explicit_off_policy_native_teacher_controller",
+      "source_origin": "native-parameterized-repair-teacher",
+      "on_policy_rl_eligible": false,
+      "components": [
+        "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+        "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+        "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+      ]
+    },
+    {
+      "split": "valid",
+      "task_seed": 10005,
+      "kind": "invented",
+      "modality": "visual",
+      "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/valid-10005",
+      "target_type": "explicit_off_policy_native_teacher_controller",
+      "source_origin": "native-parameterized-repair-teacher",
+      "on_policy_rl_eligible": false,
+      "components": [
+        "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+        "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+        "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+      ]
+    },
+    {
+      "split": "valid",
+      "task_seed": 10012,
+      "kind": "invented",
+      "modality": "visual",
+      "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/valid-10012",
+      "target_type": "explicit_off_policy_native_teacher_controller",
+      "source_origin": "native-parameterized-repair-teacher",
+      "on_policy_rl_eligible": false,
+      "components": [
+        "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+        "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+        "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+      ]
+    },
+    {
+      "split": "valid",
+      "task_seed": 10013,
+      "kind": "invented",
+      "modality": "visual",
+      "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/valid-10013",
+      "target_type": "explicit_off_policy_native_teacher_controller",
+      "source_origin": "native-parameterized-repair-teacher",
+      "on_policy_rl_eligible": false,
+      "components": [
+        "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+        "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+        "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+      ]
+    }
+  ],
+  "validation_seeds": [
+    10004,
+    10005,
+    10012,
+    10013
+  ],
+  "file_sha256": {
+    "train.jsonl": "70cb9a31aa59ede0f335aad690088b5b79a1f55f4c0fbd96dcb41383fc7a12e6",
+    "valid.jsonl": "52f45527045a31b08203c401c241d3d9f86035517697a5f211f71ab8f1460512",
+    "trajectories.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  "policy": "Explicit opt-in synthetic teacher corpus. No literal neural-policy actions. Candidate-only targets with the same linked-function contract used in evaluation. No test targets or execution feedback."
+}

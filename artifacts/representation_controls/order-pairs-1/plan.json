@@ -1,0 +1,131 @@
+{
+  "families": [
+    {
+      "increment": 1,
+      "mask": 7,
+      "split": "train"
+    },
+    {
+      "increment": 1,
+      "mask": 15,
+      "split": "valid"
+    },
+    {
+      "increment": 1,
+      "mask": 31,
+      "split": "train"
+    },
+    {
+      "increment": 1,
+      "mask": 63,
+      "split": "train"
+    },
+    {
+      "increment": 2,
+      "mask": 7,
+      "split": "train"
+    },
+    {
+      "increment": 2,
+      "mask": 15,
+      "split": "train"
+    },
+    {
+      "increment": 2,
+      "mask": 31,
+      "split": "train"
+    },
+    {
+      "increment": 2,
+      "mask": 63,
+      "split": "test"
+    },
+    {
+      "increment": 3,
+      "mask": 7,
+      "split": "valid"
+    },
+    {
+      "increment": 3,
+      "mask": 15,
+      "split": "test"
+    },
+    {
+      "increment": 3,
+      "mask": 31,
+      "split": "valid"
+    },
+    {
+      "increment": 3,
+      "mask": 63,
+      "split": "train"
+    },
+    {
+      "increment": 4,
+      "mask": 7,
+      "split": "test"
+    },
+    {
+      "increment": 4,
+      "mask": 15,
+      "split": "train"
+    },
+    {
+      "increment": 4,
+      "mask": 31,
+      "split": "train"
+    },
+    {
+      "increment": 4,
+      "mask": 63,
+      "split": "train"
+    },
+    {
+      "increment": 5,
+      "mask": 7,
+      "split": "test"
+    },
+    {
+      "increment": 5,
+      "mask": 15,
+      "split": "test"
+    },
+    {
+      "increment": 5,
+      "mask": 31,
+      "split": "train"
+    },
+    {
+      "increment": 5,
+      "mask": 63,
+      "split": "train"
+    },
+    {
+      "increment": 6,
+      "mask": 7,
+      "split": "train"
+    },
+    {
+      "increment": 6,
+      "mask": 15,
+      "split": "test"
+    },
+    {
+      "increment": 6,
+      "mask": 31,
+      "split": "valid"
+    },
+    {
+      "increment": 6,
+      "mask": 63,
+      "split": "train"
+    }
+  ],
+  "support": [
+    0,
+    64,
+    128,
+    192
+  ],
+  "builder_sha256": "f0730c9e63264ebf85ad7ce0196b42feaf9bd6072701aa22450c876dd07e2c37"
+}

@@ -1,0 +1,122 @@
+{
+  "run": "artifacts/executable/runs/20261124T171249159501Z",
+  "trials": [
+    {
+      "task": "617-invented-visual",
+      "seed": 617,
+      "kind": "invented",
+      "modality": "visual",
+      "evaluation_profile": "short",
+      "post_trial_stress_audits": [],
+      "initialization": "fresh",
+      "parent_trial": null,
+      "proposal_format": "program",
+      "feedback_detail": "trace",
+      "generation_seed": 2701,
+      "components": [
+        {
+          "sha256": "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce",
+          "entry": "artifacts/executable/components/ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce",
+          "contract": {
+            "kind_0_rgba": [
+              38,
+              180,
+              70,
+              255
+            ],
+            "kind_1_rgba": [
+              210,
+              45,
+              160,
+              255
+            ],
+            "kind_2_rgba": [
+              0,
+              0,
+              0,
+              255
+            ],
+            "frame_size": [
+              8,
+              8
+            ],
+            "operation": "pulse-functions",
+            "pulse": "Emit the encoded signal at start, then black at start+signal_ms; RETURN start+signal_ms+gap_ms.",
+            "finish": "Emit a black end marker at end_ms and RETURN end_ms unchanged."
+          },
+          "signature": "int nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms); int nc_finish_sequence(int end_ms);",
+          "scope": "Model-authored functions tested through a trusted argument/return driver. Explicit dependency selection; no whole-encoder success or weight-level learning.",
+          "bundle_sources": [
+            {
+              "entry": "./artifacts/executable/components/a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+              "sha256": "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75"
+            },
+            {
+              "entry": "./artifacts/executable/components/0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+              "sha256": "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2"
+            },
+            {
+              "entry": "./artifacts/executable/components/ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce",
+              "sha256": "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+            }
+          ],
+          "output_interface": "pulse-only",
+          "pulse_contract": "checked"
+        }
+      ],
+      "success": false,
+      "pass_at_one": false,
+      "attempts": 3,
+      "attempt_outcomes": [
+        {
+          "attempt": 0,
+          "stage": "compilation_failure",
+          "hit_token_cap": false,
+          "finish_reason": "stop",
+          "generated_tokens": 313
+        },
+        {
+          "attempt": 1,
+          "stage": "development_verification_failure",
+          "hit_token_cap": false,
+          "finish_reason": "stop",
+          "generated_tokens": 604
+        },
+        {
+          "attempt": 2,
+          "stage": "development_verification_failure",
+          "hit_token_cap": false,
+          "finish_reason": "stop",
+          "generated_tokens": 517
+        }
+      ],
+      "truncated_candidates": 0,
+      "prompt_tokens": 9670,
+      "generated_tokens": 1434,
+      "generation_seconds": 62.74075875012204,
+      "peak_mlx_bytes": 5068221626,
+      "fuel_all_executions": 81970,
+      "worker_seconds_all_executions": 0.4325102511793375,
+      "compile_seconds_where_recorded": 1.5523505420424044,
+      "sources": [
+        {
+          "bytes": 3137,
+          "sha256": "925805a1da65b5891bb135e7981914f4c8e3d81525405b4ea955bda00f535a16"
+        },
+        {
+          "bytes": 3140,
+          "sha256": "375a0ae16d4437fadf622a5d94854cc3c77e73951e1267e806b9a257ab2dec35"
+        },
+        {
+          "bytes": 3165,
+          "sha256": "05448f6cec20d197696fee9ddc2ae18ff2d0993c67911d0d8168ecbdf97a7467"
+        }
+      ],
+      "wasm_bytes_final": 10832
+    }
+  ],
+  "completed_trials": 1,
+  "pass_at_one": 0.0,
+  "repair_or_first_success": 0.0,
+  "caution": "Exploratory per-condition counts. No transfer/internalization claim from this aggregate. Historical freestanding compiler timing was not recorded."
+}

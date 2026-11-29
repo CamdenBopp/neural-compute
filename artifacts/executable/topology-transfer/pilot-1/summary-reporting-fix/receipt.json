@@ -1,0 +1,6 @@
+{
+  "applied_to": "isolated report execution only",
+  "original_source_sha256": "2281ce5f58873ee2430b5153cefbb225b4d06091f5c80a0a10c2f21f17ba6eca",
+  "corrected_source_sha256": "b735c3bad5e9df9e73c871ca68f4bc036cae33869d3c969cf8c60665e7341dc3",
+  "scope": "Rename model manifest binding in summarize only; per-trial evaluation manifest binding was shadowing it. Original registered code, model generations, prompts, decoders, rewards and artifacts unchanged. No model action or guest execution repeated."
+}

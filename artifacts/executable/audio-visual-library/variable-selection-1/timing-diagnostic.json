@@ -1,0 +1,30 @@
+[
+  {
+    "seed": 62000,
+    "calls_rebound": 15,
+    "development": [
+      {
+        "passed": true,
+        "error": null
+      },
+      {
+        "passed": true,
+        "error": null
+      }
+    ]
+  },
+  {
+    "seed": 62001,
+    "calls_rebound": 15,
+    "development": [
+      {
+        "passed": false,
+        "error": "Observed symbol outside the codebook: 1110"
+      },
+      {
+        "passed": false,
+        "error": "Observed symbol outside the codebook: 1110"
+      }
+    ]
+  }
+]

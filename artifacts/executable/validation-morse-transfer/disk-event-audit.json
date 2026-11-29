@@ -1,0 +1,270 @@
+{
+  "utc": "2026-11-24T23:00:27.976893+00:00",
+  "failed_test_run": {
+    "tests": 76,
+    "errors": 4,
+    "cause": "ENOSPC in temporary protocol-test files",
+    "log": "artifacts/executable/validation-morse-transfer/broad-tests-disk-full.log",
+    "rerun_required": true
+  },
+  "test_window_epoch_seconds": [
+    1795560913.0797894,
+    1795560928.9806101
+  ],
+  "completed_evaluation_records_audited": 31,
+  "generation_overlap_trials": [
+    "artifacts/executable/request-diversity/prospective-1/single-7101/base/new-audio-19008",
+    "artifacts/executable/request-diversity/prospective-1/single-7101/base/original-visual-19009"
+  ],
+  "records": [
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/single-7101/adapted/new-audio-19000",
+      "generated_ids_match_stream": true,
+      "text_matches_stream": true,
+      "infrastructure_error_markers": false,
+      "compile_process_timeout": false,
+      "generation_sha256": "56ec6ab5086c68e170ec158f985403e368dc81627dd97eb88bec96a00e87f538"
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/single-7101/adapted/new-audio-19003",
+      "generated_ids_match_stream": true,
+      "text_matches_stream": true,
+      "infrastructure_error_markers": false,
+      "compile_process_timeout": false,
+      "generation_sha256": "1007480941ca3ef79efda0ce780584380920e603b6b0c6936f124da56771a521"
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/single-7101/adapted/new-visual-19000",
+      "generated_ids_match_stream": true,
+      "text_matches_stream": true,
+      "infrastructure_error_markers": false,
+      "compile_process_timeout": false,
+      "generation_sha256": "c5dd2340be1ae37033df0d4c35c15242d4d5a0f212af55243deb27a9fcf0cf78"
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/single-7101/adapted/new-visual-19003",
+      "generated_ids_match_stream": true,
+      "text_matches_stream": true,
+      "infrastructure_error_markers": false,
+      "compile_process_timeout": false,
+      "generation_sha256": "9e802bb398b01d3057cb80a00cccf8393e7cbf9a45ee9dfe38bf0241f0efa64d"
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/single-7101/adapted/original-visual-19000",
+      "generated_ids_match_stream": true,
+      "text_matches_stream": true,
+      "infrastructure_error_markers": false,
+      "compile_process_timeout": false,
+      "generation_sha256": "1761471495a4a9ef7dbfc98b90e54a55c83bf68797e993fce1b98a27ac0ec68e"
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/single-7101/adapted/original-visual-19003",
+      "generated_ids_match_stream": true,
+      "text_matches_stream": true,
+      "infrastructure_error_markers": false,
+      "compile_process_timeout": false,
+      "generation_sha256": "20e6842aaeb175194233b2ab72e04efbfa83ea23c9d151980c6536e4309f1139"
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/single-7101/adapted/original-visual-19004",
+      "generated_ids_match_stream": true,
+      "text_matches_stream": true,
+      "infrastructure_error_markers": false,
+      "compile_process_timeout": false,
+      "generation_sha256": "c7ec90aafeb20c27c983a50d2f1ca946dfc6568adcd145dd886f64afc77cfbe7"
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/single-7101/base/new-audio-19000",
+      "generated_ids_match_stream": true,
+      "text_matches_stream": true,
+      "infrastructure_error_markers": false,
+      "compile_process_timeout": false,
+      "generation_sha256": "5834d42b4b539fc77010c2df629613da11cfa9b2c684c55f35455c1cbd6a6fcb"
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/single-7101/base/new-audio-19003",
+      "generated_ids_match_stream": true,
+      "text_matches_stream": true,
+      "infrastructure_error_markers": false,
+      "compile_process_timeout": false,
+      "generation_sha256": "4a135d031a7d5b20b337a78197ac8cd268433efb5a45b44c60187a26de2aa055"
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/single-7101/base/new-audio-19004",
+      "generated_ids_match_stream": true,
+      "text_matches_stream": true,
+      "infrastructure_error_markers": false,
+      "compile_process_timeout": false,
+      "generation_sha256": "9d166cb08154d2b99d2cd3118bf2b0b0c2fd20dcd86012ac747d55e510ff2cab"
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/single-7101/base/new-audio-19005",
+      "generated_ids_match_stream": true,
+      "text_matches_stream": true,
+      "infrastructure_error_markers": false,
+      "compile_process_timeout": false,
+      "generation_sha256": "bfab3de181f03b3d5ec20969e4c7008b4e281bf3a008b7b37266f55582373bce"
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/single-7101/base/new-audio-19007",
+      "generated_ids_match_stream": true,
+      "text_matches_stream": true,
+      "infrastructure_error_markers": false,
+      "compile_process_timeout": false,
+      "generation_sha256": "8b81626bb8b8595c2955e4f023e7a8dda17d7bc5f8a1ea07588947c0756127ed"
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/single-7101/base/new-audio-19008",
+      "generated_ids_match_stream": true,
+      "text_matches_stream": true,
+      "infrastructure_error_markers": false,
+      "compile_process_timeout": false,
+      "generation_sha256": "84f8181e6fcacc73cb9c12f64f7bd22beafff1e77b91f463c8a1368356f3b7cc"
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/single-7101/base/new-audio-19009",
+      "generated_ids_match_stream": true,
+      "text_matches_stream": true,
+      "infrastructure_error_markers": false,
+      "compile_process_timeout": false,
+      "generation_sha256": "bc6f38d49dd41406bfeb8b67321e733872a8d909e5dead05c7bb3cbaa06389ca"
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/single-7101/base/new-audio-19011",
+      "generated_ids_match_stream": true,
+      "text_matches_stream": true,
+      "infrastructure_error_markers": false,
+      "compile_process_timeout": false,
+      "generation_sha256": "b4809097f3cbcf8417ccde75830afbbb1f702e600a450ecd5c219be536750ee1"
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/single-7101/base/new-visual-19000",
+      "generated_ids_match_stream": true,
+      "text_matches_stream": true,
+      "infrastructure_error_markers": false,
+      "compile_process_timeout": false,
+      "generation_sha256": "0666494f3ec2d5501f57b42782ca92b181c90c7cbcc7f78d68f3c3450f7c7e0b"
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/single-7101/base/new-visual-19003",
+      "generated_ids_match_stream": true,
+      "text_matches_stream": true,
+      "infrastructure_error_markers": false,
+      "compile_process_timeout": false,
+      "generation_sha256": "adc9fb79d0fafb0791e1e82aca8033f96e913910921d46539527d0cebde89f36"
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/single-7101/base/new-visual-19004",
+      "generated_ids_match_stream": true,
+      "text_matches_stream": true,
+      "infrastructure_error_markers": false,
+      "compile_process_timeout": false,
+      "generation_sha256": "7f27eb094ddf9815d6173a24b15fdf8b9c26032cace518291f2d662ac6da856b"
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/single-7101/base/new-visual-19005",
+      "generated_ids_match_stream": true,
+      "text_matches_stream": true,
+      "infrastructure_error_markers": false,
+      "compile_process_timeout": false,
+      "generation_sha256": "2366e678f8c4a7018572656dacbf087ac5cea7e1986eb5291d355e7c9019d92f"
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/single-7101/base/new-visual-19007",
+      "generated_ids_match_stream": true,
+      "text_matches_stream": true,
+      "infrastructure_error_markers": false,
+      "compile_process_timeout": false,
+      "generation_sha256": "ca9c29322ed713d61d006267e8dab16e2f4aadc399a9482ecfa8ad8c69c4c1ba"
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/single-7101/base/new-visual-19008",
+      "generated_ids_match_stream": true,
+      "text_matches_stream": true,
+      "infrastructure_error_markers": false,
+      "compile_process_timeout": false,
+      "generation_sha256": "570040a64ff3d3cee57faeeccde579bc3b33f6b97b556564b05c84868da156f9"
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/single-7101/base/new-visual-19009",
+      "generated_ids_match_stream": true,
+      "text_matches_stream": true,
+      "infrastructure_error_markers": false,
+      "compile_process_timeout": false,
+      "generation_sha256": "df24490f9673411b9d2379bdde6763eee0a893de94b1d881add0e58f6f108a2d"
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/single-7101/base/new-visual-19011",
+      "generated_ids_match_stream": true,
+      "text_matches_stream": true,
+      "infrastructure_error_markers": false,
+      "compile_process_timeout": false,
+      "generation_sha256": "bcbbcc2eedb2ce1fc957beba9739f8e6f4f1782b3373f368bc9887d68c25d934"
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/single-7101/base/original-visual-19000",
+      "generated_ids_match_stream": true,
+      "text_matches_stream": true,
+      "infrastructure_error_markers": false,
+      "compile_process_timeout": false,
+      "generation_sha256": "43d42168710674f0796b606a0d821bd014c531fa70bae23bf2ee491a430d39b5"
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/single-7101/base/original-visual-19003",
+      "generated_ids_match_stream": true,
+      "text_matches_stream": true,
+      "infrastructure_error_markers": false,
+      "compile_process_timeout": false,
+      "generation_sha256": "ea1c3cf8e9ae3c6e3a0a6e7a2a106b11a3906ef8049eaf22cf6cbc5e9eee344c"
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/single-7101/base/original-visual-19004",
+      "generated_ids_match_stream": true,
+      "text_matches_stream": true,
+      "infrastructure_error_markers": false,
+      "compile_process_timeout": false,
+      "generation_sha256": "c2b91385c88f70fa62f7aeb78eab924034b03b2974e935c9043beab1806700cb"
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/single-7101/base/original-visual-19005",
+      "generated_ids_match_stream": true,
+      "text_matches_stream": true,
+      "infrastructure_error_markers": false,
+      "compile_process_timeout": false,
+      "generation_sha256": "266a2a71ac04d7b631a672dae1f1a6aee5e23d08f92c434db9ee9049e2be96f5"
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/single-7101/base/original-visual-19007",
+      "generated_ids_match_stream": true,
+      "text_matches_stream": true,
+      "infrastructure_error_markers": false,
+      "compile_process_timeout": false,
+      "generation_sha256": "ec30ad7874a9cf61d119f8b308d17882a8773e4c6846e9ed250d3f808fa23d81"
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/single-7101/base/original-visual-19008",
+      "generated_ids_match_stream": true,
+      "text_matches_stream": true,
+      "infrastructure_error_markers": false,
+      "compile_process_timeout": false,
+      "generation_sha256": "e409421ab3f632ed486c2cecc7ee14003e881c725af9f31eedbb03758b5f3fe6"
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/single-7101/base/original-visual-19009",
+      "generated_ids_match_stream": true,
+      "text_matches_stream": true,
+      "infrastructure_error_markers": false,
+      "compile_process_timeout": false,
+      "generation_sha256": "e062faaec0fd5af2656369c888917457fcc39920dbf2b8515282cbb176151acc"
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/single-7101/base/original-visual-19011",
+      "generated_ids_match_stream": true,
+      "text_matches_stream": true,
+      "infrastructure_error_markers": false,
+      "compile_process_timeout": false,
+      "generation_sha256": "cdc4f48f0a12e8df2f5d045770076d80cf0d3a33efb544ae1eea44a50cf410f6"
+    }
+  ],
+  "scope": "Snapshot audit of completed prospective actions after the transient test-disk failure. Exact streamed token IDs and text match final records, with no disk/I/O or compiler-timeout marker in saved outcomes. No trial resampled or outcome rewritten. Concurrent load prevents matched timing claims. Four infrastructure-failed tests remain to rerun at an idle storage-safe boundary."
+}

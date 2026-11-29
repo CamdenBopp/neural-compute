@@ -1,0 +1,43 @@
+{
+  "rows": [
+    {
+      "condition": "neutral-three",
+      "modality": "visual",
+      "message_length": 33,
+      "passed": true
+    },
+    {
+      "condition": "neutral-three",
+      "modality": "audio",
+      "message_length": 33,
+      "passed": true
+    },
+    {
+      "condition": "neutral-four",
+      "modality": "visual",
+      "message_length": 33,
+      "passed": true
+    },
+    {
+      "condition": "neutral-four",
+      "modality": "audio",
+      "message_length": 33,
+      "passed": true
+    },
+    {
+      "condition": "neutral-variable",
+      "modality": "visual",
+      "message_length": 33,
+      "passed": true
+    },
+    {
+      "condition": "neutral-variable",
+      "modality": "audio",
+      "message_length": 33,
+      "passed": true
+    }
+  ],
+  "passed": 6,
+  "total": 6,
+  "scope": "Exact native fixture only, no neural acquisition, no library publication or SFT target. Does not change scoring or default resource limits."
+}

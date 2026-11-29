@@ -1,0 +1,18 @@
+{
+  "utc": "2026-11-24T22:45:08.635111+00:00",
+  "directories": [
+    "artifacts/executable/request-diversity/morse-transfer-1/base/trials/6201/attempt-0/zig-local",
+    "artifacts/executable/compiler-cache/z",
+    "artifacts/executable/smoke-zig/zig-cache"
+  ],
+  "files": 1718,
+  "allocated_bytes": 76328960,
+  "free_before": 205815808,
+  "free_after": 283287552,
+  "baseline_integrity": {
+    "manifest": "./baseline_archives/20261124T104540711816Z.manifest.json",
+    "manifest_sha256": "b41978be37bde311cec7f857dbedf8dfaf95d3ca0a610802cca460f8e2a3c5c2",
+    "verified_files": 703
+  },
+  "scope": "Only project-owned reproducible compiler caches, including completed smoke Zig cache and Zig builtin metadata cache z. All root source/IR/assembly/objects/executables/media, compiler libraries and checkpoints retained. No relevant model/compiler active. Free-space changes include external activity."
+}

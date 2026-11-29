@@ -1,0 +1,2052 @@
+{
+  "initialization": "repair",
+  "parent_trial": "artifacts/executable/runs/20261124T152911245773Z/401-invented-visual",
+  "trials": 2,
+  "pass_at_one": 0.0,
+  "repair_or_first_success": 0.0,
+  "results": [
+    {
+      "seed": 401,
+      "kind": "invented",
+      "modality": "visual",
+      "library_access": true,
+      "evaluation_profile": "short",
+      "initialization": "repair",
+      "parent_trial": "artifacts/executable/runs/20261124T152911245773Z/401-invented-visual",
+      "proposal_format": "program",
+      "feedback_detail": "trace",
+      "feedback_paths": "stable",
+      "repair_context": "last",
+      "repair_strategy": "diagnose",
+      "temperature": 0.7,
+      "repair_temperature": null,
+      "adapter": null,
+      "model_revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+      "model_id": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+      "success": false,
+      "pass_at_one": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "development_passed": false,
+          "generated_tokens": 796,
+          "generation_seconds": 34.902062833309174,
+          "wasm_bytes": 10125,
+          "feedback": {
+            "compilation": {
+              "ok": true,
+              "language": "c",
+              "profile": "standard-c-sdk-v2",
+              "commands": [
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-0/device_abi.h",
+                  "-S",
+                  "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-0/program.c",
+                  "-o",
+                  "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-0/program.s"
+                ],
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-0/device_abi.h",
+                  "-S",
+                  "-emit-llvm",
+                  "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-0/program.c",
+                  "-o",
+                  "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-0/program.ll"
+                ],
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-0/device_abi.h",
+                  "-c",
+                  "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-0/program.c",
+                  "-o",
+                  "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-0/program.o"
+                ],
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-0/device_abi.h",
+                  "-mexec-model=reactor",
+                  "-Wl,--no-entry",
+                  "-Wl,--export=run",
+                  "-Wl,--export-memory",
+                  "-Wl,--initial-memory=2097152",
+                  "-Wl,--max-memory=8388608",
+                  "-Wl,-z,stack-size=1048576",
+                  "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-0/program.c",
+                  "-o",
+                  "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-0/program.wasm"
+                ]
+              ],
+              "processes": [
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.4030612916685641,
+                  "stdout_file": "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-0/compile-0.stdout",
+                  "stderr_file": "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-0/compile-0.stderr"
+                },
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.09516170807182789,
+                  "stdout_file": "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-0/compile-1.stdout",
+                  "stderr_file": "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-0/compile-1.stderr"
+                },
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.11376237496733665,
+                  "stdout_file": "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-0/compile-2.stdout",
+                  "stderr_file": "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-0/compile-2.stderr"
+                },
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.19564608298242092,
+                  "stdout_file": "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-0/compile-3.stdout",
+                  "stderr_file": "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-0/compile-3.stderr"
+                }
+              ],
+              "diagnostics": "",
+              "wasm_bytes": 10125,
+              "compile_seconds": 0.8084647082723677
+            },
+            "development": [
+              {
+                "message": "AABA",
+                "execution": {
+                  "ok": true,
+                  "fuel_used": 27403,
+                  "fuel_limit": 30000000,
+                  "sample_rate": null,
+                  "counts": {
+                    "output_bytes": 3328,
+                    "audio_samples": 0,
+                    "frames": 13,
+                    "text_bytes": 0,
+                    "input_reads": 1,
+                    "random_calls": 0
+                  },
+                  "simulated_ms": 0,
+                  "execution_seconds_including_validation": 0.012539166957139969,
+                  "wall_seconds_including_worker": 0.12915183417499065
+                },
+                "verification": {
+                  "passed": false,
+                  "error": "Visual signal needs a zero-time frame and a final marker",
+                  "expected": "AABA"
+                },
+                "media_observations": {
+                  "frame_count": 13,
+                  "first_frames": [
+                    {
+                      "time_ms": 73,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 163,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 253,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 423,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 513,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 603,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 773,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 863,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 953,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1123,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1213,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1303,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1400,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    }
+                  ],
+                  "last_frame_time_ms": 1400,
+                  "layout_contract": {
+                    "violation_count": 20,
+                    "first_12_violations": [
+                      {
+                        "kind": "frame_count",
+                        "observed": 13,
+                        "required": 25
+                      },
+                      {
+                        "kind": "initial_timestamp",
+                        "observed": 73,
+                        "required": 0
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 0,
+                        "observed_ms": 90,
+                        "required_ms": 73
+                      },
+                      {
+                        "kind": "segment_color",
+                        "frame_index": 1,
+                        "observed_first_pixel": [
+                          38,
+                          180,
+                          70,
+                          255
+                        ],
+                        "allowed": [
+                          [
+                            0,
+                            0,
+                            0,
+                            255
+                          ]
+                        ]
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 1,
+                        "observed_ms": 90,
+                        "required_ms": 17
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 2,
+                        "observed_ms": 170,
+                        "required_ms": 73
+                      },
+                      {
+                        "kind": "segment_color",
+                        "frame_index": 3,
+                        "observed_first_pixel": [
+                          210,
+                          45,
+                          160,
+                          255
+                        ],
+                        "allowed": [
+                          [
+                            0,
+                            0,
+                            0,
+                            255
+                          ]
+                        ]
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 3,
+                        "observed_ms": 90,
+                        "required_ms": 17
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 4,
+                        "observed_ms": 90,
+                        "required_ms": 73
+                      },
+                      {
+                        "kind": "segment_color",
+                        "frame_index": 5,
+                        "observed_first_pixel": [
+                          38,
+                          180,
+                          70,
+                          255
+                        ],
+                        "allowed": [
+                          [
+                            0,
+                            0,
+                            0,
+                            255
+                          ]
+                        ]
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 5,
+                        "observed_ms": 170,
+                        "required_ms": 97
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 6,
+                        "observed_ms": 90,
+                        "required_ms": 73
+                      }
+                    ],
+                    "last_frame": {
+                      "time_ms": 1400,
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    "scope": "Checks only frame layout, timing and permitted colors, not whether signal bits encode the requested labels."
+                  }
+                }
+              },
+              {
+                "message": "BBAB",
+                "execution": {
+                  "ok": true,
+                  "fuel_used": 27627,
+                  "fuel_limit": 30000000,
+                  "sample_rate": null,
+                  "counts": {
+                    "output_bytes": 3328,
+                    "audio_samples": 0,
+                    "frames": 13,
+                    "text_bytes": 0,
+                    "input_reads": 1,
+                    "random_calls": 0
+                  },
+                  "simulated_ms": 0,
+                  "execution_seconds_including_validation": 0.012941332999616861,
+                  "wall_seconds_including_worker": 0.09814316593110561
+                },
+                "verification": {
+                  "passed": false,
+                  "error": "Visual signal needs a zero-time frame and a final marker",
+                  "expected": "BBAB"
+                },
+                "media_observations": {
+                  "frame_count": 13,
+                  "first_frames": [
+                    {
+                      "time_ms": 73,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 163,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 253,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 423,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 513,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 603,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 773,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 863,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 953,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1123,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1213,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1303,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1400,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    }
+                  ],
+                  "last_frame_time_ms": 1400,
+                  "layout_contract": {
+                    "violation_count": 20,
+                    "first_12_violations": [
+                      {
+                        "kind": "frame_count",
+                        "observed": 13,
+                        "required": 25
+                      },
+                      {
+                        "kind": "initial_timestamp",
+                        "observed": 73,
+                        "required": 0
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 0,
+                        "observed_ms": 90,
+                        "required_ms": 73
+                      },
+                      {
+                        "kind": "segment_color",
+                        "frame_index": 1,
+                        "observed_first_pixel": [
+                          210,
+                          45,
+                          160,
+                          255
+                        ],
+                        "allowed": [
+                          [
+                            0,
+                            0,
+                            0,
+                            255
+                          ]
+                        ]
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 1,
+                        "observed_ms": 90,
+                        "required_ms": 17
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 2,
+                        "observed_ms": 170,
+                        "required_ms": 73
+                      },
+                      {
+                        "kind": "segment_color",
+                        "frame_index": 3,
+                        "observed_first_pixel": [
+                          38,
+                          180,
+                          70,
+                          255
+                        ],
+                        "allowed": [
+                          [
+                            0,
+                            0,
+                            0,
+                            255
+                          ]
+                        ]
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 3,
+                        "observed_ms": 90,
+                        "required_ms": 17
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 4,
+                        "observed_ms": 90,
+                        "required_ms": 73
+                      },
+                      {
+                        "kind": "segment_color",
+                        "frame_index": 5,
+                        "observed_first_pixel": [
+                          38,
+                          180,
+                          70,
+                          255
+                        ],
+                        "allowed": [
+                          [
+                            0,
+                            0,
+                            0,
+                            255
+                          ]
+                        ]
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 5,
+                        "observed_ms": 170,
+                        "required_ms": 97
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 6,
+                        "observed_ms": 90,
+                        "required_ms": 73
+                      }
+                    ],
+                    "last_frame": {
+                      "time_ms": 1400,
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    "scope": "Checks only frame layout, timing and permitted colors, not whether signal bits encode the requested labels."
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "attempt": 1,
+          "development_passed": false,
+          "generated_tokens": 1208,
+          "generation_seconds": 43.29098837496713,
+          "wasm_bytes": 11853,
+          "feedback": {
+            "compilation": {
+              "ok": true,
+              "language": "c",
+              "profile": "standard-c-sdk-v2",
+              "commands": [
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-1/device_abi.h",
+                  "-S",
+                  "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-1/program.c",
+                  "-o",
+                  "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-1/program.s"
+                ],
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-1/device_abi.h",
+                  "-S",
+                  "-emit-llvm",
+                  "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-1/program.c",
+                  "-o",
+                  "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-1/program.ll"
+                ],
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-1/device_abi.h",
+                  "-c",
+                  "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-1/program.c",
+                  "-o",
+                  "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-1/program.o"
+                ],
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-1/device_abi.h",
+                  "-mexec-model=reactor",
+                  "-Wl,--no-entry",
+                  "-Wl,--export=run",
+                  "-Wl,--export-memory",
+                  "-Wl,--initial-memory=2097152",
+                  "-Wl,--max-memory=8388608",
+                  "-Wl,-z,stack-size=1048576",
+                  "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-1/program.c",
+                  "-o",
+                  "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-1/program.wasm"
+                ]
+              ],
+              "processes": [
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.17460850020870566,
+                  "stdout_file": "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-1/compile-0.stdout",
+                  "stderr_file": "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-1/compile-0.stderr"
+                },
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.10654825018718839,
+                  "stdout_file": "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-1/compile-1.stdout",
+                  "stderr_file": "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-1/compile-1.stderr"
+                },
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.14054429158568382,
+                  "stdout_file": "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-1/compile-2.stdout",
+                  "stderr_file": "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-1/compile-2.stderr"
+                },
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.1721150828525424,
+                  "stdout_file": "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-1/compile-3.stdout",
+                  "stderr_file": "./artifacts/executable/runs/20261124T154840111080Z/program/attempt-1/compile-3.stderr"
+                }
+              ],
+              "diagnostics": "",
+              "wasm_bytes": 11853,
+              "compile_seconds": 0.5944595830515027
+            },
+            "development": [
+              {
+                "message": "AABA",
+                "execution": {
+                  "ok": true,
+                  "fuel_used": 27509,
+                  "fuel_limit": 30000000,
+                  "sample_rate": null,
+                  "counts": {
+                    "output_bytes": 3584,
+                    "audio_samples": 0,
+                    "frames": 14,
+                    "text_bytes": 0,
+                    "input_reads": 1,
+                    "random_calls": 0
+                  },
+                  "simulated_ms": 0,
+                  "execution_seconds_including_validation": 0.011524874716997147,
+                  "wall_seconds_including_worker": 0.09916720818728209
+                },
+                "verification": {
+                  "passed": false,
+                  "error": "Final frame must be black",
+                  "expected": "AABA"
+                },
+                "media_observations": {
+                  "frame_count": 14,
+                  "first_frames": [
+                    {
+                      "time_ms": 0,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 73,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 163,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 253,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 423,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 513,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 603,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 773,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 863,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 953,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1123,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1213,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1303,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1400,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    }
+                  ],
+                  "last_frame_time_ms": 1400,
+                  "layout_contract": {
+                    "violation_count": 20,
+                    "first_12_violations": [
+                      {
+                        "kind": "frame_count",
+                        "observed": 14,
+                        "required": 25
+                      },
+                      {
+                        "kind": "segment_color",
+                        "frame_index": 1,
+                        "observed_first_pixel": [
+                          38,
+                          180,
+                          70,
+                          255
+                        ],
+                        "allowed": [
+                          [
+                            0,
+                            0,
+                            0,
+                            255
+                          ]
+                        ]
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 1,
+                        "observed_ms": 90,
+                        "required_ms": 17
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 2,
+                        "observed_ms": 90,
+                        "required_ms": 73
+                      },
+                      {
+                        "kind": "segment_color",
+                        "frame_index": 3,
+                        "observed_first_pixel": [
+                          210,
+                          45,
+                          160,
+                          255
+                        ],
+                        "allowed": [
+                          [
+                            0,
+                            0,
+                            0,
+                            255
+                          ]
+                        ]
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 3,
+                        "observed_ms": 170,
+                        "required_ms": 17
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 4,
+                        "observed_ms": 90,
+                        "required_ms": 73
+                      },
+                      {
+                        "kind": "segment_color",
+                        "frame_index": 5,
+                        "observed_first_pixel": [
+                          210,
+                          45,
+                          160,
+                          255
+                        ],
+                        "allowed": [
+                          [
+                            0,
+                            0,
+                            0,
+                            255
+                          ]
+                        ]
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 5,
+                        "observed_ms": 90,
+                        "required_ms": 97
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 6,
+                        "observed_ms": 170,
+                        "required_ms": 73
+                      },
+                      {
+                        "kind": "segment_color",
+                        "frame_index": 7,
+                        "observed_first_pixel": [
+                          210,
+                          45,
+                          160,
+                          255
+                        ],
+                        "allowed": [
+                          [
+                            0,
+                            0,
+                            0,
+                            255
+                          ]
+                        ]
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 7,
+                        "observed_ms": 90,
+                        "required_ms": 17
+                      }
+                    ],
+                    "last_frame": {
+                      "time_ms": 1400,
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    "scope": "Checks only frame layout, timing and permitted colors, not whether signal bits encode the requested labels."
+                  }
+                }
+              },
+              {
+                "message": "BBAB",
+                "execution": {
+                  "ok": true,
+                  "fuel_used": 27733,
+                  "fuel_limit": 30000000,
+                  "sample_rate": null,
+                  "counts": {
+                    "output_bytes": 3584,
+                    "audio_samples": 0,
+                    "frames": 14,
+                    "text_bytes": 0,
+                    "input_reads": 1,
+                    "random_calls": 0
+                  },
+                  "simulated_ms": 0,
+                  "execution_seconds_including_validation": 0.011630707886070013,
+                  "wall_seconds_including_worker": 0.09840116696432233
+                },
+                "verification": {
+                  "passed": false,
+                  "error": "Final frame must be black",
+                  "expected": "BBAB"
+                },
+                "media_observations": {
+                  "frame_count": 14,
+                  "first_frames": [
+                    {
+                      "time_ms": 0,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 73,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 163,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 253,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 423,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 513,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 603,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 773,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 863,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 953,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        210,
+                        45,
+                        160,
+                        255
+                      ],
+                      "mean_rgba": [
+                        210.0,
+                        45.0,
+                        160.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1123,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1213,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1303,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    {
+                      "time_ms": 1400,
+                      "shape": [
+                        8,
+                        8,
+                        4
+                      ],
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    }
+                  ],
+                  "last_frame_time_ms": 1400,
+                  "layout_contract": {
+                    "violation_count": 20,
+                    "first_12_violations": [
+                      {
+                        "kind": "frame_count",
+                        "observed": 14,
+                        "required": 25
+                      },
+                      {
+                        "kind": "segment_color",
+                        "frame_index": 1,
+                        "observed_first_pixel": [
+                          210,
+                          45,
+                          160,
+                          255
+                        ],
+                        "allowed": [
+                          [
+                            0,
+                            0,
+                            0,
+                            255
+                          ]
+                        ]
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 1,
+                        "observed_ms": 90,
+                        "required_ms": 17
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 2,
+                        "observed_ms": 90,
+                        "required_ms": 73
+                      },
+                      {
+                        "kind": "segment_color",
+                        "frame_index": 3,
+                        "observed_first_pixel": [
+                          210,
+                          45,
+                          160,
+                          255
+                        ],
+                        "allowed": [
+                          [
+                            0,
+                            0,
+                            0,
+                            255
+                          ]
+                        ]
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 3,
+                        "observed_ms": 170,
+                        "required_ms": 17
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 4,
+                        "observed_ms": 90,
+                        "required_ms": 73
+                      },
+                      {
+                        "kind": "segment_color",
+                        "frame_index": 5,
+                        "observed_first_pixel": [
+                          38,
+                          180,
+                          70,
+                          255
+                        ],
+                        "allowed": [
+                          [
+                            0,
+                            0,
+                            0,
+                            255
+                          ]
+                        ]
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 5,
+                        "observed_ms": 90,
+                        "required_ms": 97
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 6,
+                        "observed_ms": 170,
+                        "required_ms": 73
+                      },
+                      {
+                        "kind": "segment_color",
+                        "frame_index": 7,
+                        "observed_first_pixel": [
+                          38,
+                          180,
+                          70,
+                          255
+                        ],
+                        "allowed": [
+                          [
+                            0,
+                            0,
+                            0,
+                            255
+                          ]
+                        ]
+                      },
+                      {
+                        "kind": "segment_duration",
+                        "frame_index": 7,
+                        "observed_ms": 90,
+                        "required_ms": 17
+                      }
+                    ],
+                    "last_frame": {
+                      "time_ms": 1400,
+                      "first_pixel_rgba": [
+                        38,
+                        180,
+                        70,
+                        255
+                      ],
+                      "mean_rgba": [
+                        38.0,
+                        180.0,
+                        70.0,
+                        255.0
+                      ]
+                    },
+                    "scope": "Checks only frame layout, timing and permitted colors, not whether signal bits encode the requested labels."
+                  }
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "total_generated_tokens": 2004
+    },
+    {
+      "seed": 401,
+      "kind": "invented",
+      "modality": "visual",
+      "library_access": true,
+      "evaluation_profile": "short",
+      "initialization": "repair",
+      "parent_trial": "artifacts/executable/runs/20261124T152911245773Z/401-invented-visual",
+      "proposal_format": "edits",
+      "feedback_detail": "trace",
+      "feedback_paths": "stable",
+      "repair_context": "last",
+      "repair_strategy": "diagnose",
+      "temperature": 0.7,
+      "repair_temperature": null,
+      "adapter": null,
+      "model_revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+      "model_id": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+      "success": false,
+      "pass_at_one": false,
+      "attempts": [
+        {
+          "attempt": 0,
+          "development_passed": false,
+          "generated_tokens": 672,
+          "generation_seconds": 32.53299508290365,
+          "wasm_bytes": null,
+          "feedback": {
+            "error": "Edit 0: empty search or unchanged replacement"
+          }
+        },
+        {
+          "attempt": 1,
+          "development_passed": false,
+          "generated_tokens": 1724,
+          "generation_seconds": 40.941422834061086,
+          "wasm_bytes": null,
+          "feedback": {
+            "error": "Edit 0: empty search or unchanged replacement"
+          }
+        }
+      ],
+      "total_generated_tokens": 2396
+    }
+  ],
+  "caution": "Conditional repair of a selected inspected failure, not fresh generation."
+}

@@ -1,0 +1,23 @@
+{
+  "registered_utc": "2026-11-24T15:47:49.706865+00:00",
+  "parent_trial": "artifacts/executable/runs/20261124T152911245773Z/401-invented-visual",
+  "source_sha256": "d5cf53e38d59fa15149a4a49cca2b83fe7b73253e214f2507fe115306e15e6d9",
+  "hypothesis": "An explicit literal-edit interface reduces failed correction-by-description compared with regenerating full C from the same source-only context.",
+  "arms": [
+    "program",
+    "edits"
+  ],
+  "attempts_per_arm": 2,
+  "model_manifest": "artifacts/executable/model-qwen3-4b.json",
+  "seed": 401,
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "constraints": [
+    "Same frozen parent C, public initial request/reference, detailed layout feedback, model revision, seeds, 2-candidate budget, compiler, dev/sealed messages and unchanged reward verifier.",
+    "Remove stale verbal diagnosis from both arms. Only output format instruction differs initially. Subsequent feedback includes the current source for edits.",
+    "Edits must be exact and unique; reject the entire invalid proposal atomically. No manual or fuzzy changes.",
+    "Generated JSON actions remain raw trajectories; reconstructed C is not claimed to be literal model output or automatically exported as a positive C SFT target."
+  ],
+  "interpretation": "Paired selected-failure repair experiment, not fresh task acquisition or weight-level learning. Output lengths and feedback state formats differ; report their costs."
+}

@@ -1,0 +1,129 @@
+{
+  "transitions": {
+    "compilation -> compilation": 10,
+    "compilation -> development": 1,
+    "development -> development": 1
+  },
+  "rows": [
+    {
+      "seed": 102000,
+      "split": "train",
+      "initial": "compilation",
+      "repair": "compilation",
+      "checks": [],
+      "declared_success": false,
+      "errors": []
+    },
+    {
+      "seed": 102002,
+      "split": "train",
+      "initial": "compilation",
+      "repair": "development",
+      "checks": [
+        false,
+        false
+      ],
+      "declared_success": false,
+      "errors": [
+        "Observed symbol outside the codebook: 00000",
+        "Additional exact-text acceptance condition failed"
+      ]
+    },
+    {
+      "seed": 102003,
+      "split": "train",
+      "initial": "compilation",
+      "repair": "compilation",
+      "checks": [],
+      "declared_success": false,
+      "errors": []
+    },
+    {
+      "seed": 102004,
+      "split": "train",
+      "initial": "compilation",
+      "repair": "compilation",
+      "checks": [],
+      "declared_success": false,
+      "errors": []
+    },
+    {
+      "seed": 102006,
+      "split": "train",
+      "initial": "compilation",
+      "repair": "compilation",
+      "checks": [],
+      "declared_success": false,
+      "errors": []
+    },
+    {
+      "seed": 102007,
+      "split": "train",
+      "initial": "compilation",
+      "repair": "compilation",
+      "checks": [],
+      "declared_success": false,
+      "errors": []
+    },
+    {
+      "seed": 102008,
+      "split": "train",
+      "initial": "compilation",
+      "repair": "compilation",
+      "checks": [],
+      "declared_success": false,
+      "errors": []
+    },
+    {
+      "seed": 102009,
+      "split": "train",
+      "initial": "development",
+      "repair": "development",
+      "checks": [
+        false,
+        false
+      ],
+      "declared_success": false,
+      "errors": [
+        "Observed symbol outside the codebook: 0100",
+        "Observed symbol outside the codebook: 1000"
+      ]
+    },
+    {
+      "seed": 102010,
+      "split": "valid",
+      "initial": "compilation",
+      "repair": "compilation",
+      "checks": [],
+      "declared_success": false,
+      "errors": []
+    },
+    {
+      "seed": 102011,
+      "split": "valid",
+      "initial": "compilation",
+      "repair": "compilation",
+      "checks": [],
+      "declared_success": false,
+      "errors": []
+    },
+    {
+      "seed": 102012,
+      "split": "valid",
+      "initial": "compilation",
+      "repair": "compilation",
+      "checks": [],
+      "declared_success": false,
+      "errors": []
+    },
+    {
+      "seed": 102013,
+      "split": "valid",
+      "initial": "compilation",
+      "repair": "compilation",
+      "checks": [],
+      "declared_success": false,
+      "errors": []
+    }
+  ]
+}

@@ -1,0 +1,666 @@
+[
+  {
+    "width": 3,
+    "seed": 92000,
+    "label": "A",
+    "word": "111",
+    "expected": "111",
+    "timed": true,
+    "actual_gaps": [
+      23,
+      23,
+      83
+    ]
+  },
+  {
+    "width": 3,
+    "seed": 92000,
+    "label": "B",
+    "word": "110",
+    "expected": "110",
+    "timed": true,
+    "actual_gaps": [
+      23,
+      23,
+      83
+    ]
+  },
+  {
+    "width": 3,
+    "seed": 92000,
+    "label": "C",
+    "word": "0000",
+    "expected": "0000",
+    "timed": true,
+    "actual_gaps": [
+      23,
+      23,
+      23,
+      83
+    ]
+  },
+  {
+    "width": 3,
+    "seed": 92000,
+    "label": "D",
+    "word": "00111",
+    "expected": "00111",
+    "timed": true,
+    "actual_gaps": [
+      23,
+      23,
+      23,
+      23,
+      83
+    ]
+  },
+  {
+    "width": 3,
+    "seed": 92001,
+    "label": "A",
+    "word": "0110",
+    "expected": "0110",
+    "timed": true,
+    "actual_gaps": [
+      17,
+      17,
+      17,
+      97
+    ]
+  },
+  {
+    "width": 3,
+    "seed": 92001,
+    "label": "B",
+    "word": "001",
+    "expected": "001",
+    "timed": true,
+    "actual_gaps": [
+      17,
+      17,
+      97
+    ]
+  },
+  {
+    "width": 3,
+    "seed": 92001,
+    "label": "C",
+    "word": "00011",
+    "expected": "00011",
+    "timed": true,
+    "actual_gaps": [
+      17,
+      17,
+      17,
+      17,
+      97
+    ]
+  },
+  {
+    "width": 3,
+    "seed": 92001,
+    "label": "D",
+    "word": "100",
+    "expected": "100",
+    "timed": true,
+    "actual_gaps": [
+      17,
+      17,
+      97
+    ]
+  },
+  {
+    "width": 3,
+    "seed": 92002,
+    "label": "A",
+    "word": "00110",
+    "expected": "00110",
+    "timed": true,
+    "actual_gaps": [
+      29,
+      29,
+      29,
+      29,
+      109
+    ]
+  },
+  {
+    "width": 3,
+    "seed": 92002,
+    "label": "B",
+    "word": "1010",
+    "expected": "1000",
+    "timed": true,
+    "actual_gaps": [
+      29,
+      29,
+      29,
+      109
+    ]
+  },
+  {
+    "width": 3,
+    "seed": 92002,
+    "label": "C",
+    "word": "000",
+    "expected": "000",
+    "timed": true,
+    "actual_gaps": [
+      29,
+      29,
+      109
+    ]
+  },
+  {
+    "width": 3,
+    "seed": 92002,
+    "label": "D",
+    "word": "011",
+    "expected": "011",
+    "timed": true,
+    "actual_gaps": [
+      29,
+      29,
+      109
+    ]
+  },
+  {
+    "width": 3,
+    "seed": 92009,
+    "label": "A",
+    "word": "00010",
+    "expected": "00010",
+    "timed": true,
+    "actual_gaps": [
+      29,
+      29,
+      29,
+      29,
+      83
+    ]
+  },
+  {
+    "width": 3,
+    "seed": 92009,
+    "label": "B",
+    "word": "100",
+    "expected": "100",
+    "timed": true,
+    "actual_gaps": [
+      29,
+      29,
+      83
+    ]
+  },
+  {
+    "width": 3,
+    "seed": 92009,
+    "label": "C",
+    "word": "1111",
+    "expected": "111",
+    "timed": true,
+    "actual_gaps": [
+      29,
+      29,
+      29,
+      83
+    ]
+  },
+  {
+    "width": 3,
+    "seed": 92009,
+    "label": "D",
+    "word": "1100",
+    "expected": "1100",
+    "timed": true,
+    "actual_gaps": [
+      29,
+      29,
+      29,
+      83
+    ]
+  },
+  {
+    "width": 4,
+    "seed": 92000,
+    "label": "A",
+    "word": "111",
+    "expected": "111",
+    "timed": true,
+    "actual_gaps": [
+      23,
+      23,
+      83
+    ]
+  },
+  {
+    "width": 4,
+    "seed": 92000,
+    "label": "B",
+    "word": "110",
+    "expected": "110",
+    "timed": true,
+    "actual_gaps": [
+      23,
+      23,
+      83
+    ]
+  },
+  {
+    "width": 4,
+    "seed": 92000,
+    "label": "C",
+    "word": "0000",
+    "expected": "0000",
+    "timed": true,
+    "actual_gaps": [
+      23,
+      23,
+      23,
+      83
+    ]
+  },
+  {
+    "width": 4,
+    "seed": 92000,
+    "label": "D",
+    "word": "00111",
+    "expected": "00111",
+    "timed": true,
+    "actual_gaps": [
+      23,
+      23,
+      23,
+      23,
+      83
+    ]
+  },
+  {
+    "width": 4,
+    "seed": 92001,
+    "label": "A",
+    "word": "0110",
+    "expected": "0110",
+    "timed": true,
+    "actual_gaps": [
+      17,
+      17,
+      17,
+      97
+    ]
+  },
+  {
+    "width": 4,
+    "seed": 92001,
+    "label": "B",
+    "word": "001",
+    "expected": "001",
+    "timed": true,
+    "actual_gaps": [
+      17,
+      17,
+      97
+    ]
+  },
+  {
+    "width": 4,
+    "seed": 92001,
+    "label": "C",
+    "word": "00011",
+    "expected": "00011",
+    "timed": true,
+    "actual_gaps": [
+      17,
+      17,
+      17,
+      17,
+      97
+    ]
+  },
+  {
+    "width": 4,
+    "seed": 92001,
+    "label": "D",
+    "word": "100",
+    "expected": "100",
+    "timed": true,
+    "actual_gaps": [
+      17,
+      17,
+      97
+    ]
+  },
+  {
+    "width": 4,
+    "seed": 92002,
+    "label": "A",
+    "word": "00110",
+    "expected": "00110",
+    "timed": true,
+    "actual_gaps": [
+      29,
+      29,
+      29,
+      29,
+      109
+    ]
+  },
+  {
+    "width": 4,
+    "seed": 92002,
+    "label": "B",
+    "word": "1000",
+    "expected": "1000",
+    "timed": true,
+    "actual_gaps": [
+      29,
+      29,
+      29,
+      109
+    ]
+  },
+  {
+    "width": 4,
+    "seed": 92002,
+    "label": "C",
+    "word": "0000",
+    "expected": "000",
+    "timed": true,
+    "actual_gaps": [
+      29,
+      29,
+      29,
+      109
+    ]
+  },
+  {
+    "width": 4,
+    "seed": 92002,
+    "label": "D",
+    "word": "0110",
+    "expected": "011",
+    "timed": true,
+    "actual_gaps": [
+      29,
+      29,
+      29,
+      109
+    ]
+  },
+  {
+    "width": 4,
+    "seed": 92009,
+    "label": "A",
+    "word": "00010",
+    "expected": "00010",
+    "timed": true,
+    "actual_gaps": [
+      29,
+      29,
+      29,
+      29,
+      83
+    ]
+  },
+  {
+    "width": 4,
+    "seed": 92009,
+    "label": "B",
+    "word": "100",
+    "expected": "100",
+    "timed": true,
+    "actual_gaps": [
+      29,
+      29,
+      83
+    ]
+  },
+  {
+    "width": 4,
+    "seed": 92009,
+    "label": "C",
+    "word": "111",
+    "expected": "111",
+    "timed": true,
+    "actual_gaps": [
+      29,
+      29,
+      83
+    ]
+  },
+  {
+    "width": 4,
+    "seed": 92009,
+    "label": "D",
+    "word": "1100",
+    "expected": "1100",
+    "timed": true,
+    "actual_gaps": [
+      29,
+      29,
+      29,
+      83
+    ]
+  },
+  {
+    "width": 5,
+    "seed": 92000,
+    "label": "A",
+    "word": "111",
+    "expected": "111",
+    "timed": true,
+    "actual_gaps": [
+      23,
+      23,
+      83
+    ]
+  },
+  {
+    "width": 5,
+    "seed": 92000,
+    "label": "B",
+    "word": "110",
+    "expected": "110",
+    "timed": true,
+    "actual_gaps": [
+      23,
+      23,
+      83
+    ]
+  },
+  {
+    "width": 5,
+    "seed": 92000,
+    "label": "C",
+    "word": "0000",
+    "expected": "0000",
+    "timed": true,
+    "actual_gaps": [
+      23,
+      23,
+      23,
+      83
+    ]
+  },
+  {
+    "width": 5,
+    "seed": 92000,
+    "label": "D",
+    "word": "00111",
+    "expected": "00111",
+    "timed": true,
+    "actual_gaps": [
+      23,
+      23,
+      23,
+      23,
+      83
+    ]
+  },
+  {
+    "width": 5,
+    "seed": 92001,
+    "label": "A",
+    "word": "0110",
+    "expected": "0110",
+    "timed": true,
+    "actual_gaps": [
+      17,
+      17,
+      17,
+      97
+    ]
+  },
+  {
+    "width": 5,
+    "seed": 92001,
+    "label": "B",
+    "word": "001",
+    "expected": "001",
+    "timed": true,
+    "actual_gaps": [
+      17,
+      17,
+      97
+    ]
+  },
+  {
+    "width": 5,
+    "seed": 92001,
+    "label": "C",
+    "word": "00011",
+    "expected": "00011",
+    "timed": true,
+    "actual_gaps": [
+      17,
+      17,
+      17,
+      17,
+      97
+    ]
+  },
+  {
+    "width": 5,
+    "seed": 92001,
+    "label": "D",
+    "word": "100",
+    "expected": "100",
+    "timed": true,
+    "actual_gaps": [
+      17,
+      17,
+      97
+    ]
+  },
+  {
+    "width": 5,
+    "seed": 92002,
+    "label": "A",
+    "word": "00110",
+    "expected": "00110",
+    "timed": true,
+    "actual_gaps": [
+      29,
+      29,
+      29,
+      29,
+      109
+    ]
+  },
+  {
+    "width": 5,
+    "seed": 92002,
+    "label": "B",
+    "word": "1000",
+    "expected": "1000",
+    "timed": true,
+    "actual_gaps": [
+      29,
+      29,
+      29,
+      109
+    ]
+  },
+  {
+    "width": 5,
+    "seed": 92002,
+    "label": "C",
+    "word": "000",
+    "expected": "000",
+    "timed": true,
+    "actual_gaps": [
+      29,
+      29,
+      109
+    ]
+  },
+  {
+    "width": 5,
+    "seed": 92002,
+    "label": "D",
+    "word": "011",
+    "expected": "011",
+    "timed": true,
+    "actual_gaps": [
+      29,
+      29,
+      109
+    ]
+  },
+  {
+    "width": 5,
+    "seed": 92009,
+    "label": "A",
+    "word": "00010",
+    "expected": "00010",
+    "timed": true,
+    "actual_gaps": [
+      29,
+      29,
+      29,
+      29,
+      83
+    ]
+  },
+  {
+    "width": 5,
+    "seed": 92009,
+    "label": "B",
+    "word": "100",
+    "expected": "100",
+    "timed": true,
+    "actual_gaps": [
+      29,
+      29,
+      83
+    ]
+  },
+  {
+    "width": 5,
+    "seed": 92009,
+    "label": "C",
+    "word": "1111",
+    "expected": "111",
+    "timed": true,
+    "actual_gaps": [
+      29,
+      29,
+      29,
+      83
+    ]
+  },
+  {
+    "width": 5,
+    "seed": 92009,
+    "label": "D",
+    "word": "1100",
+    "expected": "1100",
+    "timed": true,
+    "actual_gaps": [
+      29,
+      29,
+      29,
+      83
+    ]
+  }
+]

@@ -1,0 +1,48 @@
+{
+  "passed": true,
+  "actors": [
+    {
+      "actor": "uniform-101",
+      "cases": 214,
+      "replayed_candidates": 49017,
+      "independent_query_programs": 36,
+      "trace_sha256": "137f6c46ee0b9ae95e6978b65fe979feafebb25bc4d0a41c602ef428896fee12"
+    },
+    {
+      "actor": "residual-101",
+      "cases": 214,
+      "replayed_candidates": 47243,
+      "independent_query_programs": 48,
+      "trace_sha256": "89446f4c75554a2e936d573026a6ab98ec25e954ba1547e0a7cb6438f5ad0376"
+    },
+    {
+      "actor": "uniform-202",
+      "cases": 214,
+      "replayed_candidates": 49017,
+      "independent_query_programs": 36,
+      "trace_sha256": "cd1efa59c6006afa874d5ed18b95561746c98cf98c1a57549fa80fdad781c58e"
+    },
+    {
+      "actor": "residual-202",
+      "cases": 214,
+      "replayed_candidates": 46236,
+      "independent_query_programs": 49,
+      "trace_sha256": "621a03f128c63ed99c9f8265cf42c0f01c8d2498427be2ca29aa5c6411de6e9e"
+    },
+    {
+      "actor": "uniform-303",
+      "cases": 214,
+      "replayed_candidates": 49017,
+      "independent_query_programs": 36,
+      "trace_sha256": "31829a6ccd8b4135d61c8faedd389d1dcca22a2de643eda7507e26d3e0e123ad"
+    },
+    {
+      "actor": "residual-303",
+      "cases": 214,
+      "replayed_candidates": 46097,
+      "independent_query_programs": 52,
+      "trace_sha256": "6d78eb59e0b598ef5a330d4f80feac366ccd514c01f0035642c57311cf7bf5c7"
+    }
+  ],
+  "scope": "Independent NumPy arithmetic replay of every native candidate, strict budget snapshots, first support match and selected independent query metrics. No new sampling or model load."
+}

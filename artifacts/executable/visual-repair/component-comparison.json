@@ -1,0 +1,23 @@
+{
+  "component_plan": "artifacts/executable/visual-repair/component-plan.json",
+  "component_run": "artifacts/executable/runs/20261124T160922381834Z",
+  "raw_buffer_baseline_run": "artifacts/executable/runs/20261124T155401712060Z",
+  "component_probes": "artifacts/executable/component-probes/20261124T160600274479Z/summary.json",
+  "scope": "Single selected specification. Same proposal budget and sampling sequence; added verified linked function and its documentation alter the prompt and compilation source. No weight-level or broad architecture claim.",
+  "arms": [
+    {
+      "arm": "raw-buffer repair",
+      "success": false,
+      "attempts": 8,
+      "generated_tokens": 16705,
+      "metrics": "artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/metrics.json"
+    },
+    {
+      "arm": "linked-primitive repair",
+      "success": false,
+      "attempts": 8,
+      "generated_tokens": 16559,
+      "metrics": "artifacts/executable/runs/20261124T160922381834Z/509-invented-visual/metrics.json"
+    }
+  ]
+}

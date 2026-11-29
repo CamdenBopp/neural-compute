@@ -1,0 +1,979 @@
+{
+  "retention": {
+    "complete": true,
+    "policies": [
+      {
+        "policy": "single-7101",
+        "families": [
+          {
+            "family": "echo",
+            "expected": 3,
+            "arms": {
+              "base": {
+                "completed": 3,
+                "success": 3
+              },
+              "adapted": {
+                "completed": 3,
+                "success": 3
+              }
+            },
+            "matched": 3,
+            "base_only_success": 0,
+            "adapted_only_success": 0
+          },
+          {
+            "family": "oscillator",
+            "expected": 3,
+            "arms": {
+              "base": {
+                "completed": 3,
+                "success": 2
+              },
+              "adapted": {
+                "completed": 3,
+                "success": 1
+              }
+            },
+            "matched": 3,
+            "base_only_success": 1,
+            "adapted_only_success": 0
+          },
+          {
+            "family": "dtmf",
+            "expected": 3,
+            "arms": {
+              "base": {
+                "completed": 3,
+                "success": 0
+              },
+              "adapted": {
+                "completed": 3,
+                "success": 0
+              }
+            },
+            "matched": 3,
+            "base_only_success": 0,
+            "adapted_only_success": 0
+          },
+          {
+            "family": "dtmf-reference",
+            "expected": 3,
+            "arms": {
+              "base": {
+                "completed": 3,
+                "success": 1
+              },
+              "adapted": {
+                "completed": 3,
+                "success": 0
+              }
+            },
+            "matched": 3,
+            "base_only_success": 1,
+            "adapted_only_success": 0
+          },
+          {
+            "family": "morse",
+            "expected": 3,
+            "arms": {
+              "base": {
+                "completed": 3,
+                "success": 0
+              },
+              "adapted": {
+                "completed": 3,
+                "success": 0
+              }
+            },
+            "matched": 3,
+            "base_only_success": 0,
+            "adapted_only_success": 0
+          },
+          {
+            "family": "invented-text",
+            "expected": 3,
+            "arms": {
+              "base": {
+                "completed": 3,
+                "success": 1
+              },
+              "adapted": {
+                "completed": 3,
+                "success": 1
+              }
+            },
+            "matched": 3,
+            "base_only_success": 1,
+            "adapted_only_success": 1
+          }
+        ],
+        "comparison_sha256": "8d3f15ec4832eaffb42cdfb8a92533299f71d33b9c88a69c7c085840920eb9a7",
+        "matched_request_checks": 18
+      },
+      {
+        "policy": "alternating-7101",
+        "families": [
+          {
+            "family": "echo",
+            "expected": 3,
+            "arms": {
+              "base": {
+                "completed": 3,
+                "success": 3
+              },
+              "adapted": {
+                "completed": 3,
+                "success": 2
+              }
+            },
+            "matched": 3,
+            "base_only_success": 1,
+            "adapted_only_success": 0
+          },
+          {
+            "family": "oscillator",
+            "expected": 3,
+            "arms": {
+              "base": {
+                "completed": 3,
+                "success": 2
+              },
+              "adapted": {
+                "completed": 3,
+                "success": 2
+              }
+            },
+            "matched": 3,
+            "base_only_success": 1,
+            "adapted_only_success": 1
+          },
+          {
+            "family": "dtmf",
+            "expected": 3,
+            "arms": {
+              "base": {
+                "completed": 3,
+                "success": 0
+              },
+              "adapted": {
+                "completed": 3,
+                "success": 0
+              }
+            },
+            "matched": 3,
+            "base_only_success": 0,
+            "adapted_only_success": 0
+          },
+          {
+            "family": "dtmf-reference",
+            "expected": 3,
+            "arms": {
+              "base": {
+                "completed": 3,
+                "success": 1
+              },
+              "adapted": {
+                "completed": 3,
+                "success": 0
+              }
+            },
+            "matched": 3,
+            "base_only_success": 1,
+            "adapted_only_success": 0
+          },
+          {
+            "family": "morse",
+            "expected": 3,
+            "arms": {
+              "base": {
+                "completed": 3,
+                "success": 0
+              },
+              "adapted": {
+                "completed": 3,
+                "success": 0
+              }
+            },
+            "matched": 3,
+            "base_only_success": 0,
+            "adapted_only_success": 0
+          },
+          {
+            "family": "invented-text",
+            "expected": 3,
+            "arms": {
+              "base": {
+                "completed": 3,
+                "success": 1
+              },
+              "adapted": {
+                "completed": 3,
+                "success": 1
+              }
+            },
+            "matched": 3,
+            "base_only_success": 1,
+            "adapted_only_success": 1
+          }
+        ],
+        "comparison_sha256": "1d69221105b56a4942fdb7413a3d3a7af0a39c78bb42e2be016265a5e7b3f1d1",
+        "matched_request_checks": 18
+      },
+      {
+        "policy": "single-7102",
+        "families": [
+          {
+            "family": "echo",
+            "expected": 3,
+            "arms": {
+              "base": {
+                "completed": 3,
+                "success": 3
+              },
+              "adapted": {
+                "completed": 3,
+                "success": 3
+              }
+            },
+            "matched": 3,
+            "base_only_success": 0,
+            "adapted_only_success": 0
+          },
+          {
+            "family": "oscillator",
+            "expected": 3,
+            "arms": {
+              "base": {
+                "completed": 3,
+                "success": 2
+              },
+              "adapted": {
+                "completed": 3,
+                "success": 0
+              }
+            },
+            "matched": 3,
+            "base_only_success": 2,
+            "adapted_only_success": 0
+          },
+          {
+            "family": "dtmf",
+            "expected": 3,
+            "arms": {
+              "base": {
+                "completed": 3,
+                "success": 0
+              },
+              "adapted": {
+                "completed": 3,
+                "success": 0
+              }
+            },
+            "matched": 3,
+            "base_only_success": 0,
+            "adapted_only_success": 0
+          },
+          {
+            "family": "dtmf-reference",
+            "expected": 3,
+            "arms": {
+              "base": {
+                "completed": 3,
+                "success": 1
+              },
+              "adapted": {
+                "completed": 3,
+                "success": 0
+              }
+            },
+            "matched": 3,
+            "base_only_success": 1,
+            "adapted_only_success": 0
+          },
+          {
+            "family": "morse",
+            "expected": 3,
+            "arms": {
+              "base": {
+                "completed": 3,
+                "success": 0
+              },
+              "adapted": {
+                "completed": 3,
+                "success": 0
+              }
+            },
+            "matched": 3,
+            "base_only_success": 0,
+            "adapted_only_success": 0
+          },
+          {
+            "family": "invented-text",
+            "expected": 3,
+            "arms": {
+              "base": {
+                "completed": 3,
+                "success": 1
+              },
+              "adapted": {
+                "completed": 3,
+                "success": 2
+              }
+            },
+            "matched": 3,
+            "base_only_success": 0,
+            "adapted_only_success": 1
+          }
+        ],
+        "comparison_sha256": "0841f11b1d47cb4fa30ce1c607be4b4687447b8071e65cfdc95c71d619443ba0",
+        "matched_request_checks": 18
+      },
+      {
+        "policy": "alternating-7102",
+        "families": [
+          {
+            "family": "echo",
+            "expected": 3,
+            "arms": {
+              "base": {
+                "completed": 3,
+                "success": 3
+              },
+              "adapted": {
+                "completed": 3,
+                "success": 3
+              }
+            },
+            "matched": 3,
+            "base_only_success": 0,
+            "adapted_only_success": 0
+          },
+          {
+            "family": "oscillator",
+            "expected": 3,
+            "arms": {
+              "base": {
+                "completed": 3,
+                "success": 2
+              },
+              "adapted": {
+                "completed": 3,
+                "success": 1
+              }
+            },
+            "matched": 3,
+            "base_only_success": 2,
+            "adapted_only_success": 1
+          },
+          {
+            "family": "dtmf",
+            "expected": 3,
+            "arms": {
+              "base": {
+                "completed": 3,
+                "success": 0
+              },
+              "adapted": {
+                "completed": 3,
+                "success": 0
+              }
+            },
+            "matched": 3,
+            "base_only_success": 0,
+            "adapted_only_success": 0
+          },
+          {
+            "family": "dtmf-reference",
+            "expected": 3,
+            "arms": {
+              "base": {
+                "completed": 3,
+                "success": 1
+              },
+              "adapted": {
+                "completed": 3,
+                "success": 0
+              }
+            },
+            "matched": 3,
+            "base_only_success": 1,
+            "adapted_only_success": 0
+          },
+          {
+            "family": "morse",
+            "expected": 3,
+            "arms": {
+              "base": {
+                "completed": 3,
+                "success": 0
+              },
+              "adapted": {
+                "completed": 3,
+                "success": 0
+              }
+            },
+            "matched": 3,
+            "base_only_success": 0,
+            "adapted_only_success": 0
+          },
+          {
+            "family": "invented-text",
+            "expected": 3,
+            "arms": {
+              "base": {
+                "completed": 3,
+                "success": 1
+              },
+              "adapted": {
+                "completed": 3,
+                "success": 3
+              }
+            },
+            "matched": 3,
+            "base_only_success": 0,
+            "adapted_only_success": 2
+          }
+        ],
+        "comparison_sha256": "24b3b9dffc4d9c36d6489c9df6a373ed69932d1b7a35f438a9f5438b62ab5cb4",
+        "matched_request_checks": 18
+      },
+      {
+        "policy": "aligned-7101",
+        "families": [
+          {
+            "family": "echo",
+            "expected": 3,
+            "arms": {
+              "base": {
+                "completed": 3,
+                "success": 3
+              },
+              "adapted": {
+                "completed": 3,
+                "success": 3
+              }
+            },
+            "matched": 3,
+            "base_only_success": 0,
+            "adapted_only_success": 0
+          },
+          {
+            "family": "oscillator",
+            "expected": 3,
+            "arms": {
+              "base": {
+                "completed": 3,
+                "success": 2
+              },
+              "adapted": {
+                "completed": 3,
+                "success": 1
+              }
+            },
+            "matched": 3,
+            "base_only_success": 2,
+            "adapted_only_success": 1
+          },
+          {
+            "family": "dtmf",
+            "expected": 3,
+            "arms": {
+              "base": {
+                "completed": 3,
+                "success": 0
+              },
+              "adapted": {
+                "completed": 3,
+                "success": 0
+              }
+            },
+            "matched": 3,
+            "base_only_success": 0,
+            "adapted_only_success": 0
+          },
+          {
+            "family": "dtmf-reference",
+            "expected": 3,
+            "arms": {
+              "base": {
+                "completed": 3,
+                "success": 1
+              },
+              "adapted": {
+                "completed": 3,
+                "success": 0
+              }
+            },
+            "matched": 3,
+            "base_only_success": 1,
+            "adapted_only_success": 0
+          },
+          {
+            "family": "morse",
+            "expected": 3,
+            "arms": {
+              "base": {
+                "completed": 3,
+                "success": 0
+              },
+              "adapted": {
+                "completed": 3,
+                "success": 0
+              }
+            },
+            "matched": 3,
+            "base_only_success": 0,
+            "adapted_only_success": 0
+          },
+          {
+            "family": "invented-text",
+            "expected": 3,
+            "arms": {
+              "base": {
+                "completed": 3,
+                "success": 1
+              },
+              "adapted": {
+                "completed": 3,
+                "success": 0
+              }
+            },
+            "matched": 3,
+            "base_only_success": 1,
+            "adapted_only_success": 0
+          }
+        ],
+        "comparison_sha256": "bd384bd94e97c64ee76ff3d1e75ef489fa80f8d49106d3453c2a6685d6335376",
+        "matched_request_checks": 18
+      },
+      {
+        "policy": "aligned-7102",
+        "families": [
+          {
+            "family": "echo",
+            "expected": 3,
+            "arms": {
+              "base": {
+                "completed": 3,
+                "success": 3
+              },
+              "adapted": {
+                "completed": 3,
+                "success": 3
+              }
+            },
+            "matched": 3,
+            "base_only_success": 0,
+            "adapted_only_success": 0
+          },
+          {
+            "family": "oscillator",
+            "expected": 3,
+            "arms": {
+              "base": {
+                "completed": 3,
+                "success": 2
+              },
+              "adapted": {
+                "completed": 3,
+                "success": 0
+              }
+            },
+            "matched": 3,
+            "base_only_success": 2,
+            "adapted_only_success": 0
+          },
+          {
+            "family": "dtmf",
+            "expected": 3,
+            "arms": {
+              "base": {
+                "completed": 3,
+                "success": 0
+              },
+              "adapted": {
+                "completed": 3,
+                "success": 0
+              }
+            },
+            "matched": 3,
+            "base_only_success": 0,
+            "adapted_only_success": 0
+          },
+          {
+            "family": "dtmf-reference",
+            "expected": 3,
+            "arms": {
+              "base": {
+                "completed": 3,
+                "success": 1
+              },
+              "adapted": {
+                "completed": 3,
+                "success": 0
+              }
+            },
+            "matched": 3,
+            "base_only_success": 1,
+            "adapted_only_success": 0
+          },
+          {
+            "family": "morse",
+            "expected": 3,
+            "arms": {
+              "base": {
+                "completed": 3,
+                "success": 0
+              },
+              "adapted": {
+                "completed": 3,
+                "success": 0
+              }
+            },
+            "matched": 3,
+            "base_only_success": 0,
+            "adapted_only_success": 0
+          },
+          {
+            "family": "invented-text",
+            "expected": 3,
+            "arms": {
+              "base": {
+                "completed": 3,
+                "success": 1
+              },
+              "adapted": {
+                "completed": 3,
+                "success": 2
+              }
+            },
+            "matched": 3,
+            "base_only_success": 0,
+            "adapted_only_success": 1
+          }
+        ],
+        "comparison_sha256": "0841f11b1d47cb4fa30ce1c607be4b4687447b8071e65cfdc95c71d619443ba0",
+        "matched_request_checks": 18
+      }
+    ],
+    "frozen_baseline_counted_once": {
+      "echo": {
+        "completed": 3,
+        "success": 3
+      },
+      "oscillator": {
+        "completed": 3,
+        "success": 2
+      },
+      "dtmf": {
+        "completed": 3,
+        "success": 0
+      },
+      "dtmf-reference": {
+        "completed": 3,
+        "success": 1
+      },
+      "morse": {
+        "completed": 3,
+        "success": 0
+      },
+      "invented-text": {
+        "completed": 3,
+        "success": 1
+      }
+    },
+    "registered_plan_sha256": "bc73aef4d88220118fd6ba1f01d10049614ed9b9e8b52c1f31800c4d4282a02e",
+    "scope": "Selected historical retention diagnostic, three stochastic proposals per fixed family. Shared baseline requests/outcomes are not independent replications across adapters. Base-only successes flag possible interference; base failures cannot be labeled forgotten. No long-term accumulation or population forgetting-rate claim."
+  },
+  "morse": {
+    "complete": true,
+    "rows": [
+      {
+        "actor": "base",
+        "condition": "execution-feedback",
+        "inherited_first_pass": false,
+        "success_by_total_three_queries": false,
+        "new_queries": 2,
+        "inherited_tokens": 3208,
+        "new_tokens": 3099,
+        "total_path_tokens": 6307,
+        "stress_audited": 0,
+        "stress_passed": 0,
+        "stress_total": 0,
+        "metrics_sha256": "109835de331b807338c382c3394313c38a2af2a965b28dc975ed7262338fa6dc"
+      },
+      {
+        "actor": "base",
+        "condition": "independent-restarts",
+        "inherited_first_pass": false,
+        "success_by_total_three_queries": false,
+        "new_queries": 2,
+        "inherited_tokens": 3208,
+        "new_tokens": 1694,
+        "total_path_tokens": 4902,
+        "stress_audited": 0,
+        "stress_passed": 0,
+        "stress_total": 0,
+        "metrics_sha256": "b15197e19c35cf5b99c87e66bdfb80d10fc5900a83b40cc8880af7d2d476531e"
+      },
+      {
+        "actor": "single-7101",
+        "condition": "execution-feedback",
+        "inherited_first_pass": false,
+        "success_by_total_three_queries": false,
+        "new_queries": 2,
+        "inherited_tokens": 3600,
+        "new_tokens": 7200,
+        "total_path_tokens": 10800,
+        "stress_audited": 0,
+        "stress_passed": 0,
+        "stress_total": 0,
+        "metrics_sha256": "bd5b691e08e5852f973de61c5016fb2bfdd29d8b46352c61a075f5819117062d"
+      },
+      {
+        "actor": "single-7101",
+        "condition": "independent-restarts",
+        "inherited_first_pass": false,
+        "success_by_total_three_queries": false,
+        "new_queries": 2,
+        "inherited_tokens": 3600,
+        "new_tokens": 3975,
+        "total_path_tokens": 7575,
+        "stress_audited": 0,
+        "stress_passed": 0,
+        "stress_total": 0,
+        "metrics_sha256": "e24ed56bb6b12d3904b633f70146afaa87702c716b83256f4d8bd540b72adc2a"
+      },
+      {
+        "actor": "alternating-7101",
+        "condition": "execution-feedback",
+        "inherited_first_pass": false,
+        "success_by_total_three_queries": false,
+        "new_queries": 2,
+        "inherited_tokens": 3600,
+        "new_tokens": 7200,
+        "total_path_tokens": 10800,
+        "stress_audited": 0,
+        "stress_passed": 0,
+        "stress_total": 0,
+        "metrics_sha256": "d01ebb878a87315415d4f016956e994bd2b4c7e423a870df81abfb67a024818f"
+      },
+      {
+        "actor": "alternating-7101",
+        "condition": "independent-restarts",
+        "inherited_first_pass": false,
+        "success_by_total_three_queries": false,
+        "new_queries": 2,
+        "inherited_tokens": 3600,
+        "new_tokens": 4151,
+        "total_path_tokens": 7751,
+        "stress_audited": 0,
+        "stress_passed": 0,
+        "stress_total": 0,
+        "metrics_sha256": "c7f0c3ba157eb6d736e85d8de72950e704d888a622095302de66c266808f99e4"
+      },
+      {
+        "actor": "single-7102",
+        "condition": "execution-feedback",
+        "inherited_first_pass": false,
+        "success_by_total_three_queries": false,
+        "new_queries": 2,
+        "inherited_tokens": 283,
+        "new_tokens": 561,
+        "total_path_tokens": 844,
+        "stress_audited": 0,
+        "stress_passed": 0,
+        "stress_total": 0,
+        "metrics_sha256": "f8b4e7ea849a10f1c2032212885255b4dde142f0874ecd97ec2019125acf936b"
+      },
+      {
+        "actor": "single-7102",
+        "condition": "independent-restarts",
+        "inherited_first_pass": false,
+        "success_by_total_three_queries": false,
+        "new_queries": 2,
+        "inherited_tokens": 283,
+        "new_tokens": 717,
+        "total_path_tokens": 1000,
+        "stress_audited": 0,
+        "stress_passed": 0,
+        "stress_total": 0,
+        "metrics_sha256": "1045cf841832d9f40432aa4d70d3cfdd61e5bb661f40654d56c9c7e01430af6a"
+      },
+      {
+        "actor": "alternating-7102",
+        "condition": "execution-feedback",
+        "inherited_first_pass": false,
+        "success_by_total_three_queries": false,
+        "new_queries": 2,
+        "inherited_tokens": 362,
+        "new_tokens": 3935,
+        "total_path_tokens": 4297,
+        "stress_audited": 0,
+        "stress_passed": 0,
+        "stress_total": 0,
+        "metrics_sha256": "99e99207cf8b4141c26d15ec0ac07cd14c5b50be70e0fd24899a6f6dc00ff49e"
+      },
+      {
+        "actor": "alternating-7102",
+        "condition": "independent-restarts",
+        "inherited_first_pass": false,
+        "success_by_total_three_queries": false,
+        "new_queries": 2,
+        "inherited_tokens": 362,
+        "new_tokens": 4366,
+        "total_path_tokens": 4728,
+        "stress_audited": 0,
+        "stress_passed": 0,
+        "stress_total": 0,
+        "metrics_sha256": "38e6031931ea6cc6e6c4230a2fd366d6fc180f15f6df5441359c6710582b58b0"
+      },
+      {
+        "actor": "aligned-7101",
+        "condition": "execution-feedback",
+        "inherited_first_pass": false,
+        "success_by_total_three_queries": false,
+        "new_queries": 2,
+        "inherited_tokens": 3600,
+        "new_tokens": 7200,
+        "total_path_tokens": 10800,
+        "stress_audited": 0,
+        "stress_passed": 0,
+        "stress_total": 0,
+        "metrics_sha256": "343228d25ca48f7f53a40a975c381b96d19d38d25bf15ac54f7d153545005a4b"
+      },
+      {
+        "actor": "aligned-7101",
+        "condition": "independent-restarts",
+        "inherited_first_pass": false,
+        "success_by_total_three_queries": false,
+        "new_queries": 2,
+        "inherited_tokens": 3600,
+        "new_tokens": 7200,
+        "total_path_tokens": 10800,
+        "stress_audited": 0,
+        "stress_passed": 0,
+        "stress_total": 0,
+        "metrics_sha256": "c6ddf1cd18e4b786f92f5c235d7163f412849700372b0542144cc7fd3eed5c0e"
+      },
+      {
+        "actor": "aligned-7102",
+        "condition": "execution-feedback",
+        "inherited_first_pass": false,
+        "success_by_total_three_queries": false,
+        "new_queries": 2,
+        "inherited_tokens": 379,
+        "new_tokens": 1937,
+        "total_path_tokens": 2316,
+        "stress_audited": 0,
+        "stress_passed": 0,
+        "stress_total": 0,
+        "metrics_sha256": "ce0504ed6ee5c21e6aea34724ae1a52224672425de12ce3b5d9c44dd5bf2adc2"
+      },
+      {
+        "actor": "aligned-7102",
+        "condition": "independent-restarts",
+        "inherited_first_pass": false,
+        "success_by_total_three_queries": false,
+        "new_queries": 2,
+        "inherited_tokens": 379,
+        "new_tokens": 7200,
+        "total_path_tokens": 7579,
+        "stress_audited": 0,
+        "stress_passed": 0,
+        "stress_total": 0,
+        "metrics_sha256": "d38cba99a7e7a76e25eaf4f1ce2844f54ab3656b70acd29c7a7c83472a0a88fd"
+      }
+    ],
+    "checks": [
+      {
+        "condition": "base-execution-feedback",
+        "registered_actor_sampler_and_public_request": true,
+        "identical_acceptance_manifest": true,
+        "no_feedback_in_restart": false
+      },
+      {
+        "condition": "base-independent-restarts",
+        "registered_actor_sampler_and_public_request": true,
+        "identical_acceptance_manifest": true,
+        "no_feedback_in_restart": true
+      },
+      {
+        "condition": "single-7101-execution-feedback",
+        "registered_actor_sampler_and_public_request": true,
+        "identical_acceptance_manifest": true,
+        "no_feedback_in_restart": false
+      },
+      {
+        "condition": "single-7101-independent-restarts",
+        "registered_actor_sampler_and_public_request": true,
+        "identical_acceptance_manifest": true,
+        "no_feedback_in_restart": true
+      },
+      {
+        "condition": "alternating-7101-execution-feedback",
+        "registered_actor_sampler_and_public_request": true,
+        "identical_acceptance_manifest": true,
+        "no_feedback_in_restart": false
+      },
+      {
+        "condition": "alternating-7101-independent-restarts",
+        "registered_actor_sampler_and_public_request": true,
+        "identical_acceptance_manifest": true,
+        "no_feedback_in_restart": true
+      },
+      {
+        "condition": "single-7102-execution-feedback",
+        "registered_actor_sampler_and_public_request": true,
+        "identical_acceptance_manifest": true,
+        "no_feedback_in_restart": false
+      },
+      {
+        "condition": "single-7102-independent-restarts",
+        "registered_actor_sampler_and_public_request": true,
+        "identical_acceptance_manifest": true,
+        "no_feedback_in_restart": true
+      },
+      {
+        "condition": "alternating-7102-execution-feedback",
+        "registered_actor_sampler_and_public_request": true,
+        "identical_acceptance_manifest": true,
+        "no_feedback_in_restart": false
+      },
+      {
+        "condition": "alternating-7102-independent-restarts",
+        "registered_actor_sampler_and_public_request": true,
+        "identical_acceptance_manifest": true,
+        "no_feedback_in_restart": true
+      },
+      {
+        "condition": "aligned-7101-execution-feedback",
+        "registered_actor_sampler_and_public_request": true,
+        "identical_acceptance_manifest": true,
+        "no_feedback_in_restart": false
+      },
+      {
+        "condition": "aligned-7101-independent-restarts",
+        "registered_actor_sampler_and_public_request": true,
+        "identical_acceptance_manifest": true,
+        "no_feedback_in_restart": true
+      },
+      {
+        "condition": "aligned-7102-execution-feedback",
+        "registered_actor_sampler_and_public_request": true,
+        "identical_acceptance_manifest": true,
+        "no_feedback_in_restart": false
+      },
+      {
+        "condition": "aligned-7102-independent-restarts",
+        "registered_actor_sampler_and_public_request": true,
+        "identical_acceptance_manifest": true,
+        "no_feedback_in_restart": true
+      }
+    ],
+    "scope": "At most three total proposals along each path including the inherited failed parent. Reused known task and seven policies, not seven independent algorithms. Feedback and restart arms differ in failed-source context and input budget as well as feedback; a gain would support this repair policy, not isolate numerical feedback alone.",
+    "primary_endpoint": "Accepted within the inherited greedy proposal plus at most two additional queries. First new query is not original pass-at-one. Stress is separate, post-generation, with no repair feedback."
+  },
+  "scope": "Complete registered cohorts; historical baselines reused once. No extra model sampling or training in aggregation."
+}

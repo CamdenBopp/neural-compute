@@ -1,0 +1,22 @@
+{
+  "registered_utc": "2026-11-24T17:03:13.760483+00:00",
+  "hypothesis": "Precise acquired-operation preconditions, and earlier compiler diagnostics for constant violations, improve the repair loop compared with low-level timestamp errors.",
+  "task_seed": 617,
+  "generation_seed": 2701,
+  "attempts": 3,
+  "preset": "v0.1",
+  "model_manifest": "artifacts/executable/model-qwen3-4b.json",
+  "arms": [
+    "documented",
+    "checked"
+  ],
+  "component": "artifacts/executable/components/ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce",
+  "constraints": [
+    "Initial prompts are identical between arms; only compiler diagnostic attributes differ.",
+    "Function implementations, devices, task specification, messages, model/sampler and reward verifier remain unchanged.",
+    "Checks diagnose compiler-evaluable conditions only; they do not add runtime checks or prove all calls valid.",
+    "The earlier pulse condition lacked complete parameter-domain documentation and remains preserved.",
+    "This is a selected-failure interface repair study, not fresh generalization. Stop at first dev success; sealed evaluation once."
+  ],
+  "technical_source": "https://clang.llvm.org/docs/AttributeReference.html#diagnose-if"
+}

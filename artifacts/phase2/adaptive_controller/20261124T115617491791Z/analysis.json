@@ -1,0 +1,1194 @@
+{
+  "source_metrics": "metrics.json",
+  "benchmark_audit": "../controller_benchmark_audit/20261124T115321359925Z/metrics.json",
+  "groups": {
+    "chain/recurrent": {
+      "iid": {
+        "learned_stop": {
+          "per_seed_successes": [
+            31,
+            31,
+            26
+          ],
+          "tasks_per_seed": 52,
+          "pooled_successes": 88,
+          "pooled_tasks": 156,
+          "mean_success_fraction": 0.5641025641025641
+        },
+        "no_revision": {
+          "per_seed_successes": [
+            30,
+            32,
+            26
+          ],
+          "tasks_per_seed": 52,
+          "pooled_successes": 88,
+          "pooled_tasks": 156,
+          "mean_success_fraction": 0.5641025641025641
+        },
+        "reset_memory": {
+          "per_seed_successes": [
+            18,
+            17,
+            19
+          ],
+          "tasks_per_seed": 52,
+          "pooled_successes": 54,
+          "pooled_tasks": 156,
+          "mean_success_fraction": 0.3461538461538462
+        },
+        "oracle_stop": {
+          "per_seed_successes": [
+            32,
+            32,
+            28
+          ],
+          "tasks_per_seed": 52,
+          "pooled_successes": 92,
+          "pooled_tasks": 156,
+          "mean_success_fraction": 0.5897435897435898
+        },
+        "supplied_length": {
+          "per_seed_successes": [
+            30,
+            33,
+            28
+          ],
+          "tasks_per_seed": 52,
+          "pooled_successes": 91,
+          "pooled_tasks": 156,
+          "mean_success_fraction": 0.5833333333333334
+        }
+      },
+      "combinations": {
+        "learned_stop": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 32,
+          "pooled_successes": 0,
+          "pooled_tasks": 96,
+          "mean_success_fraction": 0.0
+        },
+        "no_revision": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 32,
+          "pooled_successes": 0,
+          "pooled_tasks": 96,
+          "mean_success_fraction": 0.0
+        },
+        "reset_memory": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 32,
+          "pooled_successes": 0,
+          "pooled_tasks": 96,
+          "mean_success_fraction": 0.0
+        },
+        "oracle_stop": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 32,
+          "pooled_successes": 0,
+          "pooled_tasks": 96,
+          "mean_success_fraction": 0.0
+        },
+        "supplied_length": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 32,
+          "pooled_successes": 0,
+          "pooled_tasks": 96,
+          "mean_success_fraction": 0.0
+        }
+      },
+      "balanced": {
+        "learned_stop": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 14,
+          "pooled_successes": 0,
+          "pooled_tasks": 42,
+          "mean_success_fraction": 0.0
+        },
+        "no_revision": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 14,
+          "pooled_successes": 0,
+          "pooled_tasks": 42,
+          "mean_success_fraction": 0.0
+        },
+        "reset_memory": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 14,
+          "pooled_successes": 0,
+          "pooled_tasks": 42,
+          "mean_success_fraction": 0.0
+        },
+        "oracle_stop": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 14,
+          "pooled_successes": 0,
+          "pooled_tasks": 42,
+          "mean_success_fraction": 0.0
+        },
+        "supplied_length": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 14,
+          "pooled_successes": 0,
+          "pooled_tasks": 42,
+          "mean_success_fraction": 0.0
+        }
+      },
+      "long_4": {
+        "learned_stop": {
+          "per_seed_successes": [
+            1,
+            0,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 1,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.020833333333333332
+        },
+        "no_revision": {
+          "per_seed_successes": [
+            1,
+            0,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 1,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.020833333333333332
+        },
+        "reset_memory": {
+          "per_seed_successes": [
+            1,
+            0,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 1,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.020833333333333332
+        },
+        "oracle_stop": {
+          "per_seed_successes": [
+            1,
+            0,
+            1
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 2,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.041666666666666664
+        },
+        "supplied_length": {
+          "per_seed_successes": [
+            1,
+            0,
+            1
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 2,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.041666666666666664
+        }
+      },
+      "long_6": {
+        "learned_stop": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 0,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.0
+        },
+        "no_revision": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 0,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.0
+        },
+        "reset_memory": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 0,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.0
+        },
+        "oracle_stop": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 0,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.0
+        },
+        "supplied_length": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 0,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.0
+        }
+      }
+    },
+    "chain/state_only": {
+      "iid": {
+        "learned_stop": {
+          "per_seed_successes": [
+            28,
+            30,
+            24
+          ],
+          "tasks_per_seed": 52,
+          "pooled_successes": 82,
+          "pooled_tasks": 156,
+          "mean_success_fraction": 0.5256410256410257
+        },
+        "no_revision": {
+          "per_seed_successes": [
+            27,
+            28,
+            23
+          ],
+          "tasks_per_seed": 52,
+          "pooled_successes": 78,
+          "pooled_tasks": 156,
+          "mean_success_fraction": 0.5
+        },
+        "reset_memory": {
+          "per_seed_successes": [
+            28,
+            30,
+            24
+          ],
+          "tasks_per_seed": 52,
+          "pooled_successes": 82,
+          "pooled_tasks": 156,
+          "mean_success_fraction": 0.5256410256410257
+        },
+        "oracle_stop": {
+          "per_seed_successes": [
+            29,
+            31,
+            26
+          ],
+          "tasks_per_seed": 52,
+          "pooled_successes": 86,
+          "pooled_tasks": 156,
+          "mean_success_fraction": 0.5512820512820512
+        },
+        "supplied_length": {
+          "per_seed_successes": [
+            28,
+            29,
+            25
+          ],
+          "tasks_per_seed": 52,
+          "pooled_successes": 82,
+          "pooled_tasks": 156,
+          "mean_success_fraction": 0.5256410256410257
+        }
+      },
+      "combinations": {
+        "learned_stop": {
+          "per_seed_successes": [
+            0,
+            1,
+            0
+          ],
+          "tasks_per_seed": 32,
+          "pooled_successes": 1,
+          "pooled_tasks": 96,
+          "mean_success_fraction": 0.010416666666666666
+        },
+        "no_revision": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 32,
+          "pooled_successes": 0,
+          "pooled_tasks": 96,
+          "mean_success_fraction": 0.0
+        },
+        "reset_memory": {
+          "per_seed_successes": [
+            0,
+            1,
+            0
+          ],
+          "tasks_per_seed": 32,
+          "pooled_successes": 1,
+          "pooled_tasks": 96,
+          "mean_success_fraction": 0.010416666666666666
+        },
+        "oracle_stop": {
+          "per_seed_successes": [
+            0,
+            1,
+            0
+          ],
+          "tasks_per_seed": 32,
+          "pooled_successes": 1,
+          "pooled_tasks": 96,
+          "mean_success_fraction": 0.010416666666666666
+        },
+        "supplied_length": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 32,
+          "pooled_successes": 0,
+          "pooled_tasks": 96,
+          "mean_success_fraction": 0.0
+        }
+      },
+      "balanced": {
+        "learned_stop": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 14,
+          "pooled_successes": 0,
+          "pooled_tasks": 42,
+          "mean_success_fraction": 0.0
+        },
+        "no_revision": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 14,
+          "pooled_successes": 0,
+          "pooled_tasks": 42,
+          "mean_success_fraction": 0.0
+        },
+        "reset_memory": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 14,
+          "pooled_successes": 0,
+          "pooled_tasks": 42,
+          "mean_success_fraction": 0.0
+        },
+        "oracle_stop": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 14,
+          "pooled_successes": 0,
+          "pooled_tasks": 42,
+          "mean_success_fraction": 0.0
+        },
+        "supplied_length": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 14,
+          "pooled_successes": 0,
+          "pooled_tasks": 42,
+          "mean_success_fraction": 0.0
+        }
+      },
+      "long_4": {
+        "learned_stop": {
+          "per_seed_successes": [
+            1,
+            2,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 3,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.0625
+        },
+        "no_revision": {
+          "per_seed_successes": [
+            1,
+            1,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 2,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.041666666666666664
+        },
+        "reset_memory": {
+          "per_seed_successes": [
+            1,
+            2,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 3,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.0625
+        },
+        "oracle_stop": {
+          "per_seed_successes": [
+            2,
+            2,
+            1
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 5,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.10416666666666667
+        },
+        "supplied_length": {
+          "per_seed_successes": [
+            1,
+            1,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 2,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.041666666666666664
+        }
+      },
+      "long_6": {
+        "learned_stop": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 0,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.0
+        },
+        "no_revision": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 0,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.0
+        },
+        "reset_memory": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 0,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.0
+        },
+        "oracle_stop": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 0,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.0
+        },
+        "supplied_length": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 0,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.0
+        }
+      }
+    },
+    "free/recurrent": {
+      "iid": {
+        "learned_stop": {
+          "per_seed_successes": [
+            42,
+            39,
+            34
+          ],
+          "tasks_per_seed": 110,
+          "pooled_successes": 115,
+          "pooled_tasks": 330,
+          "mean_success_fraction": 0.34848484848484845
+        },
+        "no_revision": {
+          "per_seed_successes": [
+            42,
+            38,
+            36
+          ],
+          "tasks_per_seed": 110,
+          "pooled_successes": 116,
+          "pooled_tasks": 330,
+          "mean_success_fraction": 0.35151515151515156
+        },
+        "reset_memory": {
+          "per_seed_successes": [
+            18,
+            12,
+            23
+          ],
+          "tasks_per_seed": 110,
+          "pooled_successes": 53,
+          "pooled_tasks": 330,
+          "mean_success_fraction": 0.1606060606060606
+        },
+        "oracle_stop": {
+          "per_seed_successes": [
+            44,
+            41,
+            36
+          ],
+          "tasks_per_seed": 110,
+          "pooled_successes": 121,
+          "pooled_tasks": 330,
+          "mean_success_fraction": 0.3666666666666667
+        },
+        "supplied_length": {
+          "per_seed_successes": [
+            42,
+            40,
+            38
+          ],
+          "tasks_per_seed": 110,
+          "pooled_successes": 120,
+          "pooled_tasks": 330,
+          "mean_success_fraction": 0.3636363636363636
+        }
+      },
+      "combinations": {
+        "learned_stop": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 58,
+          "pooled_successes": 0,
+          "pooled_tasks": 174,
+          "mean_success_fraction": 0.0
+        },
+        "no_revision": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 58,
+          "pooled_successes": 0,
+          "pooled_tasks": 174,
+          "mean_success_fraction": 0.0
+        },
+        "reset_memory": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 58,
+          "pooled_successes": 0,
+          "pooled_tasks": 174,
+          "mean_success_fraction": 0.0
+        },
+        "oracle_stop": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 58,
+          "pooled_successes": 0,
+          "pooled_tasks": 174,
+          "mean_success_fraction": 0.0
+        },
+        "supplied_length": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 58,
+          "pooled_successes": 0,
+          "pooled_tasks": 174,
+          "mean_success_fraction": 0.0
+        }
+      },
+      "balanced": {
+        "learned_stop": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 14,
+          "pooled_successes": 0,
+          "pooled_tasks": 42,
+          "mean_success_fraction": 0.0
+        },
+        "no_revision": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 14,
+          "pooled_successes": 0,
+          "pooled_tasks": 42,
+          "mean_success_fraction": 0.0
+        },
+        "reset_memory": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 14,
+          "pooled_successes": 0,
+          "pooled_tasks": 42,
+          "mean_success_fraction": 0.0
+        },
+        "oracle_stop": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 14,
+          "pooled_successes": 0,
+          "pooled_tasks": 42,
+          "mean_success_fraction": 0.0
+        },
+        "supplied_length": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 14,
+          "pooled_successes": 0,
+          "pooled_tasks": 42,
+          "mean_success_fraction": 0.0
+        }
+      },
+      "long_4": {
+        "learned_stop": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 0,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.0
+        },
+        "no_revision": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 0,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.0
+        },
+        "reset_memory": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 0,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.0
+        },
+        "oracle_stop": {
+          "per_seed_successes": [
+            0,
+            1,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 1,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.020833333333333332
+        },
+        "supplied_length": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 0,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.0
+        }
+      },
+      "long_6": {
+        "learned_stop": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 0,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.0
+        },
+        "no_revision": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 0,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.0
+        },
+        "reset_memory": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 0,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.0
+        },
+        "oracle_stop": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 0,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.0
+        },
+        "supplied_length": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 0,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.0
+        }
+      }
+    },
+    "free/state_only": {
+      "iid": {
+        "learned_stop": {
+          "per_seed_successes": [
+            32,
+            36,
+            37
+          ],
+          "tasks_per_seed": 110,
+          "pooled_successes": 105,
+          "pooled_tasks": 330,
+          "mean_success_fraction": 0.3181818181818182
+        },
+        "no_revision": {
+          "per_seed_successes": [
+            31,
+            36,
+            36
+          ],
+          "tasks_per_seed": 110,
+          "pooled_successes": 103,
+          "pooled_tasks": 330,
+          "mean_success_fraction": 0.31212121212121213
+        },
+        "reset_memory": {
+          "per_seed_successes": [
+            32,
+            36,
+            37
+          ],
+          "tasks_per_seed": 110,
+          "pooled_successes": 105,
+          "pooled_tasks": 330,
+          "mean_success_fraction": 0.3181818181818182
+        },
+        "oracle_stop": {
+          "per_seed_successes": [
+            36,
+            39,
+            39
+          ],
+          "tasks_per_seed": 110,
+          "pooled_successes": 114,
+          "pooled_tasks": 330,
+          "mean_success_fraction": 0.34545454545454546
+        },
+        "supplied_length": {
+          "per_seed_successes": [
+            33,
+            38,
+            38
+          ],
+          "tasks_per_seed": 110,
+          "pooled_successes": 109,
+          "pooled_tasks": 330,
+          "mean_success_fraction": 0.3303030303030303
+        }
+      },
+      "combinations": {
+        "learned_stop": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 58,
+          "pooled_successes": 0,
+          "pooled_tasks": 174,
+          "mean_success_fraction": 0.0
+        },
+        "no_revision": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 58,
+          "pooled_successes": 0,
+          "pooled_tasks": 174,
+          "mean_success_fraction": 0.0
+        },
+        "reset_memory": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 58,
+          "pooled_successes": 0,
+          "pooled_tasks": 174,
+          "mean_success_fraction": 0.0
+        },
+        "oracle_stop": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 58,
+          "pooled_successes": 0,
+          "pooled_tasks": 174,
+          "mean_success_fraction": 0.0
+        },
+        "supplied_length": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 58,
+          "pooled_successes": 0,
+          "pooled_tasks": 174,
+          "mean_success_fraction": 0.0
+        }
+      },
+      "balanced": {
+        "learned_stop": {
+          "per_seed_successes": [
+            0,
+            0,
+            1
+          ],
+          "tasks_per_seed": 14,
+          "pooled_successes": 1,
+          "pooled_tasks": 42,
+          "mean_success_fraction": 0.023809523809523808
+        },
+        "no_revision": {
+          "per_seed_successes": [
+            0,
+            0,
+            1
+          ],
+          "tasks_per_seed": 14,
+          "pooled_successes": 1,
+          "pooled_tasks": 42,
+          "mean_success_fraction": 0.023809523809523808
+        },
+        "reset_memory": {
+          "per_seed_successes": [
+            0,
+            0,
+            1
+          ],
+          "tasks_per_seed": 14,
+          "pooled_successes": 1,
+          "pooled_tasks": 42,
+          "mean_success_fraction": 0.023809523809523808
+        },
+        "oracle_stop": {
+          "per_seed_successes": [
+            0,
+            0,
+            1
+          ],
+          "tasks_per_seed": 14,
+          "pooled_successes": 1,
+          "pooled_tasks": 42,
+          "mean_success_fraction": 0.023809523809523808
+        },
+        "supplied_length": {
+          "per_seed_successes": [
+            0,
+            0,
+            1
+          ],
+          "tasks_per_seed": 14,
+          "pooled_successes": 1,
+          "pooled_tasks": 42,
+          "mean_success_fraction": 0.023809523809523808
+        }
+      },
+      "long_4": {
+        "learned_stop": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 0,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.0
+        },
+        "no_revision": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 0,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.0
+        },
+        "reset_memory": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 0,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.0
+        },
+        "oracle_stop": {
+          "per_seed_successes": [
+            1,
+            0,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 1,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.020833333333333332
+        },
+        "supplied_length": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 0,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.0
+        }
+      },
+      "long_6": {
+        "learned_stop": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 0,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.0
+        },
+        "no_revision": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 0,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.0
+        },
+        "reset_memory": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 0,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.0
+        },
+        "oracle_stop": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 0,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.0
+        },
+        "supplied_length": {
+          "per_seed_successes": [
+            0,
+            0,
+            0
+          ],
+          "tasks_per_seed": 16,
+          "pooled_successes": 0,
+          "pooled_tasks": 48,
+          "mean_success_fraction": 0.0
+        }
+      }
+    }
+  },
+  "semantic_strata": {
+    "chain/recurrent/shortcut_available": {
+      "successes": 0,
+      "cases_across_seeds": 15
+    },
+    "chain/recurrent/no_bounded_training_grammar_shortcut": {
+      "successes": 0,
+      "cases_across_seeds": 27
+    },
+    "chain/state_only/shortcut_available": {
+      "successes": 0,
+      "cases_across_seeds": 15
+    },
+    "chain/state_only/no_bounded_training_grammar_shortcut": {
+      "successes": 0,
+      "cases_across_seeds": 27
+    },
+    "free/recurrent/shortcut_available": {
+      "successes": 0,
+      "cases_across_seeds": 15
+    },
+    "free/recurrent/no_bounded_training_grammar_shortcut": {
+      "successes": 0,
+      "cases_across_seeds": 27
+    },
+    "free/state_only/shortcut_available": {
+      "successes": 1,
+      "cases_across_seeds": 15
+    },
+    "free/state_only/no_bounded_training_grammar_shortcut": {
+      "successes": 0,
+      "cases_across_seeds": 27
+    }
+  },
+  "notes": [
+    "Three training seeds; task totals across seeds are repeated program families with new coordinates, not independent architectures",
+    "Chain operand accuracies stored as zero have zero applicable labels; interpret as not measured",
+    "Different topology training catalogs prevent a causal free-versus-chain architecture claim",
+    "Inference ablations use the same trained checkpoint, not retrained models"
+  ]
+}

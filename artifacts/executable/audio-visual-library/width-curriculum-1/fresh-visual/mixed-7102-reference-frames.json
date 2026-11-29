@@ -1,0 +1,219 @@
+[
+  {
+    "seed": 221000,
+    "accepted": false,
+    "checks": [
+      {
+        "message": "BBAC",
+        "strict": false,
+        "first_difference": {
+          "frame": 22,
+          "kind": "time",
+          "expected_ms": 1038,
+          "actual_ms": 1106
+        }
+      },
+      {
+        "message": "ACDDCDACBCDBBCDBADDCDDCCBCABDBBCBDCAD",
+        "strict": false,
+        "first_difference": {
+          "frame": 6,
+          "kind": "time",
+          "expected_ms": 246,
+          "actual_ms": 314
+        }
+      }
+    ]
+  },
+  {
+    "seed": 221001,
+    "accepted": false,
+    "checks": []
+  },
+  {
+    "seed": 221002,
+    "accepted": true,
+    "checks": [
+      {
+        "message": "BDDD",
+        "strict": true,
+        "first_difference": null
+      },
+      {
+        "message": "CBDACBBBDACCCBADBDBABDAACCCDBCDBAACAB",
+        "strict": true,
+        "first_difference": null
+      },
+      {
+        "message": "B",
+        "strict": true,
+        "first_difference": null
+      },
+      {
+        "message": "DA",
+        "strict": true,
+        "first_difference": null
+      },
+      {
+        "message": "ACBCCBBBA",
+        "strict": true,
+        "first_difference": null
+      },
+      {
+        "message": "DAACADABAACBAADAB",
+        "strict": true,
+        "first_difference": null
+      }
+    ]
+  },
+  {
+    "seed": 221011,
+    "accepted": false,
+    "checks": [
+      {
+        "message": "ABCC",
+        "strict": false,
+        "first_difference": {
+          "frame": 8,
+          "kind": "time",
+          "expected_ms": 382,
+          "actual_ms": 328
+        }
+      },
+      {
+        "message": "CDCABCBCCBBBADDACABCBBCCDCCABADCBADDBDB",
+        "strict": false,
+        "first_difference": {
+          "frame": 32,
+          "kind": "time",
+          "expected_ms": 1528,
+          "actual_ms": 1474
+        }
+      }
+    ]
+  },
+  {
+    "seed": 222000,
+    "accepted": true,
+    "checks": [
+      {
+        "message": "BDCA",
+        "strict": true,
+        "first_difference": null
+      },
+      {
+        "message": "BABABDCDADCDADCBBADACBCAADBA",
+        "strict": true,
+        "first_difference": null
+      },
+      {
+        "message": "D",
+        "strict": true,
+        "first_difference": null
+      },
+      {
+        "message": "CB",
+        "strict": true,
+        "first_difference": null
+      },
+      {
+        "message": "BBBBCACDD",
+        "strict": true,
+        "first_difference": null
+      },
+      {
+        "message": "BBBCCDDCCBCBBDDAD",
+        "strict": true,
+        "first_difference": null
+      }
+    ]
+  },
+  {
+    "seed": 222001,
+    "accepted": true,
+    "checks": [
+      {
+        "message": "BDBC",
+        "strict": true,
+        "first_difference": null
+      },
+      {
+        "message": "CDABBBAAABDCDDCBDCDAADDBB",
+        "strict": true,
+        "first_difference": null
+      },
+      {
+        "message": "C",
+        "strict": true,
+        "first_difference": null
+      },
+      {
+        "message": "BB",
+        "strict": true,
+        "first_difference": null
+      },
+      {
+        "message": "CBCDCCAAA",
+        "strict": true,
+        "first_difference": null
+      },
+      {
+        "message": "ACBACDADCDCACCCDD",
+        "strict": true,
+        "first_difference": null
+      }
+    ]
+  },
+  {
+    "seed": 222007,
+    "accepted": false,
+    "checks": [
+      {
+        "message": "DACA",
+        "strict": false,
+        "first_difference": {
+          "frame": 14,
+          "kind": "time",
+          "expected_ms": 682,
+          "actual_ms": 628
+        }
+      },
+      {
+        "message": "AAABCBDCBADBBCDACABCDBDCCCACBABA",
+        "strict": false,
+        "first_difference": {
+          "frame": 8,
+          "kind": "time",
+          "expected_ms": 382,
+          "actual_ms": 328
+        }
+      }
+    ]
+  },
+  {
+    "seed": 222012,
+    "accepted": false,
+    "checks": [
+      {
+        "message": "ACAC",
+        "strict": false,
+        "first_difference": {
+          "frame": 10,
+          "kind": "time",
+          "expected_ms": 464,
+          "actual_ms": 410
+        }
+      },
+      {
+        "message": "ACADCBACCBADBBACDACBBBAABACDAACA",
+        "strict": false,
+        "first_difference": {
+          "frame": 10,
+          "kind": "time",
+          "expected_ms": 464,
+          "actual_ms": 410
+        }
+      }
+    ]
+  }
+]

@@ -1,0 +1,72 @@
+{
+  "run": "artifacts/executable/runs/20261124T123219916392Z",
+  "trials": [
+    {
+      "task": "11-dtmf",
+      "seed": 11,
+      "kind": "dtmf",
+      "modality": "audio",
+      "evaluation_profile": "short",
+      "post_trial_stress_audits": [],
+      "initialization": "fresh",
+      "parent_trial": null,
+      "proposal_format": "program",
+      "feedback_detail": "none",
+      "generation_seed": 11,
+      "components": [],
+      "success": false,
+      "pass_at_one": false,
+      "attempts": 3,
+      "attempt_outcomes": [
+        {
+          "attempt": 0,
+          "stage": "compilation_failure",
+          "hit_token_cap": false,
+          "finish_reason": null,
+          "generated_tokens": 757
+        },
+        {
+          "attempt": 1,
+          "stage": "runtime_failure",
+          "hit_token_cap": false,
+          "finish_reason": null,
+          "generated_tokens": 887
+        },
+        {
+          "attempt": 2,
+          "stage": "development_verification_failure",
+          "hit_token_cap": false,
+          "finish_reason": null,
+          "generated_tokens": 1030
+        }
+      ],
+      "truncated_candidates": 0,
+      "prompt_tokens": 4952,
+      "generated_tokens": 2674,
+      "generation_seconds": 55.39564154110849,
+      "peak_mlx_bytes": 1387600068,
+      "fuel_all_executions": 85972,
+      "worker_seconds_all_executions": 0.46077304147183895,
+      "compile_seconds_where_recorded": 2.028659749776125,
+      "sources": [
+        {
+          "bytes": 2562,
+          "sha256": "7da09a3b839737de9ccb94d72781d619d2d7d1ab22ebb2c5c23c7fe7151c4a1d"
+        },
+        {
+          "bytes": 2582,
+          "sha256": "25d51c719d8647cf7c9146de65c020b8d4587ebb2a652d475e7e985bbe6ca319"
+        },
+        {
+          "bytes": 2768,
+          "sha256": "23284f359031465e6e1205398bd477e8c702449d6de47d15fd4ce076e60242e4"
+        }
+      ],
+      "wasm_bytes_final": 46287
+    }
+  ],
+  "completed_trials": 1,
+  "pass_at_one": 0.0,
+  "repair_or_first_success": 0.0,
+  "caution": "Exploratory per-condition counts. No transfer/internalization claim from this aggregate. Historical freestanding compiler timing was not recorded."
+}

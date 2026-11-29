@@ -1,0 +1,90 @@
+{
+  "passed": true,
+  "actors": [
+    {
+      "actor": "recurrent-101",
+      "cases": 214,
+      "replayed_candidates": 41698,
+      "independent_query_programs": 87,
+      "trace_sha256": "0398b8e6a0de8161739f2d14d46c7a1f3bd43ddb52ce49b49d9988df10095b36"
+    },
+    {
+      "actor": "state_only-101",
+      "cases": 214,
+      "replayed_candidates": 42414,
+      "independent_query_programs": 82,
+      "trace_sha256": "495a8cbf2eede076fb97e725c59a28b8365b52e576074bc8efc25fad6a9a061e"
+    },
+    {
+      "actor": "random_recurrent-101",
+      "cases": 214,
+      "replayed_candidates": 47088,
+      "independent_query_programs": 44,
+      "trace_sha256": "ea2a9adf0acec0d5b05a9ae9be29a0423a02474255485f4c00b4ec1e60bfb404"
+    },
+    {
+      "actor": "random_state_only-101",
+      "cases": 214,
+      "replayed_candidates": 46839,
+      "independent_query_programs": 45,
+      "trace_sha256": "fd8e6951f457c688c2fb3d90f5930273eb53e1a1b7a0addd8239d0e81476f4f6"
+    },
+    {
+      "actor": "recurrent-202",
+      "cases": 214,
+      "replayed_candidates": 41907,
+      "independent_query_programs": 81,
+      "trace_sha256": "bbf625ccb988c5e0f9d5f3be2446ff8f136538ee4c9eb2cf474a8e824023f097"
+    },
+    {
+      "actor": "state_only-202",
+      "cases": 214,
+      "replayed_candidates": 42520,
+      "independent_query_programs": 79,
+      "trace_sha256": "68656bebf02a4805a3f21478b260b0be0b67fca8469d40995e38e365acbaffce"
+    },
+    {
+      "actor": "random_recurrent-202",
+      "cases": 214,
+      "replayed_candidates": 47412,
+      "independent_query_programs": 42,
+      "trace_sha256": "ed94aa0ec02592e94997f48cc907975522f202595f9c82a9289eb301419c3e04"
+    },
+    {
+      "actor": "random_state_only-202",
+      "cases": 214,
+      "replayed_candidates": 47134,
+      "independent_query_programs": 43,
+      "trace_sha256": "615cfa9f0ad1f59fb135cb539409db2c191f00a6763e640d29e161ecc4c2e777"
+    },
+    {
+      "actor": "recurrent-303",
+      "cases": 214,
+      "replayed_candidates": 42290,
+      "independent_query_programs": 82,
+      "trace_sha256": "0f9cf23c12d6a25498334564f413e4cdc062ccc5a4e7e29046366e9a254693c4"
+    },
+    {
+      "actor": "state_only-303",
+      "cases": 214,
+      "replayed_candidates": 41897,
+      "independent_query_programs": 82,
+      "trace_sha256": "9a80603fdbea8a9cc0cbd0df3831188f037939ae4690923e65a92fc86767ab61"
+    },
+    {
+      "actor": "random_recurrent-303",
+      "cases": 214,
+      "replayed_candidates": 47375,
+      "independent_query_programs": 44,
+      "trace_sha256": "aa0ba55bbc936708d66bc6bd1fef90fe7fb7f97686bdf5526ef571e5dbdf6b1a"
+    },
+    {
+      "actor": "random_state_only-303",
+      "cases": 214,
+      "replayed_candidates": 47126,
+      "independent_query_programs": 42,
+      "trace_sha256": "2b2e6dc94062951f775f6b198692d49990eb4d90087ecd11dbe5fad9e20c785d"
+    }
+  ],
+  "scope": "Independent NumPy arithmetic replay of every candidate from all twelve actors, strict budget snapshots, first support match and selected independent query metrics. No new sampling or model load."
+}

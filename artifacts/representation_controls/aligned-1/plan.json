@@ -1,0 +1,159 @@
+{
+  "registered_utc": "2026-11-29T06:14:43.870874+00:00",
+  "families": [
+    {
+      "id": "family-00",
+      "a": 1,
+      "b": -2,
+      "split": "train"
+    },
+    {
+      "id": "family-01",
+      "a": 1,
+      "b": 1,
+      "split": "test"
+    },
+    {
+      "id": "family-02",
+      "a": 1,
+      "b": 3,
+      "split": "train"
+    },
+    {
+      "id": "family-03",
+      "a": 2,
+      "b": -2,
+      "split": "train"
+    },
+    {
+      "id": "family-04",
+      "a": 2,
+      "b": 1,
+      "split": "train"
+    },
+    {
+      "id": "family-05",
+      "a": 2,
+      "b": 3,
+      "split": "train"
+    },
+    {
+      "id": "family-06",
+      "a": 3,
+      "b": -2,
+      "split": "test"
+    },
+    {
+      "id": "family-07",
+      "a": 3,
+      "b": 1,
+      "split": "test"
+    },
+    {
+      "id": "family-08",
+      "a": 3,
+      "b": 3,
+      "split": "train"
+    },
+    {
+      "id": "family-09",
+      "a": 4,
+      "b": -2,
+      "split": "test"
+    },
+    {
+      "id": "family-10",
+      "a": 4,
+      "b": 1,
+      "split": "train"
+    },
+    {
+      "id": "family-11",
+      "a": 4,
+      "b": 3,
+      "split": "train"
+    },
+    {
+      "id": "family-12",
+      "a": 5,
+      "b": -2,
+      "split": "train"
+    },
+    {
+      "id": "family-13",
+      "a": 5,
+      "b": 1,
+      "split": "test"
+    },
+    {
+      "id": "family-14",
+      "a": 5,
+      "b": 3,
+      "split": "train"
+    },
+    {
+      "id": "family-15",
+      "a": 6,
+      "b": -2,
+      "split": "train"
+    },
+    {
+      "id": "family-16",
+      "a": 6,
+      "b": 1,
+      "split": "test"
+    },
+    {
+      "id": "family-17",
+      "a": 6,
+      "b": 3,
+      "split": "train"
+    }
+  ],
+  "parity_coefficients": [
+    -7,
+    0,
+    5
+  ],
+  "variants": [
+    "expression",
+    "branch"
+  ],
+  "optimization_levels": [
+    "O0",
+    "O2",
+    "Oz"
+  ],
+  "support_inputs": [
+    0,
+    8,
+    16,
+    24
+  ],
+  "query_inputs": [
+    1,
+    3,
+    5,
+    7,
+    9,
+    11,
+    13,
+    15,
+    17,
+    19,
+    21,
+    23,
+    25,
+    27,
+    29,
+    31
+  ],
+  "source_sha256": {
+    "representation_controls/__init__.py": "b8b5885f7b843fb4a35c48d6d6256cdb29d17e4e157746d52a8f073aab2cb9c9",
+    "representation_controls/test_corpus.py": "aff229e1e1199fcf4a82ba8e39952beb5f9dfe01d34631125bf5e359a7920274",
+    "representation_controls/corpus.py": "2378ac67180ceaa6124bcaccb3013ad33cad1c842a1777f39a6a761eef012cf4"
+  },
+  "hypothesis": "Does executable representation supply query-relevant information absent from identical even-input demonstrations, and can that information survive source/optimization variation?",
+  "scope": "Dataset and native-execution floor, not a neural result. Each family has three functions identical on all support examples but distinct on every odd query. Group the entire(a,b)family, all c values, source variants and optimization levels into one split. Identical function symbol and no source paths in model-facing views.",
+  "limitations": "Bounded int32 parity-augmented affine grammar, nonnegative inputs0..31, fixed compiler/architecture. Finite native/oracle agreement is not equivalence proof outside this domain. Operand normalization is syntactic; graph is SSA plus conservative memory order, not full machine semantics. No emulator or new execution-state trace is supplied. Existing implementations are not incorporated; installed Apple Clang/LLVM tools are invoked."
+}

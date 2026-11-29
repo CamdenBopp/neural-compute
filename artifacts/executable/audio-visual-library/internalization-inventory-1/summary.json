@@ -1,0 +1,1039 @@
+{
+  "groups": {
+    "base": {
+      "records": 1,
+      "distinct_C_sources": 1,
+      "distinct_codebooks": 1
+    },
+    "adapted": {
+      "records": 72,
+      "distinct_C_sources": 38,
+      "distinct_codebooks": 20
+    }
+  },
+  "rows": [
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/aligned-7101/neutral-four-audio-31001",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "ceb437cb872a6d797c22f3e79d4a641e8faa75eeb578621d6f85a39e12e980a1",
+      "source_sha256": "f0c3cbebf45afe63394ad8948a93f2ed97810ce365c482c9cf3e2d7f49d40972",
+      "codebook": {
+        "A": "0110",
+        "B": "0100",
+        "C": "0010",
+        "D": "0000"
+      },
+      "seed": 31001,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/aligned-7101/neutral-four-audio-31003",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "ceb437cb872a6d797c22f3e79d4a641e8faa75eeb578621d6f85a39e12e980a1",
+      "source_sha256": "195298be1835557d7009e4871e83ea6e59c46ae838adb7bb2e74a322b34a097b",
+      "codebook": {
+        "A": "0010",
+        "B": "1000",
+        "C": "1010",
+        "D": "1111"
+      },
+      "seed": 31003,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/aligned-7101/neutral-four-audio-31005",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "ceb437cb872a6d797c22f3e79d4a641e8faa75eeb578621d6f85a39e12e980a1",
+      "source_sha256": "991baa2c8c26831c89942750d3e2e25eb475a1a732b70cad7192008bb661739b",
+      "codebook": {
+        "A": "1000",
+        "B": "1100",
+        "C": "1110",
+        "D": "1010"
+      },
+      "seed": 31005,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/aligned-7101/neutral-three-audio-31001",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "ceb437cb872a6d797c22f3e79d4a641e8faa75eeb578621d6f85a39e12e980a1",
+      "source_sha256": "0d6c0a94e7cc1daa7e1a19f56211762923644ba232446e677449dbdd95bbb32b",
+      "codebook": {
+        "A": "011",
+        "B": "010",
+        "C": "001",
+        "D": "000"
+      },
+      "seed": 31001,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/aligned-7101/neutral-three-audio-31003",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "ceb437cb872a6d797c22f3e79d4a641e8faa75eeb578621d6f85a39e12e980a1",
+      "source_sha256": "6a5d64e0f3563d7d520f2c60994eb064e50ea692ff4d79f37277f3de886ac813",
+      "codebook": {
+        "A": "001",
+        "B": "100",
+        "C": "101",
+        "D": "111"
+      },
+      "seed": 31003,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/aligned-7101/neutral-three-audio-31004",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "ceb437cb872a6d797c22f3e79d4a641e8faa75eeb578621d6f85a39e12e980a1",
+      "source_sha256": "07cb5596722c62dcc14c963f473220a266237a7a582accdff22b80bcad217928",
+      "codebook": {
+        "A": "100",
+        "B": "000",
+        "C": "101",
+        "D": "111"
+      },
+      "seed": 31004,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/aligned-7101/neutral-three-audio-31005",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "ceb437cb872a6d797c22f3e79d4a641e8faa75eeb578621d6f85a39e12e980a1",
+      "source_sha256": "62cb20a3c9899cf848dfb2e78d9343267ee10526ea488ad44bf2e1f6c5856f7b",
+      "codebook": {
+        "A": "100",
+        "B": "110",
+        "C": "111",
+        "D": "101"
+      },
+      "seed": 31005,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/aligned-7101/neutral-variable-audio-31001",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "ceb437cb872a6d797c22f3e79d4a641e8faa75eeb578621d6f85a39e12e980a1",
+      "source_sha256": "48505f3c4cccfd197016adb36d56ad9ef2512af02e067181dcecca8aacced3a1",
+      "codebook": {
+        "A": "0111",
+        "B": "010",
+        "C": "001",
+        "D": "00011"
+      },
+      "seed": 31001,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/aligned-7101/neutral-variable-audio-31003",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "ceb437cb872a6d797c22f3e79d4a641e8faa75eeb578621d6f85a39e12e980a1",
+      "source_sha256": "f5314df0b850585c9bf8e9d180ba09ea224069ee4e9ba99a09e0c70b2a51260c",
+      "codebook": {
+        "A": "00111",
+        "B": "1001",
+        "C": "101",
+        "D": "111"
+      },
+      "seed": 31003,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/aligned-7101/neutral-variable-audio-31004",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "ceb437cb872a6d797c22f3e79d4a641e8faa75eeb578621d6f85a39e12e980a1",
+      "source_sha256": "6ffcb900a76676be213129e1eb00a3910d5b74b33055e8a1e6e41c2d07ea4921",
+      "codebook": {
+        "A": "1001",
+        "B": "000",
+        "C": "10110",
+        "D": "111"
+      },
+      "seed": 31004,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/aligned-7101/neutral-variable-audio-31005",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "ceb437cb872a6d797c22f3e79d4a641e8faa75eeb578621d6f85a39e12e980a1",
+      "source_sha256": "eb15df80c4e064af966c210d0e11bff3f894ac99ea891693df370d3685e6245f",
+      "codebook": {
+        "A": "10010",
+        "B": "1101",
+        "C": "111",
+        "D": "101"
+      },
+      "seed": 31005,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/aligned-7101/original-three-audio-31001",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "ceb437cb872a6d797c22f3e79d4a641e8faa75eeb578621d6f85a39e12e980a1",
+      "source_sha256": "0d6c0a94e7cc1daa7e1a19f56211762923644ba232446e677449dbdd95bbb32b",
+      "codebook": {
+        "A": "011",
+        "B": "010",
+        "C": "001",
+        "D": "000"
+      },
+      "seed": 31001,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/aligned-7101/original-three-audio-31003",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "ceb437cb872a6d797c22f3e79d4a641e8faa75eeb578621d6f85a39e12e980a1",
+      "source_sha256": "6a5d64e0f3563d7d520f2c60994eb064e50ea692ff4d79f37277f3de886ac813",
+      "codebook": {
+        "A": "001",
+        "B": "100",
+        "C": "101",
+        "D": "111"
+      },
+      "seed": 31003,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/aligned-7101/original-three-audio-31004",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "ceb437cb872a6d797c22f3e79d4a641e8faa75eeb578621d6f85a39e12e980a1",
+      "source_sha256": "f67d917b329c46b0dcbd29b22995e20cd566f32617fd1edce304324dbca20083",
+      "codebook": {
+        "A": "100",
+        "B": "000",
+        "C": "101",
+        "D": "111"
+      },
+      "seed": 31004,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/aligned-7101/original-three-audio-31005",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "ceb437cb872a6d797c22f3e79d4a641e8faa75eeb578621d6f85a39e12e980a1",
+      "source_sha256": "a203f00145dd74c5c819971b7988407a3dee1504581b508a4811f3b608f286fe",
+      "codebook": {
+        "A": "100",
+        "B": "110",
+        "C": "111",
+        "D": "101"
+      },
+      "seed": 31005,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/aligned-7102/neutral-four-audio-31001",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "3fc6dfb247712f4a96cd43ba825413a5329564079fe8283f6ca2db467a3fda70",
+      "source_sha256": "f0c3cbebf45afe63394ad8948a93f2ed97810ce365c482c9cf3e2d7f49d40972",
+      "codebook": {
+        "A": "0110",
+        "B": "0100",
+        "C": "0010",
+        "D": "0000"
+      },
+      "seed": 31001,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/aligned-7102/neutral-four-audio-31003",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "3fc6dfb247712f4a96cd43ba825413a5329564079fe8283f6ca2db467a3fda70",
+      "source_sha256": "195298be1835557d7009e4871e83ea6e59c46ae838adb7bb2e74a322b34a097b",
+      "codebook": {
+        "A": "0010",
+        "B": "1000",
+        "C": "1010",
+        "D": "1111"
+      },
+      "seed": 31003,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/aligned-7102/neutral-four-audio-31005",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "3fc6dfb247712f4a96cd43ba825413a5329564079fe8283f6ca2db467a3fda70",
+      "source_sha256": "991baa2c8c26831c89942750d3e2e25eb475a1a732b70cad7192008bb661739b",
+      "codebook": {
+        "A": "1000",
+        "B": "1100",
+        "C": "1110",
+        "D": "1010"
+      },
+      "seed": 31005,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/aligned-7102/neutral-three-audio-31001",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "3fc6dfb247712f4a96cd43ba825413a5329564079fe8283f6ca2db467a3fda70",
+      "source_sha256": "0d6c0a94e7cc1daa7e1a19f56211762923644ba232446e677449dbdd95bbb32b",
+      "codebook": {
+        "A": "011",
+        "B": "010",
+        "C": "001",
+        "D": "000"
+      },
+      "seed": 31001,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/aligned-7102/neutral-three-audio-31003",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "3fc6dfb247712f4a96cd43ba825413a5329564079fe8283f6ca2db467a3fda70",
+      "source_sha256": "6a5d64e0f3563d7d520f2c60994eb064e50ea692ff4d79f37277f3de886ac813",
+      "codebook": {
+        "A": "001",
+        "B": "100",
+        "C": "101",
+        "D": "111"
+      },
+      "seed": 31003,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/aligned-7102/neutral-three-audio-31005",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "3fc6dfb247712f4a96cd43ba825413a5329564079fe8283f6ca2db467a3fda70",
+      "source_sha256": "62cb20a3c9899cf848dfb2e78d9343267ee10526ea488ad44bf2e1f6c5856f7b",
+      "codebook": {
+        "A": "100",
+        "B": "110",
+        "C": "111",
+        "D": "101"
+      },
+      "seed": 31005,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/aligned-7102/neutral-variable-audio-31001",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "3fc6dfb247712f4a96cd43ba825413a5329564079fe8283f6ca2db467a3fda70",
+      "source_sha256": "ab4930ba3f502c3032524dc175641344a7ab6a5d5aa60846622872b188ee0ac8",
+      "codebook": {
+        "A": "0111",
+        "B": "010",
+        "C": "001",
+        "D": "00011"
+      },
+      "seed": 31001,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/aligned-7102/neutral-variable-audio-31003",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "3fc6dfb247712f4a96cd43ba825413a5329564079fe8283f6ca2db467a3fda70",
+      "source_sha256": "4dcae43740bf47389e4553a9e94db9665d984865bf5a73bcb9025059c62a8960",
+      "codebook": {
+        "A": "00111",
+        "B": "1001",
+        "C": "101",
+        "D": "111"
+      },
+      "seed": 31003,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/aligned-7102/neutral-variable-audio-31004",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "3fc6dfb247712f4a96cd43ba825413a5329564079fe8283f6ca2db467a3fda70",
+      "source_sha256": "aabac1e067bb48b8acc0a044cf188ef3ea29827b14eb8c80f46014c5daf3e479",
+      "codebook": {
+        "A": "1001",
+        "B": "000",
+        "C": "10110",
+        "D": "111"
+      },
+      "seed": 31004,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/aligned-7102/neutral-variable-audio-31005",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "3fc6dfb247712f4a96cd43ba825413a5329564079fe8283f6ca2db467a3fda70",
+      "source_sha256": "6af4b6db3fd3b4cbbfddbd0dd3af445e7429d8e1b565196ca213448c73b6ee6b",
+      "codebook": {
+        "A": "10010",
+        "B": "1101",
+        "C": "111",
+        "D": "101"
+      },
+      "seed": 31005,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/aligned-7102/original-three-audio-31001",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "3fc6dfb247712f4a96cd43ba825413a5329564079fe8283f6ca2db467a3fda70",
+      "source_sha256": "0d6c0a94e7cc1daa7e1a19f56211762923644ba232446e677449dbdd95bbb32b",
+      "codebook": {
+        "A": "011",
+        "B": "010",
+        "C": "001",
+        "D": "000"
+      },
+      "seed": 31001,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/aligned-7102/original-three-audio-31003",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "3fc6dfb247712f4a96cd43ba825413a5329564079fe8283f6ca2db467a3fda70",
+      "source_sha256": "6a5d64e0f3563d7d520f2c60994eb064e50ea692ff4d79f37277f3de886ac813",
+      "codebook": {
+        "A": "001",
+        "B": "100",
+        "C": "101",
+        "D": "111"
+      },
+      "seed": 31003,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/aligned-7102/original-three-audio-31004",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "3fc6dfb247712f4a96cd43ba825413a5329564079fe8283f6ca2db467a3fda70",
+      "source_sha256": "f67d917b329c46b0dcbd29b22995e20cd566f32617fd1edce304324dbca20083",
+      "codebook": {
+        "A": "100",
+        "B": "000",
+        "C": "101",
+        "D": "111"
+      },
+      "seed": 31004,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/aligned-7102/original-three-audio-31005",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "3fc6dfb247712f4a96cd43ba825413a5329564079fe8283f6ca2db467a3fda70",
+      "source_sha256": "a203f00145dd74c5c819971b7988407a3dee1504581b508a4811f3b608f286fe",
+      "codebook": {
+        "A": "100",
+        "B": "110",
+        "C": "111",
+        "D": "101"
+      },
+      "seed": 31005,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/base/neutral-four-audio-31004",
+      "study": "topology-transfer/pilot-1",
+      "adapter": null,
+      "source_sha256": "bee2a999e47dea71f6f9fa43466b65d90dfb6e575b6411158e15613adcd478e4",
+      "codebook": {
+        "A": "1001",
+        "B": "0001",
+        "C": "1011",
+        "D": "1111"
+      },
+      "seed": 31004,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/single-7101/neutral-four-audio-31004",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "ec56b1e454cacf324decff6dbd5a06aa2912d66d146d4e07f52627203f772b77",
+      "source_sha256": "34b226622a1a9164249d93df45d946c587a045f2aca7006a3bf2e5993ef4e359",
+      "codebook": {
+        "A": "1001",
+        "B": "0001",
+        "C": "1011",
+        "D": "1111"
+      },
+      "seed": 31004,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/single-7101/neutral-variable-audio-31003",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "ec56b1e454cacf324decff6dbd5a06aa2912d66d146d4e07f52627203f772b77",
+      "source_sha256": "b4564d64eb532780c6745b755856ee549d118ca590183f7fc6c878ebffbb4cc3",
+      "codebook": {
+        "A": "00111",
+        "B": "1001",
+        "C": "101",
+        "D": "111"
+      },
+      "seed": 31003,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/single-7101/original-three-audio-31003",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "ec56b1e454cacf324decff6dbd5a06aa2912d66d146d4e07f52627203f772b77",
+      "source_sha256": "cd1d28113bbe503a61a580732c128bf3b2a90749df0aa8e5471f56eeceadff52",
+      "codebook": {
+        "A": "001",
+        "B": "100",
+        "C": "101",
+        "D": "111"
+      },
+      "seed": 31003,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/single-7102/neutral-four-audio-31001",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "a4a85e9ed521e21e895a6be54d354b96356cc3b900bc8036710c25aa8b2fcfeb",
+      "source_sha256": "93e6ab998d2bab1c3f2013bd7a4655f79fe12fe75b9380fe9e9b12f99c1e569d",
+      "codebook": {
+        "A": "0110",
+        "B": "0100",
+        "C": "0010",
+        "D": "0000"
+      },
+      "seed": 31001,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/single-7102/neutral-four-audio-31003",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "a4a85e9ed521e21e895a6be54d354b96356cc3b900bc8036710c25aa8b2fcfeb",
+      "source_sha256": "1186a0aaefc5d8d2218e473b281e20a01c2d3479d61b5cb5a2aecc087a843334",
+      "codebook": {
+        "A": "0010",
+        "B": "1000",
+        "C": "1010",
+        "D": "1111"
+      },
+      "seed": 31003,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/single-7102/neutral-variable-audio-31001",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "a4a85e9ed521e21e895a6be54d354b96356cc3b900bc8036710c25aa8b2fcfeb",
+      "source_sha256": "36af99bda35f7eb85c45d6c90b37909bded99d26f0221f8000912c49faaffd4b",
+      "codebook": {
+        "A": "0111",
+        "B": "010",
+        "C": "001",
+        "D": "00011"
+      },
+      "seed": 31001,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/single-7102/neutral-variable-audio-31003",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "a4a85e9ed521e21e895a6be54d354b96356cc3b900bc8036710c25aa8b2fcfeb",
+      "source_sha256": "7a064ba6d2845a18a55bba120e1b931d8c770f7ca6f7c3e3b83d6db18868a217",
+      "codebook": {
+        "A": "00111",
+        "B": "1001",
+        "C": "101",
+        "D": "111"
+      },
+      "seed": 31003,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/single-7102/neutral-variable-audio-31004",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "a4a85e9ed521e21e895a6be54d354b96356cc3b900bc8036710c25aa8b2fcfeb",
+      "source_sha256": "808607cc883e8b19ff890b708bb2d8f3354aa8f8aa6df7322890661455f8f476",
+      "codebook": {
+        "A": "1001",
+        "B": "000",
+        "C": "10110",
+        "D": "111"
+      },
+      "seed": 31004,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/topology-transfer/pilot-1/single-7102/neutral-variable-audio-31005",
+      "study": "topology-transfer/pilot-1",
+      "adapter": "a4a85e9ed521e21e895a6be54d354b96356cc3b900bc8036710c25aa8b2fcfeb",
+      "source_sha256": "9aebc1ba43d1d7b4a956f0ca0472f2b45b30648cdfd7aba79aa963214e234479",
+      "codebook": {
+        "A": "10010",
+        "B": "1101",
+        "C": "111",
+        "D": "101"
+      },
+      "seed": 31005,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/aligned-7101/adapted/new-audio-19000",
+      "study": "request-diversity/prospective-1",
+      "adapter": "ceb437cb872a6d797c22f3e79d4a641e8faa75eeb578621d6f85a39e12e980a1",
+      "source_sha256": "8cb22b86208d48d832ef24485b9a654b06e95c9d9130e30452007e860d7457a7",
+      "codebook": {
+        "A": "010",
+        "B": "110",
+        "C": "001",
+        "D": "111"
+      },
+      "seed": 19000,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/aligned-7101/adapted/new-audio-19003",
+      "study": "request-diversity/prospective-1",
+      "adapter": "ceb437cb872a6d797c22f3e79d4a641e8faa75eeb578621d6f85a39e12e980a1",
+      "source_sha256": "53ac43aeb324dbaa62e4bd314d01400e7542aa008e8cd1cc44bbebfac80fd1f4",
+      "codebook": {
+        "A": "111",
+        "B": "110",
+        "C": "000",
+        "D": "101"
+      },
+      "seed": 19003,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/aligned-7101/adapted/new-audio-19004",
+      "study": "request-diversity/prospective-1",
+      "adapter": "ceb437cb872a6d797c22f3e79d4a641e8faa75eeb578621d6f85a39e12e980a1",
+      "source_sha256": "83aac83618aa1866ec0d017a67b46082715ce2c708848567672e7e61758f994e",
+      "codebook": {
+        "A": "101",
+        "B": "011",
+        "C": "110",
+        "D": "111"
+      },
+      "seed": 19004,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/aligned-7101/adapted/new-audio-19005",
+      "study": "request-diversity/prospective-1",
+      "adapter": "ceb437cb872a6d797c22f3e79d4a641e8faa75eeb578621d6f85a39e12e980a1",
+      "source_sha256": "fb9923b37f36f750d3b8c6c393d0b2eaed509db6d391f10adb5f3d995c23bda4",
+      "codebook": {
+        "A": "011",
+        "B": "010",
+        "C": "000",
+        "D": "110"
+      },
+      "seed": 19005,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/aligned-7101/adapted/new-audio-19007",
+      "study": "request-diversity/prospective-1",
+      "adapter": "ceb437cb872a6d797c22f3e79d4a641e8faa75eeb578621d6f85a39e12e980a1",
+      "source_sha256": "7ef856f9898016f95fede65199bcfb49580dac4e0e1522070fb5202f0fa9ebb8",
+      "codebook": {
+        "A": "011",
+        "B": "100",
+        "C": "111",
+        "D": "110"
+      },
+      "seed": 19007,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/aligned-7101/adapted/new-audio-19008",
+      "study": "request-diversity/prospective-1",
+      "adapter": "ceb437cb872a6d797c22f3e79d4a641e8faa75eeb578621d6f85a39e12e980a1",
+      "source_sha256": "e8cc6f4e4f09e2c833da10e6ce9ea80829d3147edbec6132555d640e94bb555a",
+      "codebook": {
+        "A": "100",
+        "B": "110",
+        "C": "011",
+        "D": "101"
+      },
+      "seed": 19008,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/aligned-7101/adapted/new-audio-19009",
+      "study": "request-diversity/prospective-1",
+      "adapter": "ceb437cb872a6d797c22f3e79d4a641e8faa75eeb578621d6f85a39e12e980a1",
+      "source_sha256": "127628e65a514decdb00d43875842054da87d2a64e1d3ac85ba31058740d792d",
+      "codebook": {
+        "A": "010",
+        "B": "001",
+        "C": "110",
+        "D": "000"
+      },
+      "seed": 19009,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/aligned-7101/adapted/new-audio-19011",
+      "study": "request-diversity/prospective-1",
+      "adapter": "ceb437cb872a6d797c22f3e79d4a641e8faa75eeb578621d6f85a39e12e980a1",
+      "source_sha256": "704f4fed53cf4309881557514d585b89a0fece55bfd13a991f8ec78edae72b71",
+      "codebook": {
+        "A": "010",
+        "B": "101",
+        "C": "111",
+        "D": "110"
+      },
+      "seed": 19011,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/aligned-7102/adapted/new-audio-19000",
+      "study": "request-diversity/prospective-1",
+      "adapter": "3fc6dfb247712f4a96cd43ba825413a5329564079fe8283f6ca2db467a3fda70",
+      "source_sha256": "291af6624a748629346921aff938da59b83ebd80046ef4d36c12138449dfe43b",
+      "codebook": {
+        "A": "010",
+        "B": "110",
+        "C": "001",
+        "D": "111"
+      },
+      "seed": 19000,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/aligned-7102/adapted/new-audio-19003",
+      "study": "request-diversity/prospective-1",
+      "adapter": "3fc6dfb247712f4a96cd43ba825413a5329564079fe8283f6ca2db467a3fda70",
+      "source_sha256": "53ac43aeb324dbaa62e4bd314d01400e7542aa008e8cd1cc44bbebfac80fd1f4",
+      "codebook": {
+        "A": "111",
+        "B": "110",
+        "C": "000",
+        "D": "101"
+      },
+      "seed": 19003,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/aligned-7102/adapted/new-audio-19004",
+      "study": "request-diversity/prospective-1",
+      "adapter": "3fc6dfb247712f4a96cd43ba825413a5329564079fe8283f6ca2db467a3fda70",
+      "source_sha256": "83aac83618aa1866ec0d017a67b46082715ce2c708848567672e7e61758f994e",
+      "codebook": {
+        "A": "101",
+        "B": "011",
+        "C": "110",
+        "D": "111"
+      },
+      "seed": 19004,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/aligned-7102/adapted/new-audio-19005",
+      "study": "request-diversity/prospective-1",
+      "adapter": "3fc6dfb247712f4a96cd43ba825413a5329564079fe8283f6ca2db467a3fda70",
+      "source_sha256": "fb9923b37f36f750d3b8c6c393d0b2eaed509db6d391f10adb5f3d995c23bda4",
+      "codebook": {
+        "A": "011",
+        "B": "010",
+        "C": "000",
+        "D": "110"
+      },
+      "seed": 19005,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/aligned-7102/adapted/new-audio-19007",
+      "study": "request-diversity/prospective-1",
+      "adapter": "3fc6dfb247712f4a96cd43ba825413a5329564079fe8283f6ca2db467a3fda70",
+      "source_sha256": "7ef856f9898016f95fede65199bcfb49580dac4e0e1522070fb5202f0fa9ebb8",
+      "codebook": {
+        "A": "011",
+        "B": "100",
+        "C": "111",
+        "D": "110"
+      },
+      "seed": 19007,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/aligned-7102/adapted/new-audio-19008",
+      "study": "request-diversity/prospective-1",
+      "adapter": "3fc6dfb247712f4a96cd43ba825413a5329564079fe8283f6ca2db467a3fda70",
+      "source_sha256": "e8cc6f4e4f09e2c833da10e6ce9ea80829d3147edbec6132555d640e94bb555a",
+      "codebook": {
+        "A": "100",
+        "B": "110",
+        "C": "011",
+        "D": "101"
+      },
+      "seed": 19008,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/aligned-7102/adapted/new-audio-19009",
+      "study": "request-diversity/prospective-1",
+      "adapter": "3fc6dfb247712f4a96cd43ba825413a5329564079fe8283f6ca2db467a3fda70",
+      "source_sha256": "127628e65a514decdb00d43875842054da87d2a64e1d3ac85ba31058740d792d",
+      "codebook": {
+        "A": "010",
+        "B": "001",
+        "C": "110",
+        "D": "000"
+      },
+      "seed": 19009,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/aligned-7102/adapted/new-audio-19011",
+      "study": "request-diversity/prospective-1",
+      "adapter": "3fc6dfb247712f4a96cd43ba825413a5329564079fe8283f6ca2db467a3fda70",
+      "source_sha256": "704f4fed53cf4309881557514d585b89a0fece55bfd13a991f8ec78edae72b71",
+      "codebook": {
+        "A": "010",
+        "B": "101",
+        "C": "111",
+        "D": "110"
+      },
+      "seed": 19011,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/alternating-7101/adapted/new-audio-19000",
+      "study": "request-diversity/prospective-1",
+      "adapter": "078b23dfddd473dbfbbf1f9ed400366b8f54897cb9154778c8f168b0a65e3722",
+      "source_sha256": "8cb22b86208d48d832ef24485b9a654b06e95c9d9130e30452007e860d7457a7",
+      "codebook": {
+        "A": "010",
+        "B": "110",
+        "C": "001",
+        "D": "111"
+      },
+      "seed": 19000,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/alternating-7101/adapted/new-audio-19003",
+      "study": "request-diversity/prospective-1",
+      "adapter": "078b23dfddd473dbfbbf1f9ed400366b8f54897cb9154778c8f168b0a65e3722",
+      "source_sha256": "53ac43aeb324dbaa62e4bd314d01400e7542aa008e8cd1cc44bbebfac80fd1f4",
+      "codebook": {
+        "A": "111",
+        "B": "110",
+        "C": "000",
+        "D": "101"
+      },
+      "seed": 19003,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/alternating-7101/adapted/new-audio-19004",
+      "study": "request-diversity/prospective-1",
+      "adapter": "078b23dfddd473dbfbbf1f9ed400366b8f54897cb9154778c8f168b0a65e3722",
+      "source_sha256": "83aac83618aa1866ec0d017a67b46082715ce2c708848567672e7e61758f994e",
+      "codebook": {
+        "A": "101",
+        "B": "011",
+        "C": "110",
+        "D": "111"
+      },
+      "seed": 19004,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/alternating-7101/adapted/new-audio-19005",
+      "study": "request-diversity/prospective-1",
+      "adapter": "078b23dfddd473dbfbbf1f9ed400366b8f54897cb9154778c8f168b0a65e3722",
+      "source_sha256": "fb9923b37f36f750d3b8c6c393d0b2eaed509db6d391f10adb5f3d995c23bda4",
+      "codebook": {
+        "A": "011",
+        "B": "010",
+        "C": "000",
+        "D": "110"
+      },
+      "seed": 19005,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/alternating-7101/adapted/new-audio-19007",
+      "study": "request-diversity/prospective-1",
+      "adapter": "078b23dfddd473dbfbbf1f9ed400366b8f54897cb9154778c8f168b0a65e3722",
+      "source_sha256": "7ef856f9898016f95fede65199bcfb49580dac4e0e1522070fb5202f0fa9ebb8",
+      "codebook": {
+        "A": "011",
+        "B": "100",
+        "C": "111",
+        "D": "110"
+      },
+      "seed": 19007,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/alternating-7101/adapted/new-audio-19008",
+      "study": "request-diversity/prospective-1",
+      "adapter": "078b23dfddd473dbfbbf1f9ed400366b8f54897cb9154778c8f168b0a65e3722",
+      "source_sha256": "e8cc6f4e4f09e2c833da10e6ce9ea80829d3147edbec6132555d640e94bb555a",
+      "codebook": {
+        "A": "100",
+        "B": "110",
+        "C": "011",
+        "D": "101"
+      },
+      "seed": 19008,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/alternating-7101/adapted/new-audio-19009",
+      "study": "request-diversity/prospective-1",
+      "adapter": "078b23dfddd473dbfbbf1f9ed400366b8f54897cb9154778c8f168b0a65e3722",
+      "source_sha256": "127628e65a514decdb00d43875842054da87d2a64e1d3ac85ba31058740d792d",
+      "codebook": {
+        "A": "010",
+        "B": "001",
+        "C": "110",
+        "D": "000"
+      },
+      "seed": 19009,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/alternating-7101/adapted/new-audio-19011",
+      "study": "request-diversity/prospective-1",
+      "adapter": "078b23dfddd473dbfbbf1f9ed400366b8f54897cb9154778c8f168b0a65e3722",
+      "source_sha256": "704f4fed53cf4309881557514d585b89a0fece55bfd13a991f8ec78edae72b71",
+      "codebook": {
+        "A": "010",
+        "B": "101",
+        "C": "111",
+        "D": "110"
+      },
+      "seed": 19011,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/alternating-7102/adapted/new-audio-19000",
+      "study": "request-diversity/prospective-1",
+      "adapter": "66bd5853f2a562fd08f4cc832139b0a4780a206559b768c84a151ecc3390e622",
+      "source_sha256": "291af6624a748629346921aff938da59b83ebd80046ef4d36c12138449dfe43b",
+      "codebook": {
+        "A": "010",
+        "B": "110",
+        "C": "001",
+        "D": "111"
+      },
+      "seed": 19000,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/alternating-7102/adapted/new-audio-19003",
+      "study": "request-diversity/prospective-1",
+      "adapter": "66bd5853f2a562fd08f4cc832139b0a4780a206559b768c84a151ecc3390e622",
+      "source_sha256": "53ac43aeb324dbaa62e4bd314d01400e7542aa008e8cd1cc44bbebfac80fd1f4",
+      "codebook": {
+        "A": "111",
+        "B": "110",
+        "C": "000",
+        "D": "101"
+      },
+      "seed": 19003,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/alternating-7102/adapted/new-audio-19004",
+      "study": "request-diversity/prospective-1",
+      "adapter": "66bd5853f2a562fd08f4cc832139b0a4780a206559b768c84a151ecc3390e622",
+      "source_sha256": "83aac83618aa1866ec0d017a67b46082715ce2c708848567672e7e61758f994e",
+      "codebook": {
+        "A": "101",
+        "B": "011",
+        "C": "110",
+        "D": "111"
+      },
+      "seed": 19004,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/alternating-7102/adapted/new-audio-19005",
+      "study": "request-diversity/prospective-1",
+      "adapter": "66bd5853f2a562fd08f4cc832139b0a4780a206559b768c84a151ecc3390e622",
+      "source_sha256": "fb9923b37f36f750d3b8c6c393d0b2eaed509db6d391f10adb5f3d995c23bda4",
+      "codebook": {
+        "A": "011",
+        "B": "010",
+        "C": "000",
+        "D": "110"
+      },
+      "seed": 19005,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/alternating-7102/adapted/new-audio-19007",
+      "study": "request-diversity/prospective-1",
+      "adapter": "66bd5853f2a562fd08f4cc832139b0a4780a206559b768c84a151ecc3390e622",
+      "source_sha256": "7ef856f9898016f95fede65199bcfb49580dac4e0e1522070fb5202f0fa9ebb8",
+      "codebook": {
+        "A": "011",
+        "B": "100",
+        "C": "111",
+        "D": "110"
+      },
+      "seed": 19007,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/alternating-7102/adapted/new-audio-19008",
+      "study": "request-diversity/prospective-1",
+      "adapter": "66bd5853f2a562fd08f4cc832139b0a4780a206559b768c84a151ecc3390e622",
+      "source_sha256": "e8cc6f4e4f09e2c833da10e6ce9ea80829d3147edbec6132555d640e94bb555a",
+      "codebook": {
+        "A": "100",
+        "B": "110",
+        "C": "011",
+        "D": "101"
+      },
+      "seed": 19008,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/alternating-7102/adapted/new-audio-19009",
+      "study": "request-diversity/prospective-1",
+      "adapter": "66bd5853f2a562fd08f4cc832139b0a4780a206559b768c84a151ecc3390e622",
+      "source_sha256": "127628e65a514decdb00d43875842054da87d2a64e1d3ac85ba31058740d792d",
+      "codebook": {
+        "A": "010",
+        "B": "001",
+        "C": "110",
+        "D": "000"
+      },
+      "seed": 19009,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/alternating-7102/adapted/new-audio-19011",
+      "study": "request-diversity/prospective-1",
+      "adapter": "66bd5853f2a562fd08f4cc832139b0a4780a206559b768c84a151ecc3390e622",
+      "source_sha256": "87eb60f4e8ae55f25970bce4a7616889f448df17dbaabeabe7b8598faeca8e8a",
+      "codebook": {
+        "A": "010",
+        "B": "101",
+        "C": "111",
+        "D": "110"
+      },
+      "seed": 19011,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/single-7101/adapted/new-audio-19005",
+      "study": "request-diversity/prospective-1",
+      "adapter": "ec56b1e454cacf324decff6dbd5a06aa2912d66d146d4e07f52627203f772b77",
+      "source_sha256": "07e0dc34798dd69b60d709fbd52155c31aa1bf75d8843e7905fd357b4f587293",
+      "codebook": {
+        "A": "011",
+        "B": "010",
+        "C": "000",
+        "D": "110"
+      },
+      "seed": 19005,
+      "linked_renderer": true
+    },
+    {
+      "trial": "artifacts/executable/request-diversity/prospective-1/single-7101/adapted/new-audio-19011",
+      "study": "request-diversity/prospective-1",
+      "adapter": "ec56b1e454cacf324decff6dbd5a06aa2912d66d146d4e07f52627203f772b77",
+      "source_sha256": "4a15bd77f7e553602df947df17eeee2da49bebebc504f71c68a88d945ac2c838",
+      "codebook": {
+        "A": "010",
+        "B": "101",
+        "C": "111",
+        "D": "110"
+      },
+      "seed": 19011,
+      "linked_renderer": true
+    }
+  ],
+  "scope": "Three named controlled cohorts with existing local trial records. Reused external trial pointers are outside this count. Linked controller C only; no renderer acquisition, eligibility determination, exports or new training."
+}

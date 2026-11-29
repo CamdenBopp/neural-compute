@@ -1,0 +1,390 @@
+{
+  "passed": true,
+  "groups": {
+    "original": {
+      "cases": 7,
+      "successes": 0,
+      "token_caps": 3,
+      "generated_tokens": 15032,
+      "stages": {
+        "compilation": 3,
+        "parse_or_policy": 3,
+        "runtime": 1
+      },
+      "stress_qualified": 0
+    },
+    "carrier-name": {
+      "cases": 7,
+      "successes": 0,
+      "token_caps": 4,
+      "generated_tokens": 16159,
+      "stages": {
+        "compilation": 3,
+        "parse_or_policy": 4
+      },
+      "stress_qualified": 0
+    },
+    "explicit-binding": {
+      "cases": 7,
+      "successes": 0,
+      "token_caps": 7,
+      "generated_tokens": 25200,
+      "stages": {
+        "parse_or_policy": 7
+      },
+      "stress_qualified": 0
+    },
+    "both": {
+      "cases": 7,
+      "successes": 0,
+      "token_caps": 6,
+      "generated_tokens": 23253,
+      "stages": {
+        "compilation": 1,
+        "parse_or_policy": 6
+      },
+      "stress_qualified": 0
+    }
+  },
+  "rows": [
+    {
+      "actor": "base",
+      "condition": "original",
+      "reused": true,
+      "stage": "compilation",
+      "success": false,
+      "hit_token_cap": false,
+      "generated_tokens": 3208,
+      "stress_qualified": false,
+      "error": null,
+      "metrics_sha256": "5d9f6e5cebcc1580772f9b451ad80c43a96bf17f5f918143a7f499d52bc34f28"
+    },
+    {
+      "actor": "base",
+      "condition": "carrier-name",
+      "reused": false,
+      "stage": "compilation",
+      "success": false,
+      "hit_token_cap": false,
+      "generated_tokens": 1013,
+      "stress_qualified": false,
+      "error": null,
+      "metrics_sha256": "0b237ec50da3db0c79a023a971beb3694978ecb85e103c379f171b873e70b0e4"
+    },
+    {
+      "actor": "base",
+      "condition": "explicit-binding",
+      "reused": false,
+      "stage": "parse_or_policy",
+      "success": false,
+      "hit_token_cap": true,
+      "generated_tokens": 3600,
+      "stress_qualified": false,
+      "error": "Return a complete fenced C or WAT program",
+      "metrics_sha256": "733e916d005dfc55689ed7403eaf8ffac302e5324cf62ee6eef424724a1581e6"
+    },
+    {
+      "actor": "base",
+      "condition": "both",
+      "reused": false,
+      "stage": "compilation",
+      "success": false,
+      "hit_token_cap": false,
+      "generated_tokens": 1653,
+      "stress_qualified": false,
+      "error": null,
+      "metrics_sha256": "a86a9d9091d36d501299b2855c38f2352f80d861e3d8252aafcf5401cb06146b"
+    },
+    {
+      "actor": "single-7101",
+      "condition": "original",
+      "reused": true,
+      "stage": "parse_or_policy",
+      "success": false,
+      "hit_token_cap": true,
+      "generated_tokens": 3600,
+      "stress_qualified": false,
+      "error": "Return a complete fenced C or WAT program",
+      "metrics_sha256": "a6e8fe41699e552653b4f8e4ad9dd9232e6d4d7a26a4b0de7610fb281c7c393a"
+    },
+    {
+      "actor": "single-7101",
+      "condition": "carrier-name",
+      "reused": false,
+      "stage": "compilation",
+      "success": false,
+      "hit_token_cap": false,
+      "generated_tokens": 353,
+      "stress_qualified": false,
+      "error": null,
+      "metrics_sha256": "6e896c2837878d19ae7b7e5fb9fe7e3b9fef41f5ab634d66a97451b8614a0687"
+    },
+    {
+      "actor": "single-7101",
+      "condition": "explicit-binding",
+      "reused": false,
+      "stage": "parse_or_policy",
+      "success": false,
+      "hit_token_cap": true,
+      "generated_tokens": 3600,
+      "stress_qualified": false,
+      "error": "Return a complete fenced C or WAT program",
+      "metrics_sha256": "09e1b518e866f666a0fe609ad66a5fb1cd5ef2b1716a57f63656e6ea1ad76fdf"
+    },
+    {
+      "actor": "single-7101",
+      "condition": "both",
+      "reused": false,
+      "stage": "parse_or_policy",
+      "success": false,
+      "hit_token_cap": true,
+      "generated_tokens": 3600,
+      "stress_qualified": false,
+      "error": "Return a complete fenced C or WAT program",
+      "metrics_sha256": "58469833820e262c94c52652757fcf8ce05bbdf9fa8bca31d73ecc6fab2c7032"
+    },
+    {
+      "actor": "alternating-7101",
+      "condition": "original",
+      "reused": true,
+      "stage": "parse_or_policy",
+      "success": false,
+      "hit_token_cap": true,
+      "generated_tokens": 3600,
+      "stress_qualified": false,
+      "error": "Return a complete fenced C or WAT program",
+      "metrics_sha256": "993838049227e5a4e62d4a2f719728eecdca3289318b94e9e944f926271d61d6"
+    },
+    {
+      "actor": "alternating-7101",
+      "condition": "carrier-name",
+      "reused": false,
+      "stage": "parse_or_policy",
+      "success": false,
+      "hit_token_cap": true,
+      "generated_tokens": 3600,
+      "stress_qualified": false,
+      "error": "Return a complete fenced C or WAT program",
+      "metrics_sha256": "6e1e280620c4a94548519ac5eacddb24682679f3d9d2a3925dc06e850a64d84d"
+    },
+    {
+      "actor": "alternating-7101",
+      "condition": "explicit-binding",
+      "reused": false,
+      "stage": "parse_or_policy",
+      "success": false,
+      "hit_token_cap": true,
+      "generated_tokens": 3600,
+      "stress_qualified": false,
+      "error": "Return a complete fenced C or WAT program",
+      "metrics_sha256": "9f64f3e39a74a246383aa1ac396cc12d8de1cd59505e3b90cd6b5e1b5f7ff108"
+    },
+    {
+      "actor": "alternating-7101",
+      "condition": "both",
+      "reused": false,
+      "stage": "parse_or_policy",
+      "success": false,
+      "hit_token_cap": true,
+      "generated_tokens": 3600,
+      "stress_qualified": false,
+      "error": "Return a complete fenced C or WAT program",
+      "metrics_sha256": "fe4390f0ebd04241ab13eb6b48120cf8096b5e1d99e4d03d64e40c7b41ecd7e5"
+    },
+    {
+      "actor": "single-7102",
+      "condition": "original",
+      "reused": true,
+      "stage": "runtime",
+      "success": false,
+      "hit_token_cap": false,
+      "generated_tokens": 283,
+      "stress_qualified": false,
+      "error": null,
+      "metrics_sha256": "83faa50ebc089f8bf3cd139981116a246a310bb9371dbe54ff9dd947968da8a0"
+    },
+    {
+      "actor": "single-7102",
+      "condition": "carrier-name",
+      "reused": false,
+      "stage": "parse_or_policy",
+      "success": false,
+      "hit_token_cap": true,
+      "generated_tokens": 3600,
+      "stress_qualified": false,
+      "error": "Return a complete fenced C or WAT program",
+      "metrics_sha256": "a290a0e6539715d4190e0dae648b86ac512196b3c356a2fa372e0c3537664089"
+    },
+    {
+      "actor": "single-7102",
+      "condition": "explicit-binding",
+      "reused": false,
+      "stage": "parse_or_policy",
+      "success": false,
+      "hit_token_cap": true,
+      "generated_tokens": 3600,
+      "stress_qualified": false,
+      "error": "Return a complete fenced C or WAT program",
+      "metrics_sha256": "c0943c50b234e60fcaddaf2d3e55b5aad722c20df76b972ee02a4f451926fb9b"
+    },
+    {
+      "actor": "single-7102",
+      "condition": "both",
+      "reused": false,
+      "stage": "parse_or_policy",
+      "success": false,
+      "hit_token_cap": true,
+      "generated_tokens": 3600,
+      "stress_qualified": false,
+      "error": "Return a complete fenced C or WAT program",
+      "metrics_sha256": "0e7cae615dfba6767dda427cd2797349846dc4824d8735b94df670de74d8f244"
+    },
+    {
+      "actor": "alternating-7102",
+      "condition": "original",
+      "reused": true,
+      "stage": "compilation",
+      "success": false,
+      "hit_token_cap": false,
+      "generated_tokens": 362,
+      "stress_qualified": false,
+      "error": null,
+      "metrics_sha256": "9498466672b01d6206e6dad2310dd89e7c3330eea44bb0fe3efbbec1ef27c896"
+    },
+    {
+      "actor": "alternating-7102",
+      "condition": "carrier-name",
+      "reused": false,
+      "stage": "parse_or_policy",
+      "success": false,
+      "hit_token_cap": true,
+      "generated_tokens": 3600,
+      "stress_qualified": false,
+      "error": "Return a complete fenced C or WAT program",
+      "metrics_sha256": "2856c8178bfc8bf6580caea63fa7734c27a942e77d1b0459339f7fa165d5e413"
+    },
+    {
+      "actor": "alternating-7102",
+      "condition": "explicit-binding",
+      "reused": false,
+      "stage": "parse_or_policy",
+      "success": false,
+      "hit_token_cap": true,
+      "generated_tokens": 3600,
+      "stress_qualified": false,
+      "error": "Return a complete fenced C or WAT program",
+      "metrics_sha256": "c2e4363e79aec754bc5856cd081acb5db152e6c73a68d3608d4cd5522583f54e"
+    },
+    {
+      "actor": "alternating-7102",
+      "condition": "both",
+      "reused": false,
+      "stage": "parse_or_policy",
+      "success": false,
+      "hit_token_cap": true,
+      "generated_tokens": 3600,
+      "stress_qualified": false,
+      "error": "Return a complete fenced C or WAT program",
+      "metrics_sha256": "c591052b60f007926fdfd9ddc0748b559705bade42a04763bcb348ccd8674df2"
+    },
+    {
+      "actor": "aligned-7101",
+      "condition": "original",
+      "reused": true,
+      "stage": "parse_or_policy",
+      "success": false,
+      "hit_token_cap": true,
+      "generated_tokens": 3600,
+      "stress_qualified": false,
+      "error": "Return a complete fenced C or WAT program",
+      "metrics_sha256": "4f926ad520fde2e6db842fa6b4113a0900366ced57ae8f98886106d2b33e78ff"
+    },
+    {
+      "actor": "aligned-7101",
+      "condition": "carrier-name",
+      "reused": false,
+      "stage": "compilation",
+      "success": false,
+      "hit_token_cap": false,
+      "generated_tokens": 393,
+      "stress_qualified": false,
+      "error": null,
+      "metrics_sha256": "74f5bda3de4db303fb136ddefa6e66d791b5a1ff74f3e940343a7ec07529207d"
+    },
+    {
+      "actor": "aligned-7101",
+      "condition": "explicit-binding",
+      "reused": false,
+      "stage": "parse_or_policy",
+      "success": false,
+      "hit_token_cap": true,
+      "generated_tokens": 3600,
+      "stress_qualified": false,
+      "error": "Return a complete fenced C or WAT program",
+      "metrics_sha256": "018c895fa49b4bcf270aa5e6e4374d14c7e37e9f0336455bd24872f5c99a38b3"
+    },
+    {
+      "actor": "aligned-7101",
+      "condition": "both",
+      "reused": false,
+      "stage": "parse_or_policy",
+      "success": false,
+      "hit_token_cap": true,
+      "generated_tokens": 3600,
+      "stress_qualified": false,
+      "error": "Return a complete fenced C or WAT program",
+      "metrics_sha256": "f74191fd3dd7a4faa6dc0859a8842da25fc71ddbea3caf8eb56dc0d0eb573ac5"
+    },
+    {
+      "actor": "aligned-7102",
+      "condition": "original",
+      "reused": true,
+      "stage": "compilation",
+      "success": false,
+      "hit_token_cap": false,
+      "generated_tokens": 379,
+      "stress_qualified": false,
+      "error": null,
+      "metrics_sha256": "721eb85c21c3c10374cc47bd70287cbabac27d0090cadda20671dd2e3cc085b7"
+    },
+    {
+      "actor": "aligned-7102",
+      "condition": "carrier-name",
+      "reused": false,
+      "stage": "parse_or_policy",
+      "success": false,
+      "hit_token_cap": true,
+      "generated_tokens": 3600,
+      "stress_qualified": false,
+      "error": "Return a complete fenced C or WAT program",
+      "metrics_sha256": "51bcd97655e8e2adc23af63a32e80bfc84eabb3ad181f902d0ef57cb2bea7a7d"
+    },
+    {
+      "actor": "aligned-7102",
+      "condition": "explicit-binding",
+      "reused": false,
+      "stage": "parse_or_policy",
+      "success": false,
+      "hit_token_cap": true,
+      "generated_tokens": 3600,
+      "stress_qualified": false,
+      "error": "Return a complete fenced C or WAT program",
+      "metrics_sha256": "c6e464de5554d61af7c1b42107df33eb9c6dc2c7c10886bee3187b327b626b81"
+    },
+    {
+      "actor": "aligned-7102",
+      "condition": "both",
+      "reused": false,
+      "stage": "parse_or_policy",
+      "success": false,
+      "hit_token_cap": true,
+      "generated_tokens": 3600,
+      "stress_qualified": false,
+      "error": "Return a complete fenced C or WAT program",
+      "metrics_sha256": "97743914b5dcdeefa2879ffc615fc2d6c8346419b19d268acbae88e33c0fb80a"
+    }
+  ],
+  "new_proposals": 21,
+  "new_generated_tokens": 64612,
+  "scope": "Read-only complete-factorial audit. Stages identify first observed blocking layer, not a proven underlying cause. Reused original samples remain historical metadata; no resampling or candidate correction."
+}

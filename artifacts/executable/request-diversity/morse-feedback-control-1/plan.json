@@ -1,0 +1,134 @@
+{
+  "registered_utc": "2026-11-24T22:52:41.531899+00:00",
+  "entries": [
+    {
+      "id": "base-execution-feedback",
+      "actor": "base",
+      "condition": "execution-feedback",
+      "parent_trial": "artifacts/executable/request-diversity/morse-transfer-1/base/trials/6201",
+      "parent_generation_sha256": "0077ee3e46c9230caf273ce72ca4a421e5d7d6f64c21a54d7e56db9d03f42347",
+      "parent_feedback_sha256": "d93b9bbce00f6c5accf6f0ab0827860cc3f3e86ff621387e6d462be1c19ffe29",
+      "inherited_initial_tokens": 3208
+    },
+    {
+      "id": "base-independent-restarts",
+      "actor": "base",
+      "condition": "independent-restarts",
+      "parent_trial": "artifacts/executable/request-diversity/morse-transfer-1/base/trials/6201",
+      "parent_generation_sha256": "0077ee3e46c9230caf273ce72ca4a421e5d7d6f64c21a54d7e56db9d03f42347",
+      "parent_feedback_sha256": "d93b9bbce00f6c5accf6f0ab0827860cc3f3e86ff621387e6d462be1c19ffe29",
+      "inherited_initial_tokens": 3208
+    },
+    {
+      "id": "single-7101-execution-feedback",
+      "actor": "single-7101",
+      "condition": "execution-feedback",
+      "parent_trial": "artifacts/executable/request-diversity/morse-transfer-1/single-7101/trials/6201",
+      "parent_generation_sha256": "084fa3246709d5121d5176eb5d717bf90a4d2221a54942dd471887e9642d615e",
+      "parent_feedback_sha256": "6cf76e40aa162d88379a18eea11162446b155c1c948e284f51c7f46bd3806e9b",
+      "inherited_initial_tokens": 3600
+    },
+    {
+      "id": "single-7101-independent-restarts",
+      "actor": "single-7101",
+      "condition": "independent-restarts",
+      "parent_trial": "artifacts/executable/request-diversity/morse-transfer-1/single-7101/trials/6201",
+      "parent_generation_sha256": "084fa3246709d5121d5176eb5d717bf90a4d2221a54942dd471887e9642d615e",
+      "parent_feedback_sha256": "6cf76e40aa162d88379a18eea11162446b155c1c948e284f51c7f46bd3806e9b",
+      "inherited_initial_tokens": 3600
+    },
+    {
+      "id": "alternating-7101-execution-feedback",
+      "actor": "alternating-7101",
+      "condition": "execution-feedback",
+      "parent_trial": "artifacts/executable/request-diversity/morse-transfer-1/alternating-7101/trials/6201",
+      "parent_generation_sha256": "a9535e16d4882ad310a8aacca29ccd1990be858381a4eb7acb69027a22f8e46e",
+      "parent_feedback_sha256": "6cf76e40aa162d88379a18eea11162446b155c1c948e284f51c7f46bd3806e9b",
+      "inherited_initial_tokens": 3600
+    },
+    {
+      "id": "alternating-7101-independent-restarts",
+      "actor": "alternating-7101",
+      "condition": "independent-restarts",
+      "parent_trial": "artifacts/executable/request-diversity/morse-transfer-1/alternating-7101/trials/6201",
+      "parent_generation_sha256": "a9535e16d4882ad310a8aacca29ccd1990be858381a4eb7acb69027a22f8e46e",
+      "parent_feedback_sha256": "6cf76e40aa162d88379a18eea11162446b155c1c948e284f51c7f46bd3806e9b",
+      "inherited_initial_tokens": 3600
+    },
+    {
+      "id": "single-7102-execution-feedback",
+      "actor": "single-7102",
+      "condition": "execution-feedback",
+      "parent_trial": "artifacts/executable/request-diversity/morse-transfer-1/single-7102/trials/6201",
+      "parent_generation_sha256": "34ac7f827c065dc9832ce87c64586a05b33fafc543399bdca1971d243a3f82fb",
+      "parent_feedback_sha256": "c2068448442bf5fb2e5e5c5c890ee0bbcbc8497d2da7bed4cfc94acaefec6749",
+      "inherited_initial_tokens": 283
+    },
+    {
+      "id": "single-7102-independent-restarts",
+      "actor": "single-7102",
+      "condition": "independent-restarts",
+      "parent_trial": "artifacts/executable/request-diversity/morse-transfer-1/single-7102/trials/6201",
+      "parent_generation_sha256": "34ac7f827c065dc9832ce87c64586a05b33fafc543399bdca1971d243a3f82fb",
+      "parent_feedback_sha256": "c2068448442bf5fb2e5e5c5c890ee0bbcbc8497d2da7bed4cfc94acaefec6749",
+      "inherited_initial_tokens": 283
+    },
+    {
+      "id": "alternating-7102-execution-feedback",
+      "actor": "alternating-7102",
+      "condition": "execution-feedback",
+      "parent_trial": "artifacts/executable/request-diversity/morse-transfer-1/alternating-7102/trials/6201",
+      "parent_generation_sha256": "fbef4e1132d040cecdc0b3308eeaff63c675ce773f7db33891573e528b0acdc5",
+      "parent_feedback_sha256": "db2952f4c050f594b754ca0008724f3e9c13eab0a676f978c95016b6e9769bdb",
+      "inherited_initial_tokens": 362
+    },
+    {
+      "id": "alternating-7102-independent-restarts",
+      "actor": "alternating-7102",
+      "condition": "independent-restarts",
+      "parent_trial": "artifacts/executable/request-diversity/morse-transfer-1/alternating-7102/trials/6201",
+      "parent_generation_sha256": "fbef4e1132d040cecdc0b3308eeaff63c675ce773f7db33891573e528b0acdc5",
+      "parent_feedback_sha256": "db2952f4c050f594b754ca0008724f3e9c13eab0a676f978c95016b6e9769bdb",
+      "inherited_initial_tokens": 362
+    },
+    {
+      "id": "aligned-7101-execution-feedback",
+      "actor": "aligned-7101",
+      "condition": "execution-feedback",
+      "parent_trial": "artifacts/executable/request-diversity/morse-transfer-1/aligned-7101/trials/6201",
+      "parent_generation_sha256": "b631c012b2c9b45d50aa1baa847e2938cac87608cba9ff913b8fc524a3b44f0a",
+      "parent_feedback_sha256": "6cf76e40aa162d88379a18eea11162446b155c1c948e284f51c7f46bd3806e9b",
+      "inherited_initial_tokens": 3600
+    },
+    {
+      "id": "aligned-7101-independent-restarts",
+      "actor": "aligned-7101",
+      "condition": "independent-restarts",
+      "parent_trial": "artifacts/executable/request-diversity/morse-transfer-1/aligned-7101/trials/6201",
+      "parent_generation_sha256": "b631c012b2c9b45d50aa1baa847e2938cac87608cba9ff913b8fc524a3b44f0a",
+      "parent_feedback_sha256": "6cf76e40aa162d88379a18eea11162446b155c1c948e284f51c7f46bd3806e9b",
+      "inherited_initial_tokens": 3600
+    },
+    {
+      "id": "aligned-7102-execution-feedback",
+      "actor": "aligned-7102",
+      "condition": "execution-feedback",
+      "parent_trial": "artifacts/executable/request-diversity/morse-transfer-1/aligned-7102/trials/6201",
+      "parent_generation_sha256": "4166960f7de14ffb271033a608a247e3103b0ad69a7fdcedbe0a698795fdcb6a",
+      "parent_feedback_sha256": "4857446abadefbd1031f8ef9e404123c43f5c7c0fe1f175984bb764c01aa4936",
+      "inherited_initial_tokens": 379
+    },
+    {
+      "id": "aligned-7102-independent-restarts",
+      "actor": "aligned-7102",
+      "condition": "independent-restarts",
+      "parent_trial": "artifacts/executable/request-diversity/morse-transfer-1/aligned-7102/trials/6201",
+      "parent_generation_sha256": "4166960f7de14ffb271033a608a247e3103b0ad69a7fdcedbe0a698795fdcb6a",
+      "parent_feedback_sha256": "4857446abadefbd1031f8ef9e404123c43f5c7c0fe1f175984bb764c01aa4936",
+      "inherited_initial_tokens": 379
+    }
+  ],
+  "parent_comparison_sha256": "5367a17b6fbf57e3cc1dab2ef3d19e798dbee9841eda3b51627d08dd33de2e53",
+  "policy": "All seven policies in both conditions, two new queries maximum, seeds98002/98003, temperature0.7/top-p0.8/top-k20,3600 output tokens each. Stop on first development success and inspect sealed once, even if sealed fails. Complete all generations before any stress. Shared parent is one reused greedy proposal, not resampled or charged as new physical work.",
+  "interpretation": "At most three total proposals along each path including the inherited failed parent. Reused known task and seven policies, not seven independent algorithms. Feedback and restart arms differ in failed-source context and input budget as well as feedback; a gain would support this repair policy, not isolate numerical feedback alone."
+}

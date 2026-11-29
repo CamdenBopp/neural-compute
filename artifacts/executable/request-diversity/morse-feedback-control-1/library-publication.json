@@ -1,0 +1,89 @@
+{
+  "entries": [
+    {
+      "condition": "base-execution-feedback",
+      "acceptance_success": false,
+      "all_registered_stress_passed": false,
+      "library_entry": null
+    },
+    {
+      "condition": "base-independent-restarts",
+      "acceptance_success": false,
+      "all_registered_stress_passed": false,
+      "library_entry": null
+    },
+    {
+      "condition": "single-7101-execution-feedback",
+      "acceptance_success": false,
+      "all_registered_stress_passed": false,
+      "library_entry": null
+    },
+    {
+      "condition": "single-7101-independent-restarts",
+      "acceptance_success": false,
+      "all_registered_stress_passed": false,
+      "library_entry": null
+    },
+    {
+      "condition": "alternating-7101-execution-feedback",
+      "acceptance_success": false,
+      "all_registered_stress_passed": false,
+      "library_entry": null
+    },
+    {
+      "condition": "alternating-7101-independent-restarts",
+      "acceptance_success": false,
+      "all_registered_stress_passed": false,
+      "library_entry": null
+    },
+    {
+      "condition": "single-7102-execution-feedback",
+      "acceptance_success": false,
+      "all_registered_stress_passed": false,
+      "library_entry": null
+    },
+    {
+      "condition": "single-7102-independent-restarts",
+      "acceptance_success": false,
+      "all_registered_stress_passed": false,
+      "library_entry": null
+    },
+    {
+      "condition": "alternating-7102-execution-feedback",
+      "acceptance_success": false,
+      "all_registered_stress_passed": false,
+      "library_entry": null
+    },
+    {
+      "condition": "alternating-7102-independent-restarts",
+      "acceptance_success": false,
+      "all_registered_stress_passed": false,
+      "library_entry": null
+    },
+    {
+      "condition": "aligned-7101-execution-feedback",
+      "acceptance_success": false,
+      "all_registered_stress_passed": false,
+      "library_entry": null
+    },
+    {
+      "condition": "aligned-7101-independent-restarts",
+      "acceptance_success": false,
+      "all_registered_stress_passed": false,
+      "library_entry": null
+    },
+    {
+      "condition": "aligned-7102-execution-feedback",
+      "acceptance_success": false,
+      "all_registered_stress_passed": false,
+      "library_entry": null
+    },
+    {
+      "condition": "aligned-7102-independent-restarts",
+      "acceptance_success": false,
+      "all_registered_stress_passed": false,
+      "library_entry": null
+    }
+  ],
+  "scope": "Finite acceptance primary outcomes unchanged. Publish only controllers that also pass every registered stress message; supplied native backend and adapted actor remain explicit. Default standalone SFT exclusions unchanged."
+}

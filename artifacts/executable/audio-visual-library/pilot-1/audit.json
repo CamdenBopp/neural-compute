@@ -1,0 +1,176 @@
+[
+  {
+    "arm": "none",
+    "seed": 52000,
+    "accepted": false,
+    "stage": "development",
+    "dev": [
+      false,
+      false
+    ],
+    "sealed": [],
+    "input_tokens": 671,
+    "output_tokens": 766
+  },
+  {
+    "arm": "none",
+    "seed": 52001,
+    "accepted": false,
+    "stage": "compilation",
+    "dev": [],
+    "sealed": [],
+    "input_tokens": 672,
+    "output_tokens": 786
+  },
+  {
+    "arm": "none",
+    "seed": 52003,
+    "accepted": false,
+    "stage": "compilation",
+    "dev": [],
+    "sealed": [],
+    "input_tokens": 672,
+    "output_tokens": 741
+  },
+  {
+    "arm": "none",
+    "seed": 52004,
+    "accepted": false,
+    "stage": "development",
+    "dev": [
+      false,
+      false
+    ],
+    "sealed": [],
+    "input_tokens": 671,
+    "output_tokens": 777
+  },
+  {
+    "arm": "related",
+    "seed": 52000,
+    "accepted": true,
+    "stage": "verified",
+    "dev": [
+      true,
+      true
+    ],
+    "sealed": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "input_tokens": 1456,
+    "output_tokens": 761
+  },
+  {
+    "arm": "related",
+    "seed": 52001,
+    "accepted": true,
+    "stage": "verified",
+    "dev": [
+      true,
+      true
+    ],
+    "sealed": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "input_tokens": 1457,
+    "output_tokens": 766
+  },
+  {
+    "arm": "related",
+    "seed": 52003,
+    "accepted": true,
+    "stage": "verified",
+    "dev": [
+      true,
+      true
+    ],
+    "sealed": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "input_tokens": 1457,
+    "output_tokens": 814
+  },
+  {
+    "arm": "related",
+    "seed": 52004,
+    "accepted": true,
+    "stage": "verified",
+    "dev": [
+      true,
+      true
+    ],
+    "sealed": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "input_tokens": 1456,
+    "output_tokens": 761
+  },
+  {
+    "arm": "unrelated",
+    "seed": 52000,
+    "accepted": true,
+    "stage": "verified",
+    "dev": [
+      true,
+      true
+    ],
+    "sealed": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "input_tokens": 1561,
+    "output_tokens": 655
+  },
+  {
+    "arm": "unrelated",
+    "seed": 52001,
+    "accepted": false,
+    "stage": "parse/interface",
+    "dev": [],
+    "sealed": [],
+    "input_tokens": 1562,
+    "output_tokens": 3600
+  },
+  {
+    "arm": "unrelated",
+    "seed": 52003,
+    "accepted": false,
+    "stage": "compilation",
+    "dev": [],
+    "sealed": [],
+    "input_tokens": 1562,
+    "output_tokens": 529
+  },
+  {
+    "arm": "unrelated",
+    "seed": 52004,
+    "accepted": true,
+    "stage": "verified",
+    "dev": [
+      true,
+      true
+    ],
+    "sealed": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "input_tokens": 1561,
+    "output_tokens": 676
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "created_utc": "2026-11-24T15:22:48.341636+00:00",
+  "type": "Prospective extension after primary audio acquisition, before observing visual control outcome",
+  "hypothesis": "An acquired encoder for the exact same invented protocol helps convert its computation from audio to visual output.",
+  "seed": 401,
+  "preset": "v0.1",
+  "attempts": 3,
+  "model_manifest": "artifacts/executable/model-qwen3-4b.json",
+  "audio_reference": "artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-1/program.c",
+  "audio_reference_sha256": "0602cee7823ba90e42f937a1cf2fe67a599f6fc5d32528e592f23ab10f27f356",
+  "unrelated_reference": "artifacts/executable/library/c77f614ffe1c65064c520abd4f5708204efec74112197b2b80fef28aa88d24b9/program.c",
+  "arms": [
+    "existing fresh visual no-reference control",
+    "visual with primary audio encoder reference",
+    "visual with verified DTMF reference"
+  ],
+  "controls": "Fresh chat, same base weights, seed/spec/messages/sampling/candidate limits/SDK/verifiers. Source references differ in size; report token costs rather than claiming equal token budgets.",
+  "interpretation": "External executable-source reuse, not weight-level learning. A single task seed cannot establish a general cross-modal advantage."
+}

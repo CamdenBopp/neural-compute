@@ -1,0 +1,450 @@
+{
+  "trained_recurrent": {
+    "iid/64": {
+      "cases": 330,
+      "both": 75,
+      "correct_only": 86,
+      "scrambled_only": 8,
+      "neither": 161,
+      "scrambled_successes": 83,
+      "correct_successes": 161,
+      "balanced_no_shortcut_cases": 0,
+      "balanced_no_shortcut_scrambled_successes": 0
+    },
+    "iid/256": {
+      "cases": 330,
+      "both": 203,
+      "correct_only": 87,
+      "scrambled_only": 5,
+      "neither": 35,
+      "scrambled_successes": 208,
+      "correct_successes": 290,
+      "balanced_no_shortcut_cases": 0,
+      "balanced_no_shortcut_scrambled_successes": 0
+    },
+    "combinations/64": {
+      "cases": 174,
+      "both": 8,
+      "correct_only": 6,
+      "scrambled_only": 2,
+      "neither": 158,
+      "scrambled_successes": 10,
+      "correct_successes": 14,
+      "balanced_no_shortcut_cases": 0,
+      "balanced_no_shortcut_scrambled_successes": 0
+    },
+    "combinations/256": {
+      "cases": 174,
+      "both": 23,
+      "correct_only": 26,
+      "scrambled_only": 7,
+      "neither": 118,
+      "scrambled_successes": 30,
+      "correct_successes": 49,
+      "balanced_no_shortcut_cases": 0,
+      "balanced_no_shortcut_scrambled_successes": 0
+    },
+    "balanced/64": {
+      "cases": 42,
+      "both": 6,
+      "correct_only": 0,
+      "scrambled_only": 0,
+      "neither": 36,
+      "scrambled_successes": 6,
+      "correct_successes": 6,
+      "balanced_no_shortcut_cases": 27,
+      "balanced_no_shortcut_scrambled_successes": 0
+    },
+    "balanced/256": {
+      "cases": 42,
+      "both": 11,
+      "correct_only": 1,
+      "scrambled_only": 1,
+      "neither": 29,
+      "scrambled_successes": 12,
+      "correct_successes": 12,
+      "balanced_no_shortcut_cases": 27,
+      "balanced_no_shortcut_scrambled_successes": 0
+    },
+    "long_4/64": {
+      "cases": 48,
+      "both": 0,
+      "correct_only": 0,
+      "scrambled_only": 0,
+      "neither": 48,
+      "scrambled_successes": 0,
+      "correct_successes": 0,
+      "balanced_no_shortcut_cases": 0,
+      "balanced_no_shortcut_scrambled_successes": 0
+    },
+    "long_4/256": {
+      "cases": 48,
+      "both": 0,
+      "correct_only": 0,
+      "scrambled_only": 0,
+      "neither": 48,
+      "scrambled_successes": 0,
+      "correct_successes": 0,
+      "balanced_no_shortcut_cases": 0,
+      "balanced_no_shortcut_scrambled_successes": 0
+    },
+    "long_6/64": {
+      "cases": 48,
+      "both": 0,
+      "correct_only": 0,
+      "scrambled_only": 0,
+      "neither": 48,
+      "scrambled_successes": 0,
+      "correct_successes": 0,
+      "balanced_no_shortcut_cases": 0,
+      "balanced_no_shortcut_scrambled_successes": 0
+    },
+    "long_6/256": {
+      "cases": 48,
+      "both": 0,
+      "correct_only": 0,
+      "scrambled_only": 0,
+      "neither": 48,
+      "scrambled_successes": 0,
+      "correct_successes": 0,
+      "balanced_no_shortcut_cases": 0,
+      "balanced_no_shortcut_scrambled_successes": 0
+    }
+  },
+  "trained_state_only": {
+    "iid/64": {
+      "cases": 330,
+      "both": 74,
+      "correct_only": 64,
+      "scrambled_only": 10,
+      "neither": 182,
+      "scrambled_successes": 84,
+      "correct_successes": 138,
+      "balanced_no_shortcut_cases": 0,
+      "balanced_no_shortcut_scrambled_successes": 0
+    },
+    "iid/256": {
+      "cases": 330,
+      "both": 201,
+      "correct_only": 80,
+      "scrambled_only": 2,
+      "neither": 47,
+      "scrambled_successes": 203,
+      "correct_successes": 281,
+      "balanced_no_shortcut_cases": 0,
+      "balanced_no_shortcut_scrambled_successes": 0
+    },
+    "combinations/64": {
+      "cases": 174,
+      "both": 4,
+      "correct_only": 8,
+      "scrambled_only": 5,
+      "neither": 157,
+      "scrambled_successes": 9,
+      "correct_successes": 12,
+      "balanced_no_shortcut_cases": 0,
+      "balanced_no_shortcut_scrambled_successes": 0
+    },
+    "combinations/256": {
+      "cases": 174,
+      "both": 25,
+      "correct_only": 20,
+      "scrambled_only": 2,
+      "neither": 127,
+      "scrambled_successes": 27,
+      "correct_successes": 45,
+      "balanced_no_shortcut_cases": 0,
+      "balanced_no_shortcut_scrambled_successes": 0
+    },
+    "balanced/64": {
+      "cases": 42,
+      "both": 6,
+      "correct_only": 0,
+      "scrambled_only": 0,
+      "neither": 36,
+      "scrambled_successes": 6,
+      "correct_successes": 6,
+      "balanced_no_shortcut_cases": 27,
+      "balanced_no_shortcut_scrambled_successes": 0
+    },
+    "balanced/256": {
+      "cases": 42,
+      "both": 12,
+      "correct_only": 0,
+      "scrambled_only": 1,
+      "neither": 29,
+      "scrambled_successes": 13,
+      "correct_successes": 12,
+      "balanced_no_shortcut_cases": 27,
+      "balanced_no_shortcut_scrambled_successes": 0
+    },
+    "long_4/64": {
+      "cases": 48,
+      "both": 0,
+      "correct_only": 0,
+      "scrambled_only": 0,
+      "neither": 48,
+      "scrambled_successes": 0,
+      "correct_successes": 0,
+      "balanced_no_shortcut_cases": 0,
+      "balanced_no_shortcut_scrambled_successes": 0
+    },
+    "long_4/256": {
+      "cases": 48,
+      "both": 0,
+      "correct_only": 0,
+      "scrambled_only": 0,
+      "neither": 48,
+      "scrambled_successes": 0,
+      "correct_successes": 0,
+      "balanced_no_shortcut_cases": 0,
+      "balanced_no_shortcut_scrambled_successes": 0
+    },
+    "long_6/64": {
+      "cases": 48,
+      "both": 0,
+      "correct_only": 0,
+      "scrambled_only": 0,
+      "neither": 48,
+      "scrambled_successes": 0,
+      "correct_successes": 0,
+      "balanced_no_shortcut_cases": 0,
+      "balanced_no_shortcut_scrambled_successes": 0
+    },
+    "long_6/256": {
+      "cases": 48,
+      "both": 0,
+      "correct_only": 0,
+      "scrambled_only": 0,
+      "neither": 48,
+      "scrambled_successes": 0,
+      "correct_successes": 0,
+      "balanced_no_shortcut_cases": 0,
+      "balanced_no_shortcut_scrambled_successes": 0
+    }
+  },
+  "random_recurrent": {
+    "iid/64": {
+      "cases": 330,
+      "both": 47,
+      "correct_only": 2,
+      "scrambled_only": 0,
+      "neither": 281,
+      "scrambled_successes": 47,
+      "correct_successes": 49,
+      "balanced_no_shortcut_cases": 0,
+      "balanced_no_shortcut_scrambled_successes": 0
+    },
+    "iid/256": {
+      "cases": 330,
+      "both": 99,
+      "correct_only": 1,
+      "scrambled_only": 0,
+      "neither": 230,
+      "scrambled_successes": 99,
+      "correct_successes": 100,
+      "balanced_no_shortcut_cases": 0,
+      "balanced_no_shortcut_scrambled_successes": 0
+    },
+    "combinations/64": {
+      "cases": 174,
+      "both": 8,
+      "correct_only": 0,
+      "scrambled_only": 0,
+      "neither": 166,
+      "scrambled_successes": 8,
+      "correct_successes": 8,
+      "balanced_no_shortcut_cases": 0,
+      "balanced_no_shortcut_scrambled_successes": 0
+    },
+    "combinations/256": {
+      "cases": 174,
+      "both": 22,
+      "correct_only": 0,
+      "scrambled_only": 0,
+      "neither": 152,
+      "scrambled_successes": 22,
+      "correct_successes": 22,
+      "balanced_no_shortcut_cases": 0,
+      "balanced_no_shortcut_scrambled_successes": 0
+    },
+    "balanced/64": {
+      "cases": 42,
+      "both": 2,
+      "correct_only": 0,
+      "scrambled_only": 0,
+      "neither": 40,
+      "scrambled_successes": 2,
+      "correct_successes": 2,
+      "balanced_no_shortcut_cases": 27,
+      "balanced_no_shortcut_scrambled_successes": 0
+    },
+    "balanced/256": {
+      "cases": 42,
+      "both": 9,
+      "correct_only": 0,
+      "scrambled_only": 0,
+      "neither": 33,
+      "scrambled_successes": 9,
+      "correct_successes": 9,
+      "balanced_no_shortcut_cases": 27,
+      "balanced_no_shortcut_scrambled_successes": 3
+    },
+    "long_4/64": {
+      "cases": 48,
+      "both": 0,
+      "correct_only": 0,
+      "scrambled_only": 0,
+      "neither": 48,
+      "scrambled_successes": 0,
+      "correct_successes": 0,
+      "balanced_no_shortcut_cases": 0,
+      "balanced_no_shortcut_scrambled_successes": 0
+    },
+    "long_4/256": {
+      "cases": 48,
+      "both": 0,
+      "correct_only": 0,
+      "scrambled_only": 0,
+      "neither": 48,
+      "scrambled_successes": 0,
+      "correct_successes": 0,
+      "balanced_no_shortcut_cases": 0,
+      "balanced_no_shortcut_scrambled_successes": 0
+    },
+    "long_6/64": {
+      "cases": 48,
+      "both": 0,
+      "correct_only": 0,
+      "scrambled_only": 0,
+      "neither": 48,
+      "scrambled_successes": 0,
+      "correct_successes": 0,
+      "balanced_no_shortcut_cases": 0,
+      "balanced_no_shortcut_scrambled_successes": 0
+    },
+    "long_6/256": {
+      "cases": 48,
+      "both": 0,
+      "correct_only": 0,
+      "scrambled_only": 0,
+      "neither": 48,
+      "scrambled_successes": 0,
+      "correct_successes": 0,
+      "balanced_no_shortcut_cases": 0,
+      "balanced_no_shortcut_scrambled_successes": 0
+    }
+  },
+  "random_state_only": {
+    "iid/64": {
+      "cases": 330,
+      "both": 53,
+      "correct_only": 1,
+      "scrambled_only": 0,
+      "neither": 276,
+      "scrambled_successes": 53,
+      "correct_successes": 54,
+      "balanced_no_shortcut_cases": 0,
+      "balanced_no_shortcut_scrambled_successes": 0
+    },
+    "iid/256": {
+      "cases": 330,
+      "both": 91,
+      "correct_only": 1,
+      "scrambled_only": 1,
+      "neither": 237,
+      "scrambled_successes": 92,
+      "correct_successes": 92,
+      "balanced_no_shortcut_cases": 0,
+      "balanced_no_shortcut_scrambled_successes": 0
+    },
+    "combinations/64": {
+      "cases": 174,
+      "both": 9,
+      "correct_only": 1,
+      "scrambled_only": 0,
+      "neither": 164,
+      "scrambled_successes": 9,
+      "correct_successes": 10,
+      "balanced_no_shortcut_cases": 0,
+      "balanced_no_shortcut_scrambled_successes": 0
+    },
+    "combinations/256": {
+      "cases": 174,
+      "both": 31,
+      "correct_only": 0,
+      "scrambled_only": 0,
+      "neither": 143,
+      "scrambled_successes": 31,
+      "correct_successes": 31,
+      "balanced_no_shortcut_cases": 0,
+      "balanced_no_shortcut_scrambled_successes": 0
+    },
+    "balanced/64": {
+      "cases": 42,
+      "both": 4,
+      "correct_only": 0,
+      "scrambled_only": 0,
+      "neither": 38,
+      "scrambled_successes": 4,
+      "correct_successes": 4,
+      "balanced_no_shortcut_cases": 27,
+      "balanced_no_shortcut_scrambled_successes": 0
+    },
+    "balanced/256": {
+      "cases": 42,
+      "both": 7,
+      "correct_only": 1,
+      "scrambled_only": 0,
+      "neither": 34,
+      "scrambled_successes": 7,
+      "correct_successes": 8,
+      "balanced_no_shortcut_cases": 27,
+      "balanced_no_shortcut_scrambled_successes": 1
+    },
+    "long_4/64": {
+      "cases": 48,
+      "both": 0,
+      "correct_only": 0,
+      "scrambled_only": 0,
+      "neither": 48,
+      "scrambled_successes": 0,
+      "correct_successes": 0,
+      "balanced_no_shortcut_cases": 0,
+      "balanced_no_shortcut_scrambled_successes": 0
+    },
+    "long_4/256": {
+      "cases": 48,
+      "both": 0,
+      "correct_only": 0,
+      "scrambled_only": 0,
+      "neither": 48,
+      "scrambled_successes": 0,
+      "correct_successes": 0,
+      "balanced_no_shortcut_cases": 0,
+      "balanced_no_shortcut_scrambled_successes": 0
+    },
+    "long_6/64": {
+      "cases": 48,
+      "both": 0,
+      "correct_only": 0,
+      "scrambled_only": 0,
+      "neither": 48,
+      "scrambled_successes": 0,
+      "correct_successes": 0,
+      "balanced_no_shortcut_cases": 0,
+      "balanced_no_shortcut_scrambled_successes": 0
+    },
+    "long_6/256": {
+      "cases": 48,
+      "both": 0,
+      "correct_only": 0,
+      "scrambled_only": 0,
+      "neither": 48,
+      "scrambled_successes": 0,
+      "correct_successes": 0,
+      "balanced_no_shortcut_cases": 0,
+      "balanced_no_shortcut_scrambled_successes": 0
+    }
+  }
+}

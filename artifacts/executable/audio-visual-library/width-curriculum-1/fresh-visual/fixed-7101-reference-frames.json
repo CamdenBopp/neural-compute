@@ -1,0 +1,115 @@
+[
+  {
+    "seed": 221000,
+    "accepted": false,
+    "checks": []
+  },
+  {
+    "seed": 221001,
+    "accepted": false,
+    "checks": []
+  },
+  {
+    "seed": 221002,
+    "accepted": true,
+    "checks": [
+      {
+        "message": "BDDD",
+        "strict": true,
+        "first_difference": null
+      },
+      {
+        "message": "CBDACBBBDACCCBADBDBABDAACCCDBCDBAACAB",
+        "strict": true,
+        "first_difference": null
+      },
+      {
+        "message": "B",
+        "strict": true,
+        "first_difference": null
+      },
+      {
+        "message": "DA",
+        "strict": true,
+        "first_difference": null
+      },
+      {
+        "message": "ACBCCBBBA",
+        "strict": true,
+        "first_difference": null
+      },
+      {
+        "message": "DAACADABAACBAADAB",
+        "strict": true,
+        "first_difference": null
+      }
+    ]
+  },
+  {
+    "seed": 221011,
+    "accepted": false,
+    "checks": [
+      {
+        "message": "ABCC",
+        "strict": false,
+        "first_difference": {
+          "frame": 6,
+          "kind": "time",
+          "expected_ms": 246,
+          "actual_ms": 226
+        }
+      },
+      {
+        "message": "CDCABCBCCBBBADDACABCBBCCDCCABADCBADDBDB",
+        "strict": false,
+        "first_difference": {
+          "frame": 6,
+          "kind": "time",
+          "expected_ms": 246,
+          "actual_ms": 300
+        }
+      }
+    ]
+  },
+  {
+    "seed": 222000,
+    "accepted": false,
+    "checks": []
+  },
+  {
+    "seed": 222001,
+    "accepted": false,
+    "checks": []
+  },
+  {
+    "seed": 222007,
+    "accepted": false,
+    "checks": []
+  },
+  {
+    "seed": 222012,
+    "accepted": false,
+    "checks": [
+      {
+        "message": "ACAC",
+        "strict": false,
+        "first_difference": {
+          "frame": 6,
+          "kind": "time",
+          "expected_ms": 246,
+          "actual_ms": 226
+        }
+      },
+      {
+        "message": "ACADCBACCBADBBACDACBBBAABACDAACA",
+        "strict": false,
+        "first_difference": {
+          "frame": 6,
+          "kind": "time",
+          "expected_ms": 246,
+          "actual_ms": 226
+        }
+      }
+    ]
+  }
+]

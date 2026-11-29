@@ -1,0 +1,23 @@
+{
+  "registered_utc": "2026-11-24T15:42:20.659337+00:00",
+  "parent_trial": "artifacts/executable/runs/20261124T152911245773Z/401-invented-visual",
+  "source_sha256": "d5cf53e38d59fa15149a4a49cca2b83fe7b73253e214f2507fe115306e15e6d9",
+  "hypothesis": "Layout-contract diagnostics exposing multiple independent timing/color violations improve repair of a fixed failed visual program compared with the original observations.",
+  "arms": [
+    "media",
+    "trace"
+  ],
+  "attempts_per_arm": 2,
+  "model_manifest": "artifacts/executable/model-qwen3-4b.json",
+  "seed": 401,
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "top_k": 20,
+  "constraints": [
+    "Both arms start from identical inspected failed source and original initial request/reference.",
+    "Same dev/sealed messages, numerical reward verifier, compiler, sampling seeds and candidate budget.",
+    "Only development observations differ. The parent never reached sealed evaluation.",
+    "No manual edits to generated C, no changes to the reward verifier."
+  ],
+  "interpretation": "Conditional repair probe, not fresh synthesis or weight-level learning. A selected failure and one task seed cannot establish a general repair advantage."
+}

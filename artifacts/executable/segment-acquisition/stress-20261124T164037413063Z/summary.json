@@ -1,0 +1,251 @@
+{
+  "component": "artifacts/executable/components/0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+  "source_unchanged": true,
+  "parameter_tests": [
+    {
+      "message": "S 0 1549 3888",
+      "verification": {
+        "passed": true,
+        "decoded": 5437.0,
+        "error": null
+      }
+    },
+    {
+      "message": "S 0 10659 3343",
+      "verification": {
+        "passed": true,
+        "decoded": 14002.0,
+        "error": null
+      }
+    },
+    {
+      "message": "S 0 9248 1961",
+      "verification": {
+        "passed": true,
+        "decoded": 11209.0,
+        "error": null
+      }
+    },
+    {
+      "message": "S 0 4256 9889",
+      "verification": {
+        "passed": true,
+        "decoded": 14145.0,
+        "error": null
+      }
+    },
+    {
+      "message": "S 0 12145 514",
+      "verification": {
+        "passed": true,
+        "decoded": 12659.0,
+        "error": null
+      }
+    },
+    {
+      "message": "S 0 13280 1164",
+      "verification": {
+        "passed": true,
+        "decoded": 14444.0,
+        "error": null
+      }
+    },
+    {
+      "message": "S 0 13350 676",
+      "verification": {
+        "passed": true,
+        "decoded": 14026.0,
+        "error": null
+      }
+    },
+    {
+      "message": "S 0 5635 5371",
+      "verification": {
+        "passed": true,
+        "decoded": 11006.0,
+        "error": null
+      }
+    },
+    {
+      "message": "S 1 12812 248",
+      "verification": {
+        "passed": true,
+        "decoded": 13060.0,
+        "error": null
+      }
+    },
+    {
+      "message": "S 1 13536 234",
+      "verification": {
+        "passed": true,
+        "decoded": 13770.0,
+        "error": null
+      }
+    },
+    {
+      "message": "S 1 14694 263",
+      "verification": {
+        "passed": true,
+        "decoded": 14957.0,
+        "error": null
+      }
+    },
+    {
+      "message": "S 1 12575 946",
+      "verification": {
+        "passed": true,
+        "decoded": 13521.0,
+        "error": null
+      }
+    },
+    {
+      "message": "S 1 10960 921",
+      "verification": {
+        "passed": true,
+        "decoded": 11881.0,
+        "error": null
+      }
+    },
+    {
+      "message": "S 1 8962 3338",
+      "verification": {
+        "passed": true,
+        "decoded": 12300.0,
+        "error": null
+      }
+    },
+    {
+      "message": "S 1 13732 612",
+      "verification": {
+        "passed": true,
+        "decoded": 14344.0,
+        "error": null
+      }
+    },
+    {
+      "message": "S 1 8065 1936",
+      "verification": {
+        "passed": true,
+        "decoded": 10001.0,
+        "error": null
+      }
+    },
+    {
+      "message": "G 0 3609 8298",
+      "verification": {
+        "passed": true,
+        "decoded": 11907.0,
+        "error": null
+      }
+    },
+    {
+      "message": "G 0 12875 493",
+      "verification": {
+        "passed": true,
+        "decoded": 13368.0,
+        "error": null
+      }
+    },
+    {
+      "message": "G 0 3069 3214",
+      "verification": {
+        "passed": true,
+        "decoded": 6283.0,
+        "error": null
+      }
+    },
+    {
+      "message": "G 0 8213 2993",
+      "verification": {
+        "passed": true,
+        "decoded": 11206.0,
+        "error": null
+      }
+    },
+    {
+      "message": "G 0 5576 8258",
+      "verification": {
+        "passed": true,
+        "decoded": 13834.0,
+        "error": null
+      }
+    },
+    {
+      "message": "G 0 14007 388",
+      "verification": {
+        "passed": true,
+        "decoded": 14395.0,
+        "error": null
+      }
+    },
+    {
+      "message": "G 0 11710 1568",
+      "verification": {
+        "passed": true,
+        "decoded": 13278.0,
+        "error": null
+      }
+    },
+    {
+      "message": "G 0 8175 1163",
+      "verification": {
+        "passed": true,
+        "decoded": 9338.0,
+        "error": null
+      }
+    }
+  ],
+  "parameter_passed": 24,
+  "parameter_total": 24,
+  "sequence_actions": [
+    [
+      "S",
+      1,
+      0,
+      53
+    ],
+    [
+      "G",
+      0,
+      53,
+      17
+    ],
+    [
+      "S",
+      0,
+      70,
+      73
+    ],
+    [
+      "G",
+      0,
+      143,
+      83
+    ],
+    [
+      "G",
+      0,
+      226,
+      0
+    ]
+  ],
+  "sequence_passed": true,
+  "sequence_execution": {
+    "ok": true,
+    "fuel_used": 631,
+    "fuel_limit": 30000000,
+    "sample_rate": 8000,
+    "counts": {
+      "output_bytes": 1300,
+      "audio_samples": 5,
+      "frames": 5,
+      "text_bytes": 0,
+      "input_reads": 0,
+      "random_calls": 0
+    },
+    "simulated_ms": 0,
+    "execution_seconds_including_validation": 0.009777999948710203,
+    "wall_seconds_including_worker": 0.09266237495467067
+  },
+  "scope": "Fresh function-parameter and multi-call probes. The sequence driver is trusted test software, not a model-generated whole encoder."
+}

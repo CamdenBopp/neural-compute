@@ -1,0 +1,676 @@
+{
+  "seed": 402,
+  "kind": "invented",
+  "modality": "text",
+  "library_access": false,
+  "feedback_detail": "media",
+  "feedback_paths": "stable",
+  "repair_context": "last",
+  "repair_strategy": "diagnose",
+  "temperature": 0.7,
+  "repair_temperature": null,
+  "adapter": null,
+  "model_revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+  "model_id": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+  "success": true,
+  "pass_at_one": true,
+  "attempts": [
+    {
+      "attempt": 0,
+      "development_passed": true,
+      "generated_tokens": 1004,
+      "generation_seconds": 19.01111458381638,
+      "wasm_bytes": 5212,
+      "feedback": {
+        "compilation": {
+          "ok": true,
+          "language": "c",
+          "profile": "standard-c-sdk-v2",
+          "commands": [
+            [
+              "./.venv-executable/bin/python",
+              "-m",
+              "ziglang",
+              "cc",
+              "-target",
+              "wasm32-wasi",
+              "-O2",
+              "-include",
+              "./artifacts/executable/runs/20261124T152421920746Z/402-invented-text/attempt-0/device_abi.h",
+              "-S",
+              "./artifacts/executable/runs/20261124T152421920746Z/402-invented-text/attempt-0/program.c",
+              "-o",
+              "./artifacts/executable/runs/20261124T152421920746Z/402-invented-text/attempt-0/program.s"
+            ],
+            [
+              "./.venv-executable/bin/python",
+              "-m",
+              "ziglang",
+              "cc",
+              "-target",
+              "wasm32-wasi",
+              "-O2",
+              "-include",
+              "./artifacts/executable/runs/20261124T152421920746Z/402-invented-text/attempt-0/device_abi.h",
+              "-S",
+              "-emit-llvm",
+              "./artifacts/executable/runs/20261124T152421920746Z/402-invented-text/attempt-0/program.c",
+              "-o",
+              "./artifacts/executable/runs/20261124T152421920746Z/402-invented-text/attempt-0/program.ll"
+            ],
+            [
+              "./.venv-executable/bin/python",
+              "-m",
+              "ziglang",
+              "cc",
+              "-target",
+              "wasm32-wasi",
+              "-O2",
+              "-include",
+              "./artifacts/executable/runs/20261124T152421920746Z/402-invented-text/attempt-0/device_abi.h",
+              "-c",
+              "./artifacts/executable/runs/20261124T152421920746Z/402-invented-text/attempt-0/program.c",
+              "-o",
+              "./artifacts/executable/runs/20261124T152421920746Z/402-invented-text/attempt-0/program.o"
+            ],
+            [
+              "./.venv-executable/bin/python",
+              "-m",
+              "ziglang",
+              "cc",
+              "-target",
+              "wasm32-wasi",
+              "-O2",
+              "-include",
+              "./artifacts/executable/runs/20261124T152421920746Z/402-invented-text/attempt-0/device_abi.h",
+              "-mexec-model=reactor",
+              "-Wl,--no-entry",
+              "-Wl,--export=run",
+              "-Wl,--export-memory",
+              "-Wl,--initial-memory=2097152",
+              "-Wl,--max-memory=8388608",
+              "-Wl,-z,stack-size=1048576",
+              "./artifacts/executable/runs/20261124T152421920746Z/402-invented-text/attempt-0/program.c",
+              "-o",
+              "./artifacts/executable/runs/20261124T152421920746Z/402-invented-text/attempt-0/program.wasm"
+            ]
+          ],
+          "processes": [
+            {
+              "returncode": 0,
+              "timed_out": false,
+              "seconds": 0.2508584172464907,
+              "stdout_file": "./artifacts/executable/runs/20261124T152421920746Z/402-invented-text/attempt-0/compile-0.stdout",
+              "stderr_file": "./artifacts/executable/runs/20261124T152421920746Z/402-invented-text/attempt-0/compile-0.stderr"
+            },
+            {
+              "returncode": 0,
+              "timed_out": false,
+              "seconds": 0.07192929228767753,
+              "stdout_file": "./artifacts/executable/runs/20261124T152421920746Z/402-invented-text/attempt-0/compile-1.stdout",
+              "stderr_file": "./artifacts/executable/runs/20261124T152421920746Z/402-invented-text/attempt-0/compile-1.stderr"
+            },
+            {
+              "returncode": 0,
+              "timed_out": false,
+              "seconds": 0.07516179233789444,
+              "stdout_file": "./artifacts/executable/runs/20261124T152421920746Z/402-invented-text/attempt-0/compile-2.stdout",
+              "stderr_file": "./artifacts/executable/runs/20261124T152421920746Z/402-invented-text/attempt-0/compile-2.stderr"
+            },
+            {
+              "returncode": 0,
+              "timed_out": false,
+              "seconds": 0.140068416018039,
+              "stdout_file": "./artifacts/executable/runs/20261124T152421920746Z/402-invented-text/attempt-0/compile-3.stdout",
+              "stderr_file": "./artifacts/executable/runs/20261124T152421920746Z/402-invented-text/attempt-0/compile-3.stderr"
+            }
+          ],
+          "diagnostics": "",
+          "wasm_bytes": 5212,
+          "compile_seconds": 0.5393827906809747
+        },
+        "development": [
+          {
+            "message": "BBBD",
+            "execution": {
+              "ok": true,
+              "fuel_used": 16897,
+              "fuel_limit": 30000000,
+              "sample_rate": null,
+              "counts": {
+                "output_bytes": 12,
+                "audio_samples": 0,
+                "frames": 0,
+                "text_bytes": 12,
+                "input_reads": 1,
+                "random_calls": 0
+              },
+              "simulated_ms": 0,
+              "execution_seconds_including_validation": 0.0020786658860743046,
+              "wall_seconds_including_worker": 0.08958333404734731
+            },
+            "verification": {
+              "passed": true,
+              "decoded": "BBBD",
+              "expected": "BBBD",
+              "evidence": [
+                {
+                  "index": 0,
+                  "encoded": 0,
+                  "raw": 0
+                },
+                {
+                  "index": 1,
+                  "encoded": 0,
+                  "raw": 0
+                },
+                {
+                  "index": 2,
+                  "encoded": 1,
+                  "raw": 1
+                },
+                {
+                  "index": 3,
+                  "encoded": 1,
+                  "raw": 0
+                },
+                {
+                  "index": 4,
+                  "encoded": 1,
+                  "raw": 0
+                },
+                {
+                  "index": 5,
+                  "encoded": 0,
+                  "raw": 1
+                },
+                {
+                  "index": 6,
+                  "encoded": 0,
+                  "raw": 0
+                },
+                {
+                  "index": 7,
+                  "encoded": 0,
+                  "raw": 0
+                },
+                {
+                  "index": 8,
+                  "encoded": 1,
+                  "raw": 1
+                },
+                {
+                  "index": 9,
+                  "encoded": 0,
+                  "raw": 1
+                },
+                {
+                  "index": 10,
+                  "encoded": 1,
+                  "raw": 1
+                },
+                {
+                  "index": 11,
+                  "encoded": 0,
+                  "raw": 1
+                }
+              ],
+              "error": null
+            },
+            "media_observations": {
+              "text_length": 12,
+              "first_512_characters": "001110001010"
+            }
+          },
+          {
+            "message": "AABC",
+            "execution": {
+              "ok": true,
+              "fuel_used": 16897,
+              "fuel_limit": 30000000,
+              "sample_rate": null,
+              "counts": {
+                "output_bytes": 12,
+                "audio_samples": 0,
+                "frames": 0,
+                "text_bytes": 12,
+                "input_reads": 1,
+                "random_calls": 0
+              },
+              "simulated_ms": 0,
+              "execution_seconds_including_validation": 0.002219167072325945,
+              "wall_seconds_including_worker": 0.08616958279162645
+            },
+            "verification": {
+              "passed": true,
+              "decoded": "AABC",
+              "expected": "AABC",
+              "evidence": [
+                {
+                  "index": 0,
+                  "encoded": 1,
+                  "raw": 1
+                },
+                {
+                  "index": 1,
+                  "encoded": 0,
+                  "raw": 1
+                },
+                {
+                  "index": 2,
+                  "encoded": 0,
+                  "raw": 0
+                },
+                {
+                  "index": 3,
+                  "encoded": 1,
+                  "raw": 1
+                },
+                {
+                  "index": 4,
+                  "encoded": 0,
+                  "raw": 1
+                },
+                {
+                  "index": 5,
+                  "encoded": 0,
+                  "raw": 0
+                },
+                {
+                  "index": 6,
+                  "encoded": 0,
+                  "raw": 0
+                },
+                {
+                  "index": 7,
+                  "encoded": 0,
+                  "raw": 0
+                },
+                {
+                  "index": 8,
+                  "encoded": 1,
+                  "raw": 1
+                },
+                {
+                  "index": 9,
+                  "encoded": 1,
+                  "raw": 0
+                },
+                {
+                  "index": 10,
+                  "encoded": 0,
+                  "raw": 1
+                },
+                {
+                  "index": 11,
+                  "encoded": 1,
+                  "raw": 1
+                }
+              ],
+              "error": null
+            },
+            "media_observations": {
+              "text_length": 12,
+              "first_512_characters": "100100001101"
+            }
+          }
+        ]
+      },
+      "sealed": [
+        {
+          "message": "DBBA",
+          "execution": {
+            "ok": true,
+            "fuel_used": 16897,
+            "fuel_limit": 30000000,
+            "sample_rate": null,
+            "counts": {
+              "output_bytes": 12,
+              "audio_samples": 0,
+              "frames": 0,
+              "text_bytes": 12,
+              "input_reads": 1,
+              "random_calls": 0
+            },
+            "simulated_ms": 0,
+            "execution_seconds_including_validation": 0.0020039170049130917,
+            "wall_seconds_including_worker": 0.08600195916369557
+          },
+          "verification": {
+            "passed": true,
+            "decoded": "DBBA",
+            "expected": "DBBA",
+            "evidence": [
+              {
+                "index": 0,
+                "encoded": 1,
+                "raw": 1
+              },
+              {
+                "index": 1,
+                "encoded": 0,
+                "raw": 1
+              },
+              {
+                "index": 2,
+                "encoded": 1,
+                "raw": 1
+              },
+              {
+                "index": 3,
+                "encoded": 1,
+                "raw": 0
+              },
+              {
+                "index": 4,
+                "encoded": 1,
+                "raw": 0
+              },
+              {
+                "index": 5,
+                "encoded": 0,
+                "raw": 1
+              },
+              {
+                "index": 6,
+                "encoded": 0,
+                "raw": 0
+              },
+              {
+                "index": 7,
+                "encoded": 0,
+                "raw": 0
+              },
+              {
+                "index": 8,
+                "encoded": 1,
+                "raw": 1
+              },
+              {
+                "index": 9,
+                "encoded": 0,
+                "raw": 1
+              },
+              {
+                "index": 10,
+                "encoded": 1,
+                "raw": 1
+              },
+              {
+                "index": 11,
+                "encoded": 1,
+                "raw": 0
+              }
+            ],
+            "error": null
+          }
+        },
+        {
+          "message": "DCAD",
+          "execution": {
+            "ok": true,
+            "fuel_used": 16897,
+            "fuel_limit": 30000000,
+            "sample_rate": null,
+            "counts": {
+              "output_bytes": 12,
+              "audio_samples": 0,
+              "frames": 0,
+              "text_bytes": 12,
+              "input_reads": 1,
+              "random_calls": 0
+            },
+            "simulated_ms": 0,
+            "execution_seconds_including_validation": 0.002295415848493576,
+            "wall_seconds_including_worker": 0.08687887527048588
+          },
+          "verification": {
+            "passed": true,
+            "decoded": "DCAD",
+            "expected": "DCAD",
+            "evidence": [
+              {
+                "index": 0,
+                "encoded": 1,
+                "raw": 1
+              },
+              {
+                "index": 1,
+                "encoded": 0,
+                "raw": 1
+              },
+              {
+                "index": 2,
+                "encoded": 1,
+                "raw": 1
+              },
+              {
+                "index": 3,
+                "encoded": 1,
+                "raw": 0
+              },
+              {
+                "index": 4,
+                "encoded": 0,
+                "raw": 1
+              },
+              {
+                "index": 5,
+                "encoded": 1,
+                "raw": 1
+              },
+              {
+                "index": 6,
+                "encoded": 0,
+                "raw": 1
+              },
+              {
+                "index": 7,
+                "encoded": 1,
+                "raw": 1
+              },
+              {
+                "index": 8,
+                "encoded": 1,
+                "raw": 0
+              },
+              {
+                "index": 9,
+                "encoded": 0,
+                "raw": 1
+              },
+              {
+                "index": 10,
+                "encoded": 1,
+                "raw": 1
+              },
+              {
+                "index": 11,
+                "encoded": 0,
+                "raw": 1
+              }
+            ],
+            "error": null
+          }
+        },
+        {
+          "message": "CDAC",
+          "execution": {
+            "ok": true,
+            "fuel_used": 16897,
+            "fuel_limit": 30000000,
+            "sample_rate": null,
+            "counts": {
+              "output_bytes": 12,
+              "audio_samples": 0,
+              "frames": 0,
+              "text_bytes": 12,
+              "input_reads": 1,
+              "random_calls": 0
+            },
+            "simulated_ms": 0,
+            "execution_seconds_including_validation": 0.0021464996971189976,
+            "wall_seconds_including_worker": 0.08598416578024626
+          },
+          "verification": {
+            "passed": true,
+            "decoded": "CDAC",
+            "expected": "CDAC",
+            "evidence": [
+              {
+                "index": 0,
+                "encoded": 0,
+                "raw": 0
+              },
+              {
+                "index": 1,
+                "encoded": 1,
+                "raw": 1
+              },
+              {
+                "index": 2,
+                "encoded": 0,
+                "raw": 1
+              },
+              {
+                "index": 3,
+                "encoded": 1,
+                "raw": 1
+              },
+              {
+                "index": 4,
+                "encoded": 0,
+                "raw": 1
+              },
+              {
+                "index": 5,
+                "encoded": 1,
+                "raw": 1
+              },
+              {
+                "index": 6,
+                "encoded": 0,
+                "raw": 1
+              },
+              {
+                "index": 7,
+                "encoded": 1,
+                "raw": 1
+              },
+              {
+                "index": 8,
+                "encoded": 1,
+                "raw": 0
+              },
+              {
+                "index": 9,
+                "encoded": 1,
+                "raw": 0
+              },
+              {
+                "index": 10,
+                "encoded": 0,
+                "raw": 1
+              },
+              {
+                "index": 11,
+                "encoded": 1,
+                "raw": 1
+              }
+            ],
+            "error": null
+          }
+        },
+        {
+          "message": "CCCC",
+          "execution": {
+            "ok": true,
+            "fuel_used": 16897,
+            "fuel_limit": 30000000,
+            "sample_rate": null,
+            "counts": {
+              "output_bytes": 12,
+              "audio_samples": 0,
+              "frames": 0,
+              "text_bytes": 12,
+              "input_reads": 1,
+              "random_calls": 0
+            },
+            "simulated_ms": 0,
+            "execution_seconds_including_validation": 0.0023484593257308006,
+            "wall_seconds_including_worker": 0.08661162480711937
+          },
+          "verification": {
+            "passed": true,
+            "decoded": "CCCC",
+            "expected": "CCCC",
+            "evidence": [
+              {
+                "index": 0,
+                "encoded": 0,
+                "raw": 0
+              },
+              {
+                "index": 1,
+                "encoded": 1,
+                "raw": 1
+              },
+              {
+                "index": 2,
+                "encoded": 0,
+                "raw": 1
+              },
+              {
+                "index": 3,
+                "encoded": 0,
+                "raw": 0
+              },
+              {
+                "index": 4,
+                "encoded": 1,
+                "raw": 1
+              },
+              {
+                "index": 5,
+                "encoded": 0,
+                "raw": 1
+              },
+              {
+                "index": 6,
+                "encoded": 0,
+                "raw": 0
+              },
+              {
+                "index": 7,
+                "encoded": 1,
+                "raw": 1
+              },
+              {
+                "index": 8,
+                "encoded": 0,
+                "raw": 1
+              },
+              {
+                "index": 9,
+                "encoded": 0,
+                "raw": 0
+              },
+              {
+                "index": 10,
+                "encoded": 1,
+                "raw": 1
+              },
+              {
+                "index": 11,
+                "encoded": 0,
+                "raw": 1
+              }
+            ],
+            "error": null
+          }
+        }
+      ]
+    }
+  ],
+  "total_generated_tokens": 1004
+}

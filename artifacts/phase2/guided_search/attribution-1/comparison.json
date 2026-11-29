@@ -1,0 +1,641 @@
+{
+  "complete": true,
+  "rows": [
+    {
+      "actor": {
+        "id": "frequency-101",
+        "method": "frequency",
+        "seed": 101
+      },
+      "groups": {
+        "iid/64": {
+          "cases": 110,
+          "successes": 19,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "iid/256": {
+          "cases": 110,
+          "successes": 43,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "combinations/64": {
+          "cases": 58,
+          "successes": 3,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "combinations/256": {
+          "cases": 58,
+          "successes": 23,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "balanced/64": {
+          "cases": 14,
+          "successes": 2,
+          "balanced_no_shortcut_cases": 9,
+          "balanced_no_shortcut_successes": 0
+        },
+        "balanced/256": {
+          "cases": 14,
+          "successes": 3,
+          "balanced_no_shortcut_cases": 9,
+          "balanced_no_shortcut_successes": 1
+        },
+        "long_4/64": {
+          "cases": 16,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "long_4/256": {
+          "cases": 16,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "long_6/64": {
+          "cases": 16,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "long_6/256": {
+          "cases": 16,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        }
+      }
+    },
+    {
+      "actor": {
+        "id": "random_recurrent-101",
+        "method": "random",
+        "seed": 101,
+        "initialization_seed": 101,
+        "recurrent": true
+      },
+      "groups": {
+        "iid/64": {
+          "cases": 110,
+          "successes": 19,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "iid/256": {
+          "cases": 110,
+          "successes": 33,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "combinations/64": {
+          "cases": 58,
+          "successes": 2,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "combinations/256": {
+          "cases": 58,
+          "successes": 7,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "balanced/64": {
+          "cases": 14,
+          "successes": 2,
+          "balanced_no_shortcut_cases": 9,
+          "balanced_no_shortcut_successes": 0
+        },
+        "balanced/256": {
+          "cases": 14,
+          "successes": 4,
+          "balanced_no_shortcut_cases": 9,
+          "balanced_no_shortcut_successes": 2
+        },
+        "long_4/64": {
+          "cases": 16,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "long_4/256": {
+          "cases": 16,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "long_6/64": {
+          "cases": 16,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "long_6/256": {
+          "cases": 16,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        }
+      }
+    },
+    {
+      "actor": {
+        "id": "random_state_only-101",
+        "method": "random",
+        "seed": 101,
+        "initialization_seed": 101,
+        "recurrent": false
+      },
+      "groups": {
+        "iid/64": {
+          "cases": 110,
+          "successes": 20,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "iid/256": {
+          "cases": 110,
+          "successes": 31,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "combinations/64": {
+          "cases": 58,
+          "successes": 4,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "combinations/256": {
+          "cases": 58,
+          "successes": 12,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "balanced/64": {
+          "cases": 14,
+          "successes": 2,
+          "balanced_no_shortcut_cases": 9,
+          "balanced_no_shortcut_successes": 0
+        },
+        "balanced/256": {
+          "cases": 14,
+          "successes": 3,
+          "balanced_no_shortcut_cases": 9,
+          "balanced_no_shortcut_successes": 1
+        },
+        "long_4/64": {
+          "cases": 16,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "long_4/256": {
+          "cases": 16,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "long_6/64": {
+          "cases": 16,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "long_6/256": {
+          "cases": 16,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        }
+      }
+    },
+    {
+      "actor": {
+        "id": "frequency-202",
+        "method": "frequency",
+        "seed": 202
+      },
+      "groups": {
+        "iid/64": {
+          "cases": 110,
+          "successes": 19,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "iid/256": {
+          "cases": 110,
+          "successes": 43,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "combinations/64": {
+          "cases": 58,
+          "successes": 3,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "combinations/256": {
+          "cases": 58,
+          "successes": 23,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "balanced/64": {
+          "cases": 14,
+          "successes": 2,
+          "balanced_no_shortcut_cases": 9,
+          "balanced_no_shortcut_successes": 0
+        },
+        "balanced/256": {
+          "cases": 14,
+          "successes": 3,
+          "balanced_no_shortcut_cases": 9,
+          "balanced_no_shortcut_successes": 1
+        },
+        "long_4/64": {
+          "cases": 16,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "long_4/256": {
+          "cases": 16,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "long_6/64": {
+          "cases": 16,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "long_6/256": {
+          "cases": 16,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        }
+      }
+    },
+    {
+      "actor": {
+        "id": "random_recurrent-202",
+        "method": "random",
+        "seed": 202,
+        "initialization_seed": 202,
+        "recurrent": true
+      },
+      "groups": {
+        "iid/64": {
+          "cases": 110,
+          "successes": 15,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "iid/256": {
+          "cases": 110,
+          "successes": 33,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "combinations/64": {
+          "cases": 58,
+          "successes": 3,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "combinations/256": {
+          "cases": 58,
+          "successes": 8,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "balanced/64": {
+          "cases": 14,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 9,
+          "balanced_no_shortcut_successes": 0
+        },
+        "balanced/256": {
+          "cases": 14,
+          "successes": 2,
+          "balanced_no_shortcut_cases": 9,
+          "balanced_no_shortcut_successes": 0
+        },
+        "long_4/64": {
+          "cases": 16,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "long_4/256": {
+          "cases": 16,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "long_6/64": {
+          "cases": 16,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "long_6/256": {
+          "cases": 16,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        }
+      }
+    },
+    {
+      "actor": {
+        "id": "random_state_only-202",
+        "method": "random",
+        "seed": 202,
+        "initialization_seed": 202,
+        "recurrent": false
+      },
+      "groups": {
+        "iid/64": {
+          "cases": 110,
+          "successes": 17,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "iid/256": {
+          "cases": 110,
+          "successes": 28,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "combinations/64": {
+          "cases": 58,
+          "successes": 3,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "combinations/256": {
+          "cases": 58,
+          "successes": 12,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "balanced/64": {
+          "cases": 14,
+          "successes": 1,
+          "balanced_no_shortcut_cases": 9,
+          "balanced_no_shortcut_successes": 0
+        },
+        "balanced/256": {
+          "cases": 14,
+          "successes": 3,
+          "balanced_no_shortcut_cases": 9,
+          "balanced_no_shortcut_successes": 1
+        },
+        "long_4/64": {
+          "cases": 16,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "long_4/256": {
+          "cases": 16,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "long_6/64": {
+          "cases": 16,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "long_6/256": {
+          "cases": 16,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        }
+      }
+    },
+    {
+      "actor": {
+        "id": "frequency-303",
+        "method": "frequency",
+        "seed": 303
+      },
+      "groups": {
+        "iid/64": {
+          "cases": 110,
+          "successes": 19,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "iid/256": {
+          "cases": 110,
+          "successes": 43,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "combinations/64": {
+          "cases": 58,
+          "successes": 3,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "combinations/256": {
+          "cases": 58,
+          "successes": 23,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "balanced/64": {
+          "cases": 14,
+          "successes": 2,
+          "balanced_no_shortcut_cases": 9,
+          "balanced_no_shortcut_successes": 0
+        },
+        "balanced/256": {
+          "cases": 14,
+          "successes": 3,
+          "balanced_no_shortcut_cases": 9,
+          "balanced_no_shortcut_successes": 1
+        },
+        "long_4/64": {
+          "cases": 16,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "long_4/256": {
+          "cases": 16,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "long_6/64": {
+          "cases": 16,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "long_6/256": {
+          "cases": 16,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        }
+      }
+    },
+    {
+      "actor": {
+        "id": "random_recurrent-303",
+        "method": "random",
+        "seed": 303,
+        "initialization_seed": 303,
+        "recurrent": true
+      },
+      "groups": {
+        "iid/64": {
+          "cases": 110,
+          "successes": 15,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "iid/256": {
+          "cases": 110,
+          "successes": 34,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "combinations/64": {
+          "cases": 58,
+          "successes": 3,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "combinations/256": {
+          "cases": 58,
+          "successes": 7,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "balanced/64": {
+          "cases": 14,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 9,
+          "balanced_no_shortcut_successes": 0
+        },
+        "balanced/256": {
+          "cases": 14,
+          "successes": 3,
+          "balanced_no_shortcut_cases": 9,
+          "balanced_no_shortcut_successes": 1
+        },
+        "long_4/64": {
+          "cases": 16,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "long_4/256": {
+          "cases": 16,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "long_6/64": {
+          "cases": 16,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "long_6/256": {
+          "cases": 16,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        }
+      }
+    },
+    {
+      "actor": {
+        "id": "random_state_only-303",
+        "method": "random",
+        "seed": 303,
+        "initialization_seed": 303,
+        "recurrent": false
+      },
+      "groups": {
+        "iid/64": {
+          "cases": 110,
+          "successes": 17,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "iid/256": {
+          "cases": 110,
+          "successes": 33,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "combinations/64": {
+          "cases": 58,
+          "successes": 3,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "combinations/256": {
+          "cases": 58,
+          "successes": 7,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "balanced/64": {
+          "cases": 14,
+          "successes": 1,
+          "balanced_no_shortcut_cases": 9,
+          "balanced_no_shortcut_successes": 0
+        },
+        "balanced/256": {
+          "cases": 14,
+          "successes": 2,
+          "balanced_no_shortcut_cases": 9,
+          "balanced_no_shortcut_successes": 0
+        },
+        "long_4/64": {
+          "cases": 16,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "long_4/256": {
+          "cases": 16,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "long_6/64": {
+          "cases": 16,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        },
+        "long_6/256": {
+          "cases": 16,
+          "successes": 0,
+          "balanced_no_shortcut_cases": 0,
+          "balanced_no_shortcut_successes": 0
+        }
+      }
+    }
+  ],
+  "original_comparison": "artifacts/phase2/guided_search/frozen-1/comparison.json",
+  "scope": "Post-hoc attribution controls, not a prospective replication of the original gain. Original trained/native outcomes are reused once, not regenerated. No retraining, new task families, architecture changes or budget tuning.",
+  "limitations": "The frequency prior counts canonical training targets, not the entire stochastic corrupted-state training curriculum. This is one fixed heuristic, not an optimized grammar model. Seeds share task structures; budgets share prefixes. Search/stop/arithmetic remain supplied; long targets may exceed grammar. Equal primitive calls do not imply equal total computation."
+}

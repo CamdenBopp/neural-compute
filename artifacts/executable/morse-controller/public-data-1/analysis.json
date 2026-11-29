@@ -1,0 +1,42 @@
+{
+  "success": false,
+  "trials": 1,
+  "proposals": 3,
+  "compiled": 3,
+  "tokens": 1326,
+  "details": [
+    {
+      "attempt": 0,
+      "tokens": 442,
+      "truncated": false,
+      "compiled": true,
+      "development_passed": false,
+      "development_errors": [
+        "Expected exactly one observed finish call; Execution failed: error while executing at wasm backtrace:\n    0:   0x1733 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "Expected exactly one observed finish call; Execution failed: error while executing at wasm backtrace:\n    0:   0x1733 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n"
+      ]
+    },
+    {
+      "attempt": 1,
+      "tokens": 442,
+      "truncated": false,
+      "compiled": true,
+      "development_passed": false,
+      "development_errors": [
+        "Expected exactly one observed finish call; Execution failed: error while executing at wasm backtrace:\n    0:   0x1733 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "Expected exactly one observed finish call; Execution failed: error while executing at wasm backtrace:\n    0:   0x1733 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n"
+      ]
+    },
+    {
+      "attempt": 2,
+      "tokens": 442,
+      "truncated": false,
+      "compiled": true,
+      "development_passed": false,
+      "development_errors": [
+        "Expected exactly one observed finish call; Execution failed: error while executing at wasm backtrace:\n    0:   0x1733 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n",
+        "Expected exactly one observed finish call; Execution failed: error while executing at wasm backtrace:\n    0:   0x1733 - program.wasm!run\nnote: using the `WASMTIME_BACKTRACE_DETAILS=1` environment variable may show more debugging information\n\nCaused by:\n    wasm trap: wasm `unreachable` instruction executed\n"
+      ]
+    }
+  ]
+}

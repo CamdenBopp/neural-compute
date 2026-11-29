@@ -1,0 +1,40 @@
+{
+  "goal_status": "active",
+  "full_requested_phase_completed": false,
+  "baseline_preservation": {
+    "archive": "baseline_archives/20261124T104540711816Z.tar.gz",
+    "verified_files": 703
+  },
+  "completed_studies": {
+    "shared_core_comparison": "artifacts/phase2/shared_core/20261124T105207672886Z/metrics.json",
+    "soft_hard_routing_initial": "artifacts/phase2/routing_modes/20261124T105714060991Z/metrics.json",
+    "soft_hard_routing_isolated": "artifacts/phase2/routing_modes/20261124T110436274071Z/metrics.json",
+    "operation_transfer": "artifacts/phase2/operation_transfer/20261124T105715197013Z/metrics.json",
+    "numeric_dataset_separation": "artifacts/phase2/dataset_separation/20261124T110857651292Z/metrics.json",
+    "controller_benchmark_audit": "artifacts/phase2/controller_benchmark_audit/20261124T115321359925Z/metrics.json",
+    "adaptive_controller_fixed_budget": "artifacts/phase2/adaptive_controller/20261124T115617491791Z/metrics.json"
+  },
+  "requirements": {
+    "1_shared_weights": "Initial matched-capacity comparison, interference/retention probes and two held-out-operation adaptation studies completed; no general shared-core advantage established.",
+    "2_structured_layers": "Linear/product/periodic/gated/native controls measured; recurrent computation comparison remains to be integrated with adaptive control.",
+    "3_revising_controller": "First 12-run matched recurrent/state-only native-control study completed with learned STOP, operand pointers and UNDO; poor held-out composition and no consistent revision benefit. On-policy and subgoal comparisons remain.",
+    "4_generalization": "H0 audit identified structural shortcuts in five of fourteen balanced targets. All targets retained and shortcut strata reported. H1 learned controllers failed the strict structural strata; bounded native search succeeds.",
+    "5_machine_representations": "Planned decoded/normalized/IR/data-flow and cross-optimization study; existing raw-byte negative baseline preserved.",
+    "6_source_filter_speech": "Planned; phase-one periodic stock-voice teacher experiment preserved, not substituted for this requirement.",
+    "7_cross_modal_transfer": "Planned controlled study. Cross-operation transfer is not evidence of this.",
+    "8_inventory": "Initial learned/constrained/external inventory implemented and must expand with each new study."
+  },
+  "next_work": [
+    "On-policy context collection versus clean/corrupted teacher forcing, preserving semantic holdouts and counting data collection cost",
+    "Intermediate subgoal prediction versus direct action prediction under matched trace information and parameter/compute controls",
+    "Expanded compiler representation benchmark with semantic identity grouping across optimization levels",
+    "Source-filter speech and controlled cross-modal transfer"
+  ],
+  "verification": {
+    "tests_passed": 67,
+    "numeric_training_points_audited": 7471104,
+    "evaluation_coordinates": 20609,
+    "exact_point_overlaps": 0,
+    "max_recorded_mlx_bytes_under": 83886080
+  }
+}

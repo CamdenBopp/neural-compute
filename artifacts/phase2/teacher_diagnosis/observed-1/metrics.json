@@ -1,0 +1,184 @@
+{
+  "actors": [
+    {
+      "actor": "clean-recurrent-101",
+      "counts": {},
+      "distinct_target_prefix_pairs": 0
+    },
+    {
+      "actor": "random-recurrent-101",
+      "counts": {
+        "undo": 30327,
+        "append_only": 5309,
+        "uses_last_register": 623
+      },
+      "distinct_target_prefix_pairs": 4184
+    },
+    {
+      "actor": "on_policy-recurrent-101",
+      "counts": {
+        "undo": 39613,
+        "append_only": 5547,
+        "uses_last_register": 9
+      },
+      "distinct_target_prefix_pairs": 2613
+    },
+    {
+      "actor": "clean-state_only-101",
+      "counts": {},
+      "distinct_target_prefix_pairs": 0
+    },
+    {
+      "actor": "random-state_only-101",
+      "counts": {
+        "undo": 30327,
+        "append_only": 5309,
+        "uses_last_register": 623
+      },
+      "distinct_target_prefix_pairs": 4184
+    },
+    {
+      "actor": "on_policy-state_only-101",
+      "counts": {
+        "undo": 45184,
+        "append_only": 6485,
+        "uses_last_register": 18
+      },
+      "distinct_target_prefix_pairs": 2165
+    },
+    {
+      "actor": "clean-recurrent-202",
+      "counts": {},
+      "distinct_target_prefix_pairs": 0
+    },
+    {
+      "actor": "random-recurrent-202",
+      "counts": {
+        "undo": 30195,
+        "append_only": 5094,
+        "uses_last_register": 562
+      },
+      "distinct_target_prefix_pairs": 4185
+    },
+    {
+      "actor": "on_policy-recurrent-202",
+      "counts": {
+        "undo": 37615,
+        "append_only": 5236,
+        "uses_last_register": 4
+      },
+      "distinct_target_prefix_pairs": 2407
+    },
+    {
+      "actor": "clean-state_only-202",
+      "counts": {},
+      "distinct_target_prefix_pairs": 0
+    },
+    {
+      "actor": "random-state_only-202",
+      "counts": {
+        "undo": 30195,
+        "append_only": 5094,
+        "uses_last_register": 562
+      },
+      "distinct_target_prefix_pairs": 4185
+    },
+    {
+      "actor": "on_policy-state_only-202",
+      "counts": {
+        "undo": 44125,
+        "append_only": 6480,
+        "uses_last_register": 6
+      },
+      "distinct_target_prefix_pairs": 2163
+    },
+    {
+      "actor": "clean-recurrent-303",
+      "counts": {},
+      "distinct_target_prefix_pairs": 0
+    },
+    {
+      "actor": "random-recurrent-303",
+      "counts": {
+        "undo": 30126,
+        "append_only": 5244,
+        "uses_last_register": 556
+      },
+      "distinct_target_prefix_pairs": 4159
+    },
+    {
+      "actor": "on_policy-recurrent-303",
+      "counts": {
+        "undo": 40099,
+        "append_only": 5727,
+        "uses_last_register": 5
+      },
+      "distinct_target_prefix_pairs": 2576
+    },
+    {
+      "actor": "clean-state_only-303",
+      "counts": {},
+      "distinct_target_prefix_pairs": 0
+    },
+    {
+      "actor": "random-state_only-303",
+      "counts": {
+        "undo": 30126,
+        "append_only": 5244,
+        "uses_last_register": 556
+      },
+      "distinct_target_prefix_pairs": 4159
+    },
+    {
+      "actor": "on_policy-state_only-303",
+      "counts": {
+        "undo": 45814,
+        "append_only": 6665,
+        "uses_last_register": 8
+      },
+      "distinct_target_prefix_pairs": 2262
+    }
+  ],
+  "example": {
+    "actor": "random-recurrent-101",
+    "update": 3,
+    "episode": 3,
+    "step": 1,
+    "prefix": [
+      [
+        0,
+        1,
+        1
+      ]
+    ],
+    "target": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        2
+      ]
+    ],
+    "witness": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        2
+      ],
+      [
+        0,
+        1,
+        3
+      ]
+    ]
+  }
+}

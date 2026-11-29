@@ -1,0 +1,97 @@
+{
+  "complete": true,
+  "entries": [
+    {
+      "arm": "adapted",
+      "job": "visual-17000",
+      "trial": "artifacts/executable/controller-transfer/wording-diagnostic-1/adapted/visual-17000",
+      "module_sha256": "4218cd3651f9be44dedcb3431c1d7d6eb8c4553f8fbee99eb14b702e7d47ace4",
+      "library_entry": "artifacts/executable/library/4218cd3651f9be44dedcb3431c1d7d6eb8c4553f8fbee99eb14b702e7d47ace4",
+      "in_domain_passed": 24,
+      "in_domain_total": 24,
+      "novel_messages": 22,
+      "repeated_acceptance_messages": 2
+    },
+    {
+      "arm": "adapted",
+      "job": "visual-17001",
+      "trial": "artifacts/executable/controller-transfer/wording-diagnostic-1/adapted/visual-17001",
+      "module_sha256": "749efbeb502e6eca564d06d3d37b4d4d721b1e53b4586c3cafae6c76f91b85fd",
+      "library_entry": "artifacts/executable/library/749efbeb502e6eca564d06d3d37b4d4d721b1e53b4586c3cafae6c76f91b85fd",
+      "in_domain_passed": 24,
+      "in_domain_total": 24,
+      "novel_messages": 22,
+      "repeated_acceptance_messages": 2
+    },
+    {
+      "arm": "adapted",
+      "job": "visual-17002",
+      "trial": "artifacts/executable/controller-transfer/wording-diagnostic-1/adapted/visual-17002",
+      "module_sha256": "93242464fb731ec3dabf66b9d39ac2334f1a019468404d3f10673454c2a39739",
+      "library_entry": "artifacts/executable/library/93242464fb731ec3dabf66b9d39ac2334f1a019468404d3f10673454c2a39739",
+      "in_domain_passed": 24,
+      "in_domain_total": 24,
+      "novel_messages": 22,
+      "repeated_acceptance_messages": 2
+    },
+    {
+      "arm": "adapted",
+      "job": "visual-17003",
+      "trial": "artifacts/executable/controller-transfer/wording-diagnostic-1/adapted/visual-17003",
+      "module_sha256": "14643a14deff6c9c7f26784467e73dc8060e4d4a2f9c5eb3556ace332421d4a9",
+      "library_entry": "artifacts/executable/library/14643a14deff6c9c7f26784467e73dc8060e4d4a2f9c5eb3556ace332421d4a9",
+      "in_domain_passed": 24,
+      "in_domain_total": 24,
+      "novel_messages": 22,
+      "repeated_acceptance_messages": 2
+    },
+    {
+      "arm": "adapted",
+      "job": "visual-17004",
+      "trial": "artifacts/executable/controller-transfer/wording-diagnostic-1/adapted/visual-17004",
+      "module_sha256": "f92c2d34f9fdda2bcd05f785be221eb2eef4e1c2d8589f4d77e6dddae792d594",
+      "library_entry": "artifacts/executable/library/f92c2d34f9fdda2bcd05f785be221eb2eef4e1c2d8589f4d77e6dddae792d594",
+      "in_domain_passed": 24,
+      "in_domain_total": 24,
+      "novel_messages": 22,
+      "repeated_acceptance_messages": 2
+    },
+    {
+      "arm": "adapted",
+      "job": "visual-17005",
+      "trial": "artifacts/executable/controller-transfer/wording-diagnostic-1/adapted/visual-17005",
+      "module_sha256": "235ba727d5bb7fad48b0f47242e1ccee3e05883c5e6c9459fcf5406e692fd062",
+      "library_entry": "artifacts/executable/library/235ba727d5bb7fad48b0f47242e1ccee3e05883c5e6c9459fcf5406e692fd062",
+      "in_domain_passed": 24,
+      "in_domain_total": 24,
+      "novel_messages": 22,
+      "repeated_acceptance_messages": 2
+    },
+    {
+      "arm": "adapted",
+      "job": "visual-17006",
+      "trial": "artifacts/executable/controller-transfer/wording-diagnostic-1/adapted/visual-17006",
+      "module_sha256": "5724b7d34e111d505fe2ffca23e86c0fc2b9826c456b8f9170a707aa74099165",
+      "library_entry": "artifacts/executable/library/5724b7d34e111d505fe2ffca23e86c0fc2b9826c456b8f9170a707aa74099165",
+      "in_domain_passed": 24,
+      "in_domain_total": 24,
+      "novel_messages": 22,
+      "repeated_acceptance_messages": 2
+    },
+    {
+      "arm": "adapted",
+      "job": "visual-17007",
+      "trial": "artifacts/executable/controller-transfer/wording-diagnostic-1/adapted/visual-17007",
+      "module_sha256": "551bbd67b00e1624f02c9dcecd082441a96b168f354d21c75253a6522e2b900c",
+      "library_entry": "artifacts/executable/library/551bbd67b00e1624f02c9dcecd082441a96b168f354d21c75253a6522e2b900c",
+      "in_domain_passed": 24,
+      "in_domain_total": 24,
+      "novel_messages": 22,
+      "repeated_acceptance_messages": 2
+    }
+  ],
+  "scope": "Post-cohort finite stress and library publication, not additional candidates or primary pass-rate replacement. Alphabet singles/pairs and bounded longer messages are the existing stress.audit recipe. Some acceptance messages may repeat; novelty counts are reported separately.",
+  "evaluation_contract": {
+    "text_exact": "DONE"
+  }
+}

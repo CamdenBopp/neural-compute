@@ -1,0 +1,47 @@
+{
+  "registered_utc": "2026-11-24T22:09:14.756675+00:00",
+  "actors": [
+    {
+      "id": "base",
+      "adapter": null
+    },
+    {
+      "id": "single-7101",
+      "adapter": "artifacts/executable/repair-distillation/template-control-1/adapter",
+      "adapter_sha256": "ec56b1e454cacf324decff6dbd5a06aa2912d66d146d4e07f52627203f772b77",
+      "training_study": "artifacts/executable/request-diversity/pilot-1"
+    },
+    {
+      "id": "alternating-7101",
+      "adapter": "artifacts/executable/request-diversity/pilot-1/adapters/mixed-7101",
+      "adapter_sha256": "078b23dfddd473dbfbbf1f9ed400366b8f54897cb9154778c8f168b0a65e3722",
+      "training_study": "artifacts/executable/request-diversity/pilot-1"
+    },
+    {
+      "id": "single-7102",
+      "adapter": "artifacts/executable/request-diversity/pilot-1/adapters/single-7102",
+      "adapter_sha256": "a4a85e9ed521e21e895a6be54d354b96356cc3b900bc8036710c25aa8b2fcfeb",
+      "training_study": "artifacts/executable/request-diversity/pilot-1"
+    },
+    {
+      "id": "alternating-7102",
+      "adapter": "artifacts/executable/request-diversity/pilot-1/adapters/mixed-7102",
+      "adapter_sha256": "66bd5853f2a562fd08f4cc832139b0a4780a206559b768c84a151ecc3390e622",
+      "training_study": "artifacts/executable/request-diversity/pilot-1"
+    },
+    {
+      "id": "aligned-7101",
+      "adapter": "artifacts/executable/request-diversity/order-control-1/adapters/mixed-7101",
+      "adapter_sha256": "ceb437cb872a6d797c22f3e79d4a641e8faa75eeb578621d6f85a39e12e980a1",
+      "training_study": "artifacts/executable/request-diversity/order-control-1"
+    },
+    {
+      "id": "aligned-7102",
+      "adapter": "artifacts/executable/request-diversity/order-control-1/adapters/mixed-7102",
+      "adapter_sha256": "3fc6dfb247712f4a96cd43ba825413a5329564079fe8283f6ca2db467a3fda70",
+      "training_study": "artifacts/executable/request-diversity/order-control-1"
+    }
+  ],
+  "scope": "Post-hoc structural diagnostic registered after preliminary fixed-graph audio diagnostic observations, before any Morse generation by these policies. Every actor is included regardless of earlier performance. Variable Morse word lengths, normalization and replacement gaps exceed the fixed three-bit training graph.",
+  "policy": "One candidate per actor, no repair or selection. Same six acceptance messages and pre-existing61-message stress plan. Complete all actor generations before stress. No feedback is used for further training."
+}

@@ -1,0 +1,616 @@
+{
+  "command": [
+    "./.venv-executable/bin/python",
+    "-m",
+    "mlx_lm",
+    "lora",
+    "--model",
+    "./artifacts/executable/model-overlays/qwen3-4b-upstream-template",
+    "--train",
+    "--data",
+    "./artifacts/executable/repair-distillation/template-control-1/adapter/corpus",
+    "--adapter-path",
+    "./artifacts/executable/repair-distillation/template-control-1/adapter",
+    "--fine-tune-type",
+    "lora",
+    "--num-layers",
+    "2",
+    "--batch-size",
+    "1",
+    "--iters",
+    "80",
+    "--learning-rate",
+    "0.00001",
+    "--max-seq-length",
+    "4096",
+    "--grad-checkpoint",
+    "--mask-prompt",
+    "--steps-per-report",
+    "5",
+    "--steps-per-eval",
+    "20",
+    "--val-batches",
+    "1",
+    "--save-every",
+    "20",
+    "--seed",
+    "7101"
+  ],
+  "model": {
+    "id": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+    "revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+    "path": "./artifacts/executable/model-overlays/qwen3-4b-upstream-template",
+    "license": "Apache-2.0",
+    "upstream": "Qwen/Qwen3-4B-Instruct-2507",
+    "upstream_license_sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+    "quantized_card_sha256": "7b17ce562d7ea121c86d2ffdf660eed3726ac5b52cacfa9f1de11a65969f5657",
+    "tokenizer_override": {
+      "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/blob/cdbee75f17c01a7cc42f958dc650907174af0554/tokenizer_config.json",
+      "upstream_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+      "original_template_sha256": "40c21f34cf67d8c760ef72f8ad3ae5afad514299d4b06e91dd9a8d705af7b541",
+      "template_sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+      "license": "Apache-2.0",
+      "license_sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+      "modification": "Use the official non-thinking model chat template instead of the conversion template. Numerical weights, vocabulary and tokenizer configuration are unchanged; files are linked to the preserved original snapshot."
+    },
+    "original_manifest": "artifacts/executable/model-qwen3-4b.json"
+  },
+  "dataset": {
+    "train": 16,
+    "valid": 4,
+    "trajectories": 0,
+    "inventory": [
+      {
+        "split": "train",
+        "task_seed": 9000,
+        "kind": "invented",
+        "modality": "visual",
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9000",
+        "target_type": "explicit_off_policy_native_teacher_controller",
+        "source_origin": "native-parameterized-repair-teacher",
+        "on_policy_rl_eligible": false,
+        "components": [
+          "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+          "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+          "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+        ]
+      },
+      {
+        "split": "train",
+        "task_seed": 9001,
+        "kind": "invented",
+        "modality": "visual",
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9001",
+        "target_type": "explicit_off_policy_native_teacher_controller",
+        "source_origin": "native-parameterized-repair-teacher",
+        "on_policy_rl_eligible": false,
+        "components": [
+          "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+          "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+          "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+        ]
+      },
+      {
+        "split": "train",
+        "task_seed": 9003,
+        "kind": "invented",
+        "modality": "visual",
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9003",
+        "target_type": "explicit_off_policy_native_teacher_controller",
+        "source_origin": "native-parameterized-repair-teacher",
+        "on_policy_rl_eligible": false,
+        "components": [
+          "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+          "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+          "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+        ]
+      },
+      {
+        "split": "train",
+        "task_seed": 9005,
+        "kind": "invented",
+        "modality": "visual",
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9005",
+        "target_type": "explicit_off_policy_native_teacher_controller",
+        "source_origin": "native-parameterized-repair-teacher",
+        "on_policy_rl_eligible": false,
+        "components": [
+          "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+          "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+          "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+        ]
+      },
+      {
+        "split": "train",
+        "task_seed": 9006,
+        "kind": "invented",
+        "modality": "visual",
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9006",
+        "target_type": "explicit_off_policy_native_teacher_controller",
+        "source_origin": "native-parameterized-repair-teacher",
+        "on_policy_rl_eligible": false,
+        "components": [
+          "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+          "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+          "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+        ]
+      },
+      {
+        "split": "train",
+        "task_seed": 9012,
+        "kind": "invented",
+        "modality": "visual",
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9012",
+        "target_type": "explicit_off_policy_native_teacher_controller",
+        "source_origin": "native-parameterized-repair-teacher",
+        "on_policy_rl_eligible": false,
+        "components": [
+          "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+          "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+          "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+        ]
+      },
+      {
+        "split": "train",
+        "task_seed": 9017,
+        "kind": "invented",
+        "modality": "visual",
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9017",
+        "target_type": "explicit_off_policy_native_teacher_controller",
+        "source_origin": "native-parameterized-repair-teacher",
+        "on_policy_rl_eligible": false,
+        "components": [
+          "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+          "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+          "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+        ]
+      },
+      {
+        "split": "train",
+        "task_seed": 9022,
+        "kind": "invented",
+        "modality": "visual",
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9022",
+        "target_type": "explicit_off_policy_native_teacher_controller",
+        "source_origin": "native-parameterized-repair-teacher",
+        "on_policy_rl_eligible": false,
+        "components": [
+          "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+          "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+          "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+        ]
+      },
+      {
+        "split": "train",
+        "task_seed": 9028,
+        "kind": "invented",
+        "modality": "visual",
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9028",
+        "target_type": "explicit_off_policy_native_teacher_controller",
+        "source_origin": "native-parameterized-repair-teacher",
+        "on_policy_rl_eligible": false,
+        "components": [
+          "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+          "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+          "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+        ]
+      },
+      {
+        "split": "train",
+        "task_seed": 9033,
+        "kind": "invented",
+        "modality": "visual",
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9033",
+        "target_type": "explicit_off_policy_native_teacher_controller",
+        "source_origin": "native-parameterized-repair-teacher",
+        "on_policy_rl_eligible": false,
+        "components": [
+          "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+          "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+          "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+        ]
+      },
+      {
+        "split": "train",
+        "task_seed": 9040,
+        "kind": "invented",
+        "modality": "visual",
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9040",
+        "target_type": "explicit_off_policy_native_teacher_controller",
+        "source_origin": "native-parameterized-repair-teacher",
+        "on_policy_rl_eligible": false,
+        "components": [
+          "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+          "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+          "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+        ]
+      },
+      {
+        "split": "train",
+        "task_seed": 9041,
+        "kind": "invented",
+        "modality": "visual",
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9041",
+        "target_type": "explicit_off_policy_native_teacher_controller",
+        "source_origin": "native-parameterized-repair-teacher",
+        "on_policy_rl_eligible": false,
+        "components": [
+          "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+          "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+          "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+        ]
+      },
+      {
+        "split": "train",
+        "task_seed": 9043,
+        "kind": "invented",
+        "modality": "visual",
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9043",
+        "target_type": "explicit_off_policy_native_teacher_controller",
+        "source_origin": "native-parameterized-repair-teacher",
+        "on_policy_rl_eligible": false,
+        "components": [
+          "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+          "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+          "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+        ]
+      },
+      {
+        "split": "train",
+        "task_seed": 9049,
+        "kind": "invented",
+        "modality": "visual",
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9049",
+        "target_type": "explicit_off_policy_native_teacher_controller",
+        "source_origin": "native-parameterized-repair-teacher",
+        "on_policy_rl_eligible": false,
+        "components": [
+          "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+          "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+          "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+        ]
+      },
+      {
+        "split": "train",
+        "task_seed": 9050,
+        "kind": "invented",
+        "modality": "visual",
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9050",
+        "target_type": "explicit_off_policy_native_teacher_controller",
+        "source_origin": "native-parameterized-repair-teacher",
+        "on_policy_rl_eligible": false,
+        "components": [
+          "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+          "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+          "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+        ]
+      },
+      {
+        "split": "train",
+        "task_seed": 9059,
+        "kind": "invented",
+        "modality": "visual",
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9059",
+        "target_type": "explicit_off_policy_native_teacher_controller",
+        "source_origin": "native-parameterized-repair-teacher",
+        "on_policy_rl_eligible": false,
+        "components": [
+          "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+          "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+          "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+        ]
+      },
+      {
+        "split": "valid",
+        "task_seed": 10004,
+        "kind": "invented",
+        "modality": "visual",
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/valid-10004",
+        "target_type": "explicit_off_policy_native_teacher_controller",
+        "source_origin": "native-parameterized-repair-teacher",
+        "on_policy_rl_eligible": false,
+        "components": [
+          "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+          "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+          "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+        ]
+      },
+      {
+        "split": "valid",
+        "task_seed": 10005,
+        "kind": "invented",
+        "modality": "visual",
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/valid-10005",
+        "target_type": "explicit_off_policy_native_teacher_controller",
+        "source_origin": "native-parameterized-repair-teacher",
+        "on_policy_rl_eligible": false,
+        "components": [
+          "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+          "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+          "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+        ]
+      },
+      {
+        "split": "valid",
+        "task_seed": 10012,
+        "kind": "invented",
+        "modality": "visual",
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/valid-10012",
+        "target_type": "explicit_off_policy_native_teacher_controller",
+        "source_origin": "native-parameterized-repair-teacher",
+        "on_policy_rl_eligible": false,
+        "components": [
+          "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+          "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+          "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+        ]
+      },
+      {
+        "split": "valid",
+        "task_seed": 10013,
+        "kind": "invented",
+        "modality": "visual",
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/valid-10013",
+        "target_type": "explicit_off_policy_native_teacher_controller",
+        "source_origin": "native-parameterized-repair-teacher",
+        "on_policy_rl_eligible": false,
+        "components": [
+          "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+          "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+          "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+        ]
+      }
+    ],
+    "validation_seeds": [
+      10004,
+      10005,
+      10012,
+      10013
+    ],
+    "file_sha256": {
+      "train.jsonl": "70cb9a31aa59ede0f335aad690088b5b79a1f55f4c0fbd96dcb41383fc7a12e6",
+      "valid.jsonl": "52f45527045a31b08203c401c241d3d9f86035517697a5f211f71ab8f1460512",
+      "trajectories.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "policy": "Explicit opt-in synthetic teacher corpus. No literal neural-policy actions. Candidate-only targets with the same linked-function contract used in evaluation. No test targets or execution feedback."
+  },
+  "token_lengths": {
+    "train": {
+      "examples": 16,
+      "total_tokens": 18864,
+      "target_tokens": 4448,
+      "max_context": 1179
+    },
+    "valid": {
+      "examples": 4,
+      "total_tokens": 4716,
+      "target_tokens": 1112,
+      "max_context": 1179
+    }
+  },
+  "serialization_preflight": {
+    "train": [
+      {
+        "template_sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+        "literal_target_prefix": true,
+        "inference_prefix_matches": true
+      },
+      {
+        "template_sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+        "literal_target_prefix": true,
+        "inference_prefix_matches": true
+      },
+      {
+        "template_sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+        "literal_target_prefix": true,
+        "inference_prefix_matches": true
+      },
+      {
+        "template_sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+        "literal_target_prefix": true,
+        "inference_prefix_matches": true
+      },
+      {
+        "template_sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+        "literal_target_prefix": true,
+        "inference_prefix_matches": true
+      },
+      {
+        "template_sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+        "literal_target_prefix": true,
+        "inference_prefix_matches": true
+      },
+      {
+        "template_sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+        "literal_target_prefix": true,
+        "inference_prefix_matches": true
+      },
+      {
+        "template_sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+        "literal_target_prefix": true,
+        "inference_prefix_matches": true
+      },
+      {
+        "template_sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+        "literal_target_prefix": true,
+        "inference_prefix_matches": true
+      },
+      {
+        "template_sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+        "literal_target_prefix": true,
+        "inference_prefix_matches": true
+      },
+      {
+        "template_sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+        "literal_target_prefix": true,
+        "inference_prefix_matches": true
+      },
+      {
+        "template_sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+        "literal_target_prefix": true,
+        "inference_prefix_matches": true
+      },
+      {
+        "template_sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+        "literal_target_prefix": true,
+        "inference_prefix_matches": true
+      },
+      {
+        "template_sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+        "literal_target_prefix": true,
+        "inference_prefix_matches": true
+      },
+      {
+        "template_sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+        "literal_target_prefix": true,
+        "inference_prefix_matches": true
+      },
+      {
+        "template_sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+        "literal_target_prefix": true,
+        "inference_prefix_matches": true
+      }
+    ],
+    "valid": [
+      {
+        "template_sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+        "literal_target_prefix": true,
+        "inference_prefix_matches": true
+      },
+      {
+        "template_sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+        "literal_target_prefix": true,
+        "inference_prefix_matches": true
+      },
+      {
+        "template_sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+        "literal_target_prefix": true,
+        "inference_prefix_matches": true
+      },
+      {
+        "template_sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+        "literal_target_prefix": true,
+        "inference_prefix_matches": true
+      }
+    ]
+  },
+  "corpus_preflight": {
+    "files": {
+      "train.jsonl": {
+        "sha256": "70cb9a31aa59ede0f335aad690088b5b79a1f55f4c0fbd96dcb41383fc7a12e6",
+        "rows": 16,
+        "export_hash_present": true
+      },
+      "valid.jsonl": {
+        "sha256": "52f45527045a31b08203c401c241d3d9f86035517697a5f211f71ab8f1460512",
+        "rows": 4,
+        "export_hash_present": true
+      }
+    },
+    "source_audits": [
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9000",
+        "module_sha256": "5d8cf330850d09f2aeb2561089e4822e619bc5e970417e1141b72e0cd7815ca6",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9001",
+        "module_sha256": "993753d94fc8d45b17b91d686e65bf2d08737a2fe8065d8b6c60691aafcbef6f",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9003",
+        "module_sha256": "e4cb25b5abb55fda303e1e7503a78c528a7bc092e5f9e4f904db303428c594dc",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9005",
+        "module_sha256": "dfe8b34b78b5a5d8b187d913a5732d8232c8369941cd0acbe48f54dc85d4e1c9",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9006",
+        "module_sha256": "a3458a3cdab878896d9dd31d15c84effd51e5026dc923e689f486fa4e8c265f6",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9012",
+        "module_sha256": "b6cb8569350934b0c03779af91f2ce2f182164e22135a236201bcfe184a9712c",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9017",
+        "module_sha256": "df990a9860d35a2e6840ddf5585297a2b623c0b68f44d75dc5cddb3aea1e201b",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9022",
+        "module_sha256": "115845804a394decc9e371aca73799e25713cd3619db2c2c78a6bdb21e1f7f58",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9028",
+        "module_sha256": "bbbeba30e57eb7ea652a1650abaf02b3aab51ce46a93287fa1cbeae6ba8cf096",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9033",
+        "module_sha256": "02297087da80bc2e24dc14f4034bbd64d550ccf21db7490a655a34495003b466",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9040",
+        "module_sha256": "14a9c4bbfea321c959d165fc1e3e7737d55a7e8ac8b159103a08ada9eed3e1ad",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9041",
+        "module_sha256": "79ed1e0feeb2dbb254acc4e87b4e304989f6071b9627d9ee15fc0ac680615de0",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9043",
+        "module_sha256": "cb023f324d4f07ea94aab13bb2b399cfd646aa31733da1dcc7ac18cc2b1fd0fc",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9049",
+        "module_sha256": "78b0ab28dad2a7f587aa99f36c4140e9cea395e1bca2473efced11154ed4a281",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9050",
+        "module_sha256": "2a75ab994a78471eabbc8efe26f7ff003bb2042dc00fbb961c3203b5bdb61f72",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9059",
+        "module_sha256": "b16423f0d7a55d676b2f2ffbc474c4663052d7fc836c3cd4eebde7c868983b6b",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/valid-10004",
+        "module_sha256": "41e64e47113b5744188972eb946a240841a6e9e1e14bb650bd1fe98bcdefa6eb",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/valid-10005",
+        "module_sha256": "2f300cb30cfc47e6c20c4750340b8724780543f3ed4984d0e26c87687e7195ea",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/valid-10012",
+        "module_sha256": "4340bed73e1329868a68519625e531e69d6f1b56e077cb24c6437542308ed910",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/valid-10013",
+        "module_sha256": "3b62c70e852eb0264dc75933bdb05f33686c44a8efff166b1dadc0edf4c1a5b8",
+        "audit_count": 0
+      }
+    ],
+    "scope": "Current file identity and known-audit preflight; passing finite tests is not a proof of source correctness. Legacy manifests without export hashes are identified explicitly."
+  },
+  "original_corpus": "./artifacts/executable/repair-distillation/pilot-1/corpus",
+  "interpretation": "Pipeline adaptation test. Lower validation loss alone is not evidence of computational internalization."
+}

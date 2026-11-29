@@ -1,0 +1,96 @@
+[
+  {
+    "seed": 102010,
+    "accepted": true,
+    "acceptance_checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "stress": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "all_state_probes": [
+      true,
+      true
+    ],
+    "identical_teacher_source": false,
+    "generated_tokens": 753,
+    "source_line_similarity": 0.9344262295081968
+  },
+  {
+    "seed": 102011,
+    "accepted": true,
+    "acceptance_checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "stress": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "all_state_probes": [
+      true,
+      true
+    ],
+    "identical_teacher_source": false,
+    "generated_tokens": 797,
+    "source_line_similarity": 0.9344262295081968
+  },
+  {
+    "seed": 102012,
+    "accepted": false,
+    "acceptance_checks": [
+      false,
+      false
+    ],
+    "stress": [],
+    "all_state_probes": [
+      false,
+      false
+    ],
+    "identical_teacher_source": false,
+    "generated_tokens": 874,
+    "source_line_similarity": 0.8421052631578947
+  },
+  {
+    "seed": 102013,
+    "accepted": true,
+    "acceptance_checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "stress": [
+      true,
+      true,
+      true,
+      true,
+      true
+    ],
+    "all_state_probes": [
+      true,
+      true
+    ],
+    "identical_teacher_source": true,
+    "generated_tokens": 753,
+    "source_line_similarity": 1.0
+  }
+]

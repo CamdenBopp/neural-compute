@@ -1,0 +1,787 @@
+{
+  "registered_utc": "2026-11-24T21:26:18.489862+00:00",
+  "model_manifest": "artifacts/executable/model-qwen3-4b-upstream-template.json",
+  "model_manifest_sha256": "d465e30c306399301f62c21f1b3be9d1658a359646f8ad434f105c55214ebacf",
+  "teacher_corpus": "artifacts/executable/repair-distillation/pilot-1/corpus",
+  "teacher_preflight": {
+    "files": {
+      "train.jsonl": {
+        "sha256": "70cb9a31aa59ede0f335aad690088b5b79a1f55f4c0fbd96dcb41383fc7a12e6",
+        "rows": 16,
+        "export_hash_present": true
+      },
+      "valid.jsonl": {
+        "sha256": "52f45527045a31b08203c401c241d3d9f86035517697a5f211f71ab8f1460512",
+        "rows": 4,
+        "export_hash_present": true
+      }
+    },
+    "source_audits": [
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9000",
+        "module_sha256": "5d8cf330850d09f2aeb2561089e4822e619bc5e970417e1141b72e0cd7815ca6",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9001",
+        "module_sha256": "993753d94fc8d45b17b91d686e65bf2d08737a2fe8065d8b6c60691aafcbef6f",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9003",
+        "module_sha256": "e4cb25b5abb55fda303e1e7503a78c528a7bc092e5f9e4f904db303428c594dc",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9005",
+        "module_sha256": "dfe8b34b78b5a5d8b187d913a5732d8232c8369941cd0acbe48f54dc85d4e1c9",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9006",
+        "module_sha256": "a3458a3cdab878896d9dd31d15c84effd51e5026dc923e689f486fa4e8c265f6",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9012",
+        "module_sha256": "b6cb8569350934b0c03779af91f2ce2f182164e22135a236201bcfe184a9712c",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9017",
+        "module_sha256": "df990a9860d35a2e6840ddf5585297a2b623c0b68f44d75dc5cddb3aea1e201b",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9022",
+        "module_sha256": "115845804a394decc9e371aca73799e25713cd3619db2c2c78a6bdb21e1f7f58",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9028",
+        "module_sha256": "bbbeba30e57eb7ea652a1650abaf02b3aab51ce46a93287fa1cbeae6ba8cf096",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9033",
+        "module_sha256": "02297087da80bc2e24dc14f4034bbd64d550ccf21db7490a655a34495003b466",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9040",
+        "module_sha256": "14a9c4bbfea321c959d165fc1e3e7737d55a7e8ac8b159103a08ada9eed3e1ad",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9041",
+        "module_sha256": "79ed1e0feeb2dbb254acc4e87b4e304989f6071b9627d9ee15fc0ac680615de0",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9043",
+        "module_sha256": "cb023f324d4f07ea94aab13bb2b399cfd646aa31733da1dcc7ac18cc2b1fd0fc",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9049",
+        "module_sha256": "78b0ab28dad2a7f587aa99f36c4140e9cea395e1bca2473efced11154ed4a281",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9050",
+        "module_sha256": "2a75ab994a78471eabbc8efe26f7ff003bb2042dc00fbb961c3203b5bdb61f72",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/train-9059",
+        "module_sha256": "b16423f0d7a55d676b2f2ffbc474c4663052d7fc836c3cd4eebde7c868983b6b",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/valid-10004",
+        "module_sha256": "41e64e47113b5744188972eb946a240841a6e9e1e14bb650bd1fe98bcdefa6eb",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/valid-10005",
+        "module_sha256": "2f300cb30cfc47e6c20c4750340b8724780543f3ed4984d0e26c87687e7195ea",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/valid-10012",
+        "module_sha256": "4340bed73e1329868a68519625e531e69d6f1b56e077cb24c6437542308ed910",
+        "audit_count": 0
+      },
+      {
+        "source": "./artifacts/executable/repair-distillation/pilot-1/teachers/valid-10013",
+        "module_sha256": "3b62c70e852eb0264dc75933bdb05f33686c44a8efff166b1dadc0edf4c1a5b8",
+        "audit_count": 0
+      }
+    ],
+    "scope": "Current file identity and known-audit preflight; passing finite tests is not a proof of source correctness. Legacy manifests without export hashes are identified explicitly."
+  },
+  "assignments": [
+    {
+      "split": "train",
+      "seed": 9000,
+      "style": "new"
+    },
+    {
+      "split": "train",
+      "seed": 9001,
+      "style": "original"
+    },
+    {
+      "split": "train",
+      "seed": 9003,
+      "style": "new"
+    },
+    {
+      "split": "train",
+      "seed": 9005,
+      "style": "original"
+    },
+    {
+      "split": "train",
+      "seed": 9006,
+      "style": "new"
+    },
+    {
+      "split": "train",
+      "seed": 9012,
+      "style": "original"
+    },
+    {
+      "split": "train",
+      "seed": 9017,
+      "style": "new"
+    },
+    {
+      "split": "train",
+      "seed": 9022,
+      "style": "original"
+    },
+    {
+      "split": "train",
+      "seed": 9028,
+      "style": "new"
+    },
+    {
+      "split": "train",
+      "seed": 9033,
+      "style": "original"
+    },
+    {
+      "split": "train",
+      "seed": 9040,
+      "style": "new"
+    },
+    {
+      "split": "train",
+      "seed": 9041,
+      "style": "original"
+    },
+    {
+      "split": "train",
+      "seed": 9043,
+      "style": "new"
+    },
+    {
+      "split": "train",
+      "seed": 9049,
+      "style": "original"
+    },
+    {
+      "split": "train",
+      "seed": 9050,
+      "style": "new"
+    },
+    {
+      "split": "train",
+      "seed": 9059,
+      "style": "original"
+    },
+    {
+      "split": "valid",
+      "seed": 10004,
+      "style": "new"
+    },
+    {
+      "split": "valid",
+      "seed": 10005,
+      "style": "original"
+    },
+    {
+      "split": "valid",
+      "seed": 10012,
+      "style": "new"
+    },
+    {
+      "split": "valid",
+      "seed": 10013,
+      "style": "original"
+    }
+  ],
+  "target_audits": [
+    {
+      "split": "train",
+      "row": 0,
+      "target_tokens": 278,
+      "target_ids_sha256": "eb5609bcabe00ab0218b6ae73375a78276d30caaaa7cd398bb2579ea919bd8e3",
+      "single_context_tokens": 1179,
+      "mixed_context_tokens": 947,
+      "identical_target_ids": true
+    },
+    {
+      "split": "train",
+      "row": 1,
+      "target_tokens": 278,
+      "target_ids_sha256": "1901438cb89d302063c5af60326e002bee7135dee61ce20b5e3ad89770793458",
+      "single_context_tokens": 1179,
+      "mixed_context_tokens": 1179,
+      "identical_target_ids": true
+    },
+    {
+      "split": "train",
+      "row": 2,
+      "target_tokens": 278,
+      "target_ids_sha256": "2dd61d17e473cf38018a62a77a7f1720af250798933a242249aea3df6640c75e",
+      "single_context_tokens": 1179,
+      "mixed_context_tokens": 947,
+      "identical_target_ids": true
+    },
+    {
+      "split": "train",
+      "row": 3,
+      "target_tokens": 278,
+      "target_ids_sha256": "39a90755ea0ce5721702169e4f0dc05d941a083a52209e636be380c814eff76c",
+      "single_context_tokens": 1179,
+      "mixed_context_tokens": 1179,
+      "identical_target_ids": true
+    },
+    {
+      "split": "train",
+      "row": 4,
+      "target_tokens": 278,
+      "target_ids_sha256": "d1bfb8043344b5f9077efc09d34157e8b358b6d75fbeee8ac68d5b26bb135584",
+      "single_context_tokens": 1179,
+      "mixed_context_tokens": 947,
+      "identical_target_ids": true
+    },
+    {
+      "split": "train",
+      "row": 5,
+      "target_tokens": 278,
+      "target_ids_sha256": "4ff59605c854e48582b48fb606eb7dfa48b50147a80ad447070e72563c3893b0",
+      "single_context_tokens": 1179,
+      "mixed_context_tokens": 1179,
+      "identical_target_ids": true
+    },
+    {
+      "split": "train",
+      "row": 6,
+      "target_tokens": 278,
+      "target_ids_sha256": "a15dea4fc3dc6060ae34ab5d8f9929b57d89c5077c500a60609a3bb08eb63c34",
+      "single_context_tokens": 1179,
+      "mixed_context_tokens": 947,
+      "identical_target_ids": true
+    },
+    {
+      "split": "train",
+      "row": 7,
+      "target_tokens": 278,
+      "target_ids_sha256": "82bf5379b1ad7c4377d34f7e588bf8405cee07707993176d8dccc2983172a858",
+      "single_context_tokens": 1179,
+      "mixed_context_tokens": 1179,
+      "identical_target_ids": true
+    },
+    {
+      "split": "train",
+      "row": 8,
+      "target_tokens": 278,
+      "target_ids_sha256": "566930522ff63f0b95c2125f078b0e9b4c7f1a5079758c72d711e17074e3b3d1",
+      "single_context_tokens": 1179,
+      "mixed_context_tokens": 947,
+      "identical_target_ids": true
+    },
+    {
+      "split": "train",
+      "row": 9,
+      "target_tokens": 278,
+      "target_ids_sha256": "fdc76876e54350bfac3730adb77cb656849549c695ada63ec512d191ea27ed5a",
+      "single_context_tokens": 1179,
+      "mixed_context_tokens": 1179,
+      "identical_target_ids": true
+    },
+    {
+      "split": "train",
+      "row": 10,
+      "target_tokens": 278,
+      "target_ids_sha256": "dd0241633e2d23fd6c52c5820555b8b50afa95a2882a61cec66a60a06364a69b",
+      "single_context_tokens": 1179,
+      "mixed_context_tokens": 947,
+      "identical_target_ids": true
+    },
+    {
+      "split": "train",
+      "row": 11,
+      "target_tokens": 278,
+      "target_ids_sha256": "3d17320f2e876c299503b8a16767191d1de72e1ae75d7511b98c05ea2b62da91",
+      "single_context_tokens": 1179,
+      "mixed_context_tokens": 1179,
+      "identical_target_ids": true
+    },
+    {
+      "split": "train",
+      "row": 12,
+      "target_tokens": 278,
+      "target_ids_sha256": "4b412954f58cc9e8537b9bb8de2510a191283ea3cd54714db016ecaedc4adc51",
+      "single_context_tokens": 1179,
+      "mixed_context_tokens": 947,
+      "identical_target_ids": true
+    },
+    {
+      "split": "train",
+      "row": 13,
+      "target_tokens": 278,
+      "target_ids_sha256": "95b9282517345a6b092bb415c6c6922c0a479837825290c354f9e72ac53a04d8",
+      "single_context_tokens": 1179,
+      "mixed_context_tokens": 1179,
+      "identical_target_ids": true
+    },
+    {
+      "split": "train",
+      "row": 14,
+      "target_tokens": 278,
+      "target_ids_sha256": "3738942455cd48c286cbba9274f8dd82e9f82745900a0782beb8d570981fdf2d",
+      "single_context_tokens": 1179,
+      "mixed_context_tokens": 947,
+      "identical_target_ids": true
+    },
+    {
+      "split": "train",
+      "row": 15,
+      "target_tokens": 278,
+      "target_ids_sha256": "7a950d80182337c6ee5ccd6f630a3df6f51b0fb752126953b5e60c8ef3664e20",
+      "single_context_tokens": 1179,
+      "mixed_context_tokens": 1179,
+      "identical_target_ids": true
+    },
+    {
+      "split": "valid",
+      "row": 0,
+      "target_tokens": 278,
+      "target_ids_sha256": "e4d16dc0b76616324985dc96bfefdd39565c48c5f008b0b3d0850047c33623ca",
+      "single_context_tokens": 1179,
+      "mixed_context_tokens": 947,
+      "identical_target_ids": true
+    },
+    {
+      "split": "valid",
+      "row": 1,
+      "target_tokens": 278,
+      "target_ids_sha256": "18add54fbe23e3020676867f189ec331c000de813dacf9a4cc0b5752120d32ad",
+      "single_context_tokens": 1179,
+      "mixed_context_tokens": 1179,
+      "identical_target_ids": true
+    },
+    {
+      "split": "valid",
+      "row": 2,
+      "target_tokens": 278,
+      "target_ids_sha256": "3ffbc4f2b70fe86425392349717f44c948b153b288f98220b5f1fd5211a3c6c3",
+      "single_context_tokens": 1179,
+      "mixed_context_tokens": 947,
+      "identical_target_ids": true
+    },
+    {
+      "split": "valid",
+      "row": 3,
+      "target_tokens": 278,
+      "target_ids_sha256": "0e5a071b8ed55e743d59c5a33b8dd3668e47edcd6efb3d3e594f9bb19628ae8f",
+      "single_context_tokens": 1179,
+      "mixed_context_tokens": 1179,
+      "identical_target_ids": true
+    }
+  ],
+  "training": {
+    "seeds": [
+      7101,
+      7102
+    ],
+    "variants": [
+      "single",
+      "mixed"
+    ],
+    "iterations": 80,
+    "batch_size": 1,
+    "learning_rate": 1e-05,
+    "trainable_layers": 2,
+    "mask_prompt": true,
+    "max_seq_length": 4096,
+    "target_tokens_per_dataset_pass": 4448,
+    "expected_target_tokens_over_five_passes": 22240
+  },
+  "reuse_single_7101": {
+    "adapter": "artifacts/executable/repair-distillation/template-control-1/adapter",
+    "adapter_sha256": "ec56b1e454cacf324decff6dbd5a06aa2912d66d146d4e07f52627203f772b77",
+    "provenance": "artifacts/executable/repair-distillation/template-control-1/adapter/provenance.json"
+  },
+  "prospective_specs": [
+    {
+      "kind": "invented",
+      "seed": 19000,
+      "sample_rate": 8000,
+      "amplitude_limit": 1.0,
+      "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+      "modality": "visual",
+      "codebook": {
+        "A": "010",
+        "B": "110",
+        "C": "001",
+        "D": "111"
+      },
+      "frequencies_hz": [
+        683,
+        1266
+      ],
+      "colors_rgba": [
+        [
+          38,
+          180,
+          70,
+          255
+        ],
+        [
+          210,
+          45,
+          160,
+          255
+        ]
+      ],
+      "silence_rgba": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "bit_ms": 73,
+      "bit_gap_ms": 17,
+      "symbol_gap_ms": 109,
+      "frame_width": 8,
+      "frame_height": 8,
+      "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+    },
+    {
+      "kind": "invented",
+      "seed": 19003,
+      "sample_rate": 8000,
+      "amplitude_limit": 1.0,
+      "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+      "modality": "visual",
+      "codebook": {
+        "A": "111",
+        "B": "110",
+        "C": "000",
+        "D": "101"
+      },
+      "frequencies_hz": [
+        603,
+        1262
+      ],
+      "colors_rgba": [
+        [
+          38,
+          180,
+          70,
+          255
+        ],
+        [
+          210,
+          45,
+          160,
+          255
+        ]
+      ],
+      "silence_rgba": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "bit_ms": 73,
+      "bit_gap_ms": 23,
+      "symbol_gap_ms": 109,
+      "frame_width": 8,
+      "frame_height": 8,
+      "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+    },
+    {
+      "kind": "invented",
+      "seed": 19004,
+      "sample_rate": 8000,
+      "amplitude_limit": 1.0,
+      "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+      "modality": "visual",
+      "codebook": {
+        "A": "101",
+        "B": "011",
+        "C": "110",
+        "D": "111"
+      },
+      "frequencies_hz": [
+        480,
+        1160
+      ],
+      "colors_rgba": [
+        [
+          38,
+          180,
+          70,
+          255
+        ],
+        [
+          210,
+          45,
+          160,
+          255
+        ]
+      ],
+      "silence_rgba": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "bit_ms": 61,
+      "bit_gap_ms": 29,
+      "symbol_gap_ms": 83,
+      "frame_width": 8,
+      "frame_height": 8,
+      "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+    },
+    {
+      "kind": "invented",
+      "seed": 19005,
+      "sample_rate": 8000,
+      "amplitude_limit": 1.0,
+      "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+      "modality": "visual",
+      "codebook": {
+        "A": "011",
+        "B": "010",
+        "C": "000",
+        "D": "110"
+      },
+      "frequencies_hz": [
+        506,
+        1287
+      ],
+      "colors_rgba": [
+        [
+          38,
+          180,
+          70,
+          255
+        ],
+        [
+          210,
+          45,
+          160,
+          255
+        ]
+      ],
+      "silence_rgba": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "bit_ms": 53,
+      "bit_gap_ms": 23,
+      "symbol_gap_ms": 109,
+      "frame_width": 8,
+      "frame_height": 8,
+      "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+    },
+    {
+      "kind": "invented",
+      "seed": 19007,
+      "sample_rate": 8000,
+      "amplitude_limit": 1.0,
+      "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+      "modality": "visual",
+      "codebook": {
+        "A": "011",
+        "B": "100",
+        "C": "111",
+        "D": "110"
+      },
+      "frequencies_hz": [
+        656,
+        1392
+      ],
+      "colors_rgba": [
+        [
+          38,
+          180,
+          70,
+          255
+        ],
+        [
+          210,
+          45,
+          160,
+          255
+        ]
+      ],
+      "silence_rgba": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "bit_ms": 73,
+      "bit_gap_ms": 23,
+      "symbol_gap_ms": 109,
+      "frame_width": 8,
+      "frame_height": 8,
+      "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+    },
+    {
+      "kind": "invented",
+      "seed": 19008,
+      "sample_rate": 8000,
+      "amplitude_limit": 1.0,
+      "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+      "modality": "visual",
+      "codebook": {
+        "A": "100",
+        "B": "110",
+        "C": "011",
+        "D": "101"
+      },
+      "frequencies_hz": [
+        446,
+        1536
+      ],
+      "colors_rgba": [
+        [
+          38,
+          180,
+          70,
+          255
+        ],
+        [
+          210,
+          45,
+          160,
+          255
+        ]
+      ],
+      "silence_rgba": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "bit_ms": 53,
+      "bit_gap_ms": 29,
+      "symbol_gap_ms": 83,
+      "frame_width": 8,
+      "frame_height": 8,
+      "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+    },
+    {
+      "kind": "invented",
+      "seed": 19009,
+      "sample_rate": 8000,
+      "amplitude_limit": 1.0,
+      "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+      "modality": "visual",
+      "codebook": {
+        "A": "010",
+        "B": "001",
+        "C": "110",
+        "D": "000"
+      },
+      "frequencies_hz": [
+        378,
+        1341
+      ],
+      "colors_rgba": [
+        [
+          38,
+          180,
+          70,
+          255
+        ],
+        [
+          210,
+          45,
+          160,
+          255
+        ]
+      ],
+      "silence_rgba": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "bit_ms": 53,
+      "bit_gap_ms": 17,
+      "symbol_gap_ms": 109,
+      "frame_width": 8,
+      "frame_height": 8,
+      "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+    },
+    {
+      "kind": "invented",
+      "seed": 19011,
+      "sample_rate": 8000,
+      "amplitude_limit": 1.0,
+      "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+      "modality": "visual",
+      "codebook": {
+        "A": "010",
+        "B": "101",
+        "C": "111",
+        "D": "110"
+      },
+      "frequencies_hz": [
+        663,
+        1144
+      ],
+      "colors_rgba": [
+        [
+          38,
+          180,
+          70,
+          255
+        ],
+        [
+          210,
+          45,
+          160,
+          255
+        ]
+      ],
+      "silence_rgba": [
+        0,
+        0,
+        0,
+        255
+      ],
+      "bit_ms": 61,
+      "bit_gap_ms": 17,
+      "symbol_gap_ms": 109,
+      "frame_width": 8,
+      "frame_height": 8,
+      "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+    }
+  ],
+  "evaluation_recipe": "Freeze final iteration80 adapters only. Diagnostic reuse of all original/new visual and new audio requests from controller-transfer pilot/wording diagnostic, then run the reserved eight codebooks in all three conditions with frozen-base and both training seeds. No Morse training or media-generator targets. Evaluate retention separately; do not select checkpoints using tests.",
+  "scope": "Request-diversity pilot with two adaptation seeds. Same 16 train/4 validation native-teacher C targets, row order, base model and training hyperparameters. Mixed condition changes alternating requests only: 8/16 train and 2/4 validation use the new formulation. Target token IDs are identical per row; input token budgets and FLOPs are not matched. No new computational primitive or architecture.",
+  "limitations": "Fixed three-bit graph and explicit provided function vocabulary; tests must not be described as operation discovery or standalone generation. Reusing one existing seed saves training but is not a new replication of that checkpoint."
+}

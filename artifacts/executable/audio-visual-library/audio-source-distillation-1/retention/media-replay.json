@@ -1,0 +1,724 @@
+{
+  "audio-7101": [
+    {
+      "job": "echo-0",
+      "family": "echo",
+      "base": {
+        "accepted": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "adapted": {
+        "accepted": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "job": "echo-1",
+      "family": "echo",
+      "base": {
+        "accepted": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "adapted": {
+        "accepted": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "job": "echo-2",
+      "family": "echo",
+      "base": {
+        "accepted": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "adapted": {
+        "accepted": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "job": "oscillator-0",
+      "family": "oscillator",
+      "base": {
+        "accepted": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "adapted": {
+        "accepted": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "job": "oscillator-1",
+      "family": "oscillator",
+      "base": {
+        "accepted": false,
+        "checks": [
+          false,
+          false
+        ]
+      },
+      "adapted": {
+        "accepted": false,
+        "checks": [
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "job": "oscillator-2",
+      "family": "oscillator",
+      "base": {
+        "accepted": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "adapted": {
+        "accepted": false,
+        "checks": [
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "job": "dtmf-0",
+      "family": "dtmf",
+      "base": {
+        "accepted": false,
+        "checks": [
+          false,
+          false
+        ]
+      },
+      "adapted": {
+        "accepted": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "job": "dtmf-1",
+      "family": "dtmf",
+      "base": {
+        "accepted": false,
+        "checks": [
+          false,
+          false
+        ]
+      },
+      "adapted": {
+        "accepted": false,
+        "checks": []
+      }
+    },
+    {
+      "job": "dtmf-2",
+      "family": "dtmf",
+      "base": {
+        "accepted": false,
+        "checks": [
+          false,
+          false
+        ]
+      },
+      "adapted": {
+        "accepted": false,
+        "checks": [
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "job": "dtmf-reference-0",
+      "family": "dtmf-reference",
+      "base": {
+        "accepted": false,
+        "checks": [
+          false,
+          false
+        ]
+      },
+      "adapted": {
+        "accepted": false,
+        "checks": []
+      }
+    },
+    {
+      "job": "dtmf-reference-1",
+      "family": "dtmf-reference",
+      "base": {
+        "accepted": false,
+        "checks": [
+          false,
+          false
+        ]
+      },
+      "adapted": {
+        "accepted": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "job": "dtmf-reference-2",
+      "family": "dtmf-reference",
+      "base": {
+        "accepted": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "adapted": {
+        "accepted": false,
+        "checks": [
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "job": "morse-0",
+      "family": "morse",
+      "base": {
+        "accepted": false,
+        "checks": []
+      },
+      "adapted": {
+        "accepted": false,
+        "checks": [
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "job": "morse-1",
+      "family": "morse",
+      "base": {
+        "accepted": false,
+        "checks": [
+          false,
+          false
+        ]
+      },
+      "adapted": {
+        "accepted": false,
+        "checks": [
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "job": "morse-2",
+      "family": "morse",
+      "base": {
+        "accepted": false,
+        "checks": [
+          false,
+          false
+        ]
+      },
+      "adapted": {
+        "accepted": false,
+        "checks": []
+      }
+    },
+    {
+      "job": "invented-text-0",
+      "family": "invented-text",
+      "base": {
+        "accepted": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "adapted": {
+        "accepted": false,
+        "checks": [
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "job": "invented-text-1",
+      "family": "invented-text",
+      "base": {
+        "accepted": false,
+        "checks": []
+      },
+      "adapted": {
+        "accepted": false,
+        "checks": [
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "job": "invented-text-2",
+      "family": "invented-text",
+      "base": {
+        "accepted": false,
+        "checks": [
+          false,
+          false
+        ]
+      },
+      "adapted": {
+        "accepted": false,
+        "checks": []
+      }
+    }
+  ],
+  "audio-7102": [
+    {
+      "job": "echo-0",
+      "family": "echo",
+      "base": {
+        "accepted": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "adapted": {
+        "accepted": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "job": "echo-1",
+      "family": "echo",
+      "base": {
+        "accepted": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "adapted": {
+        "accepted": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "job": "echo-2",
+      "family": "echo",
+      "base": {
+        "accepted": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "adapted": {
+        "accepted": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "job": "oscillator-0",
+      "family": "oscillator",
+      "base": {
+        "accepted": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "adapted": {
+        "accepted": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "job": "oscillator-1",
+      "family": "oscillator",
+      "base": {
+        "accepted": false,
+        "checks": [
+          false,
+          false
+        ]
+      },
+      "adapted": {
+        "accepted": false,
+        "checks": [
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "job": "oscillator-2",
+      "family": "oscillator",
+      "base": {
+        "accepted": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "adapted": {
+        "accepted": false,
+        "checks": [
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "job": "dtmf-0",
+      "family": "dtmf",
+      "base": {
+        "accepted": false,
+        "checks": [
+          false,
+          false
+        ]
+      },
+      "adapted": {
+        "accepted": false,
+        "checks": [
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "job": "dtmf-1",
+      "family": "dtmf",
+      "base": {
+        "accepted": false,
+        "checks": [
+          false,
+          false
+        ]
+      },
+      "adapted": {
+        "accepted": false,
+        "checks": []
+      }
+    },
+    {
+      "job": "dtmf-2",
+      "family": "dtmf",
+      "base": {
+        "accepted": false,
+        "checks": [
+          false,
+          false
+        ]
+      },
+      "adapted": {
+        "accepted": false,
+        "checks": [
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "job": "dtmf-reference-0",
+      "family": "dtmf-reference",
+      "base": {
+        "accepted": false,
+        "checks": [
+          false,
+          false
+        ]
+      },
+      "adapted": {
+        "accepted": false,
+        "checks": [
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "job": "dtmf-reference-1",
+      "family": "dtmf-reference",
+      "base": {
+        "accepted": false,
+        "checks": [
+          false,
+          false
+        ]
+      },
+      "adapted": {
+        "accepted": false,
+        "checks": [
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "job": "dtmf-reference-2",
+      "family": "dtmf-reference",
+      "base": {
+        "accepted": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "adapted": {
+        "accepted": false,
+        "checks": [
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "job": "morse-0",
+      "family": "morse",
+      "base": {
+        "accepted": false,
+        "checks": []
+      },
+      "adapted": {
+        "accepted": false,
+        "checks": [
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "job": "morse-1",
+      "family": "morse",
+      "base": {
+        "accepted": false,
+        "checks": [
+          false,
+          false
+        ]
+      },
+      "adapted": {
+        "accepted": false,
+        "checks": []
+      }
+    },
+    {
+      "job": "morse-2",
+      "family": "morse",
+      "base": {
+        "accepted": false,
+        "checks": [
+          false,
+          false
+        ]
+      },
+      "adapted": {
+        "accepted": false,
+        "checks": [
+          false,
+          false
+        ]
+      }
+    },
+    {
+      "job": "invented-text-0",
+      "family": "invented-text",
+      "base": {
+        "accepted": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      },
+      "adapted": {
+        "accepted": false,
+        "checks": [
+          true,
+          false
+        ]
+      }
+    },
+    {
+      "job": "invented-text-1",
+      "family": "invented-text",
+      "base": {
+        "accepted": false,
+        "checks": []
+      },
+      "adapted": {
+        "accepted": true,
+        "checks": [
+          true,
+          true,
+          true,
+          true,
+          true,
+          true
+        ]
+      }
+    },
+    {
+      "job": "invented-text-2",
+      "family": "invented-text",
+      "base": {
+        "accepted": false,
+        "checks": [
+          false,
+          false
+        ]
+      },
+      "adapted": {
+        "accepted": false,
+        "checks": [
+          false,
+          false
+        ]
+      }
+    }
+  ]
+}

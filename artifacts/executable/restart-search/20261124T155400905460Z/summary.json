@@ -1,0 +1,3151 @@
+{
+  "plan": "artifacts/executable/restart-search/plan.json",
+  "arms": [
+    {
+      "arm": "last",
+      "command": [
+        "./.venv-executable/bin/python",
+        "-m",
+        "executable.experiment",
+        "--preset",
+        "v0.1",
+        "--model-manifest",
+        "artifacts/executable/model-qwen3-4b.json",
+        "--only",
+        "invented-visual",
+        "--seeds",
+        "509",
+        "--generation-seed",
+        "1701",
+        "--attempts",
+        "8",
+        "--repair-context",
+        "last"
+      ],
+      "run": "artifacts/executable/runs/20261124T155401712060Z",
+      "summary": {
+        "trials": 1,
+        "pass_at_one": 0.0,
+        "repair_or_first_success": 0.0,
+        "results": [
+          {
+            "seed": 509,
+            "kind": "invented",
+            "modality": "visual",
+            "library_access": false,
+            "evaluation_profile": "short",
+            "initialization": "fresh",
+            "parent_trial": null,
+            "proposal_format": "program",
+            "generation_seed": 1701,
+            "feedback_detail": "media",
+            "feedback_paths": "stable",
+            "repair_context": "last",
+            "repair_strategy": "diagnose",
+            "temperature": 0.7,
+            "repair_temperature": null,
+            "adapter": null,
+            "model_revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+            "model_id": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+            "success": false,
+            "pass_at_one": false,
+            "attempts": [
+              {
+                "attempt": 0,
+                "development_passed": false,
+                "generated_tokens": 1715,
+                "generation_seconds": 32.21197729092091,
+                "wasm_bytes": null,
+                "feedback": {
+                  "compilation": {
+                    "ok": false,
+                    "language": "c",
+                    "profile": "standard-c-sdk-v2",
+                    "commands": [
+                      [
+                        "./.venv-executable/bin/python",
+                        "-m",
+                        "ziglang",
+                        "cc",
+                        "-target",
+                        "wasm32-wasi",
+                        "-O2",
+                        "-include",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-0/device_abi.h",
+                        "-S",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-0/program.c",
+                        "-o",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-0/program.s"
+                      ]
+                    ],
+                    "processes": [
+                      {
+                        "returncode": 1,
+                        "timed_out": false,
+                        "seconds": 0.3067288752645254,
+                        "stdout_file": "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-0/compile-0.stdout",
+                        "stderr_file": "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-0/compile-0.stderr"
+                      }
+                    ],
+                    "diagnostics": "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-0/program.c:168:17: error: use of undeclared identifier 'bit_idx'\n  168 |             if (bit_idx == 2) {\n      |                 ^\n1 error generated.\n",
+                    "error": "C SDK compilation failed",
+                    "compile_seconds": 0.3072362500242889
+                  }
+                }
+              },
+              {
+                "attempt": 1,
+                "development_passed": false,
+                "generated_tokens": 1606,
+                "generation_seconds": 37.51163262501359,
+                "wasm_bytes": 11800,
+                "feedback": {
+                  "compilation": {
+                    "ok": true,
+                    "language": "c",
+                    "profile": "standard-c-sdk-v2",
+                    "commands": [
+                      [
+                        "./.venv-executable/bin/python",
+                        "-m",
+                        "ziglang",
+                        "cc",
+                        "-target",
+                        "wasm32-wasi",
+                        "-O2",
+                        "-include",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-1/device_abi.h",
+                        "-S",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-1/program.c",
+                        "-o",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-1/program.s"
+                      ],
+                      [
+                        "./.venv-executable/bin/python",
+                        "-m",
+                        "ziglang",
+                        "cc",
+                        "-target",
+                        "wasm32-wasi",
+                        "-O2",
+                        "-include",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-1/device_abi.h",
+                        "-S",
+                        "-emit-llvm",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-1/program.c",
+                        "-o",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-1/program.ll"
+                      ],
+                      [
+                        "./.venv-executable/bin/python",
+                        "-m",
+                        "ziglang",
+                        "cc",
+                        "-target",
+                        "wasm32-wasi",
+                        "-O2",
+                        "-include",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-1/device_abi.h",
+                        "-c",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-1/program.c",
+                        "-o",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-1/program.o"
+                      ],
+                      [
+                        "./.venv-executable/bin/python",
+                        "-m",
+                        "ziglang",
+                        "cc",
+                        "-target",
+                        "wasm32-wasi",
+                        "-O2",
+                        "-include",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-1/device_abi.h",
+                        "-mexec-model=reactor",
+                        "-Wl,--no-entry",
+                        "-Wl,--export=run",
+                        "-Wl,--export-memory",
+                        "-Wl,--initial-memory=2097152",
+                        "-Wl,--max-memory=8388608",
+                        "-Wl,-z,stack-size=1048576",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-1/program.c",
+                        "-o",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-1/program.wasm"
+                      ]
+                    ],
+                    "processes": [
+                      {
+                        "returncode": 0,
+                        "timed_out": false,
+                        "seconds": 0.18453937489539385,
+                        "stdout_file": "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-1/compile-0.stdout",
+                        "stderr_file": "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-1/compile-0.stderr"
+                      },
+                      {
+                        "returncode": 0,
+                        "timed_out": false,
+                        "seconds": 0.07892733393236995,
+                        "stdout_file": "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-1/compile-1.stdout",
+                        "stderr_file": "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-1/compile-1.stderr"
+                      },
+                      {
+                        "returncode": 0,
+                        "timed_out": false,
+                        "seconds": 0.08685837499797344,
+                        "stdout_file": "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-1/compile-2.stdout",
+                        "stderr_file": "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-1/compile-2.stderr"
+                      },
+                      {
+                        "returncode": 0,
+                        "timed_out": false,
+                        "seconds": 0.15720841707661748,
+                        "stdout_file": "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-1/compile-3.stdout",
+                        "stderr_file": "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-1/compile-3.stderr"
+                      }
+                    ],
+                    "diagnostics": "",
+                    "wasm_bytes": 11800,
+                    "compile_seconds": 0.5083385831676424
+                  },
+                  "development": [
+                    {
+                      "message": "DCAD",
+                      "execution": {
+                        "ok": true,
+                        "fuel_used": 23258,
+                        "fuel_limit": 30000000,
+                        "sample_rate": null,
+                        "counts": {
+                          "output_bytes": 3328,
+                          "audio_samples": 0,
+                          "frames": 13,
+                          "text_bytes": 0,
+                          "input_reads": 1,
+                          "random_calls": 0
+                        },
+                        "simulated_ms": 0,
+                        "execution_seconds_including_validation": 0.013994291890412569,
+                        "wall_seconds_including_worker": 0.12604812486097217
+                      },
+                      "verification": {
+                        "passed": false,
+                        "error": "Every bit needs a following gap",
+                        "expected": "DCAD"
+                      },
+                      "media_observations": {
+                        "frame_count": 13,
+                        "first_frames": [
+                          {
+                            "time_ms": 0,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 102,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 204,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 360,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 462,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 564,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 720,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 822,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 924,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 1080,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 1182,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 1284,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 1440,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              0,
+                              0,
+                              0,
+                              255
+                            ],
+                            "mean_rgba": [
+                              0.0,
+                              0.0,
+                              0.0,
+                              255.0
+                            ]
+                          }
+                        ],
+                        "last_frame_time_ms": 1440
+                      }
+                    },
+                    {
+                      "message": "CCAB",
+                      "execution": {
+                        "ok": true,
+                        "fuel_used": 23258,
+                        "fuel_limit": 30000000,
+                        "sample_rate": null,
+                        "counts": {
+                          "output_bytes": 3328,
+                          "audio_samples": 0,
+                          "frames": 13,
+                          "text_bytes": 0,
+                          "input_reads": 1,
+                          "random_calls": 0
+                        },
+                        "simulated_ms": 0,
+                        "execution_seconds_including_validation": 0.01103125000372529,
+                        "wall_seconds_including_worker": 0.09957970911636949
+                      },
+                      "verification": {
+                        "passed": false,
+                        "error": "Every bit needs a following gap",
+                        "expected": "CCAB"
+                      },
+                      "media_observations": {
+                        "frame_count": 13,
+                        "first_frames": [
+                          {
+                            "time_ms": 0,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 102,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 204,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 360,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 462,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 564,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 720,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 822,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 924,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 1080,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 1182,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 1284,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 1440,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              0,
+                              0,
+                              0,
+                              255
+                            ],
+                            "mean_rgba": [
+                              0.0,
+                              0.0,
+                              0.0,
+                              255.0
+                            ]
+                          }
+                        ],
+                        "last_frame_time_ms": 1440
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "attempt": 2,
+                "development_passed": false,
+                "generated_tokens": 1599,
+                "generation_seconds": 45.23784895800054,
+                "wasm_bytes": 11800,
+                "feedback": {
+                  "compilation": {
+                    "ok": true,
+                    "language": "c",
+                    "profile": "standard-c-sdk-v2",
+                    "commands": [
+                      [
+                        "./.venv-executable/bin/python",
+                        "-m",
+                        "ziglang",
+                        "cc",
+                        "-target",
+                        "wasm32-wasi",
+                        "-O2",
+                        "-include",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-2/device_abi.h",
+                        "-S",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-2/program.c",
+                        "-o",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-2/program.s"
+                      ],
+                      [
+                        "./.venv-executable/bin/python",
+                        "-m",
+                        "ziglang",
+                        "cc",
+                        "-target",
+                        "wasm32-wasi",
+                        "-O2",
+                        "-include",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-2/device_abi.h",
+                        "-S",
+                        "-emit-llvm",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-2/program.c",
+                        "-o",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-2/program.ll"
+                      ],
+                      [
+                        "./.venv-executable/bin/python",
+                        "-m",
+                        "ziglang",
+                        "cc",
+                        "-target",
+                        "wasm32-wasi",
+                        "-O2",
+                        "-include",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-2/device_abi.h",
+                        "-c",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-2/program.c",
+                        "-o",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-2/program.o"
+                      ],
+                      [
+                        "./.venv-executable/bin/python",
+                        "-m",
+                        "ziglang",
+                        "cc",
+                        "-target",
+                        "wasm32-wasi",
+                        "-O2",
+                        "-include",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-2/device_abi.h",
+                        "-mexec-model=reactor",
+                        "-Wl,--no-entry",
+                        "-Wl,--export=run",
+                        "-Wl,--export-memory",
+                        "-Wl,--initial-memory=2097152",
+                        "-Wl,--max-memory=8388608",
+                        "-Wl,-z,stack-size=1048576",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-2/program.c",
+                        "-o",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-2/program.wasm"
+                      ]
+                    ],
+                    "processes": [
+                      {
+                        "returncode": 0,
+                        "timed_out": false,
+                        "seconds": 0.11368966614827514,
+                        "stdout_file": "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-2/compile-0.stdout",
+                        "stderr_file": "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-2/compile-0.stderr"
+                      },
+                      {
+                        "returncode": 0,
+                        "timed_out": false,
+                        "seconds": 0.08091312507167459,
+                        "stdout_file": "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-2/compile-1.stdout",
+                        "stderr_file": "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-2/compile-1.stderr"
+                      },
+                      {
+                        "returncode": 0,
+                        "timed_out": false,
+                        "seconds": 0.0844764169305563,
+                        "stdout_file": "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-2/compile-2.stdout",
+                        "stderr_file": "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-2/compile-2.stderr"
+                      },
+                      {
+                        "returncode": 0,
+                        "timed_out": false,
+                        "seconds": 0.11463029216974974,
+                        "stdout_file": "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-2/compile-3.stdout",
+                        "stderr_file": "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-2/compile-3.stderr"
+                      }
+                    ],
+                    "diagnostics": "",
+                    "wasm_bytes": 11800,
+                    "compile_seconds": 0.39459683280438185
+                  },
+                  "development": [
+                    {
+                      "message": "DCAD",
+                      "execution": {
+                        "ok": true,
+                        "fuel_used": 23258,
+                        "fuel_limit": 30000000,
+                        "sample_rate": null,
+                        "counts": {
+                          "output_bytes": 3328,
+                          "audio_samples": 0,
+                          "frames": 13,
+                          "text_bytes": 0,
+                          "input_reads": 1,
+                          "random_calls": 0
+                        },
+                        "simulated_ms": 0,
+                        "execution_seconds_including_validation": 0.010702583938837051,
+                        "wall_seconds_including_worker": 0.09824341582134366
+                      },
+                      "verification": {
+                        "passed": false,
+                        "error": "Every bit needs a following gap",
+                        "expected": "DCAD"
+                      },
+                      "media_observations": {
+                        "frame_count": 13,
+                        "first_frames": [
+                          {
+                            "time_ms": 0,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 102,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 204,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 360,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 462,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 564,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 720,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 822,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 924,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 1080,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 1182,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 1284,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 1440,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              0,
+                              0,
+                              0,
+                              255
+                            ],
+                            "mean_rgba": [
+                              0.0,
+                              0.0,
+                              0.0,
+                              255.0
+                            ]
+                          }
+                        ],
+                        "last_frame_time_ms": 1440
+                      }
+                    },
+                    {
+                      "message": "CCAB",
+                      "execution": {
+                        "ok": true,
+                        "fuel_used": 23258,
+                        "fuel_limit": 30000000,
+                        "sample_rate": null,
+                        "counts": {
+                          "output_bytes": 3328,
+                          "audio_samples": 0,
+                          "frames": 13,
+                          "text_bytes": 0,
+                          "input_reads": 1,
+                          "random_calls": 0
+                        },
+                        "simulated_ms": 0,
+                        "execution_seconds_including_validation": 0.010850874707102776,
+                        "wall_seconds_including_worker": 0.09561512479558587
+                      },
+                      "verification": {
+                        "passed": false,
+                        "error": "Every bit needs a following gap",
+                        "expected": "CCAB"
+                      },
+                      "media_observations": {
+                        "frame_count": 13,
+                        "first_frames": [
+                          {
+                            "time_ms": 0,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 102,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 204,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 360,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 462,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 564,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 720,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 822,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 924,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 1080,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 1182,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 1284,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 1440,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              0,
+                              0,
+                              0,
+                              255
+                            ],
+                            "mean_rgba": [
+                              0.0,
+                              0.0,
+                              0.0,
+                              255.0
+                            ]
+                          }
+                        ],
+                        "last_frame_time_ms": 1440
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "attempt": 3,
+                "development_passed": false,
+                "generated_tokens": 1332,
+                "generation_seconds": 39.56719195796177,
+                "wasm_bytes": 11405,
+                "feedback": {
+                  "compilation": {
+                    "ok": true,
+                    "language": "c",
+                    "profile": "standard-c-sdk-v2",
+                    "commands": [
+                      [
+                        "./.venv-executable/bin/python",
+                        "-m",
+                        "ziglang",
+                        "cc",
+                        "-target",
+                        "wasm32-wasi",
+                        "-O2",
+                        "-include",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-3/device_abi.h",
+                        "-S",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-3/program.c",
+                        "-o",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-3/program.s"
+                      ],
+                      [
+                        "./.venv-executable/bin/python",
+                        "-m",
+                        "ziglang",
+                        "cc",
+                        "-target",
+                        "wasm32-wasi",
+                        "-O2",
+                        "-include",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-3/device_abi.h",
+                        "-S",
+                        "-emit-llvm",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-3/program.c",
+                        "-o",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-3/program.ll"
+                      ],
+                      [
+                        "./.venv-executable/bin/python",
+                        "-m",
+                        "ziglang",
+                        "cc",
+                        "-target",
+                        "wasm32-wasi",
+                        "-O2",
+                        "-include",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-3/device_abi.h",
+                        "-c",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-3/program.c",
+                        "-o",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-3/program.o"
+                      ],
+                      [
+                        "./.venv-executable/bin/python",
+                        "-m",
+                        "ziglang",
+                        "cc",
+                        "-target",
+                        "wasm32-wasi",
+                        "-O2",
+                        "-include",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-3/device_abi.h",
+                        "-mexec-model=reactor",
+                        "-Wl,--no-entry",
+                        "-Wl,--export=run",
+                        "-Wl,--export-memory",
+                        "-Wl,--initial-memory=2097152",
+                        "-Wl,--max-memory=8388608",
+                        "-Wl,-z,stack-size=1048576",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-3/program.c",
+                        "-o",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-3/program.wasm"
+                      ]
+                    ],
+                    "processes": [
+                      {
+                        "returncode": 0,
+                        "timed_out": false,
+                        "seconds": 0.11285170773044229,
+                        "stdout_file": "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-3/compile-0.stdout",
+                        "stderr_file": "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-3/compile-0.stderr"
+                      },
+                      {
+                        "returncode": 0,
+                        "timed_out": false,
+                        "seconds": 0.07955199992284179,
+                        "stdout_file": "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-3/compile-1.stdout",
+                        "stderr_file": "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-3/compile-1.stderr"
+                      },
+                      {
+                        "returncode": 0,
+                        "timed_out": false,
+                        "seconds": 0.08142891712486744,
+                        "stdout_file": "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-3/compile-2.stdout",
+                        "stderr_file": "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-3/compile-2.stderr"
+                      },
+                      {
+                        "returncode": 0,
+                        "timed_out": false,
+                        "seconds": 0.11271674977615476,
+                        "stdout_file": "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-3/compile-3.stdout",
+                        "stderr_file": "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-3/compile-3.stderr"
+                      }
+                    ],
+                    "diagnostics": "",
+                    "wasm_bytes": 11405,
+                    "compile_seconds": 0.38726958306506276
+                  },
+                  "development": [
+                    {
+                      "message": "DCAD",
+                      "execution": {
+                        "ok": false,
+                        "stage": "execution",
+                        "error": "Frame timestamps must increase strictly",
+                        "error_type": "DeviceError",
+                        "fuel_used": 23252,
+                        "fuel_limit": 30000000,
+                        "sample_rate": null,
+                        "counts": {
+                          "output_bytes": 3072,
+                          "audio_samples": 0,
+                          "frames": 12,
+                          "text_bytes": 0,
+                          "input_reads": 1,
+                          "random_calls": 0
+                        },
+                        "simulated_ms": 0,
+                        "execution_seconds_including_validation": 0.010704082902520895,
+                        "wall_seconds_including_worker": 0.09884870797395706
+                      },
+                      "verification": {
+                        "passed": false,
+                        "error": "Execution failed: Frame timestamps must increase strictly",
+                        "expected": "DCAD"
+                      },
+                      "media_observations": {
+                        "frame_count": 12,
+                        "first_frames": [
+                          {
+                            "time_ms": 0,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 102,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 204,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 360,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 462,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 564,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 720,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 822,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 924,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 1080,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 1182,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 1284,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          }
+                        ],
+                        "last_frame_time_ms": 1284
+                      }
+                    },
+                    {
+                      "message": "CCAB",
+                      "execution": {
+                        "ok": false,
+                        "stage": "execution",
+                        "error": "Frame timestamps must increase strictly",
+                        "error_type": "DeviceError",
+                        "fuel_used": 23252,
+                        "fuel_limit": 30000000,
+                        "sample_rate": null,
+                        "counts": {
+                          "output_bytes": 3072,
+                          "audio_samples": 0,
+                          "frames": 12,
+                          "text_bytes": 0,
+                          "input_reads": 1,
+                          "random_calls": 0
+                        },
+                        "simulated_ms": 0,
+                        "execution_seconds_including_validation": 0.010795833077281713,
+                        "wall_seconds_including_worker": 0.0968232499435544
+                      },
+                      "verification": {
+                        "passed": false,
+                        "error": "Execution failed: Frame timestamps must increase strictly",
+                        "expected": "CCAB"
+                      },
+                      "media_observations": {
+                        "frame_count": 12,
+                        "first_frames": [
+                          {
+                            "time_ms": 0,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 102,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 204,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 360,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 462,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 564,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 720,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 822,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 924,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 1080,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 1182,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 1284,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          }
+                        ],
+                        "last_frame_time_ms": 1284
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "attempt": 4,
+                "development_passed": false,
+                "generated_tokens": 3600,
+                "generation_seconds": 87.42741191620007,
+                "wasm_bytes": null,
+                "feedback": {
+                  "error": "Return a complete fenced C or WAT program"
+                }
+              },
+              {
+                "attempt": 5,
+                "development_passed": false,
+                "generated_tokens": 3230,
+                "generation_seconds": 81.26478983368725,
+                "wasm_bytes": null,
+                "feedback": {
+                  "compilation": {
+                    "ok": false,
+                    "language": "c",
+                    "profile": "standard-c-sdk-v2",
+                    "commands": [
+                      [
+                        "./.venv-executable/bin/python",
+                        "-m",
+                        "ziglang",
+                        "cc",
+                        "-target",
+                        "wasm32-wasi",
+                        "-O2",
+                        "-include",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-5/device_abi.h",
+                        "-S",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-5/program.c",
+                        "-o",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-5/program.s"
+                      ]
+                    ],
+                    "processes": [
+                      {
+                        "returncode": 1,
+                        "timed_out": false,
+                        "seconds": 0.09607158415019512,
+                        "stdout_file": "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-5/compile-0.stdout",
+                        "stderr_file": "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-5/compile-0.stderr"
+                      }
+                    ],
+                    "diagnostics": ");\n      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-5/device_abi.h:12:103: note: passing argument to parameter 'rgba' here\n   12 | __attribute__((import_module(\"env\"),import_name(\"emit_frame\"))) extern void emit_frame(unsigned char *rgba,int width,int height,int timestamp_ms);\n      |                                                                                                       ^\n./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-5/program.c:73:20: error: call to undeclared function 'encode_black_frame'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n   73 |         emit_frame(encode_black_frame(8, 8), 8, 8, timestamp);\n      |                    ^\n./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-5/program.c:73:20: error: incompatible integer to pointer conversion passing 'int' to parameter of type 'unsigned char *' [-Wint-conversion]\n   73 |         emit_frame(encode_black_frame(8, 8), 8, 8, timestamp);\n      |                    ^~~~~~~~~~~~~~~~~~~~~~~~\n./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-5/device_abi.h:12:103: note: passing argument to parameter 'rgba' here\n   12 | __attribute__((import_module(\"env\"),import_name(\"emit_frame\"))) extern void emit_frame(unsigned char *rgba,int width,int height,int timestamp_ms);\n      |                                                                                                       ^\n./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-5/program.c:77:16: error: call to undeclared function 'encode_black_frame'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n   77 |     emit_frame(encode_black_frame(8, 8), 8, 8, timestamp);\n      |                ^\n./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-5/program.c:77:16: error: incompatible integer to pointer conversion passing 'int' to parameter of type 'unsigned char *' [-Wint-conversion]\n   77 |     emit_frame(encode_black_frame(8, 8), 8, 8, timestamp);\n      |                ^~~~~~~~~~~~~~~~~~~~~~~~\n./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-5/device_abi.h:12:103: note: passing argument to parameter 'rgba' here\n   12 | __attribute__((import_module(\"env\"),import_name(\"emit_frame\"))) extern void emit_frame(unsigned char *rgba,int width,int height,int timestamp_ms);\n      |                                                                                                       ^\n./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-5/program.c:81:16: error: conflicting types for 'encode_color_frame'\n   81 | unsigned char* encode_color_frame(int bit, int width, int height) {\n      |                ^\n./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-5/program.c:57:20: note: previous implicit declaration is here\n   57 |         emit_frame(encode_color_frame(current_bit, 8, 8), 8, 8, timestamp);\n      |                    ^\n./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-5/program.c:100:16: error: conflicting types for 'encode_black_frame'\n  100 | unsigned char* encode_black_frame(int width, int height) {\n      |                ^\n./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-5/program.c:73:20: note: previous implicit declaration is here\n   73 |         emit_frame(encode_black_frame(8, 8), 8, 8, timestamp);\n      |                    ^\n10 errors generated.\n",
+                    "error": "C SDK compilation failed",
+                    "compile_seconds": 0.09657183289527893
+                  }
+                }
+              },
+              {
+                "attempt": 6,
+                "development_passed": false,
+                "generated_tokens": 1778,
+                "generation_seconds": 50.71465937513858,
+                "wasm_bytes": null,
+                "feedback": {
+                  "compilation": {
+                    "ok": false,
+                    "language": "c",
+                    "profile": "standard-c-sdk-v2",
+                    "commands": [
+                      [
+                        "./.venv-executable/bin/python",
+                        "-m",
+                        "ziglang",
+                        "cc",
+                        "-target",
+                        "wasm32-wasi",
+                        "-O2",
+                        "-include",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-6/device_abi.h",
+                        "-S",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-6/program.c",
+                        "-o",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-6/program.s"
+                      ]
+                    ],
+                    "processes": [
+                      {
+                        "returncode": 1,
+                        "timed_out": false,
+                        "seconds": 0.1000640420243144,
+                        "stdout_file": "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-6/compile-0.stdout",
+                        "stderr_file": "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-6/compile-0.stderr"
+                      }
+                    ],
+                    "diagnostics": "n passing 'int' to parameter of type 'unsigned char *' [-Wint-conversion]\n   63 |         emit_frame(emit_8x8_frame(current_bit), 8, 8, timestamp);\n      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~\n./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-6/device_abi.h:12:103: note: passing argument to parameter 'rgba' here\n   12 | __attribute__((import_module(\"env\"),import_name(\"emit_frame\"))) extern void emit_frame(unsigned char *rgba,int width,int height,int timestamp_ms);\n      |                                                                                                       ^\n./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-6/program.c:67:20: error: call to undeclared function 'emit_8x8_black'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n   67 |         emit_frame(emit_8x8_black(), 8, 8, timestamp);\n      |                    ^\n./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-6/program.c:67:20: error: incompatible integer to pointer conversion passing 'int' to parameter of type 'unsigned char *' [-Wint-conversion]\n   67 |         emit_frame(emit_8x8_black(), 8, 8, timestamp);\n      |                    ^~~~~~~~~~~~~~~~\n./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-6/device_abi.h:12:103: note: passing argument to parameter 'rgba' here\n   12 | __attribute__((import_module(\"env\"),import_name(\"emit_frame\"))) extern void emit_frame(unsigned char *rgba,int width,int height,int timestamp_ms);\n      |                                                                                                       ^\n./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-6/program.c:71:16: error: call to undeclared function 'emit_8x8_black'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n   71 |     emit_frame(emit_8x8_black(), 8, 8, timestamp);\n      |                ^\n./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-6/program.c:71:16: error: incompatible integer to pointer conversion passing 'int' to parameter of type 'unsigned char *' [-Wint-conversion]\n   71 |     emit_frame(emit_8x8_black(), 8, 8, timestamp);\n      |                ^~~~~~~~~~~~~~~~\n./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-6/device_abi.h:12:103: note: passing argument to parameter 'rgba' here\n   12 | __attribute__((import_module(\"env\"),import_name(\"emit_frame\"))) extern void emit_frame(unsigned char *rgba,int width,int height,int timestamp_ms);\n      |                                                                                                       ^\n./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-6/program.c:75:16: error: conflicting types for 'emit_8x8_frame'\n   75 | unsigned char* emit_8x8_frame(int bit) {\n      |                ^\n./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-6/program.c:51:20: note: previous implicit declaration is here\n   51 |         emit_frame(emit_8x8_frame(current_bit), 8, 8, timestamp);\n      |                    ^\n./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-6/program.c:90:16: error: conflicting types for 'emit_8x8_black'\n   90 | unsigned char* emit_8x8_black() {\n      |                ^\n./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-6/program.c:67:20: note: previous implicit declaration is here\n   67 |         emit_frame(emit_8x8_black(), 8, 8, timestamp);\n      |                    ^\n10 errors generated.\n",
+                    "error": "C SDK compilation failed",
+                    "compile_seconds": 0.10055695939809084
+                  }
+                }
+              },
+              {
+                "attempt": 7,
+                "development_passed": false,
+                "generated_tokens": 1845,
+                "generation_seconds": 45.666669458150864,
+                "wasm_bytes": null,
+                "feedback": {
+                  "compilation": {
+                    "ok": false,
+                    "language": "c",
+                    "profile": "standard-c-sdk-v2",
+                    "commands": [
+                      [
+                        "./.venv-executable/bin/python",
+                        "-m",
+                        "ziglang",
+                        "cc",
+                        "-target",
+                        "wasm32-wasi",
+                        "-O2",
+                        "-include",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-7/device_abi.h",
+                        "-S",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-7/program.c",
+                        "-o",
+                        "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-7/program.s"
+                      ]
+                    ],
+                    "processes": [
+                      {
+                        "returncode": 1,
+                        "timed_out": false,
+                        "seconds": 0.09568366687744856,
+                        "stdout_file": "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-7/compile-0.stdout",
+                        "stderr_file": "./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-7/compile-0.stderr"
+                      }
+                    ],
+                    "diagnostics": "                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\n./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-7/device_abi.h:12:103: note: passing argument to parameter 'rgba' here\n   12 | __attribute__((import_module(\"env\"),import_name(\"emit_frame\"))) extern void emit_frame(unsigned char *rgba,int width,int height,int timestamp_ms);\n      |                                                                                                       ^\n./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-7/program.c:58:20: error: call to undeclared function 'encode_black_frame'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n   58 |         emit_frame(encode_black_frame(), 8, 8, timestamp);\n      |                    ^\n./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-7/program.c:58:20: error: incompatible integer to pointer conversion passing 'int' to parameter of type 'unsigned char *' [-Wint-conversion]\n   58 |         emit_frame(encode_black_frame(), 8, 8, timestamp);\n      |                    ^~~~~~~~~~~~~~~~~~~~\n./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-7/device_abi.h:12:103: note: passing argument to parameter 'rgba' here\n   12 | __attribute__((import_module(\"env\"),import_name(\"emit_frame\"))) extern void emit_frame(unsigned char *rgba,int width,int height,int timestamp_ms);\n      |                                                                                                       ^\n./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-7/program.c:62:16: error: call to undeclared function 'encode_black_frame'; ISO C99 and later do not support implicit function declarations [-Wimplicit-function-declaration]\n   62 |     emit_frame(encode_black_frame(), 8, 8, timestamp);\n      |                ^\n./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-7/program.c:62:16: error: incompatible integer to pointer conversion passing 'int' to parameter of type 'unsigned char *' [-Wint-conversion]\n   62 |     emit_frame(encode_black_frame(), 8, 8, timestamp);\n      |                ^~~~~~~~~~~~~~~~~~~~\n./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-7/device_abi.h:12:103: note: passing argument to parameter 'rgba' here\n   12 | __attribute__((import_module(\"env\"),import_name(\"emit_frame\"))) extern void emit_frame(unsigned char *rgba,int width,int height,int timestamp_ms);\n      |                                                                                                       ^\n./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-7/program.c:66:23: error: static declaration of 'encode_frame_for_bit' follows non-static declaration\n   66 | static unsigned char* encode_frame_for_bit(int bit) {\n      |                       ^\n./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-7/program.c:42:20: note: previous implicit declaration is here\n   42 |         emit_frame(encode_frame_for_bit(current_bit), 8, 8, timestamp);\n      |                    ^\n./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-7/program.c:81:23: error: static declaration of 'encode_black_frame' follows non-static declaration\n   81 | static unsigned char* encode_black_frame() {\n      |                       ^\n./artifacts/executable/runs/20261124T155401712060Z/509-invented-visual/attempt-7/program.c:58:20: note: previous implicit declaration is here\n   58 |         emit_frame(encode_black_frame(), 8, 8, timestamp);\n      |                    ^\n10 errors generated.\n",
+                    "error": "C SDK compilation failed",
+                    "compile_seconds": 0.09615979203954339
+                  }
+                }
+              }
+            ],
+            "total_generated_tokens": 16705
+          }
+        ]
+      }
+    },
+    {
+      "arm": "restart",
+      "command": [
+        "./.venv-executable/bin/python",
+        "-m",
+        "executable.experiment",
+        "--preset",
+        "v0.1",
+        "--model-manifest",
+        "artifacts/executable/model-qwen3-4b.json",
+        "--only",
+        "invented-visual",
+        "--seeds",
+        "509",
+        "--generation-seed",
+        "1701",
+        "--attempts",
+        "8",
+        "--repair-context",
+        "restart"
+      ],
+      "run": "artifacts/executable/runs/20261124T160105592367Z",
+      "summary": {
+        "trials": 1,
+        "pass_at_one": 0.0,
+        "repair_or_first_success": 0.0,
+        "results": [
+          {
+            "seed": 509,
+            "kind": "invented",
+            "modality": "visual",
+            "library_access": false,
+            "evaluation_profile": "short",
+            "initialization": "fresh",
+            "parent_trial": null,
+            "proposal_format": "program",
+            "generation_seed": 1701,
+            "feedback_detail": "media",
+            "feedback_paths": "stable",
+            "repair_context": "restart",
+            "repair_strategy": "diagnose",
+            "temperature": 0.7,
+            "repair_temperature": null,
+            "adapter": null,
+            "model_revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+            "model_id": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+            "success": false,
+            "pass_at_one": false,
+            "attempts": [
+              {
+                "attempt": 0,
+                "development_passed": false,
+                "generated_tokens": 1715,
+                "generation_seconds": 32.18373533338308,
+                "wasm_bytes": null,
+                "feedback": {
+                  "compilation": {
+                    "ok": false,
+                    "language": "c",
+                    "profile": "standard-c-sdk-v2",
+                    "commands": [
+                      [
+                        "./.venv-executable/bin/python",
+                        "-m",
+                        "ziglang",
+                        "cc",
+                        "-target",
+                        "wasm32-wasi",
+                        "-O2",
+                        "-include",
+                        "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-0/device_abi.h",
+                        "-S",
+                        "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-0/program.c",
+                        "-o",
+                        "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-0/program.s"
+                      ]
+                    ],
+                    "processes": [
+                      {
+                        "returncode": 1,
+                        "timed_out": false,
+                        "seconds": 0.3205125839449465,
+                        "stdout_file": "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-0/compile-0.stdout",
+                        "stderr_file": "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-0/compile-0.stderr"
+                      }
+                    ],
+                    "diagnostics": "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-0/program.c:168:17: error: use of undeclared identifier 'bit_idx'\n  168 |             if (bit_idx == 2) {\n      |                 ^\n1 error generated.\n",
+                    "error": "C SDK compilation failed",
+                    "compile_seconds": 0.32161579094827175
+                  }
+                }
+              },
+              {
+                "attempt": 1,
+                "development_passed": false,
+                "generated_tokens": 2018,
+                "generation_seconds": 37.64532458363101,
+                "wasm_bytes": 9222,
+                "feedback": {
+                  "compilation": {
+                    "ok": true,
+                    "language": "c",
+                    "profile": "standard-c-sdk-v2",
+                    "commands": [
+                      [
+                        "./.venv-executable/bin/python",
+                        "-m",
+                        "ziglang",
+                        "cc",
+                        "-target",
+                        "wasm32-wasi",
+                        "-O2",
+                        "-include",
+                        "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-1/device_abi.h",
+                        "-S",
+                        "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-1/program.c",
+                        "-o",
+                        "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-1/program.s"
+                      ],
+                      [
+                        "./.venv-executable/bin/python",
+                        "-m",
+                        "ziglang",
+                        "cc",
+                        "-target",
+                        "wasm32-wasi",
+                        "-O2",
+                        "-include",
+                        "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-1/device_abi.h",
+                        "-S",
+                        "-emit-llvm",
+                        "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-1/program.c",
+                        "-o",
+                        "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-1/program.ll"
+                      ],
+                      [
+                        "./.venv-executable/bin/python",
+                        "-m",
+                        "ziglang",
+                        "cc",
+                        "-target",
+                        "wasm32-wasi",
+                        "-O2",
+                        "-include",
+                        "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-1/device_abi.h",
+                        "-c",
+                        "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-1/program.c",
+                        "-o",
+                        "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-1/program.o"
+                      ],
+                      [
+                        "./.venv-executable/bin/python",
+                        "-m",
+                        "ziglang",
+                        "cc",
+                        "-target",
+                        "wasm32-wasi",
+                        "-O2",
+                        "-include",
+                        "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-1/device_abi.h",
+                        "-mexec-model=reactor",
+                        "-Wl,--no-entry",
+                        "-Wl,--export=run",
+                        "-Wl,--export-memory",
+                        "-Wl,--initial-memory=2097152",
+                        "-Wl,--max-memory=8388608",
+                        "-Wl,-z,stack-size=1048576",
+                        "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-1/program.c",
+                        "-o",
+                        "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-1/program.wasm"
+                      ]
+                    ],
+                    "processes": [
+                      {
+                        "returncode": 0,
+                        "timed_out": false,
+                        "seconds": 0.21826945804059505,
+                        "stdout_file": "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-1/compile-0.stdout",
+                        "stderr_file": "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-1/compile-0.stderr"
+                      },
+                      {
+                        "returncode": 0,
+                        "timed_out": false,
+                        "seconds": 0.11344379093497992,
+                        "stdout_file": "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-1/compile-1.stdout",
+                        "stderr_file": "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-1/compile-1.stderr"
+                      },
+                      {
+                        "returncode": 0,
+                        "timed_out": false,
+                        "seconds": 0.12462954083457589,
+                        "stdout_file": "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-1/compile-2.stdout",
+                        "stderr_file": "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-1/compile-2.stderr"
+                      },
+                      {
+                        "returncode": 0,
+                        "timed_out": false,
+                        "seconds": 0.19438833417370915,
+                        "stdout_file": "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-1/compile-3.stdout",
+                        "stderr_file": "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-1/compile-3.stderr"
+                      }
+                    ],
+                    "diagnostics": "",
+                    "wasm_bytes": 9222,
+                    "compile_seconds": 0.6515257088467479
+                  },
+                  "development": [
+                    {
+                      "message": "DCAD",
+                      "execution": {
+                        "ok": false,
+                        "stage": "execution",
+                        "error": "Frame timestamps must increase strictly",
+                        "error_type": "DeviceError",
+                        "fuel_used": 22186,
+                        "fuel_limit": 30000000,
+                        "sample_rate": null,
+                        "counts": {
+                          "output_bytes": 1024,
+                          "audio_samples": 0,
+                          "frames": 4,
+                          "text_bytes": 0,
+                          "input_reads": 1,
+                          "random_calls": 0
+                        },
+                        "simulated_ms": 0,
+                        "execution_seconds_including_validation": 0.012279042042791843,
+                        "wall_seconds_including_worker": 0.12448300002142787
+                      },
+                      "verification": {
+                        "passed": false,
+                        "error": "Execution failed: Frame timestamps must increase strictly",
+                        "expected": "DCAD"
+                      },
+                      "media_observations": {
+                        "frame_count": 4,
+                        "first_frames": [
+                          {
+                            "time_ms": 0,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              210,
+                              45,
+                              160,
+                              255
+                            ],
+                            "mean_rgba": [
+                              210.0,
+                              45.0,
+                              160.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 73,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 146,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              210,
+                              45,
+                              160,
+                              255
+                            ],
+                            "mean_rgba": [
+                              210.0,
+                              45.0,
+                              160.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 302,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              0,
+                              0,
+                              0,
+                              255
+                            ],
+                            "mean_rgba": [
+                              0.0,
+                              0.0,
+                              0.0,
+                              255.0
+                            ]
+                          }
+                        ],
+                        "last_frame_time_ms": 302
+                      }
+                    },
+                    {
+                      "message": "CCAB",
+                      "execution": {
+                        "ok": false,
+                        "stage": "execution",
+                        "error": "Frame timestamps must increase strictly",
+                        "error_type": "DeviceError",
+                        "fuel_used": 22186,
+                        "fuel_limit": 30000000,
+                        "sample_rate": null,
+                        "counts": {
+                          "output_bytes": 1024,
+                          "audio_samples": 0,
+                          "frames": 4,
+                          "text_bytes": 0,
+                          "input_reads": 1,
+                          "random_calls": 0
+                        },
+                        "simulated_ms": 0,
+                        "execution_seconds_including_validation": 0.009345625061541796,
+                        "wall_seconds_including_worker": 0.09499774966388941
+                      },
+                      "verification": {
+                        "passed": false,
+                        "error": "Execution failed: Frame timestamps must increase strictly",
+                        "expected": "CCAB"
+                      },
+                      "media_observations": {
+                        "frame_count": 4,
+                        "first_frames": [
+                          {
+                            "time_ms": 0,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 73,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              210,
+                              45,
+                              160,
+                              255
+                            ],
+                            "mean_rgba": [
+                              210.0,
+                              45.0,
+                              160.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 146,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              210,
+                              45,
+                              160,
+                              255
+                            ],
+                            "mean_rgba": [
+                              210.0,
+                              45.0,
+                              160.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 302,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              0,
+                              0,
+                              0,
+                              255
+                            ],
+                            "mean_rgba": [
+                              0.0,
+                              0.0,
+                              0.0,
+                              255.0
+                            ]
+                          }
+                        ],
+                        "last_frame_time_ms": 302
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "attempt": 2,
+                "development_passed": false,
+                "generated_tokens": 3600,
+                "generation_seconds": 67.81529070809484,
+                "wasm_bytes": null,
+                "feedback": {
+                  "error": "Return a complete fenced C or WAT program"
+                }
+              },
+              {
+                "attempt": 3,
+                "development_passed": false,
+                "generated_tokens": 3600,
+                "generation_seconds": 67.67174283275381,
+                "wasm_bytes": null,
+                "feedback": {
+                  "error": "Return a complete fenced C or WAT program"
+                }
+              },
+              {
+                "attempt": 4,
+                "development_passed": false,
+                "generated_tokens": 1675,
+                "generation_seconds": 31.4255094579421,
+                "wasm_bytes": 6564,
+                "feedback": {
+                  "compilation": {
+                    "ok": true,
+                    "language": "c",
+                    "profile": "standard-c-sdk-v2",
+                    "commands": [
+                      [
+                        "./.venv-executable/bin/python",
+                        "-m",
+                        "ziglang",
+                        "cc",
+                        "-target",
+                        "wasm32-wasi",
+                        "-O2",
+                        "-include",
+                        "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-4/device_abi.h",
+                        "-S",
+                        "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-4/program.c",
+                        "-o",
+                        "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-4/program.s"
+                      ],
+                      [
+                        "./.venv-executable/bin/python",
+                        "-m",
+                        "ziglang",
+                        "cc",
+                        "-target",
+                        "wasm32-wasi",
+                        "-O2",
+                        "-include",
+                        "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-4/device_abi.h",
+                        "-S",
+                        "-emit-llvm",
+                        "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-4/program.c",
+                        "-o",
+                        "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-4/program.ll"
+                      ],
+                      [
+                        "./.venv-executable/bin/python",
+                        "-m",
+                        "ziglang",
+                        "cc",
+                        "-target",
+                        "wasm32-wasi",
+                        "-O2",
+                        "-include",
+                        "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-4/device_abi.h",
+                        "-c",
+                        "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-4/program.c",
+                        "-o",
+                        "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-4/program.o"
+                      ],
+                      [
+                        "./.venv-executable/bin/python",
+                        "-m",
+                        "ziglang",
+                        "cc",
+                        "-target",
+                        "wasm32-wasi",
+                        "-O2",
+                        "-include",
+                        "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-4/device_abi.h",
+                        "-mexec-model=reactor",
+                        "-Wl,--no-entry",
+                        "-Wl,--export=run",
+                        "-Wl,--export-memory",
+                        "-Wl,--initial-memory=2097152",
+                        "-Wl,--max-memory=8388608",
+                        "-Wl,-z,stack-size=1048576",
+                        "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-4/program.c",
+                        "-o",
+                        "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-4/program.wasm"
+                      ]
+                    ],
+                    "processes": [
+                      {
+                        "returncode": 0,
+                        "timed_out": false,
+                        "seconds": 0.11121504241600633,
+                        "stdout_file": "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-4/compile-0.stdout",
+                        "stderr_file": "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-4/compile-0.stderr"
+                      },
+                      {
+                        "returncode": 0,
+                        "timed_out": false,
+                        "seconds": 0.07785716699436307,
+                        "stdout_file": "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-4/compile-1.stdout",
+                        "stderr_file": "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-4/compile-1.stderr"
+                      },
+                      {
+                        "returncode": 0,
+                        "timed_out": false,
+                        "seconds": 0.0800082921050489,
+                        "stdout_file": "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-4/compile-2.stdout",
+                        "stderr_file": "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-4/compile-2.stderr"
+                      },
+                      {
+                        "returncode": 0,
+                        "timed_out": false,
+                        "seconds": 0.11029891623184085,
+                        "stdout_file": "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-4/compile-3.stdout",
+                        "stderr_file": "./artifacts/executable/runs/20261124T160105592367Z/509-invented-visual/attempt-4/compile-3.stderr"
+                      }
+                    ],
+                    "diagnostics": "",
+                    "wasm_bytes": 6564,
+                    "compile_seconds": 0.380322250071913
+                  },
+                  "development": [
+                    {
+                      "message": "DCAD",
+                      "execution": {
+                        "ok": false,
+                        "stage": "execution",
+                        "error": "Frame timestamps must increase strictly",
+                        "error_type": "DeviceError",
+                        "fuel_used": 24070,
+                        "fuel_limit": 30000000,
+                        "sample_rate": null,
+                        "counts": {
+                          "output_bytes": 1024,
+                          "audio_samples": 0,
+                          "frames": 4,
+                          "text_bytes": 0,
+                          "input_reads": 1,
+                          "random_calls": 0
+                        },
+                        "simulated_ms": 0,
+                        "execution_seconds_including_validation": 0.009391082916408777,
+                        "wall_seconds_including_worker": 0.09707250026986003
+                      },
+                      "verification": {
+                        "passed": false,
+                        "error": "Execution failed: Frame timestamps must increase strictly",
+                        "expected": "DCAD"
+                      },
+                      "media_observations": {
+                        "frame_count": 4,
+                        "first_frames": [
+                          {
+                            "time_ms": 0,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              210,
+                              45,
+                              160,
+                              255
+                            ],
+                            "mean_rgba": [
+                              210.0,
+                              45.0,
+                              160.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 73,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 146,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              210,
+                              45,
+                              160,
+                              255
+                            ],
+                            "mean_rgba": [
+                              210.0,
+                              45.0,
+                              160.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 302,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              0,
+                              0,
+                              0,
+                              255
+                            ],
+                            "mean_rgba": [
+                              0.0,
+                              0.0,
+                              0.0,
+                              255.0
+                            ]
+                          }
+                        ],
+                        "last_frame_time_ms": 302
+                      }
+                    },
+                    {
+                      "message": "CCAB",
+                      "execution": {
+                        "ok": false,
+                        "stage": "execution",
+                        "error": "Frame timestamps must increase strictly",
+                        "error_type": "DeviceError",
+                        "fuel_used": 24070,
+                        "fuel_limit": 30000000,
+                        "sample_rate": null,
+                        "counts": {
+                          "output_bytes": 1024,
+                          "audio_samples": 0,
+                          "frames": 4,
+                          "text_bytes": 0,
+                          "input_reads": 1,
+                          "random_calls": 0
+                        },
+                        "simulated_ms": 0,
+                        "execution_seconds_including_validation": 0.00942916702479124,
+                        "wall_seconds_including_worker": 0.095487792044878
+                      },
+                      "verification": {
+                        "passed": false,
+                        "error": "Execution failed: Frame timestamps must increase strictly",
+                        "expected": "CCAB"
+                      },
+                      "media_observations": {
+                        "frame_count": 4,
+                        "first_frames": [
+                          {
+                            "time_ms": 0,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              38,
+                              180,
+                              70,
+                              255
+                            ],
+                            "mean_rgba": [
+                              38.0,
+                              180.0,
+                              70.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 73,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              210,
+                              45,
+                              160,
+                              255
+                            ],
+                            "mean_rgba": [
+                              210.0,
+                              45.0,
+                              160.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 146,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              210,
+                              45,
+                              160,
+                              255
+                            ],
+                            "mean_rgba": [
+                              210.0,
+                              45.0,
+                              160.0,
+                              255.0
+                            ]
+                          },
+                          {
+                            "time_ms": 302,
+                            "shape": [
+                              8,
+                              8,
+                              4
+                            ],
+                            "first_pixel_rgba": [
+                              0,
+                              0,
+                              0,
+                              255
+                            ],
+                            "mean_rgba": [
+                              0.0,
+                              0.0,
+                              0.0,
+                              255.0
+                            ]
+                          }
+                        ],
+                        "last_frame_time_ms": 302
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "attempt": 5,
+                "development_passed": false,
+                "generated_tokens": 3600,
+                "generation_seconds": 67.77228116616607,
+                "wasm_bytes": null,
+                "feedback": {
+                  "error": "Return a complete fenced C or WAT program"
+                }
+              },
+              {
+                "attempt": 6,
+                "development_passed": false,
+                "generated_tokens": 3600,
+                "generation_seconds": 67.62813366670161,
+                "wasm_bytes": null,
+                "feedback": {
+                  "error": "Return a complete fenced C or WAT program"
+                }
+              },
+              {
+                "attempt": 7,
+                "development_passed": false,
+                "generated_tokens": 3600,
+                "generation_seconds": 67.696211125236,
+                "wasm_bytes": null,
+                "feedback": {
+                  "error": "Return a complete fenced C or WAT program"
+                }
+              }
+            ],
+            "total_generated_tokens": 23408
+          }
+        ]
+      }
+    }
+  ],
+  "identical_initial_prompt": true,
+  "identical_initial_response": true,
+  "caution": "Single-task policy probe. Same proposal budget, different feedback/context and token costs. Stop-on-first-dev-success avoids held-out oracle retries."
+}

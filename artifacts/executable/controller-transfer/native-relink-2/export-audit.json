@@ -1,0 +1,13 @@
+{
+  "train": 0,
+  "valid": 0,
+  "trajectories": 8,
+  "successful_native_outcomes": 8,
+  "all_off_policy": true,
+  "file_sha256": {
+    "train.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "valid.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "trajectories.jsonl": "53fd27eea5043aae286b786e9fa1b22fd2092bc56f7f265fbc9ca9eed72b14c2"
+  },
+  "scope": "Native relinking outcomes preserved, excluded from default neural SFT and on-policy RL."
+}

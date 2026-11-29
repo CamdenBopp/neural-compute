@@ -1,0 +1,33 @@
+{
+  "reserved_distinct_codebooks": 8,
+  "teacher_distinct_codebooks": 28,
+  "overlap": 0,
+  "identical_policy_inputs": [
+    {
+      "actor": "single-7101",
+      "identical_jobs_and_backend_bytes": true
+    },
+    {
+      "actor": "alternating-7101",
+      "identical_jobs_and_backend_bytes": true
+    },
+    {
+      "actor": "single-7102",
+      "identical_jobs_and_backend_bytes": true
+    },
+    {
+      "actor": "alternating-7102",
+      "identical_jobs_and_backend_bytes": true
+    },
+    {
+      "actor": "aligned-7101",
+      "identical_jobs_and_backend_bytes": true
+    },
+    {
+      "actor": "aligned-7102",
+      "identical_jobs_and_backend_bytes": true
+    }
+  ],
+  "generation_started": false,
+  "scope": "Additional pre-execution whole-codebook and backend identity audit. Template and numerical actor identity remain checked during generation."
+}

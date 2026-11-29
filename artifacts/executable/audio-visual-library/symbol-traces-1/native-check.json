@@ -1,0 +1,37 @@
+[
+  {
+    "parent": "direct",
+    "seed": 92002,
+    "edits": {
+      "C": "remove final zero and move symbol gap to preceding pulse",
+      "D": "remove final zero and move symbol gap to preceding pulse"
+    },
+    "development": [
+      true,
+      true
+    ]
+  },
+  {
+    "parent": "note",
+    "seed": 92002,
+    "edits": {
+      "C": "remove final zero and move symbol gap to preceding pulse",
+      "D": "remove final zero and move symbol gap to preceding pulse"
+    },
+    "development": [
+      true,
+      true
+    ]
+  },
+  {
+    "parent": "note",
+    "seed": 92009,
+    "edits": {
+      "A": "append final zero and move symbol gap to new final pulse"
+    },
+    "development": [
+      true,
+      true
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "utc": "2026-11-24T23:07:03.326973+00:00",
+  "root": "./artifacts/executable/controller-transfer",
+  "patterns": [
+    "frame-*.png",
+    "audio.f32",
+    "audio.wav",
+    "candidate.c",
+    "program.c",
+    "linked-function.c",
+    "program.s",
+    "program.ll",
+    "program.o",
+    "program.wasm"
+  ],
+  "files": 18552,
+  "unique_payloads": 291,
+  "limit": null,
+  "inventory": "inventory-before.jsonl.gz",
+  "scope": "APFS copy-on-write data sharing for identical completed artifacts. No hard links, path removal, numerical transformation or parameter-value changes. Independent future writes remain private.",
+  "verified": true,
+  "clones_created": 18261,
+  "free_bytes_before": 171450368,
+  "free_bytes_after": 173117440,
+  "free_space_observation_caution": "Volume free space also reflects concurrent activity and delayed APFS reclamation; not an exact attributable savings measurement."
+}

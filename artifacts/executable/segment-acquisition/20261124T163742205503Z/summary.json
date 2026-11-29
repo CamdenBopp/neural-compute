@@ -1,0 +1,928 @@
+{
+  "results": [
+    {
+      "seed": 3101,
+      "kind": "segment-functions",
+      "modality": "visual",
+      "library_access": true,
+      "evaluation_profile": "short",
+      "initialization": "fresh",
+      "parent_trial": null,
+      "proposal_format": "program",
+      "generation_seed": 3101,
+      "components": [
+        {
+          "entry": "artifacts/executable/components/a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+          "driver": "trusted argument and return telemetry, not model generated"
+        }
+      ],
+      "feedback_detail": "none",
+      "feedback_paths": "stable",
+      "repair_context": "last",
+      "repair_strategy": "diagnose",
+      "temperature": 0.7,
+      "repair_temperature": null,
+      "adapter": null,
+      "model_revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+      "model_id": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+      "success": true,
+      "pass_at_one": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "development_passed": true,
+          "generated_tokens": 102,
+          "generation_seconds": 2.2631354578770697,
+          "wasm_bytes": 612296,
+          "feedback": {
+            "compilation": {
+              "ok": true,
+              "language": "c",
+              "profile": "standard-c-sdk-v2",
+              "commands": [
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3101/attempt-0/device_abi.h",
+                  "-S",
+                  "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3101/attempt-0/program.c",
+                  "-o",
+                  "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3101/attempt-0/program.s"
+                ],
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3101/attempt-0/device_abi.h",
+                  "-S",
+                  "-emit-llvm",
+                  "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3101/attempt-0/program.c",
+                  "-o",
+                  "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3101/attempt-0/program.ll"
+                ],
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3101/attempt-0/device_abi.h",
+                  "-c",
+                  "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3101/attempt-0/program.c",
+                  "-o",
+                  "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3101/attempt-0/program.o"
+                ],
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3101/attempt-0/device_abi.h",
+                  "-mexec-model=reactor",
+                  "-Wl,--no-entry",
+                  "-Wl,--export=run",
+                  "-Wl,--export-memory",
+                  "-Wl,--initial-memory=2097152",
+                  "-Wl,--max-memory=8388608",
+                  "-Wl,-z,stack-size=1048576",
+                  "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3101/attempt-0/program.c",
+                  "-o",
+                  "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3101/attempt-0/program.wasm"
+                ]
+              ],
+              "processes": [
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.45434591732919216,
+                  "stdout_file": "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3101/attempt-0/compile-0.stdout",
+                  "stderr_file": "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3101/attempt-0/compile-0.stderr"
+                },
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.10849537514150143,
+                  "stdout_file": "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3101/attempt-0/compile-1.stdout",
+                  "stderr_file": "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3101/attempt-0/compile-1.stderr"
+                },
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.12886866694316268,
+                  "stdout_file": "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3101/attempt-0/compile-2.stdout",
+                  "stderr_file": "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3101/attempt-0/compile-2.stderr"
+                },
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.2000199588946998,
+                  "stdout_file": "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3101/attempt-0/compile-3.stdout",
+                  "stderr_file": "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3101/attempt-0/compile-3.stderr"
+                }
+              ],
+              "diagnostics": "",
+              "wasm_bytes": 612296,
+              "compile_seconds": 0.8920722501352429
+            },
+            "development": [
+              {
+                "message": "S 0 0 73",
+                "execution": {
+                  "ok": true,
+                  "fuel_used": 17283,
+                  "fuel_limit": 30000000,
+                  "sample_rate": 8000,
+                  "counts": {
+                    "output_bytes": 260,
+                    "audio_samples": 1,
+                    "frames": 1,
+                    "text_bytes": 0,
+                    "input_reads": 1,
+                    "random_calls": 0
+                  },
+                  "simulated_ms": 0,
+                  "execution_seconds_including_validation": 0.012436666060239077,
+                  "wall_seconds_including_worker": 0.10052058286964893
+                },
+                "verification": {
+                  "passed": true,
+                  "decoded": 73.0,
+                  "error": null
+                },
+                "media_observations": null
+              },
+              {
+                "message": "G 0 17 83",
+                "execution": {
+                  "ok": true,
+                  "fuel_used": 17311,
+                  "fuel_limit": 30000000,
+                  "sample_rate": 8000,
+                  "counts": {
+                    "output_bytes": 260,
+                    "audio_samples": 1,
+                    "frames": 1,
+                    "text_bytes": 0,
+                    "input_reads": 1,
+                    "random_calls": 0
+                  },
+                  "simulated_ms": 0,
+                  "execution_seconds_including_validation": 0.010751916095614433,
+                  "wall_seconds_including_worker": 0.09506808407604694
+                },
+                "verification": {
+                  "passed": true,
+                  "decoded": 100.0,
+                  "error": null
+                },
+                "media_observations": null
+              }
+            ]
+          },
+          "sealed": [
+            {
+              "message": "S 1 123 61",
+              "execution": {
+                "ok": true,
+                "fuel_used": 17348,
+                "fuel_limit": 30000000,
+                "sample_rate": 8000,
+                "counts": {
+                  "output_bytes": 260,
+                  "audio_samples": 1,
+                  "frames": 1,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.011498082894831896,
+                "wall_seconds_including_worker": 0.09779416676610708
+              },
+              "verification": {
+                "passed": true,
+                "decoded": 184.0,
+                "error": null
+              }
+            },
+            {
+              "message": "S 0 14947 53",
+              "execution": {
+                "ok": true,
+                "fuel_used": 17415,
+                "fuel_limit": 30000000,
+                "sample_rate": 8000,
+                "counts": {
+                  "output_bytes": 260,
+                  "audio_samples": 1,
+                  "frames": 1,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.01030683284625411,
+                "wall_seconds_including_worker": 0.09565229108557105
+              },
+              "verification": {
+                "passed": true,
+                "decoded": 15000.0,
+                "error": null
+              }
+            },
+            {
+              "message": "G 0 0 0",
+              "execution": {
+                "ok": true,
+                "fuel_used": 17245,
+                "fuel_limit": 30000000,
+                "sample_rate": 8000,
+                "counts": {
+                  "output_bytes": 260,
+                  "audio_samples": 1,
+                  "frames": 1,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.01060512475669384,
+                "wall_seconds_including_worker": 0.0952323330566287
+              },
+              "verification": {
+                "passed": true,
+                "decoded": 0.0,
+                "error": null
+              }
+            },
+            {
+              "message": "G 0 1234 109",
+              "execution": {
+                "ok": true,
+                "fuel_used": 17410,
+                "fuel_limit": 30000000,
+                "sample_rate": 8000,
+                "counts": {
+                  "output_bytes": 260,
+                  "audio_samples": 1,
+                  "frames": 1,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.010449584107846022,
+                "wall_seconds_including_worker": 0.09511000011116266
+              },
+              "verification": {
+                "passed": true,
+                "decoded": 1343.0,
+                "error": null
+              }
+            }
+          ]
+        }
+      ],
+      "total_generated_tokens": 102
+    },
+    {
+      "seed": 3102,
+      "kind": "segment-functions",
+      "modality": "visual",
+      "library_access": true,
+      "evaluation_profile": "short",
+      "initialization": "fresh",
+      "parent_trial": null,
+      "proposal_format": "program",
+      "generation_seed": 3102,
+      "components": [
+        {
+          "entry": "artifacts/executable/components/a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+          "driver": "trusted argument and return telemetry, not model generated"
+        }
+      ],
+      "feedback_detail": "none",
+      "feedback_paths": "stable",
+      "repair_context": "last",
+      "repair_strategy": "diagnose",
+      "temperature": 0.7,
+      "repair_temperature": null,
+      "adapter": null,
+      "model_revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+      "model_id": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+      "success": true,
+      "pass_at_one": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "development_passed": true,
+          "generated_tokens": 102,
+          "generation_seconds": 2.249274749774486,
+          "wasm_bytes": 612296,
+          "feedback": {
+            "compilation": {
+              "ok": true,
+              "language": "c",
+              "profile": "standard-c-sdk-v2",
+              "commands": [
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3102/attempt-0/device_abi.h",
+                  "-S",
+                  "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3102/attempt-0/program.c",
+                  "-o",
+                  "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3102/attempt-0/program.s"
+                ],
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3102/attempt-0/device_abi.h",
+                  "-S",
+                  "-emit-llvm",
+                  "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3102/attempt-0/program.c",
+                  "-o",
+                  "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3102/attempt-0/program.ll"
+                ],
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3102/attempt-0/device_abi.h",
+                  "-c",
+                  "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3102/attempt-0/program.c",
+                  "-o",
+                  "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3102/attempt-0/program.o"
+                ],
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3102/attempt-0/device_abi.h",
+                  "-mexec-model=reactor",
+                  "-Wl,--no-entry",
+                  "-Wl,--export=run",
+                  "-Wl,--export-memory",
+                  "-Wl,--initial-memory=2097152",
+                  "-Wl,--max-memory=8388608",
+                  "-Wl,-z,stack-size=1048576",
+                  "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3102/attempt-0/program.c",
+                  "-o",
+                  "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3102/attempt-0/program.wasm"
+                ]
+              ],
+              "processes": [
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.16433262499049306,
+                  "stdout_file": "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3102/attempt-0/compile-0.stdout",
+                  "stderr_file": "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3102/attempt-0/compile-0.stderr"
+                },
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.10815837467089295,
+                  "stdout_file": "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3102/attempt-0/compile-1.stdout",
+                  "stderr_file": "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3102/attempt-0/compile-1.stderr"
+                },
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.12916691694408655,
+                  "stdout_file": "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3102/attempt-0/compile-2.stdout",
+                  "stderr_file": "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3102/attempt-0/compile-2.stderr"
+                },
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.16031629219651222,
+                  "stdout_file": "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3102/attempt-0/compile-3.stdout",
+                  "stderr_file": "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3102/attempt-0/compile-3.stderr"
+                }
+              ],
+              "diagnostics": "",
+              "wasm_bytes": 612296,
+              "compile_seconds": 0.5624423339031637
+            },
+            "development": [
+              {
+                "message": "S 0 0 73",
+                "execution": {
+                  "ok": true,
+                  "fuel_used": 17283,
+                  "fuel_limit": 30000000,
+                  "sample_rate": 8000,
+                  "counts": {
+                    "output_bytes": 260,
+                    "audio_samples": 1,
+                    "frames": 1,
+                    "text_bytes": 0,
+                    "input_reads": 1,
+                    "random_calls": 0
+                  },
+                  "simulated_ms": 0,
+                  "execution_seconds_including_validation": 0.010534125380218029,
+                  "wall_seconds_including_worker": 0.09761058306321502
+                },
+                "verification": {
+                  "passed": true,
+                  "decoded": 73.0,
+                  "error": null
+                },
+                "media_observations": null
+              },
+              {
+                "message": "G 0 17 83",
+                "execution": {
+                  "ok": true,
+                  "fuel_used": 17311,
+                  "fuel_limit": 30000000,
+                  "sample_rate": 8000,
+                  "counts": {
+                    "output_bytes": 260,
+                    "audio_samples": 1,
+                    "frames": 1,
+                    "text_bytes": 0,
+                    "input_reads": 1,
+                    "random_calls": 0
+                  },
+                  "simulated_ms": 0,
+                  "execution_seconds_including_validation": 0.010836875066161156,
+                  "wall_seconds_including_worker": 0.09434787509962916
+                },
+                "verification": {
+                  "passed": true,
+                  "decoded": 100.0,
+                  "error": null
+                },
+                "media_observations": null
+              }
+            ]
+          },
+          "sealed": [
+            {
+              "message": "S 1 123 61",
+              "execution": {
+                "ok": true,
+                "fuel_used": 17348,
+                "fuel_limit": 30000000,
+                "sample_rate": 8000,
+                "counts": {
+                  "output_bytes": 260,
+                  "audio_samples": 1,
+                  "frames": 1,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.010401541367173195,
+                "wall_seconds_including_worker": 0.09392062481492758
+              },
+              "verification": {
+                "passed": true,
+                "decoded": 184.0,
+                "error": null
+              }
+            },
+            {
+              "message": "S 0 14947 53",
+              "execution": {
+                "ok": true,
+                "fuel_used": 17415,
+                "fuel_limit": 30000000,
+                "sample_rate": 8000,
+                "counts": {
+                  "output_bytes": 260,
+                  "audio_samples": 1,
+                  "frames": 1,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.011286375112831593,
+                "wall_seconds_including_worker": 0.09485012479126453
+              },
+              "verification": {
+                "passed": true,
+                "decoded": 15000.0,
+                "error": null
+              }
+            },
+            {
+              "message": "G 0 0 0",
+              "execution": {
+                "ok": true,
+                "fuel_used": 17245,
+                "fuel_limit": 30000000,
+                "sample_rate": 8000,
+                "counts": {
+                  "output_bytes": 260,
+                  "audio_samples": 1,
+                  "frames": 1,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.010451540816575289,
+                "wall_seconds_including_worker": 0.09394841641187668
+              },
+              "verification": {
+                "passed": true,
+                "decoded": 0.0,
+                "error": null
+              }
+            },
+            {
+              "message": "G 0 1234 109",
+              "execution": {
+                "ok": true,
+                "fuel_used": 17410,
+                "fuel_limit": 30000000,
+                "sample_rate": 8000,
+                "counts": {
+                  "output_bytes": 260,
+                  "audio_samples": 1,
+                  "frames": 1,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.011621084064245224,
+                "wall_seconds_including_worker": 0.09604829177260399
+              },
+              "verification": {
+                "passed": true,
+                "decoded": 1343.0,
+                "error": null
+              }
+            }
+          ]
+        }
+      ],
+      "total_generated_tokens": 102
+    },
+    {
+      "seed": 3103,
+      "kind": "segment-functions",
+      "modality": "visual",
+      "library_access": true,
+      "evaluation_profile": "short",
+      "initialization": "fresh",
+      "parent_trial": null,
+      "proposal_format": "program",
+      "generation_seed": 3103,
+      "components": [
+        {
+          "entry": "artifacts/executable/components/a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+          "driver": "trusted argument and return telemetry, not model generated"
+        }
+      ],
+      "feedback_detail": "none",
+      "feedback_paths": "stable",
+      "repair_context": "last",
+      "repair_strategy": "diagnose",
+      "temperature": 0.7,
+      "repair_temperature": null,
+      "adapter": null,
+      "model_revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+      "model_id": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+      "success": true,
+      "pass_at_one": true,
+      "attempts": [
+        {
+          "attempt": 0,
+          "development_passed": true,
+          "generated_tokens": 102,
+          "generation_seconds": 2.222983917221427,
+          "wasm_bytes": 612296,
+          "feedback": {
+            "compilation": {
+              "ok": true,
+              "language": "c",
+              "profile": "standard-c-sdk-v2",
+              "commands": [
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3103/attempt-0/device_abi.h",
+                  "-S",
+                  "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3103/attempt-0/program.c",
+                  "-o",
+                  "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3103/attempt-0/program.s"
+                ],
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3103/attempt-0/device_abi.h",
+                  "-S",
+                  "-emit-llvm",
+                  "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3103/attempt-0/program.c",
+                  "-o",
+                  "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3103/attempt-0/program.ll"
+                ],
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3103/attempt-0/device_abi.h",
+                  "-c",
+                  "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3103/attempt-0/program.c",
+                  "-o",
+                  "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3103/attempt-0/program.o"
+                ],
+                [
+                  "./.venv-executable/bin/python",
+                  "-m",
+                  "ziglang",
+                  "cc",
+                  "-target",
+                  "wasm32-wasi",
+                  "-O2",
+                  "-include",
+                  "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3103/attempt-0/device_abi.h",
+                  "-mexec-model=reactor",
+                  "-Wl,--no-entry",
+                  "-Wl,--export=run",
+                  "-Wl,--export-memory",
+                  "-Wl,--initial-memory=2097152",
+                  "-Wl,--max-memory=8388608",
+                  "-Wl,-z,stack-size=1048576",
+                  "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3103/attempt-0/program.c",
+                  "-o",
+                  "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3103/attempt-0/program.wasm"
+                ]
+              ],
+              "processes": [
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.16459354106336832,
+                  "stdout_file": "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3103/attempt-0/compile-0.stdout",
+                  "stderr_file": "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3103/attempt-0/compile-0.stderr"
+                },
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.1095761670731008,
+                  "stdout_file": "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3103/attempt-0/compile-1.stdout",
+                  "stderr_file": "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3103/attempt-0/compile-1.stderr"
+                },
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.12672312511131167,
+                  "stdout_file": "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3103/attempt-0/compile-2.stdout",
+                  "stderr_file": "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3103/attempt-0/compile-2.stderr"
+                },
+                {
+                  "returncode": 0,
+                  "timed_out": false,
+                  "seconds": 0.15861508436501026,
+                  "stdout_file": "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3103/attempt-0/compile-3.stdout",
+                  "stderr_file": "./artifacts/executable/segment-acquisition/20261124T163742205503Z/3103/attempt-0/compile-3.stderr"
+                }
+              ],
+              "diagnostics": "",
+              "wasm_bytes": 612296,
+              "compile_seconds": 0.5599840832874179
+            },
+            "development": [
+              {
+                "message": "S 0 0 73",
+                "execution": {
+                  "ok": true,
+                  "fuel_used": 17283,
+                  "fuel_limit": 30000000,
+                  "sample_rate": 8000,
+                  "counts": {
+                    "output_bytes": 260,
+                    "audio_samples": 1,
+                    "frames": 1,
+                    "text_bytes": 0,
+                    "input_reads": 1,
+                    "random_calls": 0
+                  },
+                  "simulated_ms": 0,
+                  "execution_seconds_including_validation": 0.010522500146180391,
+                  "wall_seconds_including_worker": 0.09416991611942649
+                },
+                "verification": {
+                  "passed": true,
+                  "decoded": 73.0,
+                  "error": null
+                },
+                "media_observations": null
+              },
+              {
+                "message": "G 0 17 83",
+                "execution": {
+                  "ok": true,
+                  "fuel_used": 17311,
+                  "fuel_limit": 30000000,
+                  "sample_rate": 8000,
+                  "counts": {
+                    "output_bytes": 260,
+                    "audio_samples": 1,
+                    "frames": 1,
+                    "text_bytes": 0,
+                    "input_reads": 1,
+                    "random_calls": 0
+                  },
+                  "simulated_ms": 0,
+                  "execution_seconds_including_validation": 0.012022124603390694,
+                  "wall_seconds_including_worker": 0.09571220818907022
+                },
+                "verification": {
+                  "passed": true,
+                  "decoded": 100.0,
+                  "error": null
+                },
+                "media_observations": null
+              }
+            ]
+          },
+          "sealed": [
+            {
+              "message": "S 1 123 61",
+              "execution": {
+                "ok": true,
+                "fuel_used": 17348,
+                "fuel_limit": 30000000,
+                "sample_rate": 8000,
+                "counts": {
+                  "output_bytes": 260,
+                  "audio_samples": 1,
+                  "frames": 1,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.010649833362549543,
+                "wall_seconds_including_worker": 0.09674666728824377
+              },
+              "verification": {
+                "passed": true,
+                "decoded": 184.0,
+                "error": null
+              }
+            },
+            {
+              "message": "S 0 14947 53",
+              "execution": {
+                "ok": true,
+                "fuel_used": 17415,
+                "fuel_limit": 30000000,
+                "sample_rate": 8000,
+                "counts": {
+                  "output_bytes": 260,
+                  "audio_samples": 1,
+                  "frames": 1,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.010350042022764683,
+                "wall_seconds_including_worker": 0.09571995912119746
+              },
+              "verification": {
+                "passed": true,
+                "decoded": 15000.0,
+                "error": null
+              }
+            },
+            {
+              "message": "G 0 0 0",
+              "execution": {
+                "ok": true,
+                "fuel_used": 17245,
+                "fuel_limit": 30000000,
+                "sample_rate": 8000,
+                "counts": {
+                  "output_bytes": 260,
+                  "audio_samples": 1,
+                  "frames": 1,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.010387708898633718,
+                "wall_seconds_including_worker": 0.09400729183107615
+              },
+              "verification": {
+                "passed": true,
+                "decoded": 0.0,
+                "error": null
+              }
+            },
+            {
+              "message": "G 0 1234 109",
+              "execution": {
+                "ok": true,
+                "fuel_used": 17410,
+                "fuel_limit": 30000000,
+                "sample_rate": 8000,
+                "counts": {
+                  "output_bytes": 260,
+                  "audio_samples": 1,
+                  "frames": 1,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.010515165980905294,
+                "wall_seconds_including_worker": 0.09611270809546113
+              },
+              "verification": {
+                "passed": true,
+                "decoded": 1343.0,
+                "error": null
+              }
+            }
+          ]
+        }
+      ],
+      "total_generated_tokens": 102
+    }
+  ],
+  "registered_components": [
+    {
+      "seed": 3101,
+      "entry": "artifacts/executable/components/0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2"
+    },
+    {
+      "seed": 3102,
+      "entry": "artifacts/executable/components/0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2"
+    },
+    {
+      "seed": 3103,
+      "entry": "artifacts/executable/components/0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2"
+    }
+  ],
+  "scope": "Auxiliary function acquisition, not core media benchmark results."
+}

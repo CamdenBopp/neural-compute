@@ -1,0 +1,50 @@
+{
+  "run": "artifacts/executable/runs/20261124T151630981271Z",
+  "trials": [
+    {
+      "task": "99-dtmf",
+      "seed": 99,
+      "kind": "dtmf",
+      "modality": "audio",
+      "evaluation_profile": "short",
+      "post_trial_stress_audits": [],
+      "initialization": "fresh",
+      "parent_trial": null,
+      "proposal_format": "program",
+      "feedback_detail": "media",
+      "generation_seed": 99,
+      "components": [],
+      "success": false,
+      "pass_at_one": false,
+      "attempts": 1,
+      "attempt_outcomes": [
+        {
+          "attempt": 0,
+          "stage": "compilation_failure",
+          "hit_token_cap": false,
+          "finish_reason": "stop",
+          "generated_tokens": 1143
+        }
+      ],
+      "truncated_candidates": 0,
+      "prompt_tokens": 592,
+      "generated_tokens": 1143,
+      "generation_seconds": 19.409999332856387,
+      "peak_mlx_bytes": 2896201292,
+      "fuel_all_executions": 0,
+      "worker_seconds_all_executions": 0.0,
+      "compile_seconds_where_recorded": 0.10513612488284707,
+      "sources": [
+        {
+          "bytes": 3694,
+          "sha256": "9c7bce57a7e7da182c5dde6c991a0cfed80464ec7970558cbc9a14af5e909cd2"
+        }
+      ],
+      "wasm_bytes_final": null
+    }
+  ],
+  "completed_trials": 1,
+  "pass_at_one": 0.0,
+  "repair_or_first_success": 0.0,
+  "caution": "Exploratory per-condition counts. No transfer/internalization claim from this aggregate. Historical freestanding compiler timing was not recorded."
+}

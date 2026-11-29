@@ -1,0 +1,6 @@
+{
+  "scope": "Metadata interpretation only. Frozen plan, source, prompts, samples, verifiers, rewards and raw metrics are unchanged.",
+  "condition_label": "original-three means the pre-existing explicit-three-bit linked-API request from controller_transfer.prompt, not the original visual-teacher request formulation. neutral-three differs only by the two predeclared width-neutral phrases.",
+  "initialization_field": "The shared experiment harness labels any supplied starting_messages as initialization=repair. This study supplies only a fresh system/user task pair, no parent trial, prior program or feedback; all jobs are first proposals. Interpret the explicit plan/messages and parent_trial rather than treating the legacy initialization field as evidence of a repair.",
+  "evaluation_profile_field": "The shared harness records its default short profile label, but the experiment injects the six explicit registered messages directly. The actual development/sealed arrays and common label bound in plan.json/evaluation_manifest.json define the evaluation, including30/32-label cases. No historical message sets or results are replaced."
+}

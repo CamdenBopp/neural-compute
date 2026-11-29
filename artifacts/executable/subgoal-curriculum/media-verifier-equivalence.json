@@ -1,0 +1,19 @@
+{
+  "comparison_archive": "artifacts/executable/runs/20261124T150100017802Z/source.tar.gz",
+  "prior_source_sha256": "a136c46116df8e0caa3c9ea58cca9bcea82ad908b679421d184703a8b7e28d21",
+  "current_source_sha256": "59c9af538eecb2b2858b3dbc761950a056f996f92a61bf1daa5bff01002991b4",
+  "existing_functions_ast_unchanged": {
+    "runs": true,
+    "expect_duration": true,
+    "projections": true,
+    "audio_segments": true,
+    "frequency_label": true,
+    "decode_dtmf": true,
+    "decode_morse": true,
+    "visual_segments": true,
+    "decode_invented": true,
+    "verify": true
+  },
+  "normalization": "For verify only, remove the newly inserted text-modality branch, retaining the original visual/audio branches. Ignore AST source positions.",
+  "new_function": "decode_invented_text"
+}

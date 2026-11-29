@@ -1,0 +1,100 @@
+{
+  "run": "artifacts/executable/runs/20261124T153429026711Z",
+  "trials": [
+    {
+      "task": "402-invented-text",
+      "seed": 402,
+      "kind": "invented",
+      "modality": "text",
+      "evaluation_profile": "bounded-lengths",
+      "post_trial_stress_audits": [
+        {
+          "utc": "2026-11-24T15:30:51.933700+00:00",
+          "module_sha256": "db1da7a55e862cd6564cb3b3a20a6554ac677e3ba2f2c0857e791a2cc9fca42f",
+          "in_domain_passed": 25,
+          "in_domain_total": 29,
+          "scope": "Finite nonempty-message probes, not proof. Over-budget cases are diagnostic and excluded from in-domain accuracy. Resource success need not imply full-message correctness.",
+          "summary": "./artifacts/executable/subgoal-curriculum/text-402-extended-stress/summary.json",
+          "failed_in_domain_lengths": [
+            256,
+            512,
+            1024,
+            4096
+          ],
+          "tested_in_domain_lengths": [
+            1,
+            2,
+            7,
+            16,
+            32,
+            64,
+            128,
+            256,
+            512,
+            1024,
+            4096
+          ]
+        }
+      ],
+      "initialization": "fresh",
+      "parent_trial": null,
+      "proposal_format": "program",
+      "feedback_detail": "media",
+      "generation_seed": 402,
+      "components": [],
+      "success": false,
+      "pass_at_one": false,
+      "attempts": 3,
+      "attempt_outcomes": [
+        {
+          "attempt": 0,
+          "stage": "development_verification_failure",
+          "hit_token_cap": false,
+          "finish_reason": "stop",
+          "generated_tokens": 1004
+        },
+        {
+          "attempt": 1,
+          "stage": "development_verification_failure",
+          "hit_token_cap": false,
+          "finish_reason": "stop",
+          "generated_tokens": 942
+        },
+        {
+          "attempt": 2,
+          "stage": "development_verification_failure",
+          "hit_token_cap": false,
+          "finish_reason": "stop",
+          "generated_tokens": 942
+        }
+      ],
+      "truncated_candidates": 0,
+      "prompt_tokens": 6790,
+      "generated_tokens": 2888,
+      "generation_seconds": 67.29357783263549,
+      "peak_mlx_bytes": 3257182798,
+      "fuel_all_executions": 474072,
+      "worker_seconds_all_executions": 0.5257952925749123,
+      "compile_seconds_where_recorded": 1.107836874667555,
+      "sources": [
+        {
+          "bytes": 2930,
+          "sha256": "b627bca3304f6250cf2ac35c91e732a832782b7de68b5d14576d844c6a7aa6f4"
+        },
+        {
+          "bytes": 2760,
+          "sha256": "a76e20f6d12313726b44c3347b7646117fdf50c7ee2da247f4fb248b810d2a95"
+        },
+        {
+          "bytes": 2760,
+          "sha256": "a76e20f6d12313726b44c3347b7646117fdf50c7ee2da247f4fb248b810d2a95"
+        }
+      ],
+      "wasm_bytes_final": 5212
+    }
+  ],
+  "completed_trials": 1,
+  "pass_at_one": 0.0,
+  "repair_or_first_success": 0.0,
+  "caution": "Exploratory per-condition counts. No transfer/internalization claim from this aggregate. Historical freestanding compiler timing was not recorded."
+}

@@ -1,0 +1,186 @@
+{
+  "complete": true,
+  "rows": [
+    {
+      "family": "oscillator",
+      "expected": 6,
+      "arms": {
+        "base": {
+          "completed": 6,
+          "success": 3
+        },
+        "adapted": {
+          "completed": 6,
+          "success": 2
+        }
+      },
+      "matched": 6,
+      "base_only_success": 2,
+      "adapted_only_success": 1
+    },
+    {
+      "family": "dtmf-reference",
+      "expected": 6,
+      "arms": {
+        "base": {
+          "completed": 6,
+          "success": 1
+        },
+        "adapted": {
+          "completed": 6,
+          "success": 0
+        }
+      },
+      "matched": 6,
+      "base_only_success": 1,
+      "adapted_only_success": 0
+    },
+    {
+      "family": "invented-text",
+      "expected": 6,
+      "arms": {
+        "base": {
+          "completed": 6,
+          "success": 1
+        },
+        "adapted": {
+          "completed": 6,
+          "success": 0
+        }
+      },
+      "matched": 6,
+      "base_only_success": 1,
+      "adapted_only_success": 0
+    }
+  ],
+  "paired_input_checks": [
+    {
+      "job": "oscillator-0-r0",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    },
+    {
+      "job": "oscillator-0-r1",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    },
+    {
+      "job": "oscillator-1-r0",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    },
+    {
+      "job": "oscillator-1-r1",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    },
+    {
+      "job": "oscillator-2-r0",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    },
+    {
+      "job": "oscillator-2-r1",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    },
+    {
+      "job": "dtmf-reference-0-r0",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    },
+    {
+      "job": "dtmf-reference-0-r1",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    },
+    {
+      "job": "dtmf-reference-1-r0",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    },
+    {
+      "job": "dtmf-reference-1-r1",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    },
+    {
+      "job": "dtmf-reference-2-r0",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    },
+    {
+      "job": "dtmf-reference-2-r1",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    },
+    {
+      "job": "invented-text-0-r0",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    },
+    {
+      "job": "invented-text-0-r1",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    },
+    {
+      "job": "invented-text-1-r0",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    },
+    {
+      "job": "invented-text-1-r1",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    },
+    {
+      "job": "invented-text-2-r0",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    },
+    {
+      "job": "invented-text-2-r1",
+      "identical_messages": true,
+      "identical_prompt_token_ids": true,
+      "identical_evaluation_manifest": true,
+      "matched_sampler": true
+    }
+  ],
+  "scope": "Prospective selected-family sampling replication: six additional paired generation seeds per family on the same three original specifications/messages. Frozen initial requests preserve the original condition across the later API-documentation correction. No weight updates or prompt edits.",
+  "interpretation": "Selected families had at least one frozen-base success in the first audit. This estimates sampling variability under those conditions, not unseen-task generalization, an unbiased global skill score or adaptation-seed variability."
+}

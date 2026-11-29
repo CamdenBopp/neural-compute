@@ -1,0 +1,21 @@
+{
+  "distill_library": false,
+  "source_replays": [],
+  "excluded_known_stress_failures": [],
+  "train": 0,
+  "valid": 0,
+  "trajectories": 18,
+  "file_sha256": {
+    "train.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "valid.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "trajectories.jsonl": "4c8218efc1139b4a6eb35a33db4b221bb3cb2de38ae04c39630f116ba3290441"
+  },
+  "kind_filter": null,
+  "modality_filter": null,
+  "include_repairs": false,
+  "validation_seeds": [
+    9999
+  ],
+  "inventory": [],
+  "policy": "Whole task-seed split; no sealed messages/decoder outputs in SFT. Failed programs are history, not positive SFT targets. Native-search outcomes are off-policy records, excluded from default SFT and on-policy RL."
+}

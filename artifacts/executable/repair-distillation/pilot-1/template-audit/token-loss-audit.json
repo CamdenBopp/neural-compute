@@ -1,0 +1,105 @@
+{
+  "validation_source": "valid.jsonl row 0",
+  "offset": 901,
+  "target_tokens": 282,
+  "mean_target_loss": 0.03574269637465477,
+  "first_tokens": [
+    {
+      "position": 0,
+      "target_id": 151667,
+      "target": "<think>",
+      "loss": 4.833240509033203,
+      "prediction_id": 151658,
+      "prediction": "</tool_call>"
+    },
+    {
+      "position": 1,
+      "target_id": 271,
+      "target": "\n\n",
+      "loss": 0.0005817413330078125,
+      "prediction_id": 271,
+      "prediction": "\n\n"
+    },
+    {
+      "position": 2,
+      "target_id": 151668,
+      "target": "</think>",
+      "loss": 4.780450820922852,
+      "prediction_id": 151658,
+      "prediction": "</tool_call>"
+    },
+    {
+      "position": 3,
+      "target_id": 271,
+      "target": "\n\n",
+      "loss": 6.4849853515625e-05,
+      "prediction_id": 271,
+      "prediction": "\n\n"
+    },
+    {
+      "position": 4,
+      "target_id": 73594,
+      "target": "```",
+      "loss": 0.007839202880859375,
+      "prediction_id": 73594,
+      "prediction": "```"
+    },
+    {
+      "position": 5,
+      "target_id": 66,
+      "target": "c",
+      "loss": 0.00023651123046875,
+      "prediction_id": 66,
+      "prediction": "c"
+    },
+    {
+      "position": 6,
+      "target_id": 198,
+      "target": "\n",
+      "loss": 0.0012416839599609375,
+      "prediction_id": 198,
+      "prediction": "\n"
+    },
+    {
+      "position": 7,
+      "target_id": 1067,
+      "target": "#include",
+      "loss": 0.000759124755859375,
+      "prediction_id": 1067,
+      "prediction": "#include"
+    },
+    {
+      "position": 8,
+      "target_id": 366,
+      "target": " <",
+      "loss": 0.0017032623291015625,
+      "prediction_id": 366,
+      "prediction": " <"
+    },
+    {
+      "position": 9,
+      "target_id": 10374,
+      "target": "math",
+      "loss": 0.00045013427734375,
+      "prediction_id": 10374,
+      "prediction": "math"
+    },
+    {
+      "position": 10,
+      "target_id": 860,
+      "target": ".h",
+      "loss": -0.0,
+      "prediction_id": 860,
+      "prediction": ".h"
+    },
+    {
+      "position": 11,
+      "target_id": 397,
+      "target": ">\n",
+      "loss": 2.288818359375e-05,
+      "prediction_id": 397,
+      "prediction": ">\n"
+    }
+  ],
+  "scope": "Teacher-forced token-level diagnostic after all registered original evaluations completed; no decoding intervention or test feedback used."
+}

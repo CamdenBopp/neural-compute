@@ -1,0 +1,7 @@
+{
+  "clone_ast_sha256": "f7e3ca81ad356748d530472b5a196320e6dcd9e453607d8a918893df5b2ad05e",
+  "worker_clone_implementation_unchanged": true,
+  "metadata_bug_reproduced_only_in_new_fixture": "artifacts/executable/storage/filesystem-compression-probe-1/copystat-interoperability.json",
+  "regression_test": "executable.test_physical_compression.TransparentStorage.test_compactor_preserves_compressed_data_and_each_files_metadata",
+  "scope": "Only offline compactor canonical selection and metadata handling changed. The worker imports clone directly; its AST is unchanged. Raw logical byte quotas, numerical computation and devices are untouched. Compressed pairs with differing user-visible attributes are skipped."
+}

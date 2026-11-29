@@ -1,0 +1,3739 @@
+{
+  "sha256": "cffd90a30fd899e538d2a1316d9ef8b61d309d9b09c7523035ed170945b4094f",
+  "trial": "./artifacts/executable/native-repair/20261124T174223153636Z/search",
+  "metrics": {
+    "seed": 617,
+    "kind": "invented",
+    "modality": "visual",
+    "library_access": true,
+    "evaluation_profile": "short",
+    "initialization": "repair",
+    "parent_trial": "artifacts/executable/runs/20261124T171249159501Z/617-invented-visual",
+    "proposal_format": "program",
+    "generation_seed": 617,
+    "components": [
+      {
+        "sha256": "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce",
+        "entry": "artifacts/executable/components/ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce",
+        "contract": {
+          "kind_0_rgba": [
+            38,
+            180,
+            70,
+            255
+          ],
+          "kind_1_rgba": [
+            210,
+            45,
+            160,
+            255
+          ],
+          "kind_2_rgba": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "frame_size": [
+            8,
+            8
+          ],
+          "operation": "pulse-functions",
+          "pulse": "Emit the encoded signal at start, then black at start+signal_ms; RETURN start+signal_ms+gap_ms.",
+          "finish": "Emit a black end marker at end_ms and RETURN end_ms unchanged."
+        },
+        "signature": "int nc_bit_pulse(int encoded_bit,int start_ms,int signal_ms,int gap_ms); int nc_finish_sequence(int end_ms);",
+        "scope": "Model-authored functions tested through a trusted argument/return driver. Explicit dependency selection; no whole-encoder success or weight-level learning.",
+        "bundle_sources": [
+          {
+            "entry": "./artifacts/executable/components/a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+            "sha256": "a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75"
+          },
+          {
+            "entry": "./artifacts/executable/components/0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2",
+            "sha256": "0011492775f20c3589e7d7e2ed86e949c753130480c46dbcc9a0f49b27d806f2"
+          },
+          {
+            "entry": "./artifacts/executable/components/ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce",
+            "sha256": "ec3dd8f7828bb1ae644722338d564025495931ceb81b6439c906ea2a102917ce"
+          }
+        ],
+        "output_interface": "pulse-only",
+        "pulse_contract": "checked"
+      }
+    ],
+    "feedback_detail": "none",
+    "feedback_paths": "raw",
+    "repair_context": "restart",
+    "repair_strategy": "basic",
+    "temperature": 0.0,
+    "repair_temperature": null,
+    "adapter": null,
+    "model_revision": "bounded-gap-grammar-v1",
+    "model_id": "native-local-repair",
+    "success": true,
+    "pass_at_one": false,
+    "attempts": [
+      {
+        "attempt": 0,
+        "development_passed": false,
+        "generated_tokens": 0,
+        "generation_seconds": 1.4579854905605316e-06,
+        "wasm_bytes": 10820,
+        "feedback": {
+          "compilation": {
+            "ok": true,
+            "language": "c",
+            "profile": "standard-c-sdk-v2",
+            "commands": [
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-0/device_abi.h",
+                "-S",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-0/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-0/program.s"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-0/device_abi.h",
+                "-S",
+                "-emit-llvm",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-0/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-0/program.ll"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-0/device_abi.h",
+                "-c",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-0/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-0/program.o"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-0/device_abi.h",
+                "-mexec-model=reactor",
+                "-Wl,--no-entry",
+                "-Wl,--export=run",
+                "-Wl,--export-memory",
+                "-Wl,--initial-memory=2097152",
+                "-Wl,--max-memory=8388608",
+                "-Wl,-z,stack-size=1048576",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-0/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-0/program.wasm"
+              ]
+            ],
+            "processes": [
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.22017762484028935,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-0/compile-0.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-0/compile-0.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.10678908275440335,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-0/compile-1.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-0/compile-1.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.12712566694244742,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-0/compile-2.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-0/compile-2.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.15845500025898218,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-0/compile-3.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-0/compile-3.stderr"
+              }
+            ],
+            "diagnostics": "",
+            "wasm_bytes": 10820,
+            "compile_seconds": 0.612966500222683
+          },
+          "development": [
+            {
+              "message": "DACC",
+              "execution": {
+                "ok": true,
+                "fuel_used": 20491,
+                "fuel_limit": 30000000,
+                "sample_rate": null,
+                "counts": {
+                  "output_bytes": 8448,
+                  "audio_samples": 0,
+                  "frames": 33,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.012069333344697952,
+                "wall_seconds_including_worker": 0.09517187532037497
+              },
+              "verification": {
+                "passed": false,
+                "error": "Duration 23.00 ms; expected 83.00 ms (+/-2.1)",
+                "expected": "DACC"
+              },
+              "media_observations": null
+            },
+            {
+              "message": "AADD",
+              "execution": {
+                "ok": true,
+                "fuel_used": 20494,
+                "fuel_limit": 30000000,
+                "sample_rate": null,
+                "counts": {
+                  "output_bytes": 8448,
+                  "audio_samples": 0,
+                  "frames": 33,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.012317624874413013,
+                "wall_seconds_including_worker": 0.09443420870229602
+              },
+              "verification": {
+                "passed": false,
+                "error": "Duration 23.00 ms; expected 83.00 ms (+/-2.1)",
+                "expected": "AADD"
+              },
+              "media_observations": null
+            }
+          ]
+        }
+      },
+      {
+        "attempt": 1,
+        "development_passed": false,
+        "generated_tokens": 0,
+        "generation_seconds": 6.291083991527557e-06,
+        "wasm_bytes": 10627,
+        "feedback": {
+          "compilation": {
+            "ok": true,
+            "language": "c",
+            "profile": "standard-c-sdk-v2",
+            "commands": [
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-1/device_abi.h",
+                "-S",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-1/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-1/program.s"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-1/device_abi.h",
+                "-S",
+                "-emit-llvm",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-1/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-1/program.ll"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-1/device_abi.h",
+                "-c",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-1/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-1/program.o"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-1/device_abi.h",
+                "-mexec-model=reactor",
+                "-Wl,--no-entry",
+                "-Wl,--export=run",
+                "-Wl,--export-memory",
+                "-Wl,--initial-memory=2097152",
+                "-Wl,--max-memory=8388608",
+                "-Wl,-z,stack-size=1048576",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-1/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-1/program.wasm"
+              ]
+            ],
+            "processes": [
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.1318099587224424,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-1/compile-0.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-1/compile-0.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.10885691689327359,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-1/compile-1.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-1/compile-1.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.127726208884269,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-1/compile-2.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-1/compile-2.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.1590275838971138,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-1/compile-3.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-1/compile-3.stderr"
+              }
+            ],
+            "diagnostics": "",
+            "wasm_bytes": 10627,
+            "compile_seconds": 0.5277650840580463
+          },
+          "development": [
+            {
+              "message": "DACC",
+              "execution": {
+                "ok": true,
+                "fuel_used": 19547,
+                "fuel_limit": 30000000,
+                "sample_rate": null,
+                "counts": {
+                  "output_bytes": 6400,
+                  "audio_samples": 0,
+                  "frames": 25,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.01138816587626934,
+                "wall_seconds_including_worker": 0.09466270776465535
+              },
+              "verification": {
+                "passed": false,
+                "error": "Duration 23.00 ms; expected 83.00 ms (+/-2.1)",
+                "expected": "DACC"
+              },
+              "media_observations": null
+            },
+            {
+              "message": "AADD",
+              "execution": {
+                "ok": true,
+                "fuel_used": 19550,
+                "fuel_limit": 30000000,
+                "sample_rate": null,
+                "counts": {
+                  "output_bytes": 6400,
+                  "audio_samples": 0,
+                  "frames": 25,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.011506374925374985,
+                "wall_seconds_including_worker": 0.09390437509864569
+              },
+              "verification": {
+                "passed": false,
+                "error": "Duration 23.00 ms; expected 83.00 ms (+/-2.1)",
+                "expected": "AADD"
+              },
+              "media_observations": null
+            }
+          ]
+        }
+      },
+      {
+        "attempt": 2,
+        "development_passed": false,
+        "generated_tokens": 0,
+        "generation_seconds": 3.4580007195472717e-06,
+        "wasm_bytes": 9707,
+        "feedback": {
+          "compilation": {
+            "ok": true,
+            "language": "c",
+            "profile": "standard-c-sdk-v2",
+            "commands": [
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-2/device_abi.h",
+                "-S",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-2/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-2/program.s"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-2/device_abi.h",
+                "-S",
+                "-emit-llvm",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-2/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-2/program.ll"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-2/device_abi.h",
+                "-c",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-2/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-2/program.o"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-2/device_abi.h",
+                "-mexec-model=reactor",
+                "-Wl,--no-entry",
+                "-Wl,--export=run",
+                "-Wl,--export-memory",
+                "-Wl,--initial-memory=2097152",
+                "-Wl,--max-memory=8388608",
+                "-Wl,-z,stack-size=1048576",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-2/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-2/program.wasm"
+              ]
+            ],
+            "processes": [
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.13075200002640486,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-2/compile-0.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-2/compile-0.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.1076906668022275,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-2/compile-1.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-2/compile-1.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.12704100040718913,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-2/compile-2.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-2/compile-2.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.1585373328998685,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-2/compile-3.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-2/compile-3.stderr"
+              }
+            ],
+            "diagnostics": "",
+            "wasm_bytes": 9707,
+            "compile_seconds": 0.5243176249787211
+          },
+          "development": [
+            {
+              "message": "DACC",
+              "execution": {
+                "ok": true,
+                "fuel_used": 1164,
+                "fuel_limit": 30000000,
+                "sample_rate": null,
+                "counts": {
+                  "output_bytes": 2304,
+                  "audio_samples": 0,
+                  "frames": 9,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.009611625224351883,
+                "wall_seconds_including_worker": 0.09681504173204303
+              },
+              "verification": {
+                "passed": false,
+                "error": "Duration 83.00 ms; expected 73.00 ms (+/-2.1)",
+                "expected": "DACC"
+              },
+              "media_observations": null
+            },
+            {
+              "message": "AADD",
+              "execution": {
+                "ok": true,
+                "fuel_used": 1164,
+                "fuel_limit": 30000000,
+                "sample_rate": null,
+                "counts": {
+                  "output_bytes": 2304,
+                  "audio_samples": 0,
+                  "frames": 9,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.009978500194847584,
+                "wall_seconds_including_worker": 0.09352516615763307
+              },
+              "verification": {
+                "passed": false,
+                "error": "Duration 83.00 ms; expected 73.00 ms (+/-2.1)",
+                "expected": "AADD"
+              },
+              "media_observations": null
+            }
+          ]
+        }
+      },
+      {
+        "attempt": 3,
+        "development_passed": false,
+        "generated_tokens": 0,
+        "generation_seconds": 3.4999102354049683e-06,
+        "wasm_bytes": 8249,
+        "feedback": {
+          "compilation": {
+            "ok": true,
+            "language": "c",
+            "profile": "standard-c-sdk-v2",
+            "commands": [
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-3/device_abi.h",
+                "-S",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-3/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-3/program.s"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-3/device_abi.h",
+                "-S",
+                "-emit-llvm",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-3/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-3/program.ll"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-3/device_abi.h",
+                "-c",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-3/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-3/program.o"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-3/device_abi.h",
+                "-mexec-model=reactor",
+                "-Wl,--no-entry",
+                "-Wl,--export=run",
+                "-Wl,--export-memory",
+                "-Wl,--initial-memory=2097152",
+                "-Wl,--max-memory=8388608",
+                "-Wl,-z,stack-size=1048576",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-3/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-3/program.wasm"
+              ]
+            ],
+            "processes": [
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.13281650003045797,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-3/compile-0.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-3/compile-0.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.10709829209372401,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-3/compile-1.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-3/compile-1.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.1253303326666355,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-3/compile-2.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-3/compile-2.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.1560111246071756,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-3/compile-3.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-3/compile-3.stderr"
+              }
+            ],
+            "diagnostics": "",
+            "wasm_bytes": 8249,
+            "compile_seconds": 0.5215529999695718
+          },
+          "development": [
+            {
+              "message": "DACC",
+              "execution": {
+                "ok": true,
+                "fuel_used": 130,
+                "fuel_limit": 30000000,
+                "sample_rate": null,
+                "counts": {
+                  "output_bytes": 256,
+                  "audio_samples": 0,
+                  "frames": 1,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.008444250095635653,
+                "wall_seconds_including_worker": 0.0930905002169311
+              },
+              "verification": {
+                "passed": false,
+                "error": "Visual signal needs a zero-time frame and a final marker",
+                "expected": "DACC"
+              },
+              "media_observations": null
+            },
+            {
+              "message": "AADD",
+              "execution": {
+                "ok": true,
+                "fuel_used": 130,
+                "fuel_limit": 30000000,
+                "sample_rate": null,
+                "counts": {
+                  "output_bytes": 256,
+                  "audio_samples": 0,
+                  "frames": 1,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.008233792148530483,
+                "wall_seconds_including_worker": 0.0912127923220396
+              },
+              "verification": {
+                "passed": false,
+                "error": "Visual signal needs a zero-time frame and a final marker",
+                "expected": "AADD"
+              },
+              "media_observations": null
+            }
+          ]
+        }
+      },
+      {
+        "attempt": 4,
+        "development_passed": false,
+        "generated_tokens": 0,
+        "generation_seconds": 4.624947905540466e-06,
+        "wasm_bytes": 10824,
+        "feedback": {
+          "compilation": {
+            "ok": true,
+            "language": "c",
+            "profile": "standard-c-sdk-v2",
+            "commands": [
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-4/device_abi.h",
+                "-S",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-4/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-4/program.s"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-4/device_abi.h",
+                "-S",
+                "-emit-llvm",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-4/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-4/program.ll"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-4/device_abi.h",
+                "-c",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-4/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-4/program.o"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-4/device_abi.h",
+                "-mexec-model=reactor",
+                "-Wl,--no-entry",
+                "-Wl,--export=run",
+                "-Wl,--export-memory",
+                "-Wl,--initial-memory=2097152",
+                "-Wl,--max-memory=8388608",
+                "-Wl,-z,stack-size=1048576",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-4/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-4/program.wasm"
+              ]
+            ],
+            "processes": [
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.1309389160014689,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-4/compile-0.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-4/compile-0.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.11345562525093555,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-4/compile-1.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-4/compile-1.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.13820041716098785,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-4/compile-2.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-4/compile-2.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.16016637487336993,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-4/compile-3.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-4/compile-3.stderr"
+              }
+            ],
+            "diagnostics": "",
+            "wasm_bytes": 10824,
+            "compile_seconds": 0.5430591250769794
+          },
+          "development": [
+            {
+              "message": "DACC",
+              "execution": {
+                "ok": true,
+                "fuel_used": 20491,
+                "fuel_limit": 30000000,
+                "sample_rate": null,
+                "counts": {
+                  "output_bytes": 8448,
+                  "audio_samples": 0,
+                  "frames": 33,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.012167999986559153,
+                "wall_seconds_including_worker": 0.0955597497522831
+              },
+              "verification": {
+                "passed": false,
+                "error": "Duration 83.00 ms; expected 23.00 ms (+/-2.1)",
+                "expected": "DACC"
+              },
+              "media_observations": null
+            },
+            {
+              "message": "AADD",
+              "execution": {
+                "ok": true,
+                "fuel_used": 20494,
+                "fuel_limit": 30000000,
+                "sample_rate": null,
+                "counts": {
+                  "output_bytes": 8448,
+                  "audio_samples": 0,
+                  "frames": 33,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.012037375010550022,
+                "wall_seconds_including_worker": 0.09448145795613527
+              },
+              "verification": {
+                "passed": false,
+                "error": "Duration 83.00 ms; expected 23.00 ms (+/-2.1)",
+                "expected": "AADD"
+              },
+              "media_observations": null
+            }
+          ]
+        }
+      },
+      {
+        "attempt": 5,
+        "development_passed": false,
+        "generated_tokens": 0,
+        "generation_seconds": 3.7499703466892242e-06,
+        "wasm_bytes": 10631,
+        "feedback": {
+          "compilation": {
+            "ok": true,
+            "language": "c",
+            "profile": "standard-c-sdk-v2",
+            "commands": [
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-5/device_abi.h",
+                "-S",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-5/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-5/program.s"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-5/device_abi.h",
+                "-S",
+                "-emit-llvm",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-5/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-5/program.ll"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-5/device_abi.h",
+                "-c",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-5/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-5/program.o"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-5/device_abi.h",
+                "-mexec-model=reactor",
+                "-Wl,--no-entry",
+                "-Wl,--export=run",
+                "-Wl,--export-memory",
+                "-Wl,--initial-memory=2097152",
+                "-Wl,--max-memory=8388608",
+                "-Wl,-z,stack-size=1048576",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-5/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-5/program.wasm"
+              ]
+            ],
+            "processes": [
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.13245174987241626,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-5/compile-0.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-5/compile-0.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.1071035829372704,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-5/compile-1.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-5/compile-1.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.1304768337868154,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-5/compile-2.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-5/compile-2.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.15899137500673532,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-5/compile-3.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-5/compile-3.stderr"
+              }
+            ],
+            "diagnostics": "",
+            "wasm_bytes": 10631,
+            "compile_seconds": 0.529317167121917
+          },
+          "development": [
+            {
+              "message": "DACC",
+              "execution": {
+                "ok": true,
+                "fuel_used": 19547,
+                "fuel_limit": 30000000,
+                "sample_rate": null,
+                "counts": {
+                  "output_bytes": 6400,
+                  "audio_samples": 0,
+                  "frames": 25,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.011322500184178352,
+                "wall_seconds_including_worker": 0.09462920902296901
+              },
+              "verification": {
+                "passed": false,
+                "error": "Duration 83.00 ms; expected 23.00 ms (+/-2.1)",
+                "expected": "DACC"
+              },
+              "media_observations": null
+            },
+            {
+              "message": "AADD",
+              "execution": {
+                "ok": true,
+                "fuel_used": 19550,
+                "fuel_limit": 30000000,
+                "sample_rate": null,
+                "counts": {
+                  "output_bytes": 6400,
+                  "audio_samples": 0,
+                  "frames": 25,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.011373666115105152,
+                "wall_seconds_including_worker": 0.09362958278506994
+              },
+              "verification": {
+                "passed": false,
+                "error": "Duration 83.00 ms; expected 23.00 ms (+/-2.1)",
+                "expected": "AADD"
+              },
+              "media_observations": null
+            }
+          ]
+        }
+      },
+      {
+        "attempt": 6,
+        "development_passed": false,
+        "generated_tokens": 0,
+        "generation_seconds": 5.1246024668216705e-06,
+        "wasm_bytes": 10868,
+        "feedback": {
+          "compilation": {
+            "ok": true,
+            "language": "c",
+            "profile": "standard-c-sdk-v2",
+            "commands": [
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-6/device_abi.h",
+                "-S",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-6/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-6/program.s"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-6/device_abi.h",
+                "-S",
+                "-emit-llvm",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-6/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-6/program.ll"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-6/device_abi.h",
+                "-c",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-6/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-6/program.o"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-6/device_abi.h",
+                "-mexec-model=reactor",
+                "-Wl,--no-entry",
+                "-Wl,--export=run",
+                "-Wl,--export-memory",
+                "-Wl,--initial-memory=2097152",
+                "-Wl,--max-memory=8388608",
+                "-Wl,-z,stack-size=1048576",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-6/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-6/program.wasm"
+              ]
+            ],
+            "processes": [
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.13233137503266335,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-6/compile-0.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-6/compile-0.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.10621424997225404,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-6/compile-1.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-6/compile-1.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.12715937476605177,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-6/compile-2.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-6/compile-2.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.16068941680714488,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-6/compile-3.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-6/compile-3.stderr"
+              }
+            ],
+            "diagnostics": "",
+            "wasm_bytes": 10868,
+            "compile_seconds": 0.5266859168186784
+          },
+          "development": [
+            {
+              "message": "DACC",
+              "execution": {
+                "ok": true,
+                "fuel_used": 20491,
+                "fuel_limit": 30000000,
+                "sample_rate": null,
+                "counts": {
+                  "output_bytes": 8448,
+                  "audio_samples": 0,
+                  "frames": 33,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.012458583805710077,
+                "wall_seconds_including_worker": 0.10080129094421864
+              },
+              "verification": {
+                "passed": false,
+                "error": "Duration 83.00 ms; expected 23.00 ms (+/-2.1)",
+                "expected": "DACC"
+              },
+              "media_observations": null
+            },
+            {
+              "message": "AADD",
+              "execution": {
+                "ok": true,
+                "fuel_used": 20494,
+                "fuel_limit": 30000000,
+                "sample_rate": null,
+                "counts": {
+                  "output_bytes": 8448,
+                  "audio_samples": 0,
+                  "frames": 33,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.012316542211920023,
+                "wall_seconds_including_worker": 0.0974657079204917
+              },
+              "verification": {
+                "passed": false,
+                "error": "Duration 83.00 ms; expected 23.00 ms (+/-2.1)",
+                "expected": "AADD"
+              },
+              "media_observations": null
+            }
+          ]
+        }
+      },
+      {
+        "attempt": 7,
+        "development_passed": false,
+        "generated_tokens": 0,
+        "generation_seconds": 4.082918167114258e-06,
+        "wasm_bytes": 10675,
+        "feedback": {
+          "compilation": {
+            "ok": true,
+            "language": "c",
+            "profile": "standard-c-sdk-v2",
+            "commands": [
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-7/device_abi.h",
+                "-S",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-7/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-7/program.s"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-7/device_abi.h",
+                "-S",
+                "-emit-llvm",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-7/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-7/program.ll"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-7/device_abi.h",
+                "-c",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-7/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-7/program.o"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-7/device_abi.h",
+                "-mexec-model=reactor",
+                "-Wl,--no-entry",
+                "-Wl,--export=run",
+                "-Wl,--export-memory",
+                "-Wl,--initial-memory=2097152",
+                "-Wl,--max-memory=8388608",
+                "-Wl,-z,stack-size=1048576",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-7/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-7/program.wasm"
+              ]
+            ],
+            "processes": [
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.13293091673403978,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-7/compile-0.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-7/compile-0.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.10625337483361363,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-7/compile-1.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-7/compile-1.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.12780220806598663,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-7/compile-2.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-7/compile-2.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.15794745786115527,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-7/compile-3.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-7/compile-3.stderr"
+              }
+            ],
+            "diagnostics": "",
+            "wasm_bytes": 10675,
+            "compile_seconds": 0.5252193752676249
+          },
+          "development": [
+            {
+              "message": "DACC",
+              "execution": {
+                "ok": true,
+                "fuel_used": 19547,
+                "fuel_limit": 30000000,
+                "sample_rate": null,
+                "counts": {
+                  "output_bytes": 6400,
+                  "audio_samples": 0,
+                  "frames": 25,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.01276949979364872,
+                "wall_seconds_including_worker": 0.10544354235753417
+              },
+              "verification": {
+                "passed": false,
+                "error": "Duration 83.00 ms; expected 23.00 ms (+/-2.1)",
+                "expected": "DACC"
+              },
+              "media_observations": null
+            },
+            {
+              "message": "AADD",
+              "execution": {
+                "ok": true,
+                "fuel_used": 19550,
+                "fuel_limit": 30000000,
+                "sample_rate": null,
+                "counts": {
+                  "output_bytes": 6400,
+                  "audio_samples": 0,
+                  "frames": 25,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.012897916603833437,
+                "wall_seconds_including_worker": 0.1109008751809597
+              },
+              "verification": {
+                "passed": false,
+                "error": "Duration 83.00 ms; expected 23.00 ms (+/-2.1)",
+                "expected": "AADD"
+              },
+              "media_observations": null
+            }
+          ]
+        }
+      },
+      {
+        "attempt": 8,
+        "development_passed": false,
+        "generated_tokens": 0,
+        "generation_seconds": 5.832873284816742e-06,
+        "wasm_bytes": 10867,
+        "feedback": {
+          "compilation": {
+            "ok": true,
+            "language": "c",
+            "profile": "standard-c-sdk-v2",
+            "commands": [
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-8/device_abi.h",
+                "-S",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-8/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-8/program.s"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-8/device_abi.h",
+                "-S",
+                "-emit-llvm",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-8/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-8/program.ll"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-8/device_abi.h",
+                "-c",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-8/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-8/program.o"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-8/device_abi.h",
+                "-mexec-model=reactor",
+                "-Wl,--no-entry",
+                "-Wl,--export=run",
+                "-Wl,--export-memory",
+                "-Wl,--initial-memory=2097152",
+                "-Wl,--max-memory=8388608",
+                "-Wl,-z,stack-size=1048576",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-8/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-8/program.wasm"
+              ]
+            ],
+            "processes": [
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.14315804187208414,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-8/compile-0.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-8/compile-0.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.11380374990403652,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-8/compile-1.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-8/compile-1.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.13087237486615777,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-8/compile-2.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-8/compile-2.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.16074795788154006,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-8/compile-3.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-8/compile-3.stderr"
+              }
+            ],
+            "diagnostics": "",
+            "wasm_bytes": 10867,
+            "compile_seconds": 0.5488913753069937
+          },
+          "development": [
+            {
+              "message": "DACC",
+              "execution": {
+                "ok": true,
+                "fuel_used": 20491,
+                "fuel_limit": 30000000,
+                "sample_rate": null,
+                "counts": {
+                  "output_bytes": 8448,
+                  "audio_samples": 0,
+                  "frames": 33,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.011875542346388102,
+                "wall_seconds_including_worker": 0.09696533298119903
+              },
+              "verification": {
+                "passed": false,
+                "error": "Duration 83.00 ms; expected 23.00 ms (+/-2.1)",
+                "expected": "DACC"
+              },
+              "media_observations": null
+            },
+            {
+              "message": "AADD",
+              "execution": {
+                "ok": true,
+                "fuel_used": 20494,
+                "fuel_limit": 30000000,
+                "sample_rate": null,
+                "counts": {
+                  "output_bytes": 8448,
+                  "audio_samples": 0,
+                  "frames": 33,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.013398208189755678,
+                "wall_seconds_including_worker": 0.09779816633090377
+              },
+              "verification": {
+                "passed": false,
+                "error": "Duration 83.00 ms; expected 23.00 ms (+/-2.1)",
+                "expected": "AADD"
+              },
+              "media_observations": null
+            }
+          ]
+        }
+      },
+      {
+        "attempt": 9,
+        "development_passed": false,
+        "generated_tokens": 0,
+        "generation_seconds": 4.167202860116959e-06,
+        "wasm_bytes": 10674,
+        "feedback": {
+          "compilation": {
+            "ok": true,
+            "language": "c",
+            "profile": "standard-c-sdk-v2",
+            "commands": [
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-9/device_abi.h",
+                "-S",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-9/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-9/program.s"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-9/device_abi.h",
+                "-S",
+                "-emit-llvm",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-9/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-9/program.ll"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-9/device_abi.h",
+                "-c",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-9/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-9/program.o"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-9/device_abi.h",
+                "-mexec-model=reactor",
+                "-Wl,--no-entry",
+                "-Wl,--export=run",
+                "-Wl,--export-memory",
+                "-Wl,--initial-memory=2097152",
+                "-Wl,--max-memory=8388608",
+                "-Wl,-z,stack-size=1048576",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-9/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-9/program.wasm"
+              ]
+            ],
+            "processes": [
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.13894479209557176,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-9/compile-0.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-9/compile-0.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.11392579227685928,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-9/compile-1.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-9/compile-1.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.133348457980901,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-9/compile-2.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-9/compile-2.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.17214466724544764,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-9/compile-3.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-9/compile-3.stderr"
+              }
+            ],
+            "diagnostics": "",
+            "wasm_bytes": 10674,
+            "compile_seconds": 0.55874237511307
+          },
+          "development": [
+            {
+              "message": "DACC",
+              "execution": {
+                "ok": true,
+                "fuel_used": 19547,
+                "fuel_limit": 30000000,
+                "sample_rate": null,
+                "counts": {
+                  "output_bytes": 6400,
+                  "audio_samples": 0,
+                  "frames": 25,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.012230874970555305,
+                "wall_seconds_including_worker": 0.09926570765674114
+              },
+              "verification": {
+                "passed": false,
+                "error": "Duration 83.00 ms; expected 23.00 ms (+/-2.1)",
+                "expected": "DACC"
+              },
+              "media_observations": null
+            },
+            {
+              "message": "AADD",
+              "execution": {
+                "ok": true,
+                "fuel_used": 19550,
+                "fuel_limit": 30000000,
+                "sample_rate": null,
+                "counts": {
+                  "output_bytes": 6400,
+                  "audio_samples": 0,
+                  "frames": 25,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.011691833846271038,
+                "wall_seconds_including_worker": 0.09560425020754337
+              },
+              "verification": {
+                "passed": false,
+                "error": "Duration 83.00 ms; expected 23.00 ms (+/-2.1)",
+                "expected": "AADD"
+              },
+              "media_observations": null
+            }
+          ]
+        }
+      },
+      {
+        "attempt": 10,
+        "development_passed": false,
+        "generated_tokens": 0,
+        "generation_seconds": 4.500150680541992e-06,
+        "wasm_bytes": 10884,
+        "feedback": {
+          "compilation": {
+            "ok": true,
+            "language": "c",
+            "profile": "standard-c-sdk-v2",
+            "commands": [
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-10/device_abi.h",
+                "-S",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-10/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-10/program.s"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-10/device_abi.h",
+                "-S",
+                "-emit-llvm",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-10/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-10/program.ll"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-10/device_abi.h",
+                "-c",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-10/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-10/program.o"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-10/device_abi.h",
+                "-mexec-model=reactor",
+                "-Wl,--no-entry",
+                "-Wl,--export=run",
+                "-Wl,--export-memory",
+                "-Wl,--initial-memory=2097152",
+                "-Wl,--max-memory=8388608",
+                "-Wl,-z,stack-size=1048576",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-10/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-10/program.wasm"
+              ]
+            ],
+            "processes": [
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.13951420783996582,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-10/compile-0.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-10/compile-0.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.11388204200193286,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-10/compile-1.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-10/compile-1.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.13175658276304603,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-10/compile-2.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-10/compile-2.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.16689604194834828,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-10/compile-3.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-10/compile-3.stderr"
+              }
+            ],
+            "diagnostics": "",
+            "wasm_bytes": 10884,
+            "compile_seconds": 0.5523677500896156
+          },
+          "development": [
+            {
+              "message": "DACC",
+              "execution": {
+                "ok": true,
+                "fuel_used": 20491,
+                "fuel_limit": 30000000,
+                "sample_rate": null,
+                "counts": {
+                  "output_bytes": 8448,
+                  "audio_samples": 0,
+                  "frames": 33,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.012895334046334028,
+                "wall_seconds_including_worker": 0.10081170778721571
+              },
+              "verification": {
+                "passed": false,
+                "error": "Duration 83.00 ms; expected 23.00 ms (+/-2.1)",
+                "expected": "DACC"
+              },
+              "media_observations": null
+            },
+            {
+              "message": "AADD",
+              "execution": {
+                "ok": true,
+                "fuel_used": 20494,
+                "fuel_limit": 30000000,
+                "sample_rate": null,
+                "counts": {
+                  "output_bytes": 8448,
+                  "audio_samples": 0,
+                  "frames": 33,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.011982665862888098,
+                "wall_seconds_including_worker": 0.09581983415409923
+              },
+              "verification": {
+                "passed": false,
+                "error": "Duration 83.00 ms; expected 23.00 ms (+/-2.1)",
+                "expected": "AADD"
+              },
+              "media_observations": null
+            }
+          ]
+        }
+      },
+      {
+        "attempt": 11,
+        "development_passed": false,
+        "generated_tokens": 0,
+        "generation_seconds": 3.041699528694153e-06,
+        "wasm_bytes": 10691,
+        "feedback": {
+          "compilation": {
+            "ok": true,
+            "language": "c",
+            "profile": "standard-c-sdk-v2",
+            "commands": [
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-11/device_abi.h",
+                "-S",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-11/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-11/program.s"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-11/device_abi.h",
+                "-S",
+                "-emit-llvm",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-11/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-11/program.ll"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-11/device_abi.h",
+                "-c",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-11/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-11/program.o"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-11/device_abi.h",
+                "-mexec-model=reactor",
+                "-Wl,--no-entry",
+                "-Wl,--export=run",
+                "-Wl,--export-memory",
+                "-Wl,--initial-memory=2097152",
+                "-Wl,--max-memory=8388608",
+                "-Wl,-z,stack-size=1048576",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-11/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-11/program.wasm"
+              ]
+            ],
+            "processes": [
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.3443505419418216,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-11/compile-0.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-11/compile-0.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.10882049985229969,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-11/compile-1.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-11/compile-1.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.12965616630390286,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-11/compile-2.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-11/compile-2.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.15890824981033802,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-11/compile-3.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-11/compile-3.stderr"
+              }
+            ],
+            "diagnostics": "",
+            "wasm_bytes": 10691,
+            "compile_seconds": 0.7420277087949216
+          },
+          "development": [
+            {
+              "message": "DACC",
+              "execution": {
+                "ok": true,
+                "fuel_used": 19547,
+                "fuel_limit": 30000000,
+                "sample_rate": null,
+                "counts": {
+                  "output_bytes": 6400,
+                  "audio_samples": 0,
+                  "frames": 25,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.011529208160936832,
+                "wall_seconds_including_worker": 0.0944785843603313
+              },
+              "verification": {
+                "passed": false,
+                "error": "Duration 83.00 ms; expected 23.00 ms (+/-2.1)",
+                "expected": "DACC"
+              },
+              "media_observations": null
+            },
+            {
+              "message": "AADD",
+              "execution": {
+                "ok": true,
+                "fuel_used": 19550,
+                "fuel_limit": 30000000,
+                "sample_rate": null,
+                "counts": {
+                  "output_bytes": 6400,
+                  "audio_samples": 0,
+                  "frames": 25,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.011713458225131035,
+                "wall_seconds_including_worker": 0.09347695810720325
+              },
+              "verification": {
+                "passed": false,
+                "error": "Duration 83.00 ms; expected 23.00 ms (+/-2.1)",
+                "expected": "AADD"
+              },
+              "media_observations": null
+            }
+          ]
+        }
+      },
+      {
+        "attempt": 12,
+        "development_passed": false,
+        "generated_tokens": 0,
+        "generation_seconds": 4.166737198829651e-06,
+        "wasm_bytes": 10882,
+        "feedback": {
+          "compilation": {
+            "ok": true,
+            "language": "c",
+            "profile": "standard-c-sdk-v2",
+            "commands": [
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-12/device_abi.h",
+                "-S",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-12/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-12/program.s"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-12/device_abi.h",
+                "-S",
+                "-emit-llvm",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-12/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-12/program.ll"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-12/device_abi.h",
+                "-c",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-12/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-12/program.o"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-12/device_abi.h",
+                "-mexec-model=reactor",
+                "-Wl,--no-entry",
+                "-Wl,--export=run",
+                "-Wl,--export-memory",
+                "-Wl,--initial-memory=2097152",
+                "-Wl,--max-memory=8388608",
+                "-Wl,-z,stack-size=1048576",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-12/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-12/program.wasm"
+              ]
+            ],
+            "processes": [
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.13306416710838675,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-12/compile-0.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-12/compile-0.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.10714429197832942,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-12/compile-1.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-12/compile-1.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.1272658333182335,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-12/compile-2.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-12/compile-2.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.1594945420511067,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-12/compile-3.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-12/compile-3.stderr"
+              }
+            ],
+            "diagnostics": "",
+            "wasm_bytes": 10882,
+            "compile_seconds": 0.5273347920738161
+          },
+          "development": [
+            {
+              "message": "DACC",
+              "execution": {
+                "ok": true,
+                "fuel_used": 20491,
+                "fuel_limit": 30000000,
+                "sample_rate": null,
+                "counts": {
+                  "output_bytes": 8448,
+                  "audio_samples": 0,
+                  "frames": 33,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.012583083007484674,
+                "wall_seconds_including_worker": 0.09584879223257303
+              },
+              "verification": {
+                "passed": false,
+                "error": "Duration 83.00 ms; expected 23.00 ms (+/-2.1)",
+                "expected": "DACC"
+              },
+              "media_observations": null
+            },
+            {
+              "message": "AADD",
+              "execution": {
+                "ok": true,
+                "fuel_used": 20494,
+                "fuel_limit": 30000000,
+                "sample_rate": null,
+                "counts": {
+                  "output_bytes": 8448,
+                  "audio_samples": 0,
+                  "frames": 33,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.012057917192578316,
+                "wall_seconds_including_worker": 0.09481029212474823
+              },
+              "verification": {
+                "passed": false,
+                "error": "Duration 83.00 ms; expected 23.00 ms (+/-2.1)",
+                "expected": "AADD"
+              },
+              "media_observations": null
+            }
+          ]
+        }
+      },
+      {
+        "attempt": 13,
+        "development_passed": false,
+        "generated_tokens": 0,
+        "generation_seconds": 6.041023880243301e-06,
+        "wasm_bytes": 10689,
+        "feedback": {
+          "compilation": {
+            "ok": true,
+            "language": "c",
+            "profile": "standard-c-sdk-v2",
+            "commands": [
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-13/device_abi.h",
+                "-S",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-13/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-13/program.s"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-13/device_abi.h",
+                "-S",
+                "-emit-llvm",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-13/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-13/program.ll"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-13/device_abi.h",
+                "-c",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-13/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-13/program.o"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-13/device_abi.h",
+                "-mexec-model=reactor",
+                "-Wl,--no-entry",
+                "-Wl,--export=run",
+                "-Wl,--export-memory",
+                "-Wl,--initial-memory=2097152",
+                "-Wl,--max-memory=8388608",
+                "-Wl,-z,stack-size=1048576",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-13/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-13/program.wasm"
+              ]
+            ],
+            "processes": [
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.13193416595458984,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-13/compile-0.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-13/compile-0.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.1139338337816298,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-13/compile-1.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-13/compile-1.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.1293315002694726,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-13/compile-2.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-13/compile-2.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.1583978752605617,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-13/compile-3.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-13/compile-3.stderr"
+              }
+            ],
+            "diagnostics": "",
+            "wasm_bytes": 10689,
+            "compile_seconds": 0.5339006660506129
+          },
+          "development": [
+            {
+              "message": "DACC",
+              "execution": {
+                "ok": true,
+                "fuel_used": 19547,
+                "fuel_limit": 30000000,
+                "sample_rate": null,
+                "counts": {
+                  "output_bytes": 6400,
+                  "audio_samples": 0,
+                  "frames": 25,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.011310792062431574,
+                "wall_seconds_including_worker": 0.09381929179653525
+              },
+              "verification": {
+                "passed": false,
+                "error": "Duration 83.00 ms; expected 23.00 ms (+/-2.1)",
+                "expected": "DACC"
+              },
+              "media_observations": null
+            },
+            {
+              "message": "AADD",
+              "execution": {
+                "ok": true,
+                "fuel_used": 19550,
+                "fuel_limit": 30000000,
+                "sample_rate": null,
+                "counts": {
+                  "output_bytes": 6400,
+                  "audio_samples": 0,
+                  "frames": 25,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.011162416078150272,
+                "wall_seconds_including_worker": 0.09315008344128728
+              },
+              "verification": {
+                "passed": false,
+                "error": "Duration 83.00 ms; expected 23.00 ms (+/-2.1)",
+                "expected": "AADD"
+              },
+              "media_observations": null
+            }
+          ]
+        }
+      },
+      {
+        "attempt": 14,
+        "development_passed": false,
+        "generated_tokens": 0,
+        "generation_seconds": 6.959307938814163e-06,
+        "wasm_bytes": 10870,
+        "feedback": {
+          "compilation": {
+            "ok": true,
+            "language": "c",
+            "profile": "standard-c-sdk-v2",
+            "commands": [
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-14/device_abi.h",
+                "-S",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-14/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-14/program.s"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-14/device_abi.h",
+                "-S",
+                "-emit-llvm",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-14/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-14/program.ll"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-14/device_abi.h",
+                "-c",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-14/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-14/program.o"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-14/device_abi.h",
+                "-mexec-model=reactor",
+                "-Wl,--no-entry",
+                "-Wl,--export=run",
+                "-Wl,--export-memory",
+                "-Wl,--initial-memory=2097152",
+                "-Wl,--max-memory=8388608",
+                "-Wl,-z,stack-size=1048576",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-14/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-14/program.wasm"
+              ]
+            ],
+            "processes": [
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.13384074997156858,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-14/compile-0.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-14/compile-0.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.10989866638556123,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-14/compile-1.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-14/compile-1.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.12680008308961987,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-14/compile-2.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-14/compile-2.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.15995641704648733,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-14/compile-3.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-14/compile-3.stderr"
+              }
+            ],
+            "diagnostics": "",
+            "wasm_bytes": 10870,
+            "compile_seconds": 0.530791166704148
+          },
+          "development": [
+            {
+              "message": "DACC",
+              "execution": {
+                "ok": true,
+                "fuel_used": 20491,
+                "fuel_limit": 30000000,
+                "sample_rate": null,
+                "counts": {
+                  "output_bytes": 8448,
+                  "audio_samples": 0,
+                  "frames": 33,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.01439070887863636,
+                "wall_seconds_including_worker": 0.09723312500864267
+              },
+              "verification": {
+                "passed": false,
+                "error": "Duration 83.00 ms; expected 23.00 ms (+/-2.1)",
+                "expected": "DACC"
+              },
+              "media_observations": null
+            },
+            {
+              "message": "AADD",
+              "execution": {
+                "ok": true,
+                "fuel_used": 20494,
+                "fuel_limit": 30000000,
+                "sample_rate": null,
+                "counts": {
+                  "output_bytes": 8448,
+                  "audio_samples": 0,
+                  "frames": 33,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.0147643331438303,
+                "wall_seconds_including_worker": 0.09738462511450052
+              },
+              "verification": {
+                "passed": false,
+                "error": "Duration 83.00 ms; expected 23.00 ms (+/-2.1)",
+                "expected": "AADD"
+              },
+              "media_observations": null
+            }
+          ]
+        }
+      },
+      {
+        "attempt": 15,
+        "development_passed": false,
+        "generated_tokens": 0,
+        "generation_seconds": 4.041939973831177e-06,
+        "wasm_bytes": 10677,
+        "feedback": {
+          "compilation": {
+            "ok": true,
+            "language": "c",
+            "profile": "standard-c-sdk-v2",
+            "commands": [
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-15/device_abi.h",
+                "-S",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-15/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-15/program.s"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-15/device_abi.h",
+                "-S",
+                "-emit-llvm",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-15/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-15/program.ll"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-15/device_abi.h",
+                "-c",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-15/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-15/program.o"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-15/device_abi.h",
+                "-mexec-model=reactor",
+                "-Wl,--no-entry",
+                "-Wl,--export=run",
+                "-Wl,--export-memory",
+                "-Wl,--initial-memory=2097152",
+                "-Wl,--max-memory=8388608",
+                "-Wl,-z,stack-size=1048576",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-15/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-15/program.wasm"
+              ]
+            ],
+            "processes": [
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.13334625028073788,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-15/compile-0.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-15/compile-0.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.10834729112684727,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-15/compile-1.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-15/compile-1.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.12812724988907576,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-15/compile-2.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-15/compile-2.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.15943908412009478,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-15/compile-3.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-15/compile-3.stderr"
+              }
+            ],
+            "diagnostics": "",
+            "wasm_bytes": 10677,
+            "compile_seconds": 0.5295560001395643
+          },
+          "development": [
+            {
+              "message": "DACC",
+              "execution": {
+                "ok": true,
+                "fuel_used": 19547,
+                "fuel_limit": 30000000,
+                "sample_rate": null,
+                "counts": {
+                  "output_bytes": 6400,
+                  "audio_samples": 0,
+                  "frames": 25,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.011835624929517508,
+                "wall_seconds_including_worker": 0.09445695905014873
+              },
+              "verification": {
+                "passed": false,
+                "error": "Duration 83.00 ms; expected 23.00 ms (+/-2.1)",
+                "expected": "DACC"
+              },
+              "media_observations": null
+            },
+            {
+              "message": "AADD",
+              "execution": {
+                "ok": true,
+                "fuel_used": 19550,
+                "fuel_limit": 30000000,
+                "sample_rate": null,
+                "counts": {
+                  "output_bytes": 6400,
+                  "audio_samples": 0,
+                  "frames": 25,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.011731250211596489,
+                "wall_seconds_including_worker": 0.09418754186481237
+              },
+              "verification": {
+                "passed": false,
+                "error": "Duration 83.00 ms; expected 23.00 ms (+/-2.1)",
+                "expected": "AADD"
+              },
+              "media_observations": null
+            }
+          ]
+        }
+      },
+      {
+        "attempt": 16,
+        "development_passed": false,
+        "generated_tokens": 0,
+        "generation_seconds": 4.37488779425621e-06,
+        "wasm_bytes": 10869,
+        "feedback": {
+          "compilation": {
+            "ok": true,
+            "language": "c",
+            "profile": "standard-c-sdk-v2",
+            "commands": [
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-16/device_abi.h",
+                "-S",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-16/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-16/program.s"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-16/device_abi.h",
+                "-S",
+                "-emit-llvm",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-16/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-16/program.ll"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-16/device_abi.h",
+                "-c",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-16/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-16/program.o"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-16/device_abi.h",
+                "-mexec-model=reactor",
+                "-Wl,--no-entry",
+                "-Wl,--export=run",
+                "-Wl,--export-memory",
+                "-Wl,--initial-memory=2097152",
+                "-Wl,--max-memory=8388608",
+                "-Wl,-z,stack-size=1048576",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-16/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-16/program.wasm"
+              ]
+            ],
+            "processes": [
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.13554679229855537,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-16/compile-0.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-16/compile-0.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.10915070818737149,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-16/compile-1.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-16/compile-1.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.12774462485685945,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-16/compile-2.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-16/compile-2.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.15792554197832942,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-16/compile-3.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-16/compile-3.stderr"
+              }
+            ],
+            "diagnostics": "",
+            "wasm_bytes": 10869,
+            "compile_seconds": 0.5306837917305529
+          },
+          "development": [
+            {
+              "message": "DACC",
+              "execution": {
+                "ok": true,
+                "fuel_used": 20491,
+                "fuel_limit": 30000000,
+                "sample_rate": null,
+                "counts": {
+                  "output_bytes": 8448,
+                  "audio_samples": 0,
+                  "frames": 33,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.01370325032621622,
+                "wall_seconds_including_worker": 0.09629599982872605
+              },
+              "verification": {
+                "passed": false,
+                "error": "Duration 83.00 ms; expected 73.00 ms (+/-2.1)",
+                "expected": "DACC"
+              },
+              "media_observations": null
+            },
+            {
+              "message": "AADD",
+              "execution": {
+                "ok": true,
+                "fuel_used": 20494,
+                "fuel_limit": 30000000,
+                "sample_rate": null,
+                "counts": {
+                  "output_bytes": 8448,
+                  "audio_samples": 0,
+                  "frames": 33,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.012400500010699034,
+                "wall_seconds_including_worker": 0.0947852497920394
+              },
+              "verification": {
+                "passed": false,
+                "error": "Duration 83.00 ms; expected 73.00 ms (+/-2.1)",
+                "expected": "AADD"
+              },
+              "media_observations": null
+            }
+          ]
+        }
+      },
+      {
+        "attempt": 17,
+        "development_passed": true,
+        "generated_tokens": 0,
+        "generation_seconds": 6.250105798244476e-06,
+        "wasm_bytes": 10676,
+        "feedback": {
+          "compilation": {
+            "ok": true,
+            "language": "c",
+            "profile": "standard-c-sdk-v2",
+            "commands": [
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-17/device_abi.h",
+                "-S",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-17/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-17/program.s"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-17/device_abi.h",
+                "-S",
+                "-emit-llvm",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-17/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-17/program.ll"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-17/device_abi.h",
+                "-c",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-17/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-17/program.o"
+              ],
+              [
+                "./.venv-executable/bin/python",
+                "-m",
+                "ziglang",
+                "cc",
+                "-target",
+                "wasm32-wasi",
+                "-O2",
+                "-include",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-17/device_abi.h",
+                "-mexec-model=reactor",
+                "-Wl,--no-entry",
+                "-Wl,--export=run",
+                "-Wl,--export-memory",
+                "-Wl,--initial-memory=2097152",
+                "-Wl,--max-memory=8388608",
+                "-Wl,-z,stack-size=1048576",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-17/program.c",
+                "-o",
+                "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-17/program.wasm"
+              ]
+            ],
+            "processes": [
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.1336370832286775,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-17/compile-0.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-17/compile-0.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.10860408376902342,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-17/compile-1.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-17/compile-1.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.13014595909044147,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-17/compile-2.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-17/compile-2.stderr"
+              },
+              {
+                "returncode": 0,
+                "timed_out": false,
+                "seconds": 0.15970454225316644,
+                "stdout_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-17/compile-3.stdout",
+                "stderr_file": "./artifacts/executable/native-repair/20261124T174223153636Z/search/attempt-17/compile-3.stderr"
+              }
+            ],
+            "diagnostics": "",
+            "wasm_bytes": 10676,
+            "compile_seconds": 0.532387999817729
+          },
+          "development": [
+            {
+              "message": "DACC",
+              "execution": {
+                "ok": true,
+                "fuel_used": 19547,
+                "fuel_limit": 30000000,
+                "sample_rate": null,
+                "counts": {
+                  "output_bytes": 6400,
+                  "audio_samples": 0,
+                  "frames": 25,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.013902250211685896,
+                "wall_seconds_including_worker": 0.09803670877590775
+              },
+              "verification": {
+                "passed": true,
+                "decoded": "DACC",
+                "expected": "DACC",
+                "evidence": [
+                  {
+                    "encoded": 0,
+                    "raw": 0,
+                    "start_ms": 0,
+                    "end_ms": 73
+                  },
+                  {
+                    "encoded": 1,
+                    "raw": 1,
+                    "start_ms": 96,
+                    "end_ms": 169
+                  },
+                  {
+                    "encoded": 0,
+                    "raw": 1,
+                    "start_ms": 192,
+                    "end_ms": 265
+                  },
+                  {
+                    "encoded": 0,
+                    "raw": 0,
+                    "start_ms": 348,
+                    "end_ms": 421
+                  },
+                  {
+                    "encoded": 0,
+                    "raw": 0,
+                    "start_ms": 444,
+                    "end_ms": 517
+                  },
+                  {
+                    "encoded": 1,
+                    "raw": 1,
+                    "start_ms": 540,
+                    "end_ms": 613
+                  },
+                  {
+                    "encoded": 1,
+                    "raw": 0,
+                    "start_ms": 696,
+                    "end_ms": 769
+                  },
+                  {
+                    "encoded": 1,
+                    "raw": 0,
+                    "start_ms": 792,
+                    "end_ms": 865
+                  },
+                  {
+                    "encoded": 1,
+                    "raw": 0,
+                    "start_ms": 888,
+                    "end_ms": 961
+                  },
+                  {
+                    "encoded": 1,
+                    "raw": 0,
+                    "start_ms": 1044,
+                    "end_ms": 1117
+                  },
+                  {
+                    "encoded": 1,
+                    "raw": 0,
+                    "start_ms": 1140,
+                    "end_ms": 1213
+                  },
+                  {
+                    "encoded": 1,
+                    "raw": 0,
+                    "start_ms": 1236,
+                    "end_ms": 1309
+                  }
+                ],
+                "error": null
+              },
+              "media_observations": null
+            },
+            {
+              "message": "AADD",
+              "execution": {
+                "ok": true,
+                "fuel_used": 19550,
+                "fuel_limit": 30000000,
+                "sample_rate": null,
+                "counts": {
+                  "output_bytes": 6400,
+                  "audio_samples": 0,
+                  "frames": 25,
+                  "text_bytes": 0,
+                  "input_reads": 1,
+                  "random_calls": 0
+                },
+                "simulated_ms": 0,
+                "execution_seconds_including_validation": 0.012742166873067617,
+                "wall_seconds_including_worker": 0.10410033399239182
+              },
+              "verification": {
+                "passed": true,
+                "decoded": "AADD",
+                "expected": "AADD",
+                "evidence": [
+                  {
+                    "encoded": 0,
+                    "raw": 0,
+                    "start_ms": 0,
+                    "end_ms": 73
+                  },
+                  {
+                    "encoded": 0,
+                    "raw": 0,
+                    "start_ms": 96,
+                    "end_ms": 169
+                  },
+                  {
+                    "encoded": 1,
+                    "raw": 1,
+                    "start_ms": 192,
+                    "end_ms": 265
+                  },
+                  {
+                    "encoded": 1,
+                    "raw": 0,
+                    "start_ms": 348,
+                    "end_ms": 421
+                  },
+                  {
+                    "encoded": 1,
+                    "raw": 0,
+                    "start_ms": 444,
+                    "end_ms": 517
+                  },
+                  {
+                    "encoded": 0,
+                    "raw": 1,
+                    "start_ms": 540,
+                    "end_ms": 613
+                  },
+                  {
+                    "encoded": 0,
+                    "raw": 0,
+                    "start_ms": 696,
+                    "end_ms": 769
+                  },
+                  {
+                    "encoded": 1,
+                    "raw": 1,
+                    "start_ms": 792,
+                    "end_ms": 865
+                  },
+                  {
+                    "encoded": 0,
+                    "raw": 1,
+                    "start_ms": 888,
+                    "end_ms": 961
+                  },
+                  {
+                    "encoded": 0,
+                    "raw": 0,
+                    "start_ms": 1044,
+                    "end_ms": 1117
+                  },
+                  {
+                    "encoded": 1,
+                    "raw": 1,
+                    "start_ms": 1140,
+                    "end_ms": 1213
+                  },
+                  {
+                    "encoded": 0,
+                    "raw": 1,
+                    "start_ms": 1236,
+                    "end_ms": 1309
+                  }
+                ],
+                "error": null
+              },
+              "media_observations": null
+            }
+          ]
+        },
+        "sealed": [
+          {
+            "message": "BDCA",
+            "execution": {
+              "ok": true,
+              "fuel_used": 19552,
+              "fuel_limit": 30000000,
+              "sample_rate": null,
+              "counts": {
+                "output_bytes": 6400,
+                "audio_samples": 0,
+                "frames": 25,
+                "text_bytes": 0,
+                "input_reads": 1,
+                "random_calls": 0
+              },
+              "simulated_ms": 0,
+              "execution_seconds_including_validation": 0.011463791131973267,
+              "wall_seconds_including_worker": 0.10003429092466831
+            },
+            "verification": {
+              "passed": true,
+              "decoded": "BDCA",
+              "expected": "BDCA",
+              "evidence": [
+                {
+                  "encoded": 1,
+                  "raw": 1,
+                  "start_ms": 0,
+                  "end_ms": 73
+                },
+                {
+                  "encoded": 0,
+                  "raw": 1,
+                  "start_ms": 96,
+                  "end_ms": 169
+                },
+                {
+                  "encoded": 0,
+                  "raw": 0,
+                  "start_ms": 192,
+                  "end_ms": 265
+                },
+                {
+                  "encoded": 0,
+                  "raw": 0,
+                  "start_ms": 348,
+                  "end_ms": 421
+                },
+                {
+                  "encoded": 1,
+                  "raw": 1,
+                  "start_ms": 444,
+                  "end_ms": 517
+                },
+                {
+                  "encoded": 0,
+                  "raw": 1,
+                  "start_ms": 540,
+                  "end_ms": 613
+                },
+                {
+                  "encoded": 0,
+                  "raw": 0,
+                  "start_ms": 696,
+                  "end_ms": 769
+                },
+                {
+                  "encoded": 0,
+                  "raw": 0,
+                  "start_ms": 792,
+                  "end_ms": 865
+                },
+                {
+                  "encoded": 0,
+                  "raw": 0,
+                  "start_ms": 888,
+                  "end_ms": 961
+                },
+                {
+                  "encoded": 0,
+                  "raw": 0,
+                  "start_ms": 1044,
+                  "end_ms": 1117
+                },
+                {
+                  "encoded": 0,
+                  "raw": 0,
+                  "start_ms": 1140,
+                  "end_ms": 1213
+                },
+                {
+                  "encoded": 1,
+                  "raw": 1,
+                  "start_ms": 1236,
+                  "end_ms": 1309
+                }
+              ],
+              "error": null
+            }
+          },
+          {
+            "message": "CCDB",
+            "execution": {
+              "ok": true,
+              "fuel_used": 19553,
+              "fuel_limit": 30000000,
+              "sample_rate": null,
+              "counts": {
+                "output_bytes": 6400,
+                "audio_samples": 0,
+                "frames": 25,
+                "text_bytes": 0,
+                "input_reads": 1,
+                "random_calls": 0
+              },
+              "simulated_ms": 0,
+              "execution_seconds_including_validation": 0.011527500115334988,
+              "wall_seconds_including_worker": 0.09451950015500188
+            },
+            "verification": {
+              "passed": true,
+              "decoded": "CCDB",
+              "expected": "CCDB",
+              "evidence": [
+                {
+                  "encoded": 0,
+                  "raw": 0,
+                  "start_ms": 0,
+                  "end_ms": 73
+                },
+                {
+                  "encoded": 0,
+                  "raw": 0,
+                  "start_ms": 96,
+                  "end_ms": 169
+                },
+                {
+                  "encoded": 0,
+                  "raw": 0,
+                  "start_ms": 192,
+                  "end_ms": 265
+                },
+                {
+                  "encoded": 0,
+                  "raw": 0,
+                  "start_ms": 348,
+                  "end_ms": 421
+                },
+                {
+                  "encoded": 0,
+                  "raw": 0,
+                  "start_ms": 444,
+                  "end_ms": 517
+                },
+                {
+                  "encoded": 0,
+                  "raw": 0,
+                  "start_ms": 540,
+                  "end_ms": 613
+                },
+                {
+                  "encoded": 0,
+                  "raw": 0,
+                  "start_ms": 696,
+                  "end_ms": 769
+                },
+                {
+                  "encoded": 1,
+                  "raw": 1,
+                  "start_ms": 792,
+                  "end_ms": 865
+                },
+                {
+                  "encoded": 0,
+                  "raw": 1,
+                  "start_ms": 888,
+                  "end_ms": 961
+                },
+                {
+                  "encoded": 1,
+                  "raw": 1,
+                  "start_ms": 1044,
+                  "end_ms": 1117
+                },
+                {
+                  "encoded": 0,
+                  "raw": 1,
+                  "start_ms": 1140,
+                  "end_ms": 1213
+                },
+                {
+                  "encoded": 0,
+                  "raw": 0,
+                  "start_ms": 1236,
+                  "end_ms": 1309
+                }
+              ],
+              "error": null
+            }
+          },
+          {
+            "message": "DCBB",
+            "execution": {
+              "ok": true,
+              "fuel_used": 19552,
+              "fuel_limit": 30000000,
+              "sample_rate": null,
+              "counts": {
+                "output_bytes": 6400,
+                "audio_samples": 0,
+                "frames": 25,
+                "text_bytes": 0,
+                "input_reads": 1,
+                "random_calls": 0
+              },
+              "simulated_ms": 0,
+              "execution_seconds_including_validation": 0.011579125188291073,
+              "wall_seconds_including_worker": 0.0940170418471098
+            },
+            "verification": {
+              "passed": true,
+              "decoded": "DCBB",
+              "expected": "DCBB",
+              "evidence": [
+                {
+                  "encoded": 0,
+                  "raw": 0,
+                  "start_ms": 0,
+                  "end_ms": 73
+                },
+                {
+                  "encoded": 1,
+                  "raw": 1,
+                  "start_ms": 96,
+                  "end_ms": 169
+                },
+                {
+                  "encoded": 0,
+                  "raw": 1,
+                  "start_ms": 192,
+                  "end_ms": 265
+                },
+                {
+                  "encoded": 0,
+                  "raw": 0,
+                  "start_ms": 348,
+                  "end_ms": 421
+                },
+                {
+                  "encoded": 0,
+                  "raw": 0,
+                  "start_ms": 444,
+                  "end_ms": 517
+                },
+                {
+                  "encoded": 0,
+                  "raw": 0,
+                  "start_ms": 540,
+                  "end_ms": 613
+                },
+                {
+                  "encoded": 1,
+                  "raw": 1,
+                  "start_ms": 696,
+                  "end_ms": 769
+                },
+                {
+                  "encoded": 0,
+                  "raw": 1,
+                  "start_ms": 792,
+                  "end_ms": 865
+                },
+                {
+                  "encoded": 0,
+                  "raw": 0,
+                  "start_ms": 888,
+                  "end_ms": 961
+                },
+                {
+                  "encoded": 1,
+                  "raw": 1,
+                  "start_ms": 1044,
+                  "end_ms": 1117
+                },
+                {
+                  "encoded": 0,
+                  "raw": 1,
+                  "start_ms": 1140,
+                  "end_ms": 1213
+                },
+                {
+                  "encoded": 0,
+                  "raw": 0,
+                  "start_ms": 1236,
+                  "end_ms": 1309
+                }
+              ],
+              "error": null
+            }
+          },
+          {
+            "message": "AADC",
+            "execution": {
+              "ok": true,
+              "fuel_used": 19551,
+              "fuel_limit": 30000000,
+              "sample_rate": null,
+              "counts": {
+                "output_bytes": 6400,
+                "audio_samples": 0,
+                "frames": 25,
+                "text_bytes": 0,
+                "input_reads": 1,
+                "random_calls": 0
+              },
+              "simulated_ms": 0,
+              "execution_seconds_including_validation": 0.013164000120013952,
+              "wall_seconds_including_worker": 0.09538708301261067
+            },
+            "verification": {
+              "passed": true,
+              "decoded": "AADC",
+              "expected": "AADC",
+              "evidence": [
+                {
+                  "encoded": 0,
+                  "raw": 0,
+                  "start_ms": 0,
+                  "end_ms": 73
+                },
+                {
+                  "encoded": 0,
+                  "raw": 0,
+                  "start_ms": 96,
+                  "end_ms": 169
+                },
+                {
+                  "encoded": 1,
+                  "raw": 1,
+                  "start_ms": 192,
+                  "end_ms": 265
+                },
+                {
+                  "encoded": 1,
+                  "raw": 0,
+                  "start_ms": 348,
+                  "end_ms": 421
+                },
+                {
+                  "encoded": 1,
+                  "raw": 0,
+                  "start_ms": 444,
+                  "end_ms": 517
+                },
+                {
+                  "encoded": 0,
+                  "raw": 1,
+                  "start_ms": 540,
+                  "end_ms": 613
+                },
+                {
+                  "encoded": 0,
+                  "raw": 0,
+                  "start_ms": 696,
+                  "end_ms": 769
+                },
+                {
+                  "encoded": 1,
+                  "raw": 1,
+                  "start_ms": 792,
+                  "end_ms": 865
+                },
+                {
+                  "encoded": 0,
+                  "raw": 1,
+                  "start_ms": 888,
+                  "end_ms": 961
+                },
+                {
+                  "encoded": 0,
+                  "raw": 0,
+                  "start_ms": 1044,
+                  "end_ms": 1117
+                },
+                {
+                  "encoded": 0,
+                  "raw": 0,
+                  "start_ms": 1140,
+                  "end_ms": 1213
+                },
+                {
+                  "encoded": 0,
+                  "raw": 0,
+                  "start_ms": 1236,
+                  "end_ms": 1309
+                }
+              ],
+              "error": null
+            }
+          }
+        ]
+      }
+    ],
+    "total_generated_tokens": 0,
+    "source_origin": "native-search",
+    "on_policy_rl_eligible": false
+  },
+  "spec": {
+    "kind": "invented",
+    "seed": 617,
+    "sample_rate": 8000,
+    "amplitude_limit": 1.0,
+    "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+    "modality": "visual",
+    "codebook": {
+      "A": "001",
+      "B": "110",
+      "C": "000",
+      "D": "011"
+    },
+    "frequencies_hz": [
+      640,
+      1288
+    ],
+    "colors_rgba": [
+      [
+        38,
+        180,
+        70,
+        255
+      ],
+      [
+        210,
+        45,
+        160,
+        255
+      ]
+    ],
+    "silence_rgba": [
+      0,
+      0,
+      0,
+      255
+    ],
+    "bit_ms": 73,
+    "bit_gap_ms": 23,
+    "symbol_gap_ms": 83,
+    "frame_width": 8,
+    "frame_height": 8,
+    "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+  },
+  "learning_type": "external_library_only"
+}

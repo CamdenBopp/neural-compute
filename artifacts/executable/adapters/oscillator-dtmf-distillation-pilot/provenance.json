@@ -1,0 +1,148 @@
+{
+  "command": [
+    "./.venv-executable/bin/python",
+    "-m",
+    "mlx_lm",
+    "lora",
+    "--model",
+    "./artifacts/executable/model-cache/models--mlx-community--Qwen3-4B-Instruct-2507-4bit/snapshots/50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+    "--train",
+    "--data",
+    "./artifacts/executable/datasets/oscillator-dtmf-distillation-pilot",
+    "--adapter-path",
+    "./artifacts/executable/adapters/oscillator-dtmf-distillation-pilot",
+    "--fine-tune-type",
+    "lora",
+    "--num-layers",
+    "2",
+    "--batch-size",
+    "1",
+    "--iters",
+    "40",
+    "--learning-rate",
+    "0.00001",
+    "--max-seq-length",
+    "4096",
+    "--grad-checkpoint",
+    "--mask-prompt",
+    "--steps-per-report",
+    "5",
+    "--steps-per-eval",
+    "20",
+    "--val-batches",
+    "1",
+    "--save-every",
+    "20",
+    "--seed",
+    "101"
+  ],
+  "model": {
+    "id": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+    "revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+    "path": "./artifacts/executable/model-cache/models--mlx-community--Qwen3-4B-Instruct-2507-4bit/snapshots/50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+    "license": "Apache-2.0",
+    "upstream": "Qwen/Qwen3-4B-Instruct-2507",
+    "upstream_license_sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+    "quantized_card_sha256": "7b17ce562d7ea121c86d2ffdf660eed3726ac5b52cacfa9f1de11a65969f5657"
+  },
+  "dataset": {
+    "distill_library": true,
+    "source_replays": [
+      {
+        "split": "train",
+        "task_seed": 22,
+        "kind": "oscillator",
+        "modality": "audio",
+        "source": "./artifacts/executable/auxiliary/20261124T125757155935Z/22-oscillator/attempt-2",
+        "target_type": "unchanged_source_replayed_under_sdk_v2",
+        "replay_validation": "./artifacts/executable/sdk-v2-replays/22-oscillator/replay.json",
+        "prompt_relabel": "SDK-v2 automatic declaration prelude",
+        "on_policy_rl_eligible": false
+      },
+      {
+        "split": "valid",
+        "task_seed": 33,
+        "kind": "oscillator",
+        "modality": "audio",
+        "source": "./artifacts/executable/auxiliary/20261124T125757155935Z/33-oscillator/attempt-2",
+        "target_type": "unchanged_source_replayed_under_sdk_v2",
+        "replay_validation": "./artifacts/executable/sdk-v2-replays/33-oscillator/replay.json",
+        "prompt_relabel": "SDK-v2 automatic declaration prelude",
+        "on_policy_rl_eligible": false
+      }
+    ],
+    "train": 4,
+    "valid": 1,
+    "trajectories": 11,
+    "kind_filter": null,
+    "modality_filter": null,
+    "include_repairs": true,
+    "validation_seeds": [
+      33
+    ],
+    "inventory": [
+      {
+        "split": "train",
+        "task_seed": 11,
+        "kind": "oscillator",
+        "modality": "audio",
+        "source": "./artifacts/executable/auxiliary/20261124T125536422732Z/11-oscillator/attempt-1",
+        "target_type": "direct_synthesis"
+      },
+      {
+        "split": "train",
+        "task_seed": 11,
+        "kind": "oscillator",
+        "modality": "audio",
+        "source": "./artifacts/executable/auxiliary/20261124T125536422732Z/11-oscillator/attempt-1",
+        "target_type": "repair_last_turn_only"
+      },
+      {
+        "split": "train",
+        "task_seed": 11,
+        "kind": "dtmf",
+        "modality": "audio",
+        "source": "./artifacts/executable/runs/20261124T130912427403Z/11-dtmf/attempt-2",
+        "target_type": "library_distillation_without_reference"
+      },
+      {
+        "split": "train",
+        "task_seed": 22,
+        "kind": "oscillator",
+        "modality": "audio",
+        "source": "./artifacts/executable/auxiliary/20261124T125757155935Z/22-oscillator/attempt-2",
+        "target_type": "unchanged_source_replayed_under_sdk_v2",
+        "replay_validation": "./artifacts/executable/sdk-v2-replays/22-oscillator/replay.json",
+        "prompt_relabel": "SDK-v2 automatic declaration prelude",
+        "on_policy_rl_eligible": false
+      },
+      {
+        "split": "valid",
+        "task_seed": 33,
+        "kind": "oscillator",
+        "modality": "audio",
+        "source": "./artifacts/executable/auxiliary/20261124T125757155935Z/33-oscillator/attempt-2",
+        "target_type": "unchanged_source_replayed_under_sdk_v2",
+        "replay_validation": "./artifacts/executable/sdk-v2-replays/33-oscillator/replay.json",
+        "prompt_relabel": "SDK-v2 automatic declaration prelude",
+        "on_policy_rl_eligible": false
+      }
+    ],
+    "policy": "Whole task-seed split; no sealed messages/decoder outputs in SFT. Failed programs are RL history, not positive SFT targets."
+  },
+  "token_lengths": {
+    "train": {
+      "examples": 4,
+      "total_tokens": 4876,
+      "target_tokens": 2466,
+      "max_context": 1930
+    },
+    "valid": {
+      "examples": 1,
+      "total_tokens": 767,
+      "target_tokens": 486,
+      "max_context": 767
+    }
+  },
+  "interpretation": "Pipeline adaptation test. Lower validation loss alone is not evidence of computational internalization."
+}

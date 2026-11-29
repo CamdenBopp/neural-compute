@@ -1,0 +1,297 @@
+[
+  {
+    "seed": 112000,
+    "passed": true,
+    "symbols": {
+      "A": {
+        "expected": "0100",
+        "actual": "0100",
+        "changed_gap_indices": []
+      },
+      "B": {
+        "expected": "1101",
+        "actual": "1101",
+        "changed_gap_indices": []
+      },
+      "C": {
+        "expected": "0011",
+        "actual": "0011",
+        "changed_gap_indices": []
+      },
+      "D": {
+        "expected": "0111",
+        "actual": "0111",
+        "changed_gap_indices": []
+      }
+    },
+    "applied": false
+  },
+  {
+    "seed": 112001,
+    "passed": false,
+    "symbols": {
+      "A": {
+        "expected": "1011",
+        "actual": "1011",
+        "changed_gap_indices": [
+          3
+        ]
+      },
+      "B": {
+        "expected": "0001",
+        "actual": "0001",
+        "changed_gap_indices": [
+          3
+        ]
+      },
+      "C": {
+        "expected": "0111",
+        "actual": "0111",
+        "changed_gap_indices": [
+          3
+        ]
+      },
+      "D": {
+        "expected": "1001",
+        "actual": "1001",
+        "changed_gap_indices": [
+          3
+        ]
+      }
+    },
+    "applied": true,
+    "compiled": true,
+    "checks": [
+      false,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  {
+    "seed": 112015,
+    "passed": true,
+    "symbols": {
+      "A": {
+        "expected": "1010",
+        "actual": "1010",
+        "changed_gap_indices": []
+      },
+      "B": {
+        "expected": "1101",
+        "actual": "1101",
+        "changed_gap_indices": []
+      },
+      "C": {
+        "expected": "0011",
+        "actual": "0011",
+        "changed_gap_indices": []
+      },
+      "D": {
+        "expected": "1111",
+        "actual": "1111",
+        "changed_gap_indices": []
+      }
+    },
+    "applied": false
+  },
+  {
+    "seed": 112016,
+    "passed": false,
+    "symbols": {
+      "A": {
+        "expected": "0110",
+        "actual": "0110",
+        "changed_gap_indices": [
+          2
+        ]
+      },
+      "B": {
+        "expected": "1111",
+        "actual": "1111",
+        "changed_gap_indices": []
+      },
+      "C": {
+        "expected": "0010",
+        "actual": "0010",
+        "changed_gap_indices": []
+      },
+      "D": {
+        "expected": "0100",
+        "actual": "0100",
+        "changed_gap_indices": []
+      }
+    },
+    "applied": true,
+    "compiled": true,
+    "checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "seed": 113000,
+    "passed": false,
+    "symbols": {
+      "A": {
+        "expected": "10000",
+        "actual": "1000",
+        "changed_gap_indices": [
+          3
+        ]
+      },
+      "B": {
+        "expected": "101",
+        "actual": "101",
+        "changed_gap_indices": []
+      },
+      "C": {
+        "expected": "011",
+        "actual": "011",
+        "changed_gap_indices": []
+      },
+      "D": {
+        "expected": "1110",
+        "actual": "1110",
+        "changed_gap_indices": []
+      }
+    },
+    "applied": true,
+    "compiled": true,
+    "checks": [
+      false,
+      false,
+      false,
+      true,
+      false,
+      false
+    ]
+  },
+  {
+    "seed": 113001,
+    "passed": false,
+    "symbols": {
+      "A": {
+        "expected": "111",
+        "actual": "111",
+        "changed_gap_indices": [
+          2
+        ]
+      },
+      "B": {
+        "expected": "101",
+        "actual": "101",
+        "changed_gap_indices": [
+          2
+        ]
+      },
+      "C": {
+        "expected": "1100",
+        "actual": "1100",
+        "changed_gap_indices": [
+          3
+        ]
+      },
+      "D": {
+        "expected": "01111",
+        "actual": "01111",
+        "changed_gap_indices": [
+          4,
+          0
+        ]
+      }
+    },
+    "applied": true,
+    "compiled": true,
+    "checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "seed": 113003,
+    "passed": false,
+    "symbols": {
+      "A": {
+        "expected": "11111",
+        "actual": "11111",
+        "changed_gap_indices": [
+          4
+        ]
+      },
+      "B": {
+        "expected": "100",
+        "actual": "100",
+        "changed_gap_indices": []
+      },
+      "C": {
+        "expected": "010",
+        "actual": "010",
+        "changed_gap_indices": []
+      },
+      "D": {
+        "expected": "0110",
+        "actual": "0110",
+        "changed_gap_indices": []
+      }
+    },
+    "applied": true,
+    "compiled": true,
+    "checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  },
+  {
+    "seed": 113004,
+    "passed": false,
+    "symbols": {
+      "A": {
+        "expected": "000",
+        "actual": "000",
+        "changed_gap_indices": [
+          2
+        ]
+      },
+      "B": {
+        "expected": "0111",
+        "actual": "0111",
+        "changed_gap_indices": []
+      },
+      "C": {
+        "expected": "00111",
+        "actual": "00111",
+        "changed_gap_indices": []
+      },
+      "D": {
+        "expected": "111",
+        "actual": "111",
+        "changed_gap_indices": []
+      }
+    },
+    "applied": true,
+    "compiled": true,
+    "checks": [
+      true,
+      true,
+      true,
+      true,
+      true,
+      true
+    ]
+  }
+]

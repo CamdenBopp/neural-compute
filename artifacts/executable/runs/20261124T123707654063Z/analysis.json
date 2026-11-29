@@ -1,0 +1,261 @@
+{
+  "run": "artifacts/executable/runs/20261124T123707654063Z",
+  "trials": [
+    {
+      "task": "11-dtmf",
+      "seed": 11,
+      "kind": "dtmf",
+      "modality": "audio",
+      "evaluation_profile": "short",
+      "post_trial_stress_audits": [],
+      "initialization": "fresh",
+      "parent_trial": null,
+      "proposal_format": "program",
+      "feedback_detail": "none",
+      "generation_seed": 11,
+      "components": [],
+      "success": false,
+      "pass_at_one": false,
+      "attempts": 3,
+      "attempt_outcomes": [
+        {
+          "attempt": 0,
+          "stage": "development_verification_failure",
+          "hit_token_cap": false,
+          "finish_reason": null,
+          "generated_tokens": 684
+        },
+        {
+          "attempt": 1,
+          "stage": "development_verification_failure",
+          "hit_token_cap": false,
+          "finish_reason": null,
+          "generated_tokens": 768
+        },
+        {
+          "attempt": 2,
+          "stage": "development_verification_failure",
+          "hit_token_cap": false,
+          "finish_reason": null,
+          "generated_tokens": 768
+        }
+      ],
+      "truncated_candidates": 0,
+      "prompt_tokens": 3975,
+      "generated_tokens": 2220,
+      "generation_seconds": 64.22862870898098,
+      "peak_mlx_bytes": 4863714452,
+      "fuel_all_executions": 3769230,
+      "worker_seconds_all_executions": 0.5860589989461005,
+      "compile_seconds_where_recorded": 1.7579794996418059,
+      "sources": [
+        {
+          "bytes": 2112,
+          "sha256": "9f0d80f24a1a7e4b1c86368aa5401fdfb60a5e446b61dcc0f9975831b67976e9"
+        },
+        {
+          "bytes": 2112,
+          "sha256": "9f0d80f24a1a7e4b1c86368aa5401fdfb60a5e446b61dcc0f9975831b67976e9"
+        },
+        {
+          "bytes": 2112,
+          "sha256": "9f0d80f24a1a7e4b1c86368aa5401fdfb60a5e446b61dcc0f9975831b67976e9"
+        }
+      ],
+      "wasm_bytes_final": 26281
+    },
+    {
+      "task": "11-invented-audio",
+      "seed": 11,
+      "kind": "invented",
+      "modality": "audio",
+      "evaluation_profile": "short",
+      "post_trial_stress_audits": [],
+      "initialization": "fresh",
+      "parent_trial": null,
+      "proposal_format": "program",
+      "feedback_detail": "none",
+      "generation_seed": 11,
+      "components": [],
+      "success": false,
+      "pass_at_one": false,
+      "attempts": 3,
+      "attempt_outcomes": [
+        {
+          "attempt": 0,
+          "stage": "development_verification_failure",
+          "hit_token_cap": false,
+          "finish_reason": null,
+          "generated_tokens": 453
+        },
+        {
+          "attempt": 1,
+          "stage": "development_verification_failure",
+          "hit_token_cap": false,
+          "finish_reason": null,
+          "generated_tokens": 627
+        },
+        {
+          "attempt": 2,
+          "stage": "development_verification_failure",
+          "hit_token_cap": false,
+          "finish_reason": null,
+          "generated_tokens": 662
+        }
+      ],
+      "truncated_candidates": 0,
+      "prompt_tokens": 3505,
+      "generated_tokens": 1742,
+      "generation_seconds": 50.888143417425454,
+      "peak_mlx_bytes": 4945503380,
+      "fuel_all_executions": 2754582,
+      "worker_seconds_all_executions": 0.5987709993496537,
+      "compile_seconds_where_recorded": 1.4424039176665246,
+      "sources": [
+        {
+          "bytes": 1403,
+          "sha256": "0dc65af95b4e50521f1ce2d86c9bbc67937cfc08f2ed66aa8a173a0681cc4620"
+        },
+        {
+          "bytes": 1571,
+          "sha256": "7bc9ed18549fe21921986bc6a2259fc2e6c5b6340c2ead9c26550109d4904b7e"
+        },
+        {
+          "bytes": 1645,
+          "sha256": "fb4e4e7de9ea191e34d5a8b953621e5dfbfb46e71b46a7722d57c0bc8a36862c"
+        }
+      ],
+      "wasm_bytes_final": 27491
+    },
+    {
+      "task": "11-invented-visual",
+      "seed": 11,
+      "kind": "invented",
+      "modality": "visual",
+      "evaluation_profile": "short",
+      "post_trial_stress_audits": [],
+      "initialization": "fresh",
+      "parent_trial": null,
+      "proposal_format": "program",
+      "feedback_detail": "none",
+      "generation_seed": 11,
+      "components": [],
+      "success": false,
+      "pass_at_one": false,
+      "attempts": 3,
+      "attempt_outcomes": [
+        {
+          "attempt": 0,
+          "stage": "compilation_failure",
+          "hit_token_cap": false,
+          "finish_reason": null,
+          "generated_tokens": 677
+        },
+        {
+          "attempt": 1,
+          "stage": "compilation_failure",
+          "hit_token_cap": false,
+          "finish_reason": null,
+          "generated_tokens": 789
+        },
+        {
+          "attempt": 2,
+          "stage": "compilation_failure",
+          "hit_token_cap": false,
+          "finish_reason": null,
+          "generated_tokens": 850
+        }
+      ],
+      "truncated_candidates": 0,
+      "prompt_tokens": 8051,
+      "generated_tokens": 2316,
+      "generation_seconds": 79.24468916654587,
+      "peak_mlx_bytes": 5068221588,
+      "fuel_all_executions": 0,
+      "worker_seconds_all_executions": 0.0,
+      "compile_seconds_where_recorded": 0.7810190003365278,
+      "sources": [
+        {
+          "bytes": 2392,
+          "sha256": "ad273f0d45d7882a1b309836626247f3431b46fc16d0a4cb0c984598bd5c66a7"
+        },
+        {
+          "bytes": 2527,
+          "sha256": "d82cf162b94257d8063115b0d48f22a42b26fd899c1b46e23d89796fcc23cdfc"
+        },
+        {
+          "bytes": 2660,
+          "sha256": "8d9e06982f31b79400bfb25ff2c0b2590193a3d215dea446c3c7fc782665bcef"
+        }
+      ],
+      "wasm_bytes_final": null
+    },
+    {
+      "task": "11-morse",
+      "seed": 11,
+      "kind": "morse",
+      "modality": "audio",
+      "evaluation_profile": "short",
+      "post_trial_stress_audits": [],
+      "initialization": "fresh",
+      "parent_trial": null,
+      "proposal_format": "program",
+      "feedback_detail": "none",
+      "generation_seed": 11,
+      "components": [],
+      "success": false,
+      "pass_at_one": false,
+      "attempts": 3,
+      "attempt_outcomes": [
+        {
+          "attempt": 0,
+          "stage": "runtime_failure",
+          "hit_token_cap": false,
+          "finish_reason": null,
+          "generated_tokens": 923
+        },
+        {
+          "attempt": 1,
+          "stage": "development_verification_failure",
+          "hit_token_cap": false,
+          "finish_reason": null,
+          "generated_tokens": 1108
+        },
+        {
+          "attempt": 2,
+          "stage": "development_verification_failure",
+          "hit_token_cap": false,
+          "finish_reason": null,
+          "generated_tokens": 1097
+        }
+      ],
+      "truncated_candidates": 0,
+      "prompt_tokens": 5847,
+      "generated_tokens": 3128,
+      "generation_seconds": 91.41828979179263,
+      "peak_mlx_bytes": 4945503380,
+      "fuel_all_executions": 77935813,
+      "worker_seconds_all_executions": 0.5970800002105534,
+      "compile_seconds_where_recorded": 1.1504328749142587,
+      "sources": [
+        {
+          "bytes": 3332,
+          "sha256": "b41fd4e588c94ee72d07ae1327360b33b761b8cdb8746eb25e8a37c8b7b912f6"
+        },
+        {
+          "bytes": 3332,
+          "sha256": "42054fdf90dc30d85425e0b2033be9963195a2f13ad9f539b69e100753bc230b"
+        },
+        {
+          "bytes": 3469,
+          "sha256": "48f4ed716bbfa54e846a0eab181857c7d49f3fb710d20d0ca7acbf2c203286dc"
+        }
+      ],
+      "wasm_bytes_final": 51256
+    }
+  ],
+  "completed_trials": 4,
+  "pass_at_one": 0.0,
+  "repair_or_first_success": 0.0,
+  "caution": "Exploratory per-condition counts. No transfer/internalization claim from this aggregate. Historical freestanding compiler timing was not recorded."
+}

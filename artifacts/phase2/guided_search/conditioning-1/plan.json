@@ -1,0 +1,181 @@
+{
+  "registered_utc": "2026-11-29T05:53:43.706672+00:00",
+  "actors": [
+    {
+      "id": "recurrent-101",
+      "method": "neural",
+      "seed": 101,
+      "trained": true,
+      "recurrent": true,
+      "checkpoint": "artifacts/phase2/adaptive_controller/20261124T115617491791Z/free-seed-101-recurrent.safetensors",
+      "checkpoint_sha256": "70c64c08a1594f2d51e7b8b22f9ae44fe55be2fcf18dde824dbf690d40aecdae",
+      "correct_goal_directory": "artifacts/phase2/guided_search/frozen-1/recurrent-101"
+    },
+    {
+      "id": "state_only-101",
+      "method": "neural",
+      "seed": 101,
+      "trained": true,
+      "recurrent": false,
+      "checkpoint": "artifacts/phase2/adaptive_controller/20261124T115617491791Z/free-seed-101-state_only.safetensors",
+      "checkpoint_sha256": "24655109a895e75c97f2e57c07b6988f89be09cbb71c3f409520fc641cc9083b",
+      "correct_goal_directory": "artifacts/phase2/guided_search/frozen-1/state_only-101"
+    },
+    {
+      "id": "random_recurrent-101",
+      "method": "neural",
+      "seed": 101,
+      "trained": false,
+      "recurrent": true,
+      "checkpoint": "artifacts/phase2/guided_search/attribution-1/random_recurrent-101/initial.safetensors",
+      "checkpoint_sha256": "da99b4204748c81aa12ebb0ccd2f4e0b0a0792c268f96538b9ee976c1e76c557",
+      "correct_goal_directory": "artifacts/phase2/guided_search/attribution-1/random_recurrent-101"
+    },
+    {
+      "id": "random_state_only-101",
+      "method": "neural",
+      "seed": 101,
+      "trained": false,
+      "recurrent": false,
+      "checkpoint": "artifacts/phase2/guided_search/attribution-1/random_state_only-101/initial.safetensors",
+      "checkpoint_sha256": "265654088d94d53fcef3f4603d3685c31fd2b35591e5081713ee71909108d303",
+      "correct_goal_directory": "artifacts/phase2/guided_search/attribution-1/random_state_only-101"
+    },
+    {
+      "id": "recurrent-202",
+      "method": "neural",
+      "seed": 202,
+      "trained": true,
+      "recurrent": true,
+      "checkpoint": "artifacts/phase2/adaptive_controller/20261124T115617491791Z/free-seed-202-recurrent.safetensors",
+      "checkpoint_sha256": "aa73dbb9b4c2553b92fd3387b8e64d50553854db3207bccbfbded121ee0d916c",
+      "correct_goal_directory": "artifacts/phase2/guided_search/frozen-1/recurrent-202"
+    },
+    {
+      "id": "state_only-202",
+      "method": "neural",
+      "seed": 202,
+      "trained": true,
+      "recurrent": false,
+      "checkpoint": "artifacts/phase2/adaptive_controller/20261124T115617491791Z/free-seed-202-state_only.safetensors",
+      "checkpoint_sha256": "e08664cad02750f8985dac73954ff605c35b97c8f77cf3fc6631919a1a35cd41",
+      "correct_goal_directory": "artifacts/phase2/guided_search/frozen-1/state_only-202"
+    },
+    {
+      "id": "random_recurrent-202",
+      "method": "neural",
+      "seed": 202,
+      "trained": false,
+      "recurrent": true,
+      "checkpoint": "artifacts/phase2/guided_search/attribution-1/random_recurrent-202/initial.safetensors",
+      "checkpoint_sha256": "f9c2956690bea6d5872435a0c93ff213361fb4470e41f97d7af1fc9abfc5787c",
+      "correct_goal_directory": "artifacts/phase2/guided_search/attribution-1/random_recurrent-202"
+    },
+    {
+      "id": "random_state_only-202",
+      "method": "neural",
+      "seed": 202,
+      "trained": false,
+      "recurrent": false,
+      "checkpoint": "artifacts/phase2/guided_search/attribution-1/random_state_only-202/initial.safetensors",
+      "checkpoint_sha256": "10d22339dd30c23ef1763523c9246bce4989579b7458829cf270e0f890483b0d",
+      "correct_goal_directory": "artifacts/phase2/guided_search/attribution-1/random_state_only-202"
+    },
+    {
+      "id": "recurrent-303",
+      "method": "neural",
+      "seed": 303,
+      "trained": true,
+      "recurrent": true,
+      "checkpoint": "artifacts/phase2/adaptive_controller/20261124T115617491791Z/free-seed-303-recurrent.safetensors",
+      "checkpoint_sha256": "a805b86474953514d4583e9bb9465d31348d76bd9a6f13edd181f21a32f6c4c2",
+      "correct_goal_directory": "artifacts/phase2/guided_search/frozen-1/recurrent-303"
+    },
+    {
+      "id": "state_only-303",
+      "method": "neural",
+      "seed": 303,
+      "trained": true,
+      "recurrent": false,
+      "checkpoint": "artifacts/phase2/adaptive_controller/20261124T115617491791Z/free-seed-303-state_only.safetensors",
+      "checkpoint_sha256": "1f6ec99a320b4001bab0e122070ab09ca94d3ea1e3887ddf5a5fceb4488dfd2f",
+      "correct_goal_directory": "artifacts/phase2/guided_search/frozen-1/state_only-303"
+    },
+    {
+      "id": "random_recurrent-303",
+      "method": "neural",
+      "seed": 303,
+      "trained": false,
+      "recurrent": true,
+      "checkpoint": "artifacts/phase2/guided_search/attribution-1/random_recurrent-303/initial.safetensors",
+      "checkpoint_sha256": "0667b9933a78b0a74e4a220aa1e00c83a734cb3ff175cc35cea59aa34427e957",
+      "correct_goal_directory": "artifacts/phase2/guided_search/attribution-1/random_recurrent-303"
+    },
+    {
+      "id": "random_state_only-303",
+      "method": "neural",
+      "seed": 303,
+      "trained": false,
+      "recurrent": false,
+      "checkpoint": "artifacts/phase2/guided_search/attribution-1/random_state_only-303/initial.safetensors",
+      "checkpoint_sha256": "4463efd747cb0bbe654050ca371ce148b730ec8a0fe1e70f2512a27b750bc28a",
+      "correct_goal_directory": "artifacts/phase2/guided_search/attribution-1/random_state_only-303"
+    }
+  ],
+  "budgets": [
+    64,
+    256
+  ],
+  "max_operations": 3,
+  "support_max_tolerance": 1e-07,
+  "query_max_tolerance": 1e-05,
+  "families": {
+    "iid": 110,
+    "combinations": 58,
+    "balanced": 14,
+    "long_4": 16,
+    "long_6": 16
+  },
+  "coordinate_seed_rule": [
+    29001,
+    "original_training_seed",
+    "family_index",
+    "task_index"
+  ],
+  "source_sha256": {
+    "phase2/test_prior_controls.py": "2e0dd8e7f0afbbcf9035d635ee5495676e1bff88bf2186624f1086662da93108",
+    "phase2/test_rollout_state_audit.py": "c97e14fe3895854656d46fad1b7751a460d2b4eed356c1decbdcf6f9435c74b7",
+    "phase2/goal_conditioning.py": "1f5334930d758399791cabc7d828fb26d95d6dd1006488931dbf15f2143f178f",
+    "phase2/benchmark.py": "dccbd5b12e571bafdf2356a33f1136555ca63510e99189d0a66ad9845afb2ed7",
+    "phase2/control_training.py": "3eb14fd8712935d9b6157fc891be4be50f479240315ba56015a322e10b3bf5c6",
+    "phase2/core_experiment.py": "990e0c0be8db3f40e860995ce6068995dae4b63d37ffe4991293e9fe0cef1e17",
+    "phase2/rollout_state_audit.py": "4cc422f0ddf7cb9112ca7211423275803bb97ad9866b2d827c179915b0df96f4",
+    "phase2/test_search_experiment.py": "f5d73e08d69ceacb0b96b88835b9171c01c7a50174aa0b9cf0c4c953bb02f8ef",
+    "phase2/test_core.py": "77a3fd5ae04157f43575c1bde50e0f3ddea5d218322b40a8604f4c0a38ce027f",
+    "phase2/test_guided_search.py": "f39e6def78f13802bfee4da6f99fc0e8019ec1af9d96a1c7f18cf68d3b81233d",
+    "phase2/control_env.py": "24a5a57b0c2d0491e856a358417bdb9798566c1d77e75880af9edf476e310e3b",
+    "phase2/__init__.py": "040f8f0b5b6ec229d50a13a9abbc379e446c90a6f2482488541ba29f7fb98511",
+    "phase2/core.py": "ccd84779ccd10e2231a2408ffee9d92463da5892fb3edd4f751ee0f50f3ee8ef",
+    "phase2/guided_search.py": "6c1cbf9eab40b08a43a89f630db4079515567589408e5fa7efe7faf8129f0c2a",
+    "phase2/test_control.py": "c5aea6b5cc1a5e2461d7b121c5f80ef6fcd741f45cc3feb574c9cc8cf413203d",
+    "phase2/adaptive.py": "aa763a806cfa47f2c0adc226764798f1e6be188da9b718d9bd945259a0a4b9f8",
+    "phase2/common.py": "6ec858c3b7e3f9a41188a7e3bb6eb3b71e50c021acce190b354e5507675a3a07",
+    "phase2/control_tasks.py": "d45df9d41d6274a944b837576702742ccca5151f9b2278cd5620eb0b25923c39",
+    "phase2/test_goal_conditioning.py": "33cade71caba33edfb3f972f385fbdbbb44dc75f187c2cd35f1c44a49df55b0e",
+    "phase2/control_audit.py": "a457942695349a19c57e6eec622b7d6910cf3b28a94b190f0a9504182814a9df",
+    "phase2/prior_controls.py": "1f9f9dfa075321e423a376b76292a9c2eca91b0c38b30028395e4a169b6398a1",
+    "phase2/dataset_audit.py": "27618c0d3479fb02c0cba3fc27fd0f24fc20980095371c4206be27774cd9b97e",
+    "phase2/routing_modes.py": "20c014cbaf38c4f232f2c9ab8b4c7e7505a5e416e086facd8942ee1a6edd8100",
+    "phase2/search_experiment.py": "20ad1823e8e2592530b11da94b18a3d9762faddd3c77b066d1de36e13a029e6c",
+    "phase2/transfer_experiment.py": "9f9e0914c30494faefc6665717853d8c71a3ce88169b4fa994e97a91a8f8ee11",
+    "phase2/control_experiment.py": "6d92f2bdee4c302870924e4606959650e51dd325179d237e2aaccfa9639ca288"
+  },
+  "parent_comparisons": {
+    "artifacts/phase2/guided_search/frozen-1/comparison.json": "8c18965fab61cac2e9985fb7f171d1ff1de19a5fde4d89a663214339b1e9b8d6",
+    "artifacts/phase2/guided_search/attribution-1/comparison.json": "91f3627f6b2e3478d86d9941e74b85c5de0fa276d32882c91b95740823eef0c4"
+  },
+  "intervention": "SeedSequence[59001,coordinate_seed,family_index,task_index] selects one random cycle over16 indices, moving each index. The prior sees desired[permutation]; values, coordinates, registers, instruction history and action space stay unchanged. Same permutation across trained/random and recurrent/state-only counterparts. All native residuals, acceptance, stopping and independent queries use the real desired outputs.",
+  "hypothesis": "Does trained guidance depend on the alignment between desired values and input coordinates, beyond corresponding sensitivity of random-weight models?",
+  "scope": "Post-hoc mechanistic diagnostic of frozen weights. Correct-goal outcomes reused once from frozen-1/attribution-1. No new training, model, task family, retry, selected permutation, native goal corruption or query feedback.",
+  "limitations": "Scrambling preserves the goal marginal distribution but changes its joint relation to coordinates and creates out-of-distribution observations. A score decrease shows sensitivity, not general planning; absence of a decrease does not prove every goal feature irrelevant. Random controls share architecture and task structures. Budgets share prefixes; primitive-call equality excludes neural cost. Prior recurrence follows its counterfactual observations."
+}

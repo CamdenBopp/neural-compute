@@ -1,0 +1,60 @@
+{
+  "archive": "artifacts/executable/request-diversity/morse-transfer-1/source.tar.gz",
+  "rows": [
+    {
+      "source": "executable/model.py",
+      "matches_original_archive": true,
+      "original_sha256": "3ffe6291b5b5cbb5498bc09f4193a2e1385473db9b88e34b2fcf02a3bf319d75",
+      "current_sha256": "3ffe6291b5b5cbb5498bc09f4193a2e1385473db9b88e34b2fcf02a3bf319d75"
+    },
+    {
+      "source": "executable/prompts.py",
+      "matches_original_archive": true,
+      "original_sha256": "90d45087ee5d30e6f5c9523852fc1ad8af45113b36f18e4ad9639bdfe55f4802",
+      "current_sha256": "90d45087ee5d30e6f5c9523852fc1ad8af45113b36f18e4ad9639bdfe55f4802"
+    },
+    {
+      "source": "executable/compiler_sdk.py",
+      "matches_original_archive": true,
+      "original_sha256": "8cc6c641e33f8c390bce64140b0b2f402dbcf48b4c2cd069b111d0af8c509f5d",
+      "current_sha256": "8cc6c641e33f8c390bce64140b0b2f402dbcf48b4c2cd069b111d0af8c509f5d"
+    },
+    {
+      "source": "executable/runtime.py",
+      "matches_original_archive": true,
+      "original_sha256": "2801382fb090840353ee04f4ce3ef109098f9db392195a24edf980bfabbdc0cf",
+      "current_sha256": "2801382fb090840353ee04f4ce3ef109098f9db392195a24edf980bfabbdc0cf"
+    },
+    {
+      "source": "executable/worker.py",
+      "matches_original_archive": true,
+      "original_sha256": "cafc792418868bc9de03380c40a4bc2772477c8390afa552a8708230ddb7950c",
+      "current_sha256": "cafc792418868bc9de03380c40a4bc2772477c8390afa552a8708230ddb7950c"
+    },
+    {
+      "source": "executable/verifiers.py",
+      "matches_original_archive": true,
+      "original_sha256": "59c9af538eecb2b2858b3dbc761950a056f996f92a61bf1daa5bff01002991b4",
+      "current_sha256": "59c9af538eecb2b2858b3dbc761950a056f996f92a61bf1daa5bff01002991b4"
+    },
+    {
+      "source": "executable/pulse_contract.py",
+      "matches_original_archive": true,
+      "original_sha256": "4a8fb5688dee571507a3b530d6fdb2f3cbcc445e575b09c9ae292c9e2c01c62e",
+      "current_sha256": "4a8fb5688dee571507a3b530d6fdb2f3cbcc445e575b09c9ae292c9e2c01c62e"
+    },
+    {
+      "source": "executable/component_policy.py",
+      "matches_original_archive": true,
+      "original_sha256": "f127d67f4b1256534d8cb5313bd52c2cd6f3022573f015b2ab452abfac3f6466",
+      "current_sha256": "f127d67f4b1256534d8cb5313bd52c2cd6f3022573f015b2ab452abfac3f6466"
+    },
+    {
+      "source": "executable/source_policy.py",
+      "matches_original_archive": true,
+      "original_sha256": "942edc430a5487319b6f6587f9cb0b7baaee6906a5e629d0074a548a153635fe",
+      "current_sha256": "942edc430a5487319b6f6587f9cb0b7baaee6906a5e629d0074a548a153635fe"
+    }
+  ],
+  "scope": "Current source compared with frozen greedy-control archive. Any mismatch requires review before treating a changed computational implementation as a matched baseline."
+}

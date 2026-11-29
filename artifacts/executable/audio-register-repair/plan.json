@@ -1,0 +1,15 @@
+{
+  "registered_utc": "2026-11-24T19:46:34.699124+00:00",
+  "parent": "artifacts/executable/audio-pulse-acquisition/named-4b/20261124T192921028480Z/5101",
+  "source_sha256": "838a7c062eae037cb143a2d5b19a8682d591323a5d8f1255eec4f11bac795275",
+  "grammar": "Keep the multiplication operator and angular_freq operand unchanged. Replace its other operand with each preceding declared numeric variable, excluding function names and the uninitialized assignment target. Original operand first; then lexicographic order. No new literals, operators, guards or waveform implementation.",
+  "candidate_count": 19,
+  "maximum_candidates": 32,
+  "scope": "Hand-selected source/site feasibility baseline for register selection. Native enumeration, not neural synthesis or a general synthesis success rate. No weights updated.",
+  "constraints": [
+    "Freeze candidate list before scoring. Same helper task, PCM driver and numerical acceptance.",
+    "First development success triggers all sealed probes once; no retry after a sealed failure.",
+    "All proposals are native-search and excluded from neural on-policy RL and default SFT.",
+    "Original neural failures and full source remain unchanged."
+  ]
+}

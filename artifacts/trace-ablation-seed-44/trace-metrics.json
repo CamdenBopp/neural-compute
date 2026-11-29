@@ -1,0 +1,146 @@
+{
+  "experiment": "auxiliary_native_instruction_state_supervision",
+  "environment": {
+    "python": "3.15.2",
+    "platform": "macOS-27.2-arm64-arm-64bit-Mach-O",
+    "mlx": "0.32.4",
+    "numpy": "2.5.5",
+    "pillow": "13.0.0"
+  },
+  "seed": 44,
+  "steps_per_variant": 5000,
+  "auxiliary_weight": 0.1,
+  "trace_registers": [
+    "w0",
+    "w8",
+    "w9"
+  ],
+  "trace_positions": "Up to eight pre-instruction/final states; padding excluded from loss",
+  "corpus_sha256": "b07a5ba3b4c6780431c548bb29a97e31d3b2780bef416b3b54cc41c8bb011f50",
+  "trace_sha256": "d729622a51f020b4d4aba909a2333d493cef6e68af3a4f8e0a4d53d40a5ed5a9",
+  "results": {
+    "output-only": {
+      "held_out_programs_odd_inputs": {
+        "programs": 24,
+        "queries_per_program": 16,
+        "normalized": {
+          "rmse": 0.015282028892200218,
+          "max_absolute_error": 0.13620273768901825
+        },
+        "integer_units": {
+          "rmse": 91.69217748565612,
+          "max_absolute_error": 817.2164306640625
+        },
+        "zero_predictor_rmse_normalized": 0.21633270382881165,
+        "families_by_polynomial_power": {
+          "1": {
+            "normalized": {
+              "rmse": 0.007112331762462424,
+              "max_absolute_error": 0.010298917070031166
+            },
+            "integer_units": {
+              "rmse": 42.67399063553336,
+              "max_absolute_error": 61.79349899291992
+            }
+          },
+          "2": {
+            "normalized": {
+              "rmse": 0.02040822263267315,
+              "max_absolute_error": 0.13620273768901825
+            },
+            "integer_units": {
+              "rmse": 122.44934196377103,
+              "max_absolute_error": 817.2164306640625
+            }
+          }
+        }
+      },
+      "training_seconds": 6.110746500082314,
+      "parameters": 61665,
+      "checkpoint_reload_max_error": 0.0
+    },
+    "trace-supervised": {
+      "held_out_programs_odd_inputs": {
+        "programs": 24,
+        "queries_per_program": 16,
+        "normalized": {
+          "rmse": 0.019479691040617406,
+          "max_absolute_error": 0.16653813421726227
+        },
+        "integer_units": {
+          "rmse": 116.87814827600012,
+          "max_absolute_error": 999.2288818359375
+        },
+        "zero_predictor_rmse_normalized": 0.21633270382881165,
+        "families_by_polynomial_power": {
+          "1": {
+            "normalized": {
+              "rmse": 0.005986695125630741,
+              "max_absolute_error": 0.020935112610459328
+            },
+            "integer_units": {
+              "rmse": 35.9201705128226,
+              "max_absolute_error": 125.61067199707031
+            }
+          },
+          "2": {
+            "normalized": {
+              "rmse": 0.02689007637677084,
+              "max_absolute_error": 0.16653813421726227
+            },
+            "integer_units": {
+              "rmse": 161.34046125874033,
+              "max_absolute_error": 999.2288818359375
+            }
+          }
+        }
+      },
+      "training_seconds": 6.326461874879897,
+      "parameters": 61665,
+      "checkpoint_reload_max_error": 0.0
+    },
+    "shuffled-traces": {
+      "held_out_programs_odd_inputs": {
+        "programs": 24,
+        "queries_per_program": 16,
+        "normalized": {
+          "rmse": 0.017553113072639966,
+          "max_absolute_error": 0.13419155776500702
+        },
+        "integer_units": {
+          "rmse": 105.31868334563886,
+          "max_absolute_error": 805.1494140625
+        },
+        "zero_predictor_rmse_normalized": 0.21633270382881165,
+        "families_by_polynomial_power": {
+          "1": {
+            "normalized": {
+              "rmse": 0.009598726353840487,
+              "max_absolute_error": 0.013277802616357803
+            },
+            "integer_units": {
+              "rmse": 57.5923581720207,
+              "max_absolute_error": 79.66681289672852
+            }
+          },
+          "2": {
+            "normalized": {
+              "rmse": 0.02289296855949128,
+              "max_absolute_error": 0.13419155776500702
+            },
+            "integer_units": {
+              "rmse": 137.3578188655585,
+              "max_absolute_error": 805.1494140625
+            }
+          }
+        }
+      },
+      "training_seconds": 6.48728704219684,
+      "parameters": 61665,
+      "checkpoint_reload_max_error": 0.0
+    }
+  },
+  "trace_to_output_only_rmse_ratio": 1.27467963697933,
+  "trace_supervision_helped_this_run": false,
+  "limits": "All variants share code+I/O inputs, initialization, primary examples, architecture and step count. Only the auxiliary loss changes; the shuffled control draws state targets from other training programs. Held-out program traces and odd-input traces are never training targets. Trace heads are unnecessary for final-output inference. This is a bounded compiler-specific experiment, not a universal neural execution engine."
+}

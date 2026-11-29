@@ -1,0 +1,31 @@
+{
+  "complete": true,
+  "entries": [
+    {
+      "arm": "base",
+      "job": "visual-17006",
+      "trial": "artifacts/executable/controller-transfer/pilot-1/base/visual-17006",
+      "module_sha256": "729dc896413e7dafb901d048fbf35779b37b33cdc12464be9a9d8079ea236c96",
+      "library_entry": "artifacts/executable/library/729dc896413e7dafb901d048fbf35779b37b33cdc12464be9a9d8079ea236c96",
+      "in_domain_passed": 24,
+      "in_domain_total": 24,
+      "novel_messages": 22,
+      "repeated_acceptance_messages": 2
+    },
+    {
+      "arm": "adapted",
+      "job": "visual-17000",
+      "trial": "artifacts/executable/controller-transfer/pilot-1/adapted/visual-17000",
+      "module_sha256": "6433f51b25b26b0e7a08587bbf63de21f82e42daa6e438824e44ff4499ec58b8",
+      "library_entry": "artifacts/executable/library/6433f51b25b26b0e7a08587bbf63de21f82e42daa6e438824e44ff4499ec58b8",
+      "in_domain_passed": 24,
+      "in_domain_total": 24,
+      "novel_messages": 22,
+      "repeated_acceptance_messages": 2
+    }
+  ],
+  "scope": "Post-cohort finite stress and library publication, not additional candidates or primary pass-rate replacement. Alphabet singles/pairs and bounded longer messages are the existing stress.audit recipe. Some acceptance messages may repeat; novelty counts are reported separately.",
+  "evaluation_contract": {
+    "text_exact": "DONE"
+  }
+}

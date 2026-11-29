@@ -1,0 +1,4529 @@
+[
+  {
+    "arm": "direct",
+    "seed": 92000,
+    "accepted": true,
+    "wasm": "ba36933f64d6eba380fb1c72cb5ea7018f1e0f72ab94fc59e805cc9fd162866d",
+    "expected": {
+      "A": "111",
+      "B": "110",
+      "C": "0000",
+      "D": "00111"
+    },
+    "single": {
+      "A": [
+        "111"
+      ],
+      "B": [
+        "110"
+      ],
+      "C": [
+        "0000"
+      ],
+      "D": [
+        "00111"
+      ]
+    },
+    "results": [
+      {
+        "message": "A",
+        "passed": true,
+        "words": [
+          "111"
+        ],
+        "encoded": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "message": "B",
+        "passed": true,
+        "words": [
+          "110"
+        ],
+        "encoded": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "message": "C",
+        "passed": true,
+        "words": [
+          "0000"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "message": "D",
+        "passed": true,
+        "words": [
+          "00111"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "message": "AA",
+        "passed": true,
+        "words": [
+          "111",
+          "111"
+        ],
+        "encoded": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "AB",
+        "passed": true,
+        "words": [
+          "111",
+          "110"
+        ],
+        "encoded": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "AC",
+        "passed": true,
+        "words": [
+          "111",
+          "0000"
+        ],
+        "encoded": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "AD",
+        "passed": true,
+        "words": [
+          "111",
+          "00111"
+        ],
+        "encoded": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BA",
+        "passed": true,
+        "words": [
+          "110",
+          "111"
+        ],
+        "encoded": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BB",
+        "passed": true,
+        "words": [
+          "110",
+          "110"
+        ],
+        "encoded": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BC",
+        "passed": true,
+        "words": [
+          "110",
+          "0000"
+        ],
+        "encoded": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BD",
+        "passed": true,
+        "words": [
+          "110",
+          "00111"
+        ],
+        "encoded": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CA",
+        "passed": true,
+        "words": [
+          "0000",
+          "111"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CB",
+        "passed": true,
+        "words": [
+          "0000",
+          "110"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CC",
+        "passed": true,
+        "words": [
+          "0000",
+          "0000"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CD",
+        "passed": true,
+        "words": [
+          "0000",
+          "00111"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DA",
+        "passed": true,
+        "words": [
+          "00111",
+          "111"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DB",
+        "passed": true,
+        "words": [
+          "00111",
+          "110"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DC",
+        "passed": true,
+        "words": [
+          "00111",
+          "0000"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DD",
+        "passed": true,
+        "words": [
+          "00111",
+          "00111"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      }
+    ]
+  },
+  {
+    "arm": "direct",
+    "seed": 92001,
+    "accepted": true,
+    "wasm": "c5f27e0e7c8de4a1031e067624eadaa313471bde543f25b3bd17ac53b251aa5e",
+    "expected": {
+      "A": "0110",
+      "B": "001",
+      "C": "00011",
+      "D": "100"
+    },
+    "single": {
+      "A": [
+        "0110"
+      ],
+      "B": [
+        "001"
+      ],
+      "C": [
+        "00011"
+      ],
+      "D": [
+        "100"
+      ]
+    },
+    "results": [
+      {
+        "message": "A",
+        "passed": true,
+        "words": [
+          "0110"
+        ],
+        "encoded": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "message": "B",
+        "passed": true,
+        "words": [
+          "001"
+        ],
+        "encoded": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "message": "C",
+        "passed": true,
+        "words": [
+          "00011"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "message": "D",
+        "passed": true,
+        "words": [
+          "100"
+        ],
+        "encoded": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "message": "AA",
+        "passed": true,
+        "words": [
+          "0110",
+          "0110"
+        ],
+        "encoded": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "AB",
+        "passed": true,
+        "words": [
+          "0110",
+          "001"
+        ],
+        "encoded": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "AC",
+        "passed": true,
+        "words": [
+          "0110",
+          "00011"
+        ],
+        "encoded": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "AD",
+        "passed": true,
+        "words": [
+          "0110",
+          "100"
+        ],
+        "encoded": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BA",
+        "passed": true,
+        "words": [
+          "001",
+          "0110"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BB",
+        "passed": true,
+        "words": [
+          "001",
+          "001"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BC",
+        "passed": true,
+        "words": [
+          "001",
+          "00011"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BD",
+        "passed": true,
+        "words": [
+          "001",
+          "100"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CA",
+        "passed": true,
+        "words": [
+          "00011",
+          "0110"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CB",
+        "passed": true,
+        "words": [
+          "00011",
+          "001"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CC",
+        "passed": true,
+        "words": [
+          "00011",
+          "00011"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CD",
+        "passed": true,
+        "words": [
+          "00011",
+          "100"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DA",
+        "passed": true,
+        "words": [
+          "100",
+          "0110"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DB",
+        "passed": true,
+        "words": [
+          "100",
+          "001"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DC",
+        "passed": true,
+        "words": [
+          "100",
+          "00011"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DD",
+        "passed": true,
+        "words": [
+          "100",
+          "100"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      }
+    ]
+  },
+  {
+    "arm": "direct",
+    "seed": 92002,
+    "accepted": false,
+    "wasm": "785a0c64bbade7cc3e872ca16aefbf75e9af971416129f687ed6e4a1f5d82e83",
+    "expected": {
+      "A": "00110",
+      "B": "1000",
+      "C": "000",
+      "D": "011"
+    },
+    "single": {
+      "A": [
+        "00110"
+      ],
+      "B": [
+        "1000"
+      ],
+      "C": [
+        "0000"
+      ],
+      "D": [
+        "0110"
+      ]
+    },
+    "results": [
+      {
+        "message": "A",
+        "passed": true,
+        "words": [
+          "00110"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "message": "B",
+        "passed": true,
+        "words": [
+          "1000"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "message": "C",
+        "passed": false,
+        "words": [
+          "0000"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "message": "D",
+        "passed": false,
+        "words": [
+          "0110"
+        ],
+        "encoded": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "message": "AA",
+        "passed": true,
+        "words": [
+          "00110",
+          "00110"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "AB",
+        "passed": true,
+        "words": [
+          "00110",
+          "1000"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "AC",
+        "passed": false,
+        "words": [
+          "00110",
+          "0000"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "AD",
+        "passed": false,
+        "words": [
+          "00110",
+          "0110"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BA",
+        "passed": true,
+        "words": [
+          "1000",
+          "00110"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BB",
+        "passed": true,
+        "words": [
+          "1000",
+          "1000"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BC",
+        "passed": false,
+        "words": [
+          "1000",
+          "0000"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BD",
+        "passed": false,
+        "words": [
+          "1000",
+          "0110"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CA",
+        "passed": false,
+        "words": [
+          "0000",
+          "00110"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CB",
+        "passed": false,
+        "words": [
+          "0000",
+          "1000"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CC",
+        "passed": false,
+        "words": [
+          "0000",
+          "0000"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CD",
+        "passed": false,
+        "words": [
+          "0000",
+          "0110"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DA",
+        "passed": false,
+        "words": [
+          "0110",
+          "00110"
+        ],
+        "encoded": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DB",
+        "passed": false,
+        "words": [
+          "0110",
+          "1000"
+        ],
+        "encoded": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DC",
+        "passed": false,
+        "words": [
+          "0110",
+          "0000"
+        ],
+        "encoded": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DD",
+        "passed": false,
+        "words": [
+          "0110",
+          "0110"
+        ],
+        "encoded": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      }
+    ]
+  },
+  {
+    "arm": "direct",
+    "seed": 92009,
+    "accepted": true,
+    "wasm": "e4f8c747f4f02d71476158a9b072fd63a9d840712164d15f09db0a1bc2ba95ae",
+    "expected": {
+      "A": "00010",
+      "B": "100",
+      "C": "111",
+      "D": "1100"
+    },
+    "single": {
+      "A": [
+        "00010"
+      ],
+      "B": [
+        "100"
+      ],
+      "C": [
+        "111"
+      ],
+      "D": [
+        "1100"
+      ]
+    },
+    "results": [
+      {
+        "message": "A",
+        "passed": true,
+        "words": [
+          "00010"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "message": "B",
+        "passed": true,
+        "words": [
+          "100"
+        ],
+        "encoded": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "message": "C",
+        "passed": true,
+        "words": [
+          "111"
+        ],
+        "encoded": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "message": "D",
+        "passed": true,
+        "words": [
+          "1100"
+        ],
+        "encoded": [
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "message": "AA",
+        "passed": true,
+        "words": [
+          "00010",
+          "00010"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "AB",
+        "passed": true,
+        "words": [
+          "00010",
+          "100"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "AC",
+        "passed": true,
+        "words": [
+          "00010",
+          "111"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "AD",
+        "passed": true,
+        "words": [
+          "00010",
+          "1100"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BA",
+        "passed": true,
+        "words": [
+          "100",
+          "00010"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BB",
+        "passed": true,
+        "words": [
+          "100",
+          "100"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BC",
+        "passed": true,
+        "words": [
+          "100",
+          "111"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BD",
+        "passed": true,
+        "words": [
+          "100",
+          "1100"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CA",
+        "passed": true,
+        "words": [
+          "111",
+          "00010"
+        ],
+        "encoded": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CB",
+        "passed": true,
+        "words": [
+          "111",
+          "100"
+        ],
+        "encoded": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CC",
+        "passed": true,
+        "words": [
+          "111",
+          "111"
+        ],
+        "encoded": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CD",
+        "passed": true,
+        "words": [
+          "111",
+          "1100"
+        ],
+        "encoded": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DA",
+        "passed": true,
+        "words": [
+          "1100",
+          "00010"
+        ],
+        "encoded": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DB",
+        "passed": true,
+        "words": [
+          "1100",
+          "100"
+        ],
+        "encoded": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DC",
+        "passed": true,
+        "words": [
+          "1100",
+          "111"
+        ],
+        "encoded": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DD",
+        "passed": true,
+        "words": [
+          "1100",
+          "1100"
+        ],
+        "encoded": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      }
+    ]
+  },
+  {
+    "arm": "repeat",
+    "seed": 92000,
+    "accepted": true,
+    "wasm": "d134def2876ece6770237875d21b5a61ff7e06830a7b8b7e94a960141d38fbcb",
+    "expected": {
+      "A": "111",
+      "B": "110",
+      "C": "0000",
+      "D": "00111"
+    },
+    "single": {
+      "A": [
+        "111"
+      ],
+      "B": [
+        "110"
+      ],
+      "C": [
+        "0000"
+      ],
+      "D": [
+        "00111"
+      ]
+    },
+    "results": [
+      {
+        "message": "A",
+        "passed": true,
+        "words": [
+          "111"
+        ],
+        "encoded": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "message": "B",
+        "passed": true,
+        "words": [
+          "110"
+        ],
+        "encoded": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "message": "C",
+        "passed": true,
+        "words": [
+          "0000"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "message": "D",
+        "passed": true,
+        "words": [
+          "00111"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "message": "AA",
+        "passed": true,
+        "words": [
+          "111",
+          "111"
+        ],
+        "encoded": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "AB",
+        "passed": true,
+        "words": [
+          "111",
+          "110"
+        ],
+        "encoded": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "AC",
+        "passed": true,
+        "words": [
+          "111",
+          "0000"
+        ],
+        "encoded": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "AD",
+        "passed": true,
+        "words": [
+          "111",
+          "00111"
+        ],
+        "encoded": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BA",
+        "passed": true,
+        "words": [
+          "110",
+          "111"
+        ],
+        "encoded": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BB",
+        "passed": true,
+        "words": [
+          "110",
+          "110"
+        ],
+        "encoded": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BC",
+        "passed": true,
+        "words": [
+          "110",
+          "0000"
+        ],
+        "encoded": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BD",
+        "passed": true,
+        "words": [
+          "110",
+          "00111"
+        ],
+        "encoded": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CA",
+        "passed": true,
+        "words": [
+          "0000",
+          "111"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CB",
+        "passed": true,
+        "words": [
+          "0000",
+          "110"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CC",
+        "passed": true,
+        "words": [
+          "0000",
+          "0000"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CD",
+        "passed": true,
+        "words": [
+          "0000",
+          "00111"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DA",
+        "passed": true,
+        "words": [
+          "00111",
+          "111"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DB",
+        "passed": true,
+        "words": [
+          "00111",
+          "110"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DC",
+        "passed": true,
+        "words": [
+          "00111",
+          "0000"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DD",
+        "passed": true,
+        "words": [
+          "00111",
+          "00111"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      }
+    ]
+  },
+  {
+    "arm": "repeat",
+    "seed": 92001,
+    "accepted": true,
+    "wasm": "5be36b953f20e80748c72d29a797c7451f0364bed43353bd4268d5044b91e901",
+    "expected": {
+      "A": "0110",
+      "B": "001",
+      "C": "00011",
+      "D": "100"
+    },
+    "single": {
+      "A": [
+        "0110"
+      ],
+      "B": [
+        "001"
+      ],
+      "C": [
+        "00011"
+      ],
+      "D": [
+        "100"
+      ]
+    },
+    "results": [
+      {
+        "message": "A",
+        "passed": true,
+        "words": [
+          "0110"
+        ],
+        "encoded": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "message": "B",
+        "passed": true,
+        "words": [
+          "001"
+        ],
+        "encoded": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "message": "C",
+        "passed": true,
+        "words": [
+          "00011"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "message": "D",
+        "passed": true,
+        "words": [
+          "100"
+        ],
+        "encoded": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "message": "AA",
+        "passed": true,
+        "words": [
+          "0110",
+          "0110"
+        ],
+        "encoded": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "AB",
+        "passed": true,
+        "words": [
+          "0110",
+          "001"
+        ],
+        "encoded": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "AC",
+        "passed": true,
+        "words": [
+          "0110",
+          "00011"
+        ],
+        "encoded": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "AD",
+        "passed": true,
+        "words": [
+          "0110",
+          "100"
+        ],
+        "encoded": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BA",
+        "passed": true,
+        "words": [
+          "001",
+          "0110"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BB",
+        "passed": true,
+        "words": [
+          "001",
+          "001"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BC",
+        "passed": true,
+        "words": [
+          "001",
+          "00011"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BD",
+        "passed": true,
+        "words": [
+          "001",
+          "100"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CA",
+        "passed": true,
+        "words": [
+          "00011",
+          "0110"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CB",
+        "passed": true,
+        "words": [
+          "00011",
+          "001"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CC",
+        "passed": true,
+        "words": [
+          "00011",
+          "00011"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CD",
+        "passed": true,
+        "words": [
+          "00011",
+          "100"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DA",
+        "passed": true,
+        "words": [
+          "100",
+          "0110"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DB",
+        "passed": true,
+        "words": [
+          "100",
+          "001"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DC",
+        "passed": true,
+        "words": [
+          "100",
+          "00011"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DD",
+        "passed": true,
+        "words": [
+          "100",
+          "100"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      }
+    ]
+  },
+  {
+    "arm": "repeat",
+    "seed": 92002,
+    "accepted": true,
+    "wasm": "3eec1d1990af2a2f9273f6e851161bf87078ce4d766ede8f9d0633ddf914838d",
+    "expected": {
+      "A": "00110",
+      "B": "1000",
+      "C": "000",
+      "D": "011"
+    },
+    "single": {
+      "A": [
+        "00110"
+      ],
+      "B": [
+        "1000"
+      ],
+      "C": [
+        "000"
+      ],
+      "D": [
+        "011"
+      ]
+    },
+    "results": [
+      {
+        "message": "A",
+        "passed": true,
+        "words": [
+          "00110"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "message": "B",
+        "passed": true,
+        "words": [
+          "1000"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "message": "C",
+        "passed": true,
+        "words": [
+          "000"
+        ],
+        "encoded": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "message": "D",
+        "passed": true,
+        "words": [
+          "011"
+        ],
+        "encoded": [
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "message": "AA",
+        "passed": true,
+        "words": [
+          "00110",
+          "00110"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "AB",
+        "passed": true,
+        "words": [
+          "00110",
+          "1000"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "AC",
+        "passed": true,
+        "words": [
+          "00110",
+          "000"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "AD",
+        "passed": true,
+        "words": [
+          "00110",
+          "011"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BA",
+        "passed": true,
+        "words": [
+          "1000",
+          "00110"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BB",
+        "passed": true,
+        "words": [
+          "1000",
+          "1000"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BC",
+        "passed": true,
+        "words": [
+          "1000",
+          "000"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BD",
+        "passed": true,
+        "words": [
+          "1000",
+          "011"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CA",
+        "passed": true,
+        "words": [
+          "000",
+          "00110"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CB",
+        "passed": true,
+        "words": [
+          "000",
+          "1000"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CC",
+        "passed": true,
+        "words": [
+          "000",
+          "000"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CD",
+        "passed": true,
+        "words": [
+          "000",
+          "011"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DA",
+        "passed": true,
+        "words": [
+          "011",
+          "00110"
+        ],
+        "encoded": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DB",
+        "passed": true,
+        "words": [
+          "011",
+          "1000"
+        ],
+        "encoded": [
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DC",
+        "passed": true,
+        "words": [
+          "011",
+          "000"
+        ],
+        "encoded": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DD",
+        "passed": true,
+        "words": [
+          "011",
+          "011"
+        ],
+        "encoded": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      }
+    ]
+  },
+  {
+    "arm": "repeat",
+    "seed": 92009,
+    "accepted": true,
+    "wasm": "5bf730415ad849955874fe235498217d772b9e90f9a0c5adaee4bfb078b949ed",
+    "expected": {
+      "A": "00010",
+      "B": "100",
+      "C": "111",
+      "D": "1100"
+    },
+    "single": {
+      "A": [
+        "00010"
+      ],
+      "B": [
+        "100"
+      ],
+      "C": [
+        "111"
+      ],
+      "D": [
+        "1100"
+      ]
+    },
+    "results": [
+      {
+        "message": "A",
+        "passed": true,
+        "words": [
+          "00010"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      {
+        "message": "B",
+        "passed": true,
+        "words": [
+          "100"
+        ],
+        "encoded": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "message": "C",
+        "passed": true,
+        "words": [
+          "111"
+        ],
+        "encoded": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "message": "D",
+        "passed": true,
+        "words": [
+          "1100"
+        ],
+        "encoded": [
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "message": "AA",
+        "passed": true,
+        "words": [
+          "00010",
+          "00010"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "AB",
+        "passed": true,
+        "words": [
+          "00010",
+          "100"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "AC",
+        "passed": true,
+        "words": [
+          "00010",
+          "111"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "AD",
+        "passed": true,
+        "words": [
+          "00010",
+          "1100"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BA",
+        "passed": true,
+        "words": [
+          "100",
+          "00010"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BB",
+        "passed": true,
+        "words": [
+          "100",
+          "100"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BC",
+        "passed": true,
+        "words": [
+          "100",
+          "111"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BD",
+        "passed": true,
+        "words": [
+          "100",
+          "1100"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CA",
+        "passed": true,
+        "words": [
+          "111",
+          "00010"
+        ],
+        "encoded": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CB",
+        "passed": true,
+        "words": [
+          "111",
+          "100"
+        ],
+        "encoded": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CC",
+        "passed": true,
+        "words": [
+          "111",
+          "111"
+        ],
+        "encoded": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CD",
+        "passed": true,
+        "words": [
+          "111",
+          "1100"
+        ],
+        "encoded": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DA",
+        "passed": true,
+        "words": [
+          "1100",
+          "00010"
+        ],
+        "encoded": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DB",
+        "passed": true,
+        "words": [
+          "1100",
+          "100"
+        ],
+        "encoded": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DC",
+        "passed": true,
+        "words": [
+          "1100",
+          "111"
+        ],
+        "encoded": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DD",
+        "passed": true,
+        "words": [
+          "1100",
+          "1100"
+        ],
+        "encoded": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      }
+    ]
+  },
+  {
+    "arm": "note",
+    "seed": 92000,
+    "accepted": true,
+    "wasm": "42dbc41288f7def8ca2285d071255df24824b59da8cbe70a83e79c5adda5f4d1",
+    "expected": {
+      "A": "111",
+      "B": "110",
+      "C": "0000",
+      "D": "00111"
+    },
+    "single": {
+      "A": [
+        "111"
+      ],
+      "B": [
+        "110"
+      ],
+      "C": [
+        "0000"
+      ],
+      "D": [
+        "00111"
+      ]
+    },
+    "results": [
+      {
+        "message": "A",
+        "passed": true,
+        "words": [
+          "111"
+        ],
+        "encoded": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "message": "B",
+        "passed": true,
+        "words": [
+          "110"
+        ],
+        "encoded": [
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "message": "C",
+        "passed": true,
+        "words": [
+          "0000"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "message": "D",
+        "passed": true,
+        "words": [
+          "00111"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "message": "AA",
+        "passed": true,
+        "words": [
+          "111",
+          "111"
+        ],
+        "encoded": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "AB",
+        "passed": true,
+        "words": [
+          "111",
+          "110"
+        ],
+        "encoded": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "AC",
+        "passed": true,
+        "words": [
+          "111",
+          "0000"
+        ],
+        "encoded": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "AD",
+        "passed": true,
+        "words": [
+          "111",
+          "00111"
+        ],
+        "encoded": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BA",
+        "passed": true,
+        "words": [
+          "110",
+          "111"
+        ],
+        "encoded": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BB",
+        "passed": true,
+        "words": [
+          "110",
+          "110"
+        ],
+        "encoded": [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BC",
+        "passed": true,
+        "words": [
+          "110",
+          "0000"
+        ],
+        "encoded": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BD",
+        "passed": true,
+        "words": [
+          "110",
+          "00111"
+        ],
+        "encoded": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CA",
+        "passed": true,
+        "words": [
+          "0000",
+          "111"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CB",
+        "passed": true,
+        "words": [
+          "0000",
+          "110"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CC",
+        "passed": true,
+        "words": [
+          "0000",
+          "0000"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CD",
+        "passed": true,
+        "words": [
+          "0000",
+          "00111"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DA",
+        "passed": true,
+        "words": [
+          "00111",
+          "111"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DB",
+        "passed": true,
+        "words": [
+          "00111",
+          "110"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DC",
+        "passed": true,
+        "words": [
+          "00111",
+          "0000"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DD",
+        "passed": true,
+        "words": [
+          "00111",
+          "00111"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      }
+    ]
+  },
+  {
+    "arm": "note",
+    "seed": 92001,
+    "accepted": true,
+    "wasm": "0e516fda5809123c390fa4c9a5195c7bdb30572970073dbdb7e97a14fb88f475",
+    "expected": {
+      "A": "0110",
+      "B": "001",
+      "C": "00011",
+      "D": "100"
+    },
+    "single": {
+      "A": [
+        "0110"
+      ],
+      "B": [
+        "001"
+      ],
+      "C": [
+        "00011"
+      ],
+      "D": [
+        "100"
+      ]
+    },
+    "results": [
+      {
+        "message": "A",
+        "passed": true,
+        "words": [
+          "0110"
+        ],
+        "encoded": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "message": "B",
+        "passed": true,
+        "words": [
+          "001"
+        ],
+        "encoded": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "message": "C",
+        "passed": true,
+        "words": [
+          "00011"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      {
+        "message": "D",
+        "passed": true,
+        "words": [
+          "100"
+        ],
+        "encoded": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "message": "AA",
+        "passed": true,
+        "words": [
+          "0110",
+          "0110"
+        ],
+        "encoded": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "AB",
+        "passed": true,
+        "words": [
+          "0110",
+          "001"
+        ],
+        "encoded": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "AC",
+        "passed": true,
+        "words": [
+          "0110",
+          "00011"
+        ],
+        "encoded": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "AD",
+        "passed": true,
+        "words": [
+          "0110",
+          "100"
+        ],
+        "encoded": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BA",
+        "passed": true,
+        "words": [
+          "001",
+          "0110"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BB",
+        "passed": true,
+        "words": [
+          "001",
+          "001"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BC",
+        "passed": true,
+        "words": [
+          "001",
+          "00011"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BD",
+        "passed": true,
+        "words": [
+          "001",
+          "100"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CA",
+        "passed": true,
+        "words": [
+          "00011",
+          "0110"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CB",
+        "passed": true,
+        "words": [
+          "00011",
+          "001"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CC",
+        "passed": true,
+        "words": [
+          "00011",
+          "00011"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CD",
+        "passed": true,
+        "words": [
+          "00011",
+          "100"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DA",
+        "passed": true,
+        "words": [
+          "100",
+          "0110"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DB",
+        "passed": true,
+        "words": [
+          "100",
+          "001"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DC",
+        "passed": true,
+        "words": [
+          "100",
+          "00011"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DD",
+        "passed": true,
+        "words": [
+          "100",
+          "100"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      }
+    ]
+  },
+  {
+    "arm": "note",
+    "seed": 92002,
+    "accepted": false,
+    "wasm": "12c153e83f2c4db45932e286f61a5f067a52459ca8ccc5ba720aa17dea5f087e",
+    "expected": {
+      "A": "00110",
+      "B": "1000",
+      "C": "000",
+      "D": "011"
+    },
+    "single": {
+      "A": [
+        "00110"
+      ],
+      "B": [
+        "1000"
+      ],
+      "C": [
+        "0000"
+      ],
+      "D": [
+        "0110"
+      ]
+    },
+    "results": [
+      {
+        "message": "A",
+        "passed": true,
+        "words": [
+          "00110"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "message": "B",
+        "passed": true,
+        "words": [
+          "1000"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "message": "C",
+        "passed": false,
+        "words": [
+          "0000"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "message": "D",
+        "passed": false,
+        "words": [
+          "0110"
+        ],
+        "encoded": [
+          0,
+          1,
+          0,
+          0
+        ]
+      },
+      {
+        "message": "AA",
+        "passed": true,
+        "words": [
+          "00110",
+          "00110"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "AB",
+        "passed": true,
+        "words": [
+          "00110",
+          "1000"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "AC",
+        "passed": false,
+        "words": [
+          "00110",
+          "0000"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "AD",
+        "passed": false,
+        "words": [
+          "00110",
+          "0110"
+        ],
+        "encoded": [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BA",
+        "passed": true,
+        "words": [
+          "1000",
+          "00110"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BB",
+        "passed": true,
+        "words": [
+          "1000",
+          "1000"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BC",
+        "passed": false,
+        "words": [
+          "1000",
+          "0000"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BD",
+        "passed": false,
+        "words": [
+          "1000",
+          "0110"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CA",
+        "passed": false,
+        "words": [
+          "0000",
+          "00110"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CB",
+        "passed": false,
+        "words": [
+          "0000",
+          "1000"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CC",
+        "passed": false,
+        "words": [
+          "0000",
+          "0000"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CD",
+        "passed": false,
+        "words": [
+          "0000",
+          "0110"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DA",
+        "passed": false,
+        "words": [
+          "0110",
+          "00110"
+        ],
+        "encoded": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DB",
+        "passed": false,
+        "words": [
+          "0110",
+          "1000"
+        ],
+        "encoded": [
+          0,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DC",
+        "passed": false,
+        "words": [
+          "0110",
+          "0000"
+        ],
+        "encoded": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DD",
+        "passed": false,
+        "words": [
+          "0110",
+          "0110"
+        ],
+        "encoded": [
+          0,
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      }
+    ]
+  },
+  {
+    "arm": "note",
+    "seed": 92009,
+    "accepted": false,
+    "wasm": "66f299329c924fd54d935d42269f6afa5b86fb662bd258a0b57bbba425d18ad0",
+    "expected": {
+      "A": "00010",
+      "B": "100",
+      "C": "111",
+      "D": "1100"
+    },
+    "single": {
+      "A": [
+        "0001"
+      ],
+      "B": [
+        "100"
+      ],
+      "C": [
+        "111"
+      ],
+      "D": [
+        "1100"
+      ]
+    },
+    "results": [
+      {
+        "message": "A",
+        "passed": false,
+        "words": [
+          "0001"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "message": "B",
+        "passed": true,
+        "words": [
+          "100"
+        ],
+        "encoded": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "message": "C",
+        "passed": true,
+        "words": [
+          "111"
+        ],
+        "encoded": [
+          1,
+          0,
+          1
+        ]
+      },
+      {
+        "message": "D",
+        "passed": true,
+        "words": [
+          "1100"
+        ],
+        "encoded": [
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "message": "AA",
+        "passed": false,
+        "words": [
+          "0001",
+          "0001"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "AB",
+        "passed": false,
+        "words": [
+          "0001",
+          "100"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "AC",
+        "passed": false,
+        "words": [
+          "0001",
+          "111"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "AD",
+        "passed": false,
+        "words": [
+          "0001",
+          "1100"
+        ],
+        "encoded": [
+          0,
+          0,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BA",
+        "passed": false,
+        "words": [
+          "100",
+          "0001"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BB",
+        "passed": true,
+        "words": [
+          "100",
+          "100"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          0,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BC",
+        "passed": true,
+        "words": [
+          "100",
+          "111"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "BD",
+        "passed": true,
+        "words": [
+          "100",
+          "1100"
+        ],
+        "encoded": [
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CA",
+        "passed": false,
+        "words": [
+          "111",
+          "0001"
+        ],
+        "encoded": [
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CB",
+        "passed": true,
+        "words": [
+          "111",
+          "100"
+        ],
+        "encoded": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CC",
+        "passed": true,
+        "words": [
+          "111",
+          "111"
+        ],
+        "encoded": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "CD",
+        "passed": true,
+        "words": [
+          "111",
+          "1100"
+        ],
+        "encoded": [
+          1,
+          0,
+          1,
+          0,
+          1,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DA",
+        "passed": false,
+        "words": [
+          "1100",
+          "0001"
+        ],
+        "encoded": [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DB",
+        "passed": true,
+        "words": [
+          "1100",
+          "100"
+        ],
+        "encoded": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DC",
+        "passed": true,
+        "words": [
+          "1100",
+          "111"
+        ],
+        "encoded": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          1
+        ],
+        "matches_singletons": true
+      },
+      {
+        "message": "DD",
+        "passed": true,
+        "words": [
+          "1100",
+          "1100"
+        ],
+        "encoded": [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        "matches_singletons": true
+      }
+    ]
+  }
+]

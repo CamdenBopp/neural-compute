@@ -1,0 +1,40 @@
+{
+  "original_condition": "artifacts/executable/controller-transfer/native-relink-1",
+  "changed": "Native response wrapper adds no source newline; parser round-trip is checked before registration.",
+  "unchanged": "All eight source hashes, specifications, messages, backend hash, and media/finish acceptance.",
+  "backend_identical": true,
+  "checks": [
+    {
+      "job": "audio-17000",
+      "controller_bytes_preserved": true
+    },
+    {
+      "job": "audio-17001",
+      "controller_bytes_preserved": true
+    },
+    {
+      "job": "audio-17002",
+      "controller_bytes_preserved": true
+    },
+    {
+      "job": "audio-17003",
+      "controller_bytes_preserved": true
+    },
+    {
+      "job": "audio-17004",
+      "controller_bytes_preserved": true
+    },
+    {
+      "job": "audio-17005",
+      "controller_bytes_preserved": true
+    },
+    {
+      "job": "audio-17006",
+      "controller_bytes_preserved": true
+    },
+    {
+      "job": "audio-17007",
+      "controller_bytes_preserved": true
+    }
+  ]
+}

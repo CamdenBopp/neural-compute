@@ -1,0 +1,295 @@
+{
+  "jobs": [
+    {
+      "spec": {
+        "kind": "invented",
+        "seed": 92000,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "111",
+          "B": "110",
+          "C": "0000",
+          "D": "00111"
+        },
+        "frequencies_hz": [
+          695,
+          1224
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 61,
+        "bit_gap_ms": 23,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      "dev": [
+        "DCCA",
+        "ACDAACBAABAAAADCCCCCCACBAACAACB"
+      ],
+      "sealed": [
+        "D",
+        "AD",
+        "BCCCBCAAD",
+        "DBBCAAACBBBBADBDC"
+      ],
+      "bound": 31
+    },
+    {
+      "spec": {
+        "kind": "invented",
+        "seed": 92001,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "0110",
+          "B": "001",
+          "C": "00011",
+          "D": "100"
+        },
+        "frequencies_hz": [
+          593,
+          1364
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 73,
+        "bit_gap_ms": 17,
+        "symbol_gap_ms": 97,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      "dev": [
+        "BCCA",
+        "CADDADCACAABACCBBABADCBDCBCD"
+      ],
+      "sealed": [
+        "C",
+        "CD",
+        "CCAAACBBB",
+        "BDACAACADBDCDADAD"
+      ],
+      "bound": 28
+    },
+    {
+      "spec": {
+        "kind": "invented",
+        "seed": 92002,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "00110",
+          "B": "1000",
+          "C": "000",
+          "D": "011"
+        },
+        "frequencies_hz": [
+          457,
+          1415
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 61,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 109,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      "dev": [
+        "DBBC",
+        "DADBDCDCAADCDCCADBBACCCDACBC"
+      ],
+      "sealed": [
+        "B",
+        "DD",
+        "ADBDDBADC",
+        "DCCABDBCDDDDBBDCB"
+      ],
+      "bound": 28
+    },
+    {
+      "spec": {
+        "kind": "invented",
+        "seed": 92009,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "visual",
+        "codebook": {
+          "A": "00010",
+          "B": "100",
+          "C": "111",
+          "D": "1100"
+        },
+        "frequencies_hz": [
+          429,
+          1480
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 53,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+      },
+      "dev": [
+        "DAAC",
+        "CBCBBDAADBDADDDBBDDABDAADBACDDDA"
+      ],
+      "sealed": [
+        "D",
+        "AC",
+        "CDABCACAD",
+        "DCABCDBAAAADCDABB"
+      ],
+      "bound": 32
+    }
+  ],
+  "prompts": [
+    {
+      "extraction": [
+        {
+          "role": "system",
+          "content": "Extract the current task settings for an existing controller. Return only one JSON object. Use the key words for an object mapping A, B, C, D to binary strings, preserving leading zeros. Use three integer fields named signal_ms, bit_gap_ms, and symbol_gap_ms. Return no C code."
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the linked functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nEncode the runtime string of A-D symbols using this exact codebook: {\"A\": \"111\", \"B\": \"110\", \"C\": \"0000\", \"D\": \"00111\"}. Read each codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 61 ms signal segment and a following silence segment. The silence is 23 ms between bits of a symbol, but 83 ms after the final bit of each symbol, including the last symbol. Do not add both gaps.\nThe supplied backend emits 8x8 green/pink signal frames and black gaps at the requested timestamps. Finish emits the final black frame at the exact end. Do not implement pixel rendering.\n\n\nExtract the settings from the CURRENT task above. Replace every placeholder in this output outline. Include all four top-level keys in your single JSON response:\n{\"words\":{\"A\":\"<bits>\",\"B\":\"<bits>\",\"C\":\"<bits>\",\"D\":\"<bits>\"},\"signal_ms\":<integer>,\"bit_gap_ms\":<integer>,\"symbol_gap_ms\":<integer>}"
+        }
+      ],
+      "restatement": "Encode the runtime string of A-D symbols using this exact codebook: {\"A\": \"111\", \"B\": \"110\", \"C\": \"0000\", \"D\": \"00111\"}. Read each codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 61 ms signal segment and a following silence segment. The silence is 23 ms between bits of a symbol, but 83 ms after the final bit of each symbol, including the last symbol. Do not add both gaps."
+    },
+    {
+      "extraction": [
+        {
+          "role": "system",
+          "content": "Extract the current task settings for an existing controller. Return only one JSON object. Use the key words for an object mapping A, B, C, D to binary strings, preserving leading zeros. Use three integer fields named signal_ms, bit_gap_ms, and symbol_gap_ms. Return no C code."
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the linked functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nEncode the runtime string of A-D symbols using this exact codebook: {\"A\": \"0110\", \"B\": \"001\", \"C\": \"00011\", \"D\": \"100\"}. Read each codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 73 ms signal segment and a following silence segment. The silence is 17 ms between bits of a symbol, but 97 ms after the final bit of each symbol, including the last symbol. Do not add both gaps.\nThe supplied backend emits 8x8 green/pink signal frames and black gaps at the requested timestamps. Finish emits the final black frame at the exact end. Do not implement pixel rendering.\n\n\nExtract the settings from the CURRENT task above. Replace every placeholder in this output outline. Include all four top-level keys in your single JSON response:\n{\"words\":{\"A\":\"<bits>\",\"B\":\"<bits>\",\"C\":\"<bits>\",\"D\":\"<bits>\"},\"signal_ms\":<integer>,\"bit_gap_ms\":<integer>,\"symbol_gap_ms\":<integer>}"
+        }
+      ],
+      "restatement": "Encode the runtime string of A-D symbols using this exact codebook: {\"A\": \"0110\", \"B\": \"001\", \"C\": \"00011\", \"D\": \"100\"}. Read each codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 73 ms signal segment and a following silence segment. The silence is 17 ms between bits of a symbol, but 97 ms after the final bit of each symbol, including the last symbol. Do not add both gaps."
+    },
+    {
+      "extraction": [
+        {
+          "role": "system",
+          "content": "Extract the current task settings for an existing controller. Return only one JSON object. Use the key words for an object mapping A, B, C, D to binary strings, preserving leading zeros. Use three integer fields named signal_ms, bit_gap_ms, and symbol_gap_ms. Return no C code."
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the linked functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nEncode the runtime string of A-D symbols using this exact codebook: {\"A\": \"00110\", \"B\": \"1000\", \"C\": \"000\", \"D\": \"011\"}. Read each codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 61 ms signal segment and a following silence segment. The silence is 29 ms between bits of a symbol, but 109 ms after the final bit of each symbol, including the last symbol. Do not add both gaps.\nThe supplied backend emits 8x8 green/pink signal frames and black gaps at the requested timestamps. Finish emits the final black frame at the exact end. Do not implement pixel rendering.\n\n\nExtract the settings from the CURRENT task above. Replace every placeholder in this output outline. Include all four top-level keys in your single JSON response:\n{\"words\":{\"A\":\"<bits>\",\"B\":\"<bits>\",\"C\":\"<bits>\",\"D\":\"<bits>\"},\"signal_ms\":<integer>,\"bit_gap_ms\":<integer>,\"symbol_gap_ms\":<integer>}"
+        }
+      ],
+      "restatement": "Encode the runtime string of A-D symbols using this exact codebook: {\"A\": \"00110\", \"B\": \"1000\", \"C\": \"000\", \"D\": \"011\"}. Read each codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 61 ms signal segment and a following silence segment. The silence is 29 ms between bits of a symbol, but 109 ms after the final bit of each symbol, including the last symbol. Do not add both gaps."
+    },
+    {
+      "extraction": [
+        {
+          "role": "system",
+          "content": "Extract the current task settings for an existing controller. Return only one JSON object. Use the key words for an object mapping A, B, C, D to binary strings, preserving leading zeros. Use three integer fields named signal_ms, bit_gap_ms, and symbol_gap_ms. Return no C code."
+        },
+        {
+          "role": "user",
+          "content": "Read the runtime message into your own buffer with input_read(buffer,capacity). Its RETURN VALUE is the byte length; input_read does not add a NUL. Every invocation starts with fresh memory. Handle any supported message, not just one example. Maximum input is 4096 bytes; test messages are shorter. Linear memory is limited to 8 MiB. Write the controller using the linked functions.\ninput_read is a non-consuming snapshot, not a stream: every call copies the same entire message and returns the same byte length. It does not advance a cursor or eventually reach EOF. Read the message once per run. Capacity must fit the complete message.\nEncode the runtime string of A-D symbols using this exact codebook: {\"A\": \"00010\", \"B\": \"100\", \"C\": \"111\", \"D\": \"1100\"}. Read each codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 53 ms signal segment and a following silence segment. The silence is 29 ms between bits of a symbol, but 83 ms after the final bit of each symbol, including the last symbol. Do not add both gaps.\nThe supplied backend emits 8x8 green/pink signal frames and black gaps at the requested timestamps. Finish emits the final black frame at the exact end. Do not implement pixel rendering.\n\n\nExtract the settings from the CURRENT task above. Replace every placeholder in this output outline. Include all four top-level keys in your single JSON response:\n{\"words\":{\"A\":\"<bits>\",\"B\":\"<bits>\",\"C\":\"<bits>\",\"D\":\"<bits>\"},\"signal_ms\":<integer>,\"bit_gap_ms\":<integer>,\"symbol_gap_ms\":<integer>}"
+        }
+      ],
+      "restatement": "Encode the runtime string of A-D symbols using this exact codebook: {\"A\": \"00010\", \"B\": \"100\", \"C\": \"111\", \"D\": \"1100\"}. Read each codeword string from LEFT TO RIGHT (most significant bit first). A-D are labels; use their provided codewords, not their ordinal numbers. For every raw codebook bit b, encoded_bit = b XOR previous_encoded_bit, then update previous_encoded_bit to that encoded_bit. Start previous_encoded_bit=0 ONCE, and keep it across symbol boundaries. Each bit has a 53 ms signal segment and a following silence segment. The silence is 29 ms between bits of a symbol, but 83 ms after the final bit of each symbol, including the last symbol. Do not add both gaps."
+    }
+  ],
+  "source_suffix": "\nPrevious verified audio program from a different task. You may reuse or ignore it. The current request and its output interface take precedence.\n```c\n#include <string.h>\n\nvoid run(void) {\n    char buffer[4097];\n    int len = input_read(buffer, 4096);\n    \n    int prev_encoded_bit = 0;\n    int cursor = 0;\n    \n    for (int i = 0; i < len; i++) {\n        char c = buffer[i];\n        // Map each character to its codeword\n        if (c == 'A') {\n            // \"1001\"\n            cursor = nc_bit_pulse(1 ^ prev_encoded_bit, cursor, 53, 29);\n            prev_encoded_bit = 1 ^ prev_encoded_bit;\n            cursor = nc_bit_pulse(0 ^ prev_encoded_bit, cursor, 53, 29);\n            prev_encoded_bit = 0 ^ prev_encoded_bit;\n            cursor = nc_bit_pulse(0 ^ prev_encoded_bit, cursor, 53, 29);\n            prev_encoded_bit = 0 ^ prev_encoded_bit;\n            cursor = nc_bit_pulse(1 ^ prev_encoded_bit, cursor, 53, 83);\n            prev_encoded_bit = 1 ^ prev_encoded_bit;\n        } else if (c == 'B') {\n            // \"0001\"\n            cursor = nc_bit_pulse(0 ^ prev_encoded_bit, cursor, 53, 29);\n            prev_encoded_bit = 0 ^ prev_encoded_bit;\n            cursor = nc_bit_pulse(0 ^ prev_encoded_bit, cursor, 53, 29);\n            prev_encoded_bit = 0 ^ prev_encoded_bit;\n            cursor = nc_bit_pulse(0 ^ prev_encoded_bit, cursor, 53, 29);\n            prev_encoded_bit = 0 ^ prev_encoded_bit;\n            cursor = nc_bit_pulse(1 ^ prev_encoded_bit, cursor, 53, 83);\n            prev_encoded_bit = 1 ^ prev_encoded_bit;\n        } else if (c == 'C') {\n            // \"1011\"\n            cursor = nc_bit_pulse(1 ^ prev_encoded_bit, cursor, 53, 29);\n            prev_encoded_bit = 1 ^ prev_encoded_bit;\n            cursor = nc_bit_pulse(0 ^ prev_encoded_bit, cursor, 53, 29);\n            prev_encoded_bit = 0 ^ prev_encoded_bit;\n            cursor = nc_bit_pulse(1 ^ prev_encoded_bit, cursor, 53, 29);\n            prev_encoded_bit = 1 ^ prev_encoded_bit;\n            cursor = nc_bit_pulse(1 ^ prev_encoded_bit, cursor, 53, 83);\n            prev_encoded_bit = 1 ^ prev_encoded_bit;\n        } else if (c == 'D') {\n            // \"1111\"\n            cursor = nc_bit_pulse(1 ^ prev_encoded_bit, cursor, 53, 29);\n            prev_encoded_bit = 1 ^ prev_encoded_bit;\n            cursor = nc_bit_pulse(1 ^ prev_encoded_bit, cursor, 53, 29);\n            prev_encoded_bit = 1 ^ prev_encoded_bit;\n            cursor = nc_bit_pulse(1 ^ prev_encoded_bit, cursor, 53, 29);\n            prev_encoded_bit = 1 ^ prev_encoded_bit;\n            cursor = nc_bit_pulse(1 ^ prev_encoded_bit, cursor, 53, 83);\n            prev_encoded_bit = 1 ^ prev_encoded_bit;\n        } else {\n            // Invalid character, skip\n            continue;\n        }\n    }\n    \n    // Final finish pulse after all symbols\n    nc_finish_sequence(cursor);\n}\n\n```\n",
+  "arms": [
+    "direct",
+    "repeat",
+    "note"
+  ],
+  "model_sha": "d465e30c306399301f62c21f1b3be9d1658a359646f8ad434f105c55214ebacf",
+  "backend_sha": "e0f34428db328988ba6b17ab47fe027bbd6de0f878805f52e1a5a1401874007e",
+  "source_sha": "bee2a999e47dea71f6f9fa43466b65d90dfb6e575b6411158e15613adcd478e4"
+}

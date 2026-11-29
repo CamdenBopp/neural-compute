@@ -1,0 +1,439 @@
+{
+  "seed": 11,
+  "kind": "dtmf",
+  "modality": "audio",
+  "library_access": true,
+  "repair_strategy": "diagnose",
+  "temperature": 0.7,
+  "repair_temperature": null,
+  "adapter": null,
+  "model_revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+  "model_id": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+  "success": true,
+  "pass_at_one": false,
+  "attempts": [
+    {
+      "attempt": 0,
+      "development_passed": false,
+      "generated_tokens": 1561,
+      "generation_seconds": 28.759026208892465,
+      "wasm_bytes": null,
+      "feedback": {
+        "compilation": {
+          "ok": false,
+          "language": "c",
+          "profile": "standard-c-sdk-v2",
+          "commands": [
+            [
+              "./.venv-executable/bin/python",
+              "-m",
+              "ziglang",
+              "cc",
+              "-target",
+              "wasm32-wasi",
+              "-O2",
+              "-include",
+              "./artifacts/executable/runs/20261124T130912427403Z/11-dtmf/attempt-0/device_abi.h",
+              "-S",
+              "./artifacts/executable/runs/20261124T130912427403Z/11-dtmf/attempt-0/program.c",
+              "-o",
+              "./artifacts/executable/runs/20261124T130912427403Z/11-dtmf/attempt-0/program.s"
+            ]
+          ],
+          "diagnostics": "./artifacts/executable/runs/20261124T130912427403Z/11-dtmf/attempt-0/program.c:94:13: error: use of undeclared identifier 'row'\n   94 |             row = 0;\n      |             ^\n./artifacts/executable/runs/20261124T130912427403Z/11-dtmf/attempt-0/program.c:95:13: error: use of undeclared identifier 'col'\n   95 |             col = 3;\n      |             ^\n./artifacts/executable/runs/20261124T130912427403Z/11-dtmf/attempt-0/program.c:97:13: error: use of undeclared identifier 'row'\n   97 |             row = 1;\n      |             ^\n./artifacts/executable/runs/20261124T130912427403Z/11-dtmf/attempt-0/program.c:98:13: error: use of undeclared identifier 'col'\n   98 |             col = 3;\n      |             ^\n./artifacts/executable/runs/20261124T130912427403Z/11-dtmf/attempt-0/program.c:100:13: error: use of undeclared identifier 'row'\n  100 |             row = 2;\n      |             ^\n./artifacts/executable/runs/20261124T130912427403Z/11-dtmf/attempt-0/program.c:101:13: error: use of undeclared identifier 'col'\n  101 |             col = 3;\n      |             ^\n./artifacts/executable/runs/20261124T130912427403Z/11-dtmf/attempt-0/program.c:103:13: error: use of undeclared identifier 'row'\n  103 |             row = 3;\n      |             ^\n./artifacts/executable/runs/20261124T130912427403Z/11-dtmf/attempt-0/program.c:104:13: error: use of undeclared identifier 'col'\n  104 |             col = 3;\n      |             ^\n./artifacts/executable/runs/20261124T130912427403Z/11-dtmf/attempt-0/program.c:112:40: error: use of undeclared identifier 'row'\n  112 |         int row_freq = row_frequencies[row];\n      |                                        ^\n./artifacts/executable/runs/20261124T130912427403Z/11-dtmf/attempt-0/program.c:113:40: error: use of undeclared identifier 'col'\n  113 |         int col_freq = col_frequencies[col];\n      |                                        ^\n10 errors generated.\n",
+          "error": "C SDK compilation failed",
+          "compile_seconds": 0.31560399988666177
+        }
+      }
+    },
+    {
+      "attempt": 1,
+      "development_passed": false,
+      "generated_tokens": 1481,
+      "generation_seconds": 36.967798833269626,
+      "wasm_bytes": null,
+      "feedback": {
+        "error": "Return exactly one complete fenced c or wat program"
+      }
+    },
+    {
+      "attempt": 2,
+      "development_passed": true,
+      "generated_tokens": 864,
+      "generation_seconds": 30.899362083058804,
+      "wasm_bytes": 23823,
+      "feedback": {
+        "compilation": {
+          "ok": true,
+          "language": "c",
+          "profile": "standard-c-sdk-v2",
+          "commands": [
+            [
+              "./.venv-executable/bin/python",
+              "-m",
+              "ziglang",
+              "cc",
+              "-target",
+              "wasm32-wasi",
+              "-O2",
+              "-include",
+              "./artifacts/executable/runs/20261124T130912427403Z/11-dtmf/attempt-2/device_abi.h",
+              "-S",
+              "./artifacts/executable/runs/20261124T130912427403Z/11-dtmf/attempt-2/program.c",
+              "-o",
+              "./artifacts/executable/runs/20261124T130912427403Z/11-dtmf/attempt-2/program.s"
+            ],
+            [
+              "./.venv-executable/bin/python",
+              "-m",
+              "ziglang",
+              "cc",
+              "-target",
+              "wasm32-wasi",
+              "-O2",
+              "-include",
+              "./artifacts/executable/runs/20261124T130912427403Z/11-dtmf/attempt-2/device_abi.h",
+              "-S",
+              "-emit-llvm",
+              "./artifacts/executable/runs/20261124T130912427403Z/11-dtmf/attempt-2/program.c",
+              "-o",
+              "./artifacts/executable/runs/20261124T130912427403Z/11-dtmf/attempt-2/program.ll"
+            ],
+            [
+              "./.venv-executable/bin/python",
+              "-m",
+              "ziglang",
+              "cc",
+              "-target",
+              "wasm32-wasi",
+              "-O2",
+              "-include",
+              "./artifacts/executable/runs/20261124T130912427403Z/11-dtmf/attempt-2/device_abi.h",
+              "-c",
+              "./artifacts/executable/runs/20261124T130912427403Z/11-dtmf/attempt-2/program.c",
+              "-o",
+              "./artifacts/executable/runs/20261124T130912427403Z/11-dtmf/attempt-2/program.o"
+            ],
+            [
+              "./.venv-executable/bin/python",
+              "-m",
+              "ziglang",
+              "cc",
+              "-target",
+              "wasm32-wasi",
+              "-O2",
+              "-include",
+              "./artifacts/executable/runs/20261124T130912427403Z/11-dtmf/attempt-2/device_abi.h",
+              "-mexec-model=reactor",
+              "-Wl,--no-entry",
+              "-Wl,--export=run",
+              "-Wl,--export-memory",
+              "-Wl,--initial-memory=2097152",
+              "-Wl,--max-memory=8388608",
+              "-Wl,-z,stack-size=1048576",
+              "./artifacts/executable/runs/20261124T130912427403Z/11-dtmf/attempt-2/program.c",
+              "-o",
+              "./artifacts/executable/runs/20261124T130912427403Z/11-dtmf/attempt-2/program.wasm"
+            ]
+          ],
+          "diagnostics": "",
+          "wasm_bytes": 23823,
+          "compile_seconds": 0.4650419168174267
+        },
+        "development": [
+          {
+            "message": "CB80",
+            "execution": {
+              "ok": true,
+              "fuel_used": 893156,
+              "fuel_limit": 30000000,
+              "sample_rate": 8000,
+              "counts": {
+                "output_bytes": 17920,
+                "audio_samples": 4480,
+                "frames": 0,
+                "text_bytes": 0,
+                "input_reads": 1,
+                "random_calls": 0
+              },
+              "simulated_ms": 0,
+              "execution_seconds_including_validation": 0.00639774976298213,
+              "wall_seconds_including_worker": 0.11932008294388652
+            },
+            "verification": {
+              "passed": true,
+              "decoded": "CB80",
+              "expected": "CB80",
+              "evidence": [
+                {
+                  "row_hz": 852,
+                  "column_hz": 1633,
+                  "explained_energy": 0.9987240529825657
+                },
+                {
+                  "row_hz": 770,
+                  "column_hz": 1633,
+                  "explained_energy": 1.0007469205621415
+                },
+                {
+                  "row_hz": 852,
+                  "column_hz": 1336,
+                  "explained_energy": 1.0019769796483546
+                },
+                {
+                  "row_hz": 941,
+                  "column_hz": 1336,
+                  "explained_energy": 1.000047278285578
+                }
+              ],
+              "error": null
+            }
+          },
+          {
+            "message": "34BA",
+            "execution": {
+              "ok": true,
+              "fuel_used": 892774,
+              "fuel_limit": 30000000,
+              "sample_rate": 8000,
+              "counts": {
+                "output_bytes": 17920,
+                "audio_samples": 4480,
+                "frames": 0,
+                "text_bytes": 0,
+                "input_reads": 1,
+                "random_calls": 0
+              },
+              "simulated_ms": 0,
+              "execution_seconds_including_validation": 0.00748579204082489,
+              "wall_seconds_including_worker": 0.09283404098823667
+            },
+            "verification": {
+              "passed": true,
+              "decoded": "34BA",
+              "expected": "34BA",
+              "evidence": [
+                {
+                  "row_hz": 697,
+                  "column_hz": 1477,
+                  "explained_energy": 0.9970396078081567
+                },
+                {
+                  "row_hz": 770,
+                  "column_hz": 1209,
+                  "explained_energy": 0.9982617507695746
+                },
+                {
+                  "row_hz": 770,
+                  "column_hz": 1633,
+                  "explained_energy": 1.0007469205621415
+                },
+                {
+                  "row_hz": 697,
+                  "column_hz": 1633,
+                  "explained_energy": 0.9988140909199079
+                }
+              ],
+              "error": null
+            }
+          }
+        ]
+      },
+      "sealed": [
+        {
+          "message": "1958",
+          "execution": {
+            "ok": true,
+            "fuel_used": 892877,
+            "fuel_limit": 30000000,
+            "sample_rate": 8000,
+            "counts": {
+              "output_bytes": 17920,
+              "audio_samples": 4480,
+              "frames": 0,
+              "text_bytes": 0,
+              "input_reads": 1,
+              "random_calls": 0
+            },
+            "simulated_ms": 0,
+            "execution_seconds_including_validation": 0.006866666954010725,
+            "wall_seconds_including_worker": 0.09165445808321238
+          },
+          "verification": {
+            "passed": true,
+            "decoded": "1958",
+            "expected": "1958",
+            "evidence": [
+              {
+                "row_hz": 697,
+                "column_hz": 1209,
+                "explained_energy": 1.0017550258380583
+              },
+              {
+                "row_hz": 852,
+                "column_hz": 1477,
+                "explained_energy": 1.000001537923027
+              },
+              {
+                "row_hz": 770,
+                "column_hz": 1336,
+                "explained_energy": 0.998358239384215
+              },
+              {
+                "row_hz": 852,
+                "column_hz": 1336,
+                "explained_energy": 1.0019769796483546
+              }
+            ],
+            "error": null
+          }
+        },
+        {
+          "message": "598B",
+          "execution": {
+            "ok": true,
+            "fuel_used": 893028,
+            "fuel_limit": 30000000,
+            "sample_rate": 8000,
+            "counts": {
+              "output_bytes": 17920,
+              "audio_samples": 4480,
+              "frames": 0,
+              "text_bytes": 0,
+              "input_reads": 1,
+              "random_calls": 0
+            },
+            "simulated_ms": 0,
+            "execution_seconds_including_validation": 0.007258167024701834,
+            "wall_seconds_including_worker": 0.0918279173783958
+          },
+          "verification": {
+            "passed": true,
+            "decoded": "598B",
+            "expected": "598B",
+            "evidence": [
+              {
+                "row_hz": 770,
+                "column_hz": 1336,
+                "explained_energy": 0.998358239384215
+              },
+              {
+                "row_hz": 852,
+                "column_hz": 1477,
+                "explained_energy": 1.000001537923027
+              },
+              {
+                "row_hz": 852,
+                "column_hz": 1336,
+                "explained_energy": 1.0019769796483546
+              },
+              {
+                "row_hz": 770,
+                "column_hz": 1633,
+                "explained_energy": 1.0007469205621415
+              }
+            ],
+            "error": null
+          }
+        },
+        {
+          "message": "DAA#",
+          "execution": {
+            "ok": true,
+            "fuel_used": 893032,
+            "fuel_limit": 30000000,
+            "sample_rate": 8000,
+            "counts": {
+              "output_bytes": 17920,
+              "audio_samples": 4480,
+              "frames": 0,
+              "text_bytes": 0,
+              "input_reads": 1,
+              "random_calls": 0
+            },
+            "simulated_ms": 0,
+            "execution_seconds_including_validation": 0.007462707813829184,
+            "wall_seconds_including_worker": 0.10115437489002943
+          },
+          "verification": {
+            "passed": true,
+            "decoded": "DAA#",
+            "expected": "DAA#",
+            "evidence": [
+              {
+                "row_hz": 941,
+                "column_hz": 1633,
+                "explained_energy": 1.0001519403311256
+              },
+              {
+                "row_hz": 697,
+                "column_hz": 1633,
+                "explained_energy": 0.9988140909199079
+              },
+              {
+                "row_hz": 697,
+                "column_hz": 1633,
+                "explained_energy": 0.9988140909199079
+              },
+              {
+                "row_hz": 941,
+                "column_hz": 1477,
+                "explained_energy": 0.9982490170880087
+              }
+            ],
+            "error": null
+          }
+        },
+        {
+          "message": "0D4A",
+          "execution": {
+            "ok": true,
+            "fuel_used": 893006,
+            "fuel_limit": 30000000,
+            "sample_rate": 8000,
+            "counts": {
+              "output_bytes": 17920,
+              "audio_samples": 4480,
+              "frames": 0,
+              "text_bytes": 0,
+              "input_reads": 1,
+              "random_calls": 0
+            },
+            "simulated_ms": 0,
+            "execution_seconds_including_validation": 0.007180333137512207,
+            "wall_seconds_including_worker": 0.09489341685548425
+          },
+          "verification": {
+            "passed": true,
+            "decoded": "0D4A",
+            "expected": "0D4A",
+            "evidence": [
+              {
+                "row_hz": 941,
+                "column_hz": 1336,
+                "explained_energy": 1.000047278285578
+              },
+              {
+                "row_hz": 941,
+                "column_hz": 1633,
+                "explained_energy": 1.0001519403311256
+              },
+              {
+                "row_hz": 770,
+                "column_hz": 1209,
+                "explained_energy": 0.9982617507695746
+              },
+              {
+                "row_hz": 697,
+                "column_hz": 1633,
+                "explained_energy": 0.9988140909199079
+              }
+            ],
+            "error": null
+          }
+        }
+      ]
+    }
+  ],
+  "total_generated_tokens": 3906
+}

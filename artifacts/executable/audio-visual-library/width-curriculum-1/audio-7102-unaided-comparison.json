@@ -1,0 +1,359 @@
+[
+  {
+    "seed": 112000,
+    "kind": "neutral-four",
+    "fixed": {
+      "stage": "media",
+      "passed": true,
+      "cases": [
+        {
+          "phase": "development",
+          "message": "BDDC",
+          "passed": true,
+          "edits": 0,
+          "target_segments": 32
+        },
+        {
+          "phase": "development",
+          "message": "BDDBDDABCCBADDCABCCCACAACBABDDBAABADCBACB",
+          "passed": true,
+          "edits": 0,
+          "target_segments": 328
+        },
+        {
+          "phase": "sealed",
+          "message": "A",
+          "passed": true
+        },
+        {
+          "phase": "sealed",
+          "message": "CD",
+          "passed": true
+        },
+        {
+          "phase": "sealed",
+          "message": "CCABDABBA",
+          "passed": true
+        },
+        {
+          "phase": "sealed",
+          "message": "ABCACADCCCCBDADDB",
+          "passed": true
+        }
+      ]
+    },
+    "mixed": {
+      "stage": "media",
+      "passed": true,
+      "cases": [
+        {
+          "phase": "development",
+          "message": "BDDC",
+          "passed": true,
+          "edits": 0,
+          "target_segments": 32
+        },
+        {
+          "phase": "development",
+          "message": "BDDBDDABCCBADDCABCCCACAACBABDDBAABADCBACB",
+          "passed": true,
+          "edits": 0,
+          "target_segments": 328
+        },
+        {
+          "phase": "sealed",
+          "message": "A",
+          "passed": true
+        },
+        {
+          "phase": "sealed",
+          "message": "CD",
+          "passed": true
+        },
+        {
+          "phase": "sealed",
+          "message": "CCABDABBA",
+          "passed": true
+        },
+        {
+          "phase": "sealed",
+          "message": "ABCACADCCCCBDADDB",
+          "passed": true
+        }
+      ]
+    }
+  },
+  {
+    "seed": 112001,
+    "kind": "neutral-four",
+    "fixed": {
+      "stage": "compile",
+      "passed": false,
+      "cases": []
+    },
+    "mixed": {
+      "stage": "media",
+      "passed": false,
+      "cases": [
+        {
+          "phase": "development",
+          "message": "CACA",
+          "passed": false,
+          "edits": 2,
+          "target_segments": 32
+        },
+        {
+          "phase": "development",
+          "message": "CDADDDDBDBCDCACDCDDABDADACDCAAABACBDD",
+          "passed": false,
+          "edits": 9,
+          "target_segments": 296
+        }
+      ]
+    }
+  },
+  {
+    "seed": 112015,
+    "kind": "neutral-four",
+    "fixed": {
+      "stage": "media",
+      "passed": true,
+      "cases": [
+        {
+          "phase": "development",
+          "message": "DCCA",
+          "passed": true,
+          "edits": 0,
+          "target_segments": 32
+        },
+        {
+          "phase": "development",
+          "message": "DBCACABBBBBBACADBDCCCCABBDCCDABCDCCCADCCABB",
+          "passed": true,
+          "edits": 0,
+          "target_segments": 344
+        },
+        {
+          "phase": "sealed",
+          "message": "C",
+          "passed": true
+        },
+        {
+          "phase": "sealed",
+          "message": "CB",
+          "passed": true
+        },
+        {
+          "phase": "sealed",
+          "message": "BCABDCCDC",
+          "passed": true
+        },
+        {
+          "phase": "sealed",
+          "message": "DBADDDCBACDBADBDA",
+          "passed": true
+        }
+      ]
+    },
+    "mixed": {
+      "stage": "compile",
+      "passed": false,
+      "cases": []
+    }
+  },
+  {
+    "seed": 112016,
+    "kind": "neutral-four",
+    "fixed": {
+      "stage": "compile",
+      "passed": false,
+      "cases": []
+    },
+    "mixed": {
+      "stage": "media",
+      "passed": false,
+      "cases": [
+        {
+          "phase": "development",
+          "message": "DBCA",
+          "passed": false,
+          "edits": 2,
+          "target_segments": 32
+        },
+        {
+          "phase": "development",
+          "message": "CCCCBAADBADCCCBBCCBDDCAAACBBCDAA",
+          "passed": false,
+          "edits": 15,
+          "target_segments": 256
+        }
+      ]
+    }
+  },
+  {
+    "seed": 113000,
+    "kind": "neutral-variable",
+    "fixed": {
+      "stage": "media",
+      "passed": false,
+      "cases": [
+        {
+          "phase": "development",
+          "message": "BABB",
+          "passed": false,
+          "edits": 2,
+          "target_segments": 28
+        },
+        {
+          "phase": "development",
+          "message": "BCACDCCDABDBAACAAAADADDDBA",
+          "passed": false,
+          "edits": 20,
+          "target_segments": 210
+        }
+      ]
+    },
+    "mixed": {
+      "stage": "compile",
+      "passed": false,
+      "cases": []
+    }
+  },
+  {
+    "seed": 113001,
+    "kind": "neutral-variable",
+    "fixed": {
+      "stage": "media",
+      "passed": false,
+      "cases": [
+        {
+          "phase": "development",
+          "message": "CADA",
+          "passed": false,
+          "edits": 5,
+          "target_segments": 30
+        },
+        {
+          "phase": "development",
+          "message": "ACCCDADDACAAABDDABBBCACABC",
+          "passed": false,
+          "edits": 31,
+          "target_segments": 190
+        }
+      ]
+    },
+    "mixed": {
+      "stage": "media",
+      "passed": true,
+      "cases": [
+        {
+          "phase": "development",
+          "message": "CADA",
+          "passed": true,
+          "edits": 0,
+          "target_segments": 30
+        },
+        {
+          "phase": "development",
+          "message": "ACCCDADDACAAABDDABBBCACABC",
+          "passed": true,
+          "edits": 0,
+          "target_segments": 190
+        },
+        {
+          "phase": "sealed",
+          "message": "C",
+          "passed": true
+        },
+        {
+          "phase": "sealed",
+          "message": "AC",
+          "passed": true
+        },
+        {
+          "phase": "sealed",
+          "message": "BBCDBCAAC",
+          "passed": true
+        },
+        {
+          "phase": "sealed",
+          "message": "ADBCDCADACDDABADD",
+          "passed": true
+        }
+      ]
+    }
+  },
+  {
+    "seed": 113003,
+    "kind": "neutral-variable",
+    "fixed": {
+      "stage": "media",
+      "passed": false,
+      "cases": [
+        {
+          "phase": "development",
+          "message": "DDCB",
+          "passed": true,
+          "edits": 0,
+          "target_segments": 28
+        },
+        {
+          "phase": "development",
+          "message": "CBDBCCBACBAABDBCCCCDADCCBACBBACBAD",
+          "passed": false,
+          "edits": 7,
+          "target_segments": 242
+        }
+      ]
+    },
+    "mixed": {
+      "stage": "media",
+      "passed": false,
+      "cases": [
+        {
+          "phase": "development",
+          "message": "DDCB",
+          "passed": true,
+          "edits": 0,
+          "target_segments": 28
+        },
+        {
+          "phase": "development",
+          "message": "CBDBCCBACBAABDBCCCCDADCCBACBBACBAD",
+          "passed": false,
+          "edits": 7,
+          "target_segments": 242
+        }
+      ]
+    }
+  },
+  {
+    "seed": 113004,
+    "kind": "neutral-variable",
+    "fixed": {
+      "stage": "media",
+      "passed": false,
+      "cases": [
+        {
+          "phase": "development",
+          "message": "ACBD",
+          "passed": false,
+          "edits": 1,
+          "target_segments": 30
+        },
+        {
+          "phase": "development",
+          "message": "DACABBDCBBDBBACADADBCCABBDCCCCA",
+          "passed": false,
+          "edits": 7,
+          "target_segments": 240
+        }
+      ]
+    },
+    "mixed": {
+      "stage": "compile",
+      "passed": false,
+      "cases": []
+    }
+  }
+]

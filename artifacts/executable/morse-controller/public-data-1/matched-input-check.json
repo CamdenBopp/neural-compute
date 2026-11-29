@@ -1,0 +1,20 @@
+{
+  "checks": {
+    "spec": true,
+    "development": true,
+    "sealed": true,
+    "generation_seed": true,
+    "model_manifest": true,
+    "model_manifest_sha256": true,
+    "backend_sha256": true,
+    "instrumented_sha256": true,
+    "attempts": true,
+    "temperature": true,
+    "top_p": true,
+    "top_k": true,
+    "same_original_user_request": true,
+    "system_is_original_plus_declared_binding": true,
+    "identical_frozen_stress_plan": true
+  },
+  "changed": "An appended system declaration and compiled exact public lookup data. No source reference or encoder implementation."
+}

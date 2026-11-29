@@ -1,0 +1,230 @@
+{
+  "created_utc": "2026-11-24T15:20:18.426663+00:00",
+  "hypothesis": "A verified executable encoding-only subgoal improves the same differential encoding computation in audio/visual generation compared with the base model without that reference.",
+  "primary_seed": 401,
+  "secondary_acquisition_seeds": [
+    402,
+    403
+  ],
+  "model_manifest": "artifacts/executable/model-qwen3-4b.json",
+  "preset": "v0.1",
+  "attempts": 3,
+  "stages": [
+    "Generate base/no-reference audio and visual controls for seed 401 before reference access.",
+    "Acquire text-only encoders for seeds 401/402/403 independently with no reference.",
+    "If seed 401 succeeds, offer its unedited verified C source to fresh chats for seed-401 audio and visual tasks, with all other conditions matched.",
+    "Stress test the retained text encoder on fresh messages and lengths; report separately from six-case acquisition."
+  ],
+  "constraints": [
+    "No manual program fixes or scaffolding implementing the encoder.",
+    "No alteration of audio/visual acceptance functions.",
+    "No retrospective replacement of original control outcomes.",
+    "Secondary seed successes are acquisition replications, not substitutes for primary transfer.",
+    "Program reference selection is explicit; no weight-level learning claim."
+  ],
+  "acceptance": "First development success gets four sealed cases; sealed failures terminate without repair. Count completed task trials, not candidate attempts, as independent units.",
+  "tasks": {
+    "401": {
+      "spec": {
+        "kind": "invented",
+        "seed": 401,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "text",
+        "codebook": {
+          "A": "001",
+          "B": "100",
+          "C": "010",
+          "D": "011"
+        },
+        "frequencies_hz": [
+          649,
+          1328
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 73,
+        "bit_gap_ms": 17,
+        "symbol_gap_ms": 97,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D labels. Look up each three-bit codeword left to right. For every raw bit b, emit the ASCII digit for encoded=b XOR previous_encoded, then update previous_encoded=encoded. Start previous_encoded=0 once and persist it across symbols. Output exactly 3 digits per input label, concatenated without separators, whitespace, NUL or newline, through emit_text. No media or timing is required."
+      },
+      "messages": {
+        "development": [
+          "AABA",
+          "BBAB"
+        ],
+        "sealed": [
+          "DAAA",
+          "ACAA",
+          "CDBD",
+          "DCBA"
+        ]
+      }
+    },
+    "402": {
+      "spec": {
+        "kind": "invented",
+        "seed": 402,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "text",
+        "codebook": {
+          "A": "110",
+          "B": "001",
+          "C": "011",
+          "D": "111"
+        },
+        "frequencies_hz": [
+          460,
+          1455
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 73,
+        "bit_gap_ms": 17,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D labels. Look up each three-bit codeword left to right. For every raw bit b, emit the ASCII digit for encoded=b XOR previous_encoded, then update previous_encoded=encoded. Start previous_encoded=0 once and persist it across symbols. Output exactly 3 digits per input label, concatenated without separators, whitespace, NUL or newline, through emit_text. No media or timing is required."
+      },
+      "messages": {
+        "development": [
+          "BBBD",
+          "AABC"
+        ],
+        "sealed": [
+          "DBBA",
+          "DCAD",
+          "CDAC",
+          "CCCC"
+        ]
+      }
+    },
+    "403": {
+      "spec": {
+        "kind": "invented",
+        "seed": 403,
+        "sample_rate": 8000,
+        "amplitude_limit": 1.0,
+        "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+        "modality": "text",
+        "codebook": {
+          "A": "111",
+          "B": "001",
+          "C": "011",
+          "D": "000"
+        },
+        "frequencies_hz": [
+          663,
+          1116
+        ],
+        "colors_rgba": [
+          [
+            38,
+            180,
+            70,
+            255
+          ],
+          [
+            210,
+            45,
+            160,
+            255
+          ]
+        ],
+        "silence_rgba": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "bit_ms": 61,
+        "bit_gap_ms": 29,
+        "symbol_gap_ms": 83,
+        "frame_width": 8,
+        "frame_height": 8,
+        "rule": "Read A-D labels. Look up each three-bit codeword left to right. For every raw bit b, emit the ASCII digit for encoded=b XOR previous_encoded, then update previous_encoded=encoded. Start previous_encoded=0 once and persist it across symbols. Output exactly 3 digits per input label, concatenated without separators, whitespace, NUL or newline, through emit_text. No media or timing is required."
+      },
+      "messages": {
+        "development": [
+          "CBAA",
+          "DCBB"
+        ],
+        "sealed": [
+          "DCCD",
+          "BADC",
+          "ADDD",
+          "ADDC"
+        ]
+      }
+    }
+  },
+  "source_sha256": {
+    "executable/bootstrap.py": "33cdc4f428401634ea773d430e3afb5deab3747fa966643a100d509c08a3b4a6",
+    "executable/worker.py": "f76339a6c7e3d82882a7d01b7c67ce4da9226ea28b18f553c79a4b3150b0ae1b",
+    "executable/verifiers.py": "59c9af538eecb2b2858b3dbc761950a056f996f92a61bf1daa5bff01002991b4",
+    "executable/test_protocol.py": "b33b5eba2ab90509007a0732f73011bd935a87f4ce84759d913c4c64c0ef5ee0",
+    "executable/journal.py": "a9145c17d7e482612619ed28171199c4bb8b5677aa4e6fb380efeecbad4b5ed2",
+    "executable/tasks.py": "09d209c9a09958e31d455354435ab3c7fd2af1aeee29fb1f78bcc66dbd92288b",
+    "executable/compiler.py": "2c5681de00935bdfda57b29405768057ae901e16bd878302f03dab8cd8f756bd",
+    "executable/library.py": "8cf1b6215623ebb2ef969fb81c1dfd3510b1cb65bafe951897fd4c9373a8d241",
+    "executable/diagnostics.py": "262a02878c2ac9803c9dfc41e2834ddfe91f17d7dcd9bc6ded1166e30ab71a72",
+    "executable/download.py": "09f3aac43a1b3cf80b09fec0e2578cf356cc7aacfb890c047bf68c4234a927da",
+    "executable/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "executable/source_replay.py": "bf2f695dba1395110534005f0b942d4b5a7d11bd538c7dc9c9dd8b4679931027",
+    "executable/runtime.py": "b8b0cb8489d5a993c9bb172c6bc7a24488305bd991d3d6174247e9a7abb0f708",
+    "executable/prompts.py": "025c1445920b548bf9c03edf513da8891f5e78155cf5b221f10ba29222ff2700",
+    "executable/model.py": "6df1e6c54fa68e88849c5485204a504e85355c871133d178d105d97b771397b6",
+    "executable/dataset.py": "3e5d27482a43c109ac3aa6b72acf2d567b53eeb2d39b84decc561c5a5ba715bd",
+    "executable/experiment.py": "863b7d25c847215036c3fb69278d9d0402576f66d5aafdc70377aa1de7e232ee",
+    "executable/compiler_sdk.py": "8cc6c641e33f8c390bce64140b0b2f402dbcf48b4c2cd069b111d0af8c509f5d",
+    "executable/source_policy.py": "942edc430a5487319b6f6587f9cb0b7baaee6906a5e629d0074a548a153635fe",
+    "executable/test_system.py": "23c75b04ff6053906e37868c8020fef94fbc3275e0953652bfb8ba4f4eb5f487",
+    "executable/train.py": "8b1267871c4bb30ff63e4fca2b4ccb3d0e1070665bbcb2d5a67974fd5f465941",
+    "executable/contracts.py": "d7a8d18c88b7c8e4a8f04b631603237371d2cec47b85134c5ff25a348a9379e5",
+    "executable/process.py": "e5c8f9b7c8c3c84834c086b64735adebb0ff0d5150290dda99b23e5f0bd10a13",
+    "executable/spec_examples.py": "2b6bb376cd7498a3527a1a105024dac49272fb2332223967c9e984586915d37a",
+    "executable/report.py": "4aae1f9790e84518b7afb9aedfc36d8f85b16cad5bb935d449ead8663ef33169",
+    "executable/test_verifier_reference.py": "30930a90c568013453c0d8f0980365464f23860a7e5f6adb37ba344636c32afc"
+  }
+}

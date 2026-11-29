@@ -1,0 +1,23 @@
+{
+  "registered_utc": "2026-11-24T16:08:46.561117+00:00",
+  "hypothesis": "A verified, linked, model-authored frame primitive reduces output-construction errors versus the existing raw-buffer baseline, allowing the model to focus on encoding/timing.",
+  "component": "artifacts/executable/components/a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+  "component_probes": "artifacts/executable/component-probes/20261124T160600274479Z/summary.json",
+  "function_modified": false,
+  "task_seed": 509,
+  "generation_seed": 1701,
+  "attempts": 8,
+  "preset": "v0.1",
+  "repair_context": "last",
+  "library_source": null,
+  "adapter": null,
+  "baseline_run": "artifacts/executable/runs/20261124T155401712060Z",
+  "constraints": [
+    "Same task/dev/sealed inputs, model/sampler/seed sequence, compiler and reward verifier.",
+    "Only linked-primitive availability and its interface documentation differ. The helper comes unchanged from a prior model output; no manual generative algorithm is added.",
+    "Helper selection, contract probes and source linking are explicit conventional infrastructure.",
+    "Stop at first development success, evaluate sealed once and never retry on sealed failure.",
+    "Archive both raw model candidate and composite compilation source. Exclude composite programs from default positive SFT until explicit composition distillation is supported."
+  ],
+  "interpretation": "Single-seed external vocabulary/linking probe, not autonomous function discovery, matched prompt-token budgets, cross-modal advantage or weight-level internalization."
+}

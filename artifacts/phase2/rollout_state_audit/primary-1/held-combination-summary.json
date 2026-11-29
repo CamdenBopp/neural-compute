@@ -1,0 +1,58 @@
+{
+  "groups": [
+    {
+      "topology": "chain",
+      "policy": "recurrent",
+      "tasks": 96,
+      "query_successes": 0,
+      "canonical_disagreement_tasks": 96,
+      "first_at_step_zero": 67,
+      "first_proposed_primitive": 86,
+      "first_proposed_stop": 0,
+      "first_proposed_undo": 10,
+      "first_operand_disagreement": 0,
+      "first_outside_training_state_filters": 0
+    },
+    {
+      "topology": "chain",
+      "policy": "state_only",
+      "tasks": 96,
+      "query_successes": 1,
+      "canonical_disagreement_tasks": 96,
+      "first_at_step_zero": 66,
+      "first_proposed_primitive": 89,
+      "first_proposed_stop": 1,
+      "first_proposed_undo": 6,
+      "first_operand_disagreement": 0,
+      "first_outside_training_state_filters": 0
+    },
+    {
+      "topology": "free",
+      "policy": "recurrent",
+      "tasks": 174,
+      "query_successes": 0,
+      "canonical_disagreement_tasks": 174,
+      "first_at_step_zero": 121,
+      "first_proposed_primitive": 156,
+      "first_proposed_stop": 0,
+      "first_proposed_undo": 18,
+      "first_operand_disagreement": 11,
+      "first_outside_training_state_filters": 0
+    },
+    {
+      "topology": "free",
+      "policy": "state_only",
+      "tasks": 174,
+      "query_successes": 0,
+      "canonical_disagreement_tasks": 174,
+      "first_at_step_zero": 139,
+      "first_proposed_primitive": 167,
+      "first_proposed_stop": 0,
+      "first_proposed_undo": 7,
+      "first_operand_disagreement": 12,
+      "first_outside_training_state_filters": 0
+    }
+  ],
+  "cases_sha256": "df493c0b395896ad0ffacb804411ba3a4b1a12775b609edbd0830e5550419047",
+  "scope": "Three seeds summed descriptively within fixed topology/policy; shared tasks and teacher rule, not an independent population estimate. Counts label disagreement with the canonical supervisor, not semantic necessity of one exact program."
+}

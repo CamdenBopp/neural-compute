@@ -1,0 +1,32 @@
+{
+  "counts": {
+    "mixed": {
+      "predicted_effects": 43282,
+      "256": 31,
+      "64": 10,
+      "101": 9,
+      "202": 12,
+      "303": 10
+    },
+    "imitation": {
+      "predicted_effects": 0,
+      "64": 12,
+      "256": 23,
+      "101": 7,
+      "202": 8,
+      "303": 8
+    },
+    "residual": {
+      "predicted_effects": 0,
+      "64": 14,
+      "256": 17,
+      "101": 5,
+      "202": 5,
+      "303": 7
+    }
+  },
+  "both": 20,
+  "mixed_only": 11,
+  "imitation_only": 3,
+  "neither": 140
+}

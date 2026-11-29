@@ -1,0 +1,3176 @@
+{
+  "utc": "2026-11-24T17:44:52.489550+00:00",
+  "source_trial": "./artifacts/executable/native-repair/20261124T174223153636Z/search",
+  "module_sha256": "cffd90a30fd899e538d2a1316d9ef8b61d309d9b09c7523035ed170945b4094f",
+  "execution_sha256": "e773cb482b7a842834942dec8058df9d3d69576707551805492c30cc39b58243",
+  "modality": "visual",
+  "task_seed": 617,
+  "maximum_labels_from_default_output_limits": 43,
+  "in_domain_passed": 24,
+  "in_domain_total": 24,
+  "scope": "Finite nonempty-message probes, not proof. Over-budget cases are diagnostic and excluded from in-domain accuracy. Resource success need not imply full-message correctness.",
+  "tests": [
+    {
+      "message": "A",
+      "length": 1,
+      "within_resource_domain": true,
+      "execution": {
+        "ok": true,
+        "fuel_used": 17283,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 1792,
+          "audio_samples": 0,
+          "frames": 7,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.009452624712139368,
+        "wall_seconds_including_worker": 0.09731204202398658
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "A",
+        "expected": "A",
+        "evidence": [
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 0,
+            "end_ms": 73
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 96,
+            "end_ms": 169
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 192,
+            "end_ms": 265
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "message": "B",
+      "length": 1,
+      "within_resource_domain": true,
+      "execution": {
+        "ok": true,
+        "fuel_used": 17283,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 1792,
+          "audio_samples": 0,
+          "frames": 7,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.010018917266279459,
+        "wall_seconds_including_worker": 0.09296204103156924
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "B",
+        "expected": "B",
+        "evidence": [
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 0,
+            "end_ms": 73
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 96,
+            "end_ms": 169
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 192,
+            "end_ms": 265
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "message": "C",
+      "length": 1,
+      "within_resource_domain": true,
+      "execution": {
+        "ok": true,
+        "fuel_used": 17284,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 1792,
+          "audio_samples": 0,
+          "frames": 7,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.21569054201245308,
+        "wall_seconds_including_worker": 0.3031328748911619
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "C",
+        "expected": "C",
+        "evidence": [
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 0,
+            "end_ms": 73
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 96,
+            "end_ms": 169
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 192,
+            "end_ms": 265
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "message": "D",
+      "length": 1,
+      "within_resource_domain": true,
+      "execution": {
+        "ok": true,
+        "fuel_used": 17283,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 1792,
+          "audio_samples": 0,
+          "frames": 7,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.009560499805957079,
+        "wall_seconds_including_worker": 0.09325408283621073
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "D",
+        "expected": "D",
+        "evidence": [
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 0,
+            "end_ms": 73
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 96,
+            "end_ms": 169
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 192,
+            "end_ms": 265
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "message": "AA",
+      "length": 2,
+      "within_resource_domain": true,
+      "execution": {
+        "ok": true,
+        "fuel_used": 18038,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 3328,
+          "audio_samples": 0,
+          "frames": 13,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.010178708005696535,
+        "wall_seconds_including_worker": 0.09142595902085304
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "AA",
+        "expected": "AA",
+        "evidence": [
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 0,
+            "end_ms": 73
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 96,
+            "end_ms": 169
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 192,
+            "end_ms": 265
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 348,
+            "end_ms": 421
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 444,
+            "end_ms": 517
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 540,
+            "end_ms": 613
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "message": "AB",
+      "length": 2,
+      "within_resource_domain": true,
+      "execution": {
+        "ok": true,
+        "fuel_used": 18038,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 3328,
+          "audio_samples": 0,
+          "frames": 13,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.011236959137022495,
+        "wall_seconds_including_worker": 0.0943056670948863
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "AB",
+        "expected": "AB",
+        "evidence": [
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 0,
+            "end_ms": 73
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 96,
+            "end_ms": 169
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 192,
+            "end_ms": 265
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 348,
+            "end_ms": 421
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 444,
+            "end_ms": 517
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 540,
+            "end_ms": 613
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "message": "AC",
+      "length": 2,
+      "within_resource_domain": true,
+      "execution": {
+        "ok": true,
+        "fuel_used": 18037,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 3328,
+          "audio_samples": 0,
+          "frames": 13,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.010704041924327612,
+        "wall_seconds_including_worker": 0.09391249995678663
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "AC",
+        "expected": "AC",
+        "evidence": [
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 0,
+            "end_ms": 73
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 96,
+            "end_ms": 169
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 192,
+            "end_ms": 265
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 348,
+            "end_ms": 421
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 444,
+            "end_ms": 517
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 540,
+            "end_ms": 613
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "message": "AD",
+      "length": 2,
+      "within_resource_domain": true,
+      "execution": {
+        "ok": true,
+        "fuel_used": 18038,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 3328,
+          "audio_samples": 0,
+          "frames": 13,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.010443749837577343,
+        "wall_seconds_including_worker": 0.092463584151119
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "AD",
+        "expected": "AD",
+        "evidence": [
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 0,
+            "end_ms": 73
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 96,
+            "end_ms": 169
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 192,
+            "end_ms": 265
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 348,
+            "end_ms": 421
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 444,
+            "end_ms": 517
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 540,
+            "end_ms": 613
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "message": "BA",
+      "length": 2,
+      "within_resource_domain": true,
+      "execution": {
+        "ok": true,
+        "fuel_used": 18039,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 3328,
+          "audio_samples": 0,
+          "frames": 13,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.011098207905888557,
+        "wall_seconds_including_worker": 0.097075582947582
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "BA",
+        "expected": "BA",
+        "evidence": [
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 0,
+            "end_ms": 73
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 96,
+            "end_ms": 169
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 192,
+            "end_ms": 265
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 348,
+            "end_ms": 421
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 444,
+            "end_ms": 517
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 540,
+            "end_ms": 613
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "message": "BB",
+      "length": 2,
+      "within_resource_domain": true,
+      "execution": {
+        "ok": true,
+        "fuel_used": 18039,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 3328,
+          "audio_samples": 0,
+          "frames": 13,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.010750291869044304,
+        "wall_seconds_including_worker": 0.0934946252964437
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "BB",
+        "expected": "BB",
+        "evidence": [
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 0,
+            "end_ms": 73
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 96,
+            "end_ms": 169
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 192,
+            "end_ms": 265
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 348,
+            "end_ms": 421
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 444,
+            "end_ms": 517
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 540,
+            "end_ms": 613
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "message": "BC",
+      "length": 2,
+      "within_resource_domain": true,
+      "execution": {
+        "ok": true,
+        "fuel_used": 18040,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 3328,
+          "audio_samples": 0,
+          "frames": 13,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.010483458172529936,
+        "wall_seconds_including_worker": 0.09215574990957975
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "BC",
+        "expected": "BC",
+        "evidence": [
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 0,
+            "end_ms": 73
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 96,
+            "end_ms": 169
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 192,
+            "end_ms": 265
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 348,
+            "end_ms": 421
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 444,
+            "end_ms": 517
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 540,
+            "end_ms": 613
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "message": "BD",
+      "length": 2,
+      "within_resource_domain": true,
+      "execution": {
+        "ok": true,
+        "fuel_used": 18039,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 3328,
+          "audio_samples": 0,
+          "frames": 13,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.01088162511587143,
+        "wall_seconds_including_worker": 0.09351020818576217
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "BD",
+        "expected": "BD",
+        "evidence": [
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 0,
+            "end_ms": 73
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 96,
+            "end_ms": 169
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 192,
+            "end_ms": 265
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 348,
+            "end_ms": 421
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 444,
+            "end_ms": 517
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 540,
+            "end_ms": 613
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "message": "CA",
+      "length": 2,
+      "within_resource_domain": true,
+      "execution": {
+        "ok": true,
+        "fuel_used": 18040,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 3328,
+          "audio_samples": 0,
+          "frames": 13,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.011626166757196188,
+        "wall_seconds_including_worker": 0.09556133300065994
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "CA",
+        "expected": "CA",
+        "evidence": [
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 0,
+            "end_ms": 73
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 96,
+            "end_ms": 169
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 192,
+            "end_ms": 265
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 348,
+            "end_ms": 421
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 444,
+            "end_ms": 517
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 540,
+            "end_ms": 613
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "message": "CB",
+      "length": 2,
+      "within_resource_domain": true,
+      "execution": {
+        "ok": true,
+        "fuel_used": 18040,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 3328,
+          "audio_samples": 0,
+          "frames": 13,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.011710084043443203,
+        "wall_seconds_including_worker": 0.09549779165536165
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "CB",
+        "expected": "CB",
+        "evidence": [
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 0,
+            "end_ms": 73
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 96,
+            "end_ms": 169
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 192,
+            "end_ms": 265
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 348,
+            "end_ms": 421
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 444,
+            "end_ms": 517
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 540,
+            "end_ms": 613
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "message": "CC",
+      "length": 2,
+      "within_resource_domain": true,
+      "execution": {
+        "ok": true,
+        "fuel_used": 18041,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 3328,
+          "audio_samples": 0,
+          "frames": 13,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.011668041814118624,
+        "wall_seconds_including_worker": 0.09290195815265179
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "CC",
+        "expected": "CC",
+        "evidence": [
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 0,
+            "end_ms": 73
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 96,
+            "end_ms": 169
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 192,
+            "end_ms": 265
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 348,
+            "end_ms": 421
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 444,
+            "end_ms": 517
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 540,
+            "end_ms": 613
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "message": "CD",
+      "length": 2,
+      "within_resource_domain": true,
+      "execution": {
+        "ok": true,
+        "fuel_used": 18040,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 3328,
+          "audio_samples": 0,
+          "frames": 13,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.011156084015965462,
+        "wall_seconds_including_worker": 0.09289108403027058
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "CD",
+        "expected": "CD",
+        "evidence": [
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 0,
+            "end_ms": 73
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 96,
+            "end_ms": 169
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 192,
+            "end_ms": 265
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 348,
+            "end_ms": 421
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 444,
+            "end_ms": 517
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 540,
+            "end_ms": 613
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "message": "DA",
+      "length": 2,
+      "within_resource_domain": true,
+      "execution": {
+        "ok": true,
+        "fuel_used": 18039,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 3328,
+          "audio_samples": 0,
+          "frames": 13,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.011028832755982876,
+        "wall_seconds_including_worker": 0.09303116705268621
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "DA",
+        "expected": "DA",
+        "evidence": [
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 0,
+            "end_ms": 73
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 96,
+            "end_ms": 169
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 192,
+            "end_ms": 265
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 348,
+            "end_ms": 421
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 444,
+            "end_ms": 517
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 540,
+            "end_ms": 613
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "message": "DB",
+      "length": 2,
+      "within_resource_domain": true,
+      "execution": {
+        "ok": true,
+        "fuel_used": 18039,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 3328,
+          "audio_samples": 0,
+          "frames": 13,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.011634542141109705,
+        "wall_seconds_including_worker": 0.0930321249179542
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "DB",
+        "expected": "DB",
+        "evidence": [
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 0,
+            "end_ms": 73
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 96,
+            "end_ms": 169
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 192,
+            "end_ms": 265
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 348,
+            "end_ms": 421
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 444,
+            "end_ms": 517
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 540,
+            "end_ms": 613
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "message": "DC",
+      "length": 2,
+      "within_resource_domain": true,
+      "execution": {
+        "ok": true,
+        "fuel_used": 18040,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 3328,
+          "audio_samples": 0,
+          "frames": 13,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.011333582922816277,
+        "wall_seconds_including_worker": 0.09344912460073829
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "DC",
+        "expected": "DC",
+        "evidence": [
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 0,
+            "end_ms": 73
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 96,
+            "end_ms": 169
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 192,
+            "end_ms": 265
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 348,
+            "end_ms": 421
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 444,
+            "end_ms": 517
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 540,
+            "end_ms": 613
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "message": "DD",
+      "length": 2,
+      "within_resource_domain": true,
+      "execution": {
+        "ok": true,
+        "fuel_used": 18039,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 3328,
+          "audio_samples": 0,
+          "frames": 13,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.010394166223704815,
+        "wall_seconds_including_worker": 0.0938243749551475
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "DD",
+        "expected": "DD",
+        "evidence": [
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 0,
+            "end_ms": 73
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 96,
+            "end_ms": 169
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 192,
+            "end_ms": 265
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 348,
+            "end_ms": 421
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 444,
+            "end_ms": 517
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 540,
+            "end_ms": 613
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "message": "ABDABAA",
+      "length": 7,
+      "within_resource_domain": true,
+      "execution": {
+        "ok": true,
+        "fuel_used": 21815,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 11008,
+          "audio_samples": 0,
+          "frames": 43,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.013959541916847229,
+        "wall_seconds_including_worker": 0.0966077079065144
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "ABDABAA",
+        "expected": "ABDABAA",
+        "evidence": [
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 0,
+            "end_ms": 73
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 96,
+            "end_ms": 169
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 192,
+            "end_ms": 265
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 348,
+            "end_ms": 421
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 444,
+            "end_ms": 517
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 540,
+            "end_ms": 613
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 696,
+            "end_ms": 769
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 792,
+            "end_ms": 865
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 888,
+            "end_ms": 961
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 1044,
+            "end_ms": 1117
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 1140,
+            "end_ms": 1213
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 1236,
+            "end_ms": 1309
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 1392,
+            "end_ms": 1465
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 1488,
+            "end_ms": 1561
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 1584,
+            "end_ms": 1657
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 1740,
+            "end_ms": 1813
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 1836,
+            "end_ms": 1909
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 1932,
+            "end_ms": 2005
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 2088,
+            "end_ms": 2161
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 2184,
+            "end_ms": 2257
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 2280,
+            "end_ms": 2353
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "message": "BDACCDBCCBABAACA",
+      "length": 16,
+      "within_resource_domain": true,
+      "execution": {
+        "ok": true,
+        "fuel_used": 28611,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 24832,
+          "audio_samples": 0,
+          "frames": 97,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.01864237478002906,
+        "wall_seconds_including_worker": 0.10035275015980005
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "BDACCDBCCBABAACA",
+        "expected": "BDACCDBCCBABAACA",
+        "evidence": [
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 0,
+            "end_ms": 73
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 96,
+            "end_ms": 169
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 192,
+            "end_ms": 265
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 348,
+            "end_ms": 421
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 444,
+            "end_ms": 517
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 540,
+            "end_ms": 613
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 696,
+            "end_ms": 769
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 792,
+            "end_ms": 865
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 888,
+            "end_ms": 961
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 1044,
+            "end_ms": 1117
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 1140,
+            "end_ms": 1213
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 1236,
+            "end_ms": 1309
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 1392,
+            "end_ms": 1465
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 1488,
+            "end_ms": 1561
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 1584,
+            "end_ms": 1657
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 1740,
+            "end_ms": 1813
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 1836,
+            "end_ms": 1909
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 1932,
+            "end_ms": 2005
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 2088,
+            "end_ms": 2161
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 2184,
+            "end_ms": 2257
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 2280,
+            "end_ms": 2353
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 2436,
+            "end_ms": 2509
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 2532,
+            "end_ms": 2605
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 2628,
+            "end_ms": 2701
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 2784,
+            "end_ms": 2857
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 2880,
+            "end_ms": 2953
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 2976,
+            "end_ms": 3049
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 3132,
+            "end_ms": 3205
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 3228,
+            "end_ms": 3301
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 3324,
+            "end_ms": 3397
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 3480,
+            "end_ms": 3553
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 3576,
+            "end_ms": 3649
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 3672,
+            "end_ms": 3745
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 3828,
+            "end_ms": 3901
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 3924,
+            "end_ms": 3997
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 4020,
+            "end_ms": 4093
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 4176,
+            "end_ms": 4249
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 4272,
+            "end_ms": 4345
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 4368,
+            "end_ms": 4441
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 4524,
+            "end_ms": 4597
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 4620,
+            "end_ms": 4693
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 4716,
+            "end_ms": 4789
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 4872,
+            "end_ms": 4945
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 4968,
+            "end_ms": 5041
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 5064,
+            "end_ms": 5137
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 5220,
+            "end_ms": 5293
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 5316,
+            "end_ms": 5389
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 5412,
+            "end_ms": 5485
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "message": "DDAADCCDDCADCCDBDACBBABBACDCCCCC",
+      "length": 32,
+      "within_resource_domain": true,
+      "execution": {
+        "ok": true,
+        "fuel_used": 40716,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 49408,
+          "audio_samples": 0,
+          "frames": 193,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.030527375172823668,
+        "wall_seconds_including_worker": 0.11325516598299146
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "DDAADCCDDCADCCDBDACBBABBACDCCCCC",
+        "expected": "DDAADCCDDCADCCDBDACBBABBACDCCCCC",
+        "evidence": [
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 0,
+            "end_ms": 73
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 96,
+            "end_ms": 169
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 192,
+            "end_ms": 265
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 348,
+            "end_ms": 421
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 444,
+            "end_ms": 517
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 540,
+            "end_ms": 613
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 696,
+            "end_ms": 769
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 792,
+            "end_ms": 865
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 888,
+            "end_ms": 961
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 1044,
+            "end_ms": 1117
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 1140,
+            "end_ms": 1213
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 1236,
+            "end_ms": 1309
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 1392,
+            "end_ms": 1465
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 1488,
+            "end_ms": 1561
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 1584,
+            "end_ms": 1657
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 1740,
+            "end_ms": 1813
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 1836,
+            "end_ms": 1909
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 1932,
+            "end_ms": 2005
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 2088,
+            "end_ms": 2161
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 2184,
+            "end_ms": 2257
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 2280,
+            "end_ms": 2353
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 2436,
+            "end_ms": 2509
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 2532,
+            "end_ms": 2605
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 2628,
+            "end_ms": 2701
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 2784,
+            "end_ms": 2857
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 2880,
+            "end_ms": 2953
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 2976,
+            "end_ms": 3049
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 3132,
+            "end_ms": 3205
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 3228,
+            "end_ms": 3301
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 3324,
+            "end_ms": 3397
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 3480,
+            "end_ms": 3553
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 3576,
+            "end_ms": 3649
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 3672,
+            "end_ms": 3745
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 3828,
+            "end_ms": 3901
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 3924,
+            "end_ms": 3997
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 4020,
+            "end_ms": 4093
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 4176,
+            "end_ms": 4249
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 4272,
+            "end_ms": 4345
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 4368,
+            "end_ms": 4441
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 4524,
+            "end_ms": 4597
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 4620,
+            "end_ms": 4693
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 4716,
+            "end_ms": 4789
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 4872,
+            "end_ms": 4945
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 4968,
+            "end_ms": 5041
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 5064,
+            "end_ms": 5137
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 5220,
+            "end_ms": 5293
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 5316,
+            "end_ms": 5389
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 5412,
+            "end_ms": 5485
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 5568,
+            "end_ms": 5641
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 5664,
+            "end_ms": 5737
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 5760,
+            "end_ms": 5833
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 5916,
+            "end_ms": 5989
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 6012,
+            "end_ms": 6085
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 6108,
+            "end_ms": 6181
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 6264,
+            "end_ms": 6337
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 6360,
+            "end_ms": 6433
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 6456,
+            "end_ms": 6529
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 6612,
+            "end_ms": 6685
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 6708,
+            "end_ms": 6781
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 6804,
+            "end_ms": 6877
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 6960,
+            "end_ms": 7033
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 7056,
+            "end_ms": 7129
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 7152,
+            "end_ms": 7225
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 7308,
+            "end_ms": 7381
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 7404,
+            "end_ms": 7477
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 7500,
+            "end_ms": 7573
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 7656,
+            "end_ms": 7729
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 7752,
+            "end_ms": 7825
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 7848,
+            "end_ms": 7921
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 8004,
+            "end_ms": 8077
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 8100,
+            "end_ms": 8173
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 8196,
+            "end_ms": 8269
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 8352,
+            "end_ms": 8425
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 8448,
+            "end_ms": 8521
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 8544,
+            "end_ms": 8617
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 8700,
+            "end_ms": 8773
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 8796,
+            "end_ms": 8869
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 8892,
+            "end_ms": 8965
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 9048,
+            "end_ms": 9121
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 9144,
+            "end_ms": 9217
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 9240,
+            "end_ms": 9313
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 9396,
+            "end_ms": 9469
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 9492,
+            "end_ms": 9565
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 9588,
+            "end_ms": 9661
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 9744,
+            "end_ms": 9817
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 9840,
+            "end_ms": 9913
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 9936,
+            "end_ms": 10009
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 10092,
+            "end_ms": 10165
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 10188,
+            "end_ms": 10261
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 10284,
+            "end_ms": 10357
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 10440,
+            "end_ms": 10513
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 10536,
+            "end_ms": 10609
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 10632,
+            "end_ms": 10705
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 10788,
+            "end_ms": 10861
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 10884,
+            "end_ms": 10957
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 10980,
+            "end_ms": 11053
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "message": "ADBDCBACCCDCBAABDDCDDADCBBADDABBBDABCCBBADB",
+      "length": 43,
+      "within_resource_domain": true,
+      "execution": {
+        "ok": true,
+        "fuel_used": 49021,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 66304,
+          "audio_samples": 0,
+          "frames": 259,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.04011445911601186,
+        "wall_seconds_including_worker": 0.1228670421987772
+      },
+      "verification": {
+        "passed": true,
+        "decoded": "ADBDCBACCCDCBAABDDCDDADCBBADDABBBDABCCBBADB",
+        "expected": "ADBDCBACCCDCBAABDDCDDADCBBADDABBBDABCCBBADB",
+        "evidence": [
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 0,
+            "end_ms": 73
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 96,
+            "end_ms": 169
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 192,
+            "end_ms": 265
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 348,
+            "end_ms": 421
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 444,
+            "end_ms": 517
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 540,
+            "end_ms": 613
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 696,
+            "end_ms": 769
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 792,
+            "end_ms": 865
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 888,
+            "end_ms": 961
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 1044,
+            "end_ms": 1117
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 1140,
+            "end_ms": 1213
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 1236,
+            "end_ms": 1309
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 1392,
+            "end_ms": 1465
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 1488,
+            "end_ms": 1561
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 1584,
+            "end_ms": 1657
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 1740,
+            "end_ms": 1813
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 1836,
+            "end_ms": 1909
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 1932,
+            "end_ms": 2005
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 2088,
+            "end_ms": 2161
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 2184,
+            "end_ms": 2257
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 2280,
+            "end_ms": 2353
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 2436,
+            "end_ms": 2509
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 2532,
+            "end_ms": 2605
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 2628,
+            "end_ms": 2701
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 2784,
+            "end_ms": 2857
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 2880,
+            "end_ms": 2953
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 2976,
+            "end_ms": 3049
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 3132,
+            "end_ms": 3205
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 3228,
+            "end_ms": 3301
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 3324,
+            "end_ms": 3397
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 3480,
+            "end_ms": 3553
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 3576,
+            "end_ms": 3649
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 3672,
+            "end_ms": 3745
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 3828,
+            "end_ms": 3901
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 3924,
+            "end_ms": 3997
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 4020,
+            "end_ms": 4093
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 4176,
+            "end_ms": 4249
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 4272,
+            "end_ms": 4345
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 4368,
+            "end_ms": 4441
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 4524,
+            "end_ms": 4597
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 4620,
+            "end_ms": 4693
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 4716,
+            "end_ms": 4789
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 4872,
+            "end_ms": 4945
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 4968,
+            "end_ms": 5041
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 5064,
+            "end_ms": 5137
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 5220,
+            "end_ms": 5293
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 5316,
+            "end_ms": 5389
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 5412,
+            "end_ms": 5485
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 5568,
+            "end_ms": 5641
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 5664,
+            "end_ms": 5737
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 5760,
+            "end_ms": 5833
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 5916,
+            "end_ms": 5989
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 6012,
+            "end_ms": 6085
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 6108,
+            "end_ms": 6181
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 6264,
+            "end_ms": 6337
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 6360,
+            "end_ms": 6433
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 6456,
+            "end_ms": 6529
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 6612,
+            "end_ms": 6685
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 6708,
+            "end_ms": 6781
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 6804,
+            "end_ms": 6877
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 6960,
+            "end_ms": 7033
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 7056,
+            "end_ms": 7129
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 7152,
+            "end_ms": 7225
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 7308,
+            "end_ms": 7381
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 7404,
+            "end_ms": 7477
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 7500,
+            "end_ms": 7573
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 7656,
+            "end_ms": 7729
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 7752,
+            "end_ms": 7825
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 7848,
+            "end_ms": 7921
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 8004,
+            "end_ms": 8077
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 8100,
+            "end_ms": 8173
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 8196,
+            "end_ms": 8269
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 8352,
+            "end_ms": 8425
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 8448,
+            "end_ms": 8521
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 8544,
+            "end_ms": 8617
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 8700,
+            "end_ms": 8773
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 8796,
+            "end_ms": 8869
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 8892,
+            "end_ms": 8965
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 9048,
+            "end_ms": 9121
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 9144,
+            "end_ms": 9217
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 9240,
+            "end_ms": 9313
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 9396,
+            "end_ms": 9469
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 9492,
+            "end_ms": 9565
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 9588,
+            "end_ms": 9661
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 9744,
+            "end_ms": 9817
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 9840,
+            "end_ms": 9913
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 9936,
+            "end_ms": 10009
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 10092,
+            "end_ms": 10165
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 10188,
+            "end_ms": 10261
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 10284,
+            "end_ms": 10357
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 10440,
+            "end_ms": 10513
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 10536,
+            "end_ms": 10609
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 10632,
+            "end_ms": 10705
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 10788,
+            "end_ms": 10861
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 10884,
+            "end_ms": 10957
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 10980,
+            "end_ms": 11053
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 11136,
+            "end_ms": 11209
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 11232,
+            "end_ms": 11305
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 11328,
+            "end_ms": 11401
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 11484,
+            "end_ms": 11557
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 11580,
+            "end_ms": 11653
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 11676,
+            "end_ms": 11749
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 11832,
+            "end_ms": 11905
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 11928,
+            "end_ms": 12001
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 12024,
+            "end_ms": 12097
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 12180,
+            "end_ms": 12253
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 12276,
+            "end_ms": 12349
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 12372,
+            "end_ms": 12445
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 12528,
+            "end_ms": 12601
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 12624,
+            "end_ms": 12697
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 12720,
+            "end_ms": 12793
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 12876,
+            "end_ms": 12949
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 12972,
+            "end_ms": 13045
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 13068,
+            "end_ms": 13141
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 13224,
+            "end_ms": 13297
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 13320,
+            "end_ms": 13393
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 13416,
+            "end_ms": 13489
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 13572,
+            "end_ms": 13645
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 13668,
+            "end_ms": 13741
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 13764,
+            "end_ms": 13837
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 13920,
+            "end_ms": 13993
+          },
+          {
+            "encoded": 0,
+            "raw": 0,
+            "start_ms": 14016,
+            "end_ms": 14089
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 14112,
+            "end_ms": 14185
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 14268,
+            "end_ms": 14341
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 14364,
+            "end_ms": 14437
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 14460,
+            "end_ms": 14533
+          },
+          {
+            "encoded": 0,
+            "raw": 1,
+            "start_ms": 14616,
+            "end_ms": 14689
+          },
+          {
+            "encoded": 1,
+            "raw": 1,
+            "start_ms": 14712,
+            "end_ms": 14785
+          },
+          {
+            "encoded": 1,
+            "raw": 0,
+            "start_ms": 14808,
+            "end_ms": 14881
+          }
+        ],
+        "error": null
+      }
+    },
+    {
+      "message": "BABCAAADCDBDDDACDBADCDDAACACCCDBBCCBBCADDCBD",
+      "length": 44,
+      "within_resource_domain": false,
+      "execution": {
+        "ok": false,
+        "stage": "execution",
+        "error": "Frame/time limit exceeded",
+        "error_type": "DeviceError",
+        "fuel_used": 49141,
+        "fuel_limit": 30000000,
+        "sample_rate": null,
+        "counts": {
+          "output_bytes": 66304,
+          "audio_samples": 0,
+          "frames": 259,
+          "text_bytes": 0,
+          "input_reads": 1,
+          "random_calls": 0
+        },
+        "simulated_ms": 0,
+        "execution_seconds_including_validation": 0.0420737499371171,
+        "wall_seconds_including_worker": 0.12421808298677206
+      },
+      "verification": {
+        "passed": false,
+        "error": "Execution failed: Frame/time limit exceeded",
+        "expected": "BABCAAADCDBDDDACDBADCDDAACACCCDBBCCBBCADDCBD"
+      }
+    }
+  ]
+}

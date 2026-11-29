@@ -1,0 +1,69 @@
+{
+  "passed": true,
+  "actors": [
+    {
+      "actor": "frequency-101",
+      "cases": 214,
+      "replayed_candidates": 44528,
+      "independent_query_programs": 69,
+      "trace_sha256": "253ea1cf1eb12e01460855870c3b7f9e81c0049b1b8085cded27bddac1517a3f"
+    },
+    {
+      "actor": "random_recurrent-101",
+      "cases": 214,
+      "replayed_candidates": 47100,
+      "independent_query_programs": 44,
+      "trace_sha256": "3a09256a78392ce4bb95c5ab5eda5138d3bbfe83d92a57ea1f868f013b30132c"
+    },
+    {
+      "actor": "random_state_only-101",
+      "cases": 214,
+      "replayed_candidates": 46788,
+      "independent_query_programs": 46,
+      "trace_sha256": "cbb0768c6c201905ffd10c5f306ff2b9f8c7d0520090ef37e4d0c171a6c4f597"
+    },
+    {
+      "actor": "frequency-202",
+      "cases": 214,
+      "replayed_candidates": 44528,
+      "independent_query_programs": 69,
+      "trace_sha256": "60470c31b03d0386ba737d6ebd87cd2d1ca789d9385765b1cd78c86894a3a099"
+    },
+    {
+      "actor": "random_recurrent-202",
+      "cases": 214,
+      "replayed_candidates": 47330,
+      "independent_query_programs": 43,
+      "trace_sha256": "f15fa47fcaf309c6864be52b5785af6574acc839916dde7ce0067a79eb4f0418"
+    },
+    {
+      "actor": "random_state_only-202",
+      "cases": 214,
+      "replayed_candidates": 47106,
+      "independent_query_programs": 43,
+      "trace_sha256": "d3b6817a973b182d76ff319e437fd1034f4a7c07929d5955ccb4a04958bad18d"
+    },
+    {
+      "actor": "frequency-303",
+      "cases": 214,
+      "replayed_candidates": 44528,
+      "independent_query_programs": 69,
+      "trace_sha256": "30d6ce9f83db07b6226be5c2bfb596d0a272e69889c5f4a3a58e9945ea5f7e37"
+    },
+    {
+      "actor": "random_recurrent-303",
+      "cases": 214,
+      "replayed_candidates": 47337,
+      "independent_query_programs": 44,
+      "trace_sha256": "5c9d8115ffbd435fe9257431e27ec9e220a5418b1c4fb02cb3955488c43b7536"
+    },
+    {
+      "actor": "random_state_only-303",
+      "cases": 214,
+      "replayed_candidates": 47154,
+      "independent_query_programs": 42,
+      "trace_sha256": "15ec718131509d8b742f943144f1cff64bee11130817f2a3811c9db8698b71e2"
+    }
+  ],
+  "scope": "Independent NumPy arithmetic replay of every candidate from all nine attribution actors, strict budget snapshots, first support match and selected independent query metrics. No new sampling or model load."
+}

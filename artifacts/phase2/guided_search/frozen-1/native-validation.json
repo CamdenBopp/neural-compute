@@ -1,0 +1,158 @@
+{
+  "native_controls": [
+    {
+      "actor": "uniform-101",
+      "successes": {
+        "iid": {
+          "64": 11,
+          "256": 28
+        },
+        "combinations": {
+          "64": 1,
+          "256": 6
+        },
+        "balanced": {
+          "64": 1,
+          "256": 2
+        },
+        "long_4": {
+          "64": 0,
+          "256": 0
+        },
+        "long_6": {
+          "64": 0,
+          "256": 0
+        }
+      }
+    },
+    {
+      "actor": "residual-101",
+      "successes": {
+        "iid": {
+          "64": 19,
+          "256": 42
+        },
+        "combinations": {
+          "64": 4,
+          "256": 5
+        },
+        "balanced": {
+          "64": 1,
+          "256": 1
+        },
+        "long_4": {
+          "64": 0,
+          "256": 0
+        },
+        "long_6": {
+          "64": 0,
+          "256": 0
+        }
+      }
+    },
+    {
+      "actor": "uniform-202",
+      "successes": {
+        "iid": {
+          "64": 11,
+          "256": 28
+        },
+        "combinations": {
+          "64": 1,
+          "256": 6
+        },
+        "balanced": {
+          "64": 1,
+          "256": 2
+        },
+        "long_4": {
+          "64": 0,
+          "256": 0
+        },
+        "long_6": {
+          "64": 0,
+          "256": 0
+        }
+      }
+    },
+    {
+      "actor": "residual-202",
+      "successes": {
+        "iid": {
+          "64": 21,
+          "256": 42
+        },
+        "combinations": {
+          "64": 4,
+          "256": 5
+        },
+        "balanced": {
+          "64": 0,
+          "256": 2
+        },
+        "long_4": {
+          "64": 0,
+          "256": 0
+        },
+        "long_6": {
+          "64": 0,
+          "256": 0
+        }
+      }
+    },
+    {
+      "actor": "uniform-303",
+      "successes": {
+        "iid": {
+          "64": 11,
+          "256": 28
+        },
+        "combinations": {
+          "64": 1,
+          "256": 6
+        },
+        "balanced": {
+          "64": 1,
+          "256": 2
+        },
+        "long_4": {
+          "64": 0,
+          "256": 0
+        },
+        "long_6": {
+          "64": 0,
+          "256": 0
+        }
+      }
+    },
+    {
+      "actor": "residual-303",
+      "successes": {
+        "iid": {
+          "64": 25,
+          "256": 45
+        },
+        "combinations": {
+          "64": 6,
+          "256": 7
+        },
+        "balanced": {
+          "64": 0,
+          "256": 0
+        },
+        "long_4": {
+          "64": 0,
+          "256": 0
+        },
+        "long_6": {
+          "64": 0,
+          "256": 0
+        }
+      }
+    }
+  ],
+  "verified_cases": 1284,
+  "legacy_files": 703,
+  "literature_sha256": "1605fa8fd202906fda28916c7dd958cf7f6a7edf68fddf67345cf1212e76d0f3",
+  "scope": "Native controls only; neural comparison pending. Seven native/protocol tests passed before registration."
+}

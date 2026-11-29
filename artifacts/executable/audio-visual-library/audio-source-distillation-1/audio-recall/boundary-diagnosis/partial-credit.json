@@ -1,0 +1,690 @@
+[
+  {
+    "actor": "audio-7101",
+    "mark": 0,
+    "drop": 0,
+    "checks": [
+      {
+        "message": "ABDB",
+        "expected_segments": 32,
+        "observed_segments": 34,
+        "edit_distance": 5
+      },
+      {
+        "message": "ADBCCDBBBBBACBDCCAABBCDADACBADDCCDC",
+        "expected_segments": 280,
+        "observed_segments": 282,
+        "edit_distance": 36
+      },
+      {
+        "message": "D",
+        "expected_segments": 8,
+        "observed_segments": 10,
+        "edit_distance": 2
+      },
+      {
+        "message": "CD",
+        "expected_segments": 16,
+        "observed_segments": 18,
+        "edit_distance": 3
+      },
+      {
+        "message": "CBAAABDDC",
+        "expected_segments": 72,
+        "observed_segments": 74,
+        "edit_distance": 10
+      },
+      {
+        "message": "CABDABDCAACCDAAAB",
+        "expected_segments": 136,
+        "observed_segments": 138,
+        "edit_distance": 18
+      },
+      {
+        "message": "BAB",
+        "expected_segments": 24,
+        "observed_segments": 26,
+        "edit_distance": 4
+      },
+      {
+        "message": "DDBBD",
+        "expected_segments": 40,
+        "observed_segments": 42,
+        "edit_distance": 6
+      },
+      {
+        "message": "ADDACBDDDDA",
+        "expected_segments": 88,
+        "observed_segments": 90,
+        "edit_distance": 12
+      },
+      {
+        "message": "BBCBBACBCBDACDC",
+        "expected_segments": 120,
+        "observed_segments": 122,
+        "edit_distance": 16
+      },
+      {
+        "message": "ADCABBADAABBADCCADACBDBDBADCBBADBDD",
+        "expected_segments": 280,
+        "observed_segments": 282,
+        "edit_distance": 36
+      },
+      {
+        "message": "ABCABDCD",
+        "expected_segments": 64,
+        "observed_segments": 66,
+        "edit_distance": 9
+      },
+      {
+        "message": "DCDBACBA",
+        "expected_segments": 64,
+        "observed_segments": 66,
+        "edit_distance": 9
+      }
+    ],
+    "total_edits": 166
+  },
+  {
+    "actor": "audio-7101",
+    "mark": 0,
+    "drop": 1,
+    "checks": [
+      {
+        "message": "ABDB",
+        "expected_segments": 32,
+        "observed_segments": 32,
+        "edit_distance": 4
+      },
+      {
+        "message": "ADBCCDBBBBBACBDCCAABBCDADACBADDCCDC",
+        "expected_segments": 280,
+        "observed_segments": 280,
+        "edit_distance": 35
+      },
+      {
+        "message": "D",
+        "expected_segments": 8,
+        "observed_segments": 8,
+        "edit_distance": 1
+      },
+      {
+        "message": "CD",
+        "expected_segments": 16,
+        "observed_segments": 16,
+        "edit_distance": 2
+      },
+      {
+        "message": "CBAAABDDC",
+        "expected_segments": 72,
+        "observed_segments": 72,
+        "edit_distance": 9
+      },
+      {
+        "message": "CABDABDCAACCDAAAB",
+        "expected_segments": 136,
+        "observed_segments": 136,
+        "edit_distance": 17
+      },
+      {
+        "message": "BAB",
+        "expected_segments": 24,
+        "observed_segments": 24,
+        "edit_distance": 3
+      },
+      {
+        "message": "DDBBD",
+        "expected_segments": 40,
+        "observed_segments": 40,
+        "edit_distance": 5
+      },
+      {
+        "message": "ADDACBDDDDA",
+        "expected_segments": 88,
+        "observed_segments": 88,
+        "edit_distance": 11
+      },
+      {
+        "message": "BBCBBACBCBDACDC",
+        "expected_segments": 120,
+        "observed_segments": 120,
+        "edit_distance": 15
+      },
+      {
+        "message": "ADCABBADAABBADCCADACBDBDBADCBBADBDD",
+        "expected_segments": 280,
+        "observed_segments": 280,
+        "edit_distance": 35
+      },
+      {
+        "message": "ABCABDCD",
+        "expected_segments": 64,
+        "observed_segments": 64,
+        "edit_distance": 8
+      },
+      {
+        "message": "DCDBACBA",
+        "expected_segments": 64,
+        "observed_segments": 64,
+        "edit_distance": 8
+      }
+    ],
+    "total_edits": 153
+  },
+  {
+    "actor": "audio-7101",
+    "mark": 1,
+    "drop": 0,
+    "checks": [
+      {
+        "message": "ABDB",
+        "expected_segments": 32,
+        "observed_segments": 34,
+        "edit_distance": 2
+      },
+      {
+        "message": "ADBCCDBBBBBACBDCCAABBCDADACBADDCCDC",
+        "expected_segments": 280,
+        "observed_segments": 282,
+        "edit_distance": 2
+      },
+      {
+        "message": "D",
+        "expected_segments": 8,
+        "observed_segments": 10,
+        "edit_distance": 2
+      },
+      {
+        "message": "CD",
+        "expected_segments": 16,
+        "observed_segments": 18,
+        "edit_distance": 2
+      },
+      {
+        "message": "CBAAABDDC",
+        "expected_segments": 72,
+        "observed_segments": 74,
+        "edit_distance": 2
+      },
+      {
+        "message": "CABDABDCAACCDAAAB",
+        "expected_segments": 136,
+        "observed_segments": 138,
+        "edit_distance": 2
+      },
+      {
+        "message": "BAB",
+        "expected_segments": 24,
+        "observed_segments": 26,
+        "edit_distance": 2
+      },
+      {
+        "message": "DDBBD",
+        "expected_segments": 40,
+        "observed_segments": 42,
+        "edit_distance": 2
+      },
+      {
+        "message": "ADDACBDDDDA",
+        "expected_segments": 88,
+        "observed_segments": 90,
+        "edit_distance": 2
+      },
+      {
+        "message": "BBCBBACBCBDACDC",
+        "expected_segments": 120,
+        "observed_segments": 122,
+        "edit_distance": 2
+      },
+      {
+        "message": "ADCABBADAABBADCCADACBDBDBADCBBADBDD",
+        "expected_segments": 280,
+        "observed_segments": 282,
+        "edit_distance": 2
+      },
+      {
+        "message": "ABCABDCD",
+        "expected_segments": 64,
+        "observed_segments": 66,
+        "edit_distance": 2
+      },
+      {
+        "message": "DCDBACBA",
+        "expected_segments": 64,
+        "observed_segments": 66,
+        "edit_distance": 2
+      }
+    ],
+    "total_edits": 26
+  },
+  {
+    "actor": "audio-7101",
+    "mark": 1,
+    "drop": 1,
+    "checks": [
+      {
+        "message": "ABDB",
+        "expected_segments": 32,
+        "observed_segments": 32,
+        "edit_distance": 0
+      },
+      {
+        "message": "ADBCCDBBBBBACBDCCAABBCDADACBADDCCDC",
+        "expected_segments": 280,
+        "observed_segments": 280,
+        "edit_distance": 0
+      },
+      {
+        "message": "D",
+        "expected_segments": 8,
+        "observed_segments": 8,
+        "edit_distance": 0
+      },
+      {
+        "message": "CD",
+        "expected_segments": 16,
+        "observed_segments": 16,
+        "edit_distance": 0
+      },
+      {
+        "message": "CBAAABDDC",
+        "expected_segments": 72,
+        "observed_segments": 72,
+        "edit_distance": 0
+      },
+      {
+        "message": "CABDABDCAACCDAAAB",
+        "expected_segments": 136,
+        "observed_segments": 136,
+        "edit_distance": 0
+      },
+      {
+        "message": "BAB",
+        "expected_segments": 24,
+        "observed_segments": 24,
+        "edit_distance": 0
+      },
+      {
+        "message": "DDBBD",
+        "expected_segments": 40,
+        "observed_segments": 40,
+        "edit_distance": 0
+      },
+      {
+        "message": "ADDACBDDDDA",
+        "expected_segments": 88,
+        "observed_segments": 88,
+        "edit_distance": 0
+      },
+      {
+        "message": "BBCBBACBCBDACDC",
+        "expected_segments": 120,
+        "observed_segments": 120,
+        "edit_distance": 0
+      },
+      {
+        "message": "ADCABBADAABBADCCADACBDBDBADCBBADBDD",
+        "expected_segments": 280,
+        "observed_segments": 280,
+        "edit_distance": 0
+      },
+      {
+        "message": "ABCABDCD",
+        "expected_segments": 64,
+        "observed_segments": 64,
+        "edit_distance": 0
+      },
+      {
+        "message": "DCDBACBA",
+        "expected_segments": 64,
+        "observed_segments": 64,
+        "edit_distance": 0
+      }
+    ],
+    "total_edits": 0
+  },
+  {
+    "actor": "audio-7102",
+    "mark": 0,
+    "drop": 0,
+    "checks": [
+      {
+        "message": "ABDB",
+        "expected_segments": 32,
+        "observed_segments": 34,
+        "edit_distance": 5
+      },
+      {
+        "message": "ADBCCDBBBBBACBDCCAABBCDADACBADDCCDC",
+        "expected_segments": 280,
+        "observed_segments": 282,
+        "edit_distance": 36
+      },
+      {
+        "message": "D",
+        "expected_segments": 8,
+        "observed_segments": 10,
+        "edit_distance": 2
+      },
+      {
+        "message": "CD",
+        "expected_segments": 16,
+        "observed_segments": 18,
+        "edit_distance": 3
+      },
+      {
+        "message": "CBAAABDDC",
+        "expected_segments": 72,
+        "observed_segments": 74,
+        "edit_distance": 10
+      },
+      {
+        "message": "CABDABDCAACCDAAAB",
+        "expected_segments": 136,
+        "observed_segments": 138,
+        "edit_distance": 18
+      },
+      {
+        "message": "BAB",
+        "expected_segments": 24,
+        "observed_segments": 26,
+        "edit_distance": 4
+      },
+      {
+        "message": "DDBBD",
+        "expected_segments": 40,
+        "observed_segments": 42,
+        "edit_distance": 6
+      },
+      {
+        "message": "ADDACBDDDDA",
+        "expected_segments": 88,
+        "observed_segments": 90,
+        "edit_distance": 12
+      },
+      {
+        "message": "BBCBBACBCBDACDC",
+        "expected_segments": 120,
+        "observed_segments": 122,
+        "edit_distance": 16
+      },
+      {
+        "message": "ADCABBADAABBADCCADACBDBDBADCBBADBDD",
+        "expected_segments": 280,
+        "observed_segments": 282,
+        "edit_distance": 36
+      },
+      {
+        "message": "ABCABDCD",
+        "expected_segments": 64,
+        "observed_segments": 66,
+        "edit_distance": 9
+      },
+      {
+        "message": "DCDBACBA",
+        "expected_segments": 64,
+        "observed_segments": 66,
+        "edit_distance": 9
+      }
+    ],
+    "total_edits": 166
+  },
+  {
+    "actor": "audio-7102",
+    "mark": 0,
+    "drop": 1,
+    "checks": [
+      {
+        "message": "ABDB",
+        "expected_segments": 32,
+        "observed_segments": 32,
+        "edit_distance": 4
+      },
+      {
+        "message": "ADBCCDBBBBBACBDCCAABBCDADACBADDCCDC",
+        "expected_segments": 280,
+        "observed_segments": 280,
+        "edit_distance": 35
+      },
+      {
+        "message": "D",
+        "expected_segments": 8,
+        "observed_segments": 8,
+        "edit_distance": 1
+      },
+      {
+        "message": "CD",
+        "expected_segments": 16,
+        "observed_segments": 16,
+        "edit_distance": 2
+      },
+      {
+        "message": "CBAAABDDC",
+        "expected_segments": 72,
+        "observed_segments": 72,
+        "edit_distance": 9
+      },
+      {
+        "message": "CABDABDCAACCDAAAB",
+        "expected_segments": 136,
+        "observed_segments": 136,
+        "edit_distance": 17
+      },
+      {
+        "message": "BAB",
+        "expected_segments": 24,
+        "observed_segments": 24,
+        "edit_distance": 3
+      },
+      {
+        "message": "DDBBD",
+        "expected_segments": 40,
+        "observed_segments": 40,
+        "edit_distance": 5
+      },
+      {
+        "message": "ADDACBDDDDA",
+        "expected_segments": 88,
+        "observed_segments": 88,
+        "edit_distance": 11
+      },
+      {
+        "message": "BBCBBACBCBDACDC",
+        "expected_segments": 120,
+        "observed_segments": 120,
+        "edit_distance": 15
+      },
+      {
+        "message": "ADCABBADAABBADCCADACBDBDBADCBBADBDD",
+        "expected_segments": 280,
+        "observed_segments": 280,
+        "edit_distance": 35
+      },
+      {
+        "message": "ABCABDCD",
+        "expected_segments": 64,
+        "observed_segments": 64,
+        "edit_distance": 8
+      },
+      {
+        "message": "DCDBACBA",
+        "expected_segments": 64,
+        "observed_segments": 64,
+        "edit_distance": 8
+      }
+    ],
+    "total_edits": 153
+  },
+  {
+    "actor": "audio-7102",
+    "mark": 1,
+    "drop": 0,
+    "checks": [
+      {
+        "message": "ABDB",
+        "expected_segments": 32,
+        "observed_segments": 34,
+        "edit_distance": 2
+      },
+      {
+        "message": "ADBCCDBBBBBACBDCCAABBCDADACBADDCCDC",
+        "expected_segments": 280,
+        "observed_segments": 282,
+        "edit_distance": 2
+      },
+      {
+        "message": "D",
+        "expected_segments": 8,
+        "observed_segments": 10,
+        "edit_distance": 2
+      },
+      {
+        "message": "CD",
+        "expected_segments": 16,
+        "observed_segments": 18,
+        "edit_distance": 2
+      },
+      {
+        "message": "CBAAABDDC",
+        "expected_segments": 72,
+        "observed_segments": 74,
+        "edit_distance": 2
+      },
+      {
+        "message": "CABDABDCAACCDAAAB",
+        "expected_segments": 136,
+        "observed_segments": 138,
+        "edit_distance": 2
+      },
+      {
+        "message": "BAB",
+        "expected_segments": 24,
+        "observed_segments": 26,
+        "edit_distance": 2
+      },
+      {
+        "message": "DDBBD",
+        "expected_segments": 40,
+        "observed_segments": 42,
+        "edit_distance": 2
+      },
+      {
+        "message": "ADDACBDDDDA",
+        "expected_segments": 88,
+        "observed_segments": 90,
+        "edit_distance": 2
+      },
+      {
+        "message": "BBCBBACBCBDACDC",
+        "expected_segments": 120,
+        "observed_segments": 122,
+        "edit_distance": 2
+      },
+      {
+        "message": "ADCABBADAABBADCCADACBDBDBADCBBADBDD",
+        "expected_segments": 280,
+        "observed_segments": 282,
+        "edit_distance": 2
+      },
+      {
+        "message": "ABCABDCD",
+        "expected_segments": 64,
+        "observed_segments": 66,
+        "edit_distance": 2
+      },
+      {
+        "message": "DCDBACBA",
+        "expected_segments": 64,
+        "observed_segments": 66,
+        "edit_distance": 2
+      }
+    ],
+    "total_edits": 26
+  },
+  {
+    "actor": "audio-7102",
+    "mark": 1,
+    "drop": 1,
+    "checks": [
+      {
+        "message": "ABDB",
+        "expected_segments": 32,
+        "observed_segments": 32,
+        "edit_distance": 0
+      },
+      {
+        "message": "ADBCCDBBBBBACBDCCAABBCDADACBADDCCDC",
+        "expected_segments": 280,
+        "observed_segments": 280,
+        "edit_distance": 0
+      },
+      {
+        "message": "D",
+        "expected_segments": 8,
+        "observed_segments": 8,
+        "edit_distance": 0
+      },
+      {
+        "message": "CD",
+        "expected_segments": 16,
+        "observed_segments": 16,
+        "edit_distance": 0
+      },
+      {
+        "message": "CBAAABDDC",
+        "expected_segments": 72,
+        "observed_segments": 72,
+        "edit_distance": 0
+      },
+      {
+        "message": "CABDABDCAACCDAAAB",
+        "expected_segments": 136,
+        "observed_segments": 136,
+        "edit_distance": 0
+      },
+      {
+        "message": "BAB",
+        "expected_segments": 24,
+        "observed_segments": 24,
+        "edit_distance": 0
+      },
+      {
+        "message": "DDBBD",
+        "expected_segments": 40,
+        "observed_segments": 40,
+        "edit_distance": 0
+      },
+      {
+        "message": "ADDACBDDDDA",
+        "expected_segments": 88,
+        "observed_segments": 88,
+        "edit_distance": 0
+      },
+      {
+        "message": "BBCBBACBCBDACDC",
+        "expected_segments": 120,
+        "observed_segments": 120,
+        "edit_distance": 0
+      },
+      {
+        "message": "ADCABBADAABBADCCADACBDBDBADCBBADBDD",
+        "expected_segments": 280,
+        "observed_segments": 280,
+        "edit_distance": 0
+      },
+      {
+        "message": "ABCABDCD",
+        "expected_segments": 64,
+        "observed_segments": 64,
+        "edit_distance": 0
+      },
+      {
+        "message": "DCDBACBA",
+        "expected_segments": 64,
+        "observed_segments": 64,
+        "edit_distance": 0
+      }
+    ],
+    "total_edits": 0
+  }
+]

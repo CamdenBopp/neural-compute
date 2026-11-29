@@ -1,0 +1,132 @@
+{
+  "registered_utc": "2026-11-24T16:21:17.839054+00:00",
+  "hypothesis": "Explicit clock interfaces and named palette arguments reduce distinct timing/state-selection errors when composing an unchanged verified frame primitive.",
+  "task_seed": 617,
+  "generation_seed": 2701,
+  "attempts": 3,
+  "preset": "v0.1",
+  "repair_context": "last",
+  "component": "artifacts/executable/components/a0e470c543c21de957562e6596ed91f9beb83a1be7823f670ebbfda8dd881b75",
+  "model_manifest": "artifacts/executable/model-qwen3-4b.json",
+  "spec": {
+    "kind": "invented",
+    "seed": 617,
+    "sample_rate": 8000,
+    "amplitude_limit": 1.0,
+    "runtime_message": "Read supplied UTF-8 message using input_read; do not hardcode a message",
+    "modality": "visual",
+    "codebook": {
+      "A": "001",
+      "B": "110",
+      "C": "000",
+      "D": "011"
+    },
+    "frequencies_hz": [
+      640,
+      1288
+    ],
+    "colors_rgba": [
+      [
+        38,
+        180,
+        70,
+        255
+      ],
+      [
+        210,
+        45,
+        160,
+        255
+      ]
+    ],
+    "silence_rgba": [
+      0,
+      0,
+      0,
+      255
+    ],
+    "bit_ms": 73,
+    "bit_gap_ms": 23,
+    "symbol_gap_ms": 83,
+    "frame_width": 8,
+    "frame_height": 8,
+    "rule": "Read A-D symbols. For each codebook bit b, output encoded=b XOR previous_encoded, then update previous_encoded=encoded. Initial previous_encoded=0, persists across all symbols. Encoded 0/1 selects the frequency (audio) or solid RGBA color (visual). Emit bit_ms signal; silence bit_gap_ms between bits in a symbol, symbol_gap_ms after the final bit of each symbol including the final symbol. Visual: emit a frame at each segment start timestamp and a final black frame at exact total duration. Start at timestamp zero."
+  },
+  "arms": [
+    {
+      "name": "numeric",
+      "clock": false,
+      "named": false
+    },
+    {
+      "name": "clock",
+      "clock": true,
+      "named": false
+    },
+    {
+      "name": "named",
+      "clock": false,
+      "named": true
+    },
+    {
+      "name": "clock-named",
+      "clock": true,
+      "named": true
+    }
+  ],
+  "constraints": [
+    "Same specification, messages, helper source, model revision, sampling seeds, candidate budget, compiler and unchanged reward verifier.",
+    "Clock interfaces already exist; only their documentation is added. Named constants alias the same three tested numeric arguments. No generative or scheduling algorithm is supplied.",
+    "First dev success triggers four sealed messages once; sealed failure terminates with no retry.",
+    "Report finite single-seed counts and actual token costs; no general architectural or weight-learning claim."
+  ],
+  "evaluation_messages": {
+    "development": [
+      "DACC",
+      "AADD"
+    ],
+    "sealed": [
+      "BDCA",
+      "CCDB",
+      "DCBB",
+      "AADC"
+    ]
+  },
+  "source_sha256": {
+    "executable/bootstrap.py": "33cdc4f428401634ea773d430e3afb5deab3747fa966643a100d509c08a3b4a6",
+    "executable/worker.py": "f76339a6c7e3d82882a7d01b7c67ce4da9226ea28b18f553c79a4b3150b0ae1b",
+    "executable/verifiers.py": "59c9af538eecb2b2858b3dbc761950a056f996f92a61bf1daa5bff01002991b4",
+    "executable/test_protocol.py": "b8fc77f656785afb8e8b5fb43622964afeaa06541de8cb67150ea04e46211458",
+    "executable/journal.py": "72c2c393911a4e025fc15b8f2db54e4e236e3c8d03de10a6e803d020aed969ba",
+    "executable/tasks.py": "c1bca26dcf550d8bad991f496d38fbfa6bb9acca9e22a6505050787bf2faf3d6",
+    "executable/compiler.py": "2c5681de00935bdfda57b29405768057ae901e16bd878302f03dab8cd8f756bd",
+    "executable/library.py": "4d09570b940092784b48640f823c8456a37d31dfa1d901c24e89d3d397137e52",
+    "executable/restart_search.py": "b4789f9e6f70c3b4392384956ea353ef1a67cac60d3dd538ba4c1485300da2f9",
+    "executable/subgoal_curriculum.py": "bcee6a5e072a0df0fba29905b85299b871b780d3507cbc58c0556034f6ecd1b9",
+    "executable/diagnostics.py": "fd1caad7159909ae084bb7b33061bd5dcb51cd2f5e17bbdb9458180c7009cd09",
+    "executable/download.py": "09f3aac43a1b3cf80b09fec0e2578cf356cc7aacfb890c047bf68c4234a927da",
+    "executable/audio_transfer.py": "f720cebec89de1ead265ed747e724cf5cdb767f4c891039d407f6d0ad1b836f1",
+    "executable/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "executable/source_replay.py": "bf2f695dba1395110534005f0b942d4b5a7d11bd538c7dc9c9dd8b4679931027",
+    "executable/visual_repair.py": "4e355ea4bb7b41df3df184efc5a875da791278b584ff995efa5e2f2459ac63da",
+    "executable/runtime.py": "b8b0cb8489d5a993c9bb172c6bc7a24488305bd991d3d6174247e9a7abb0f708",
+    "executable/prompts.py": "025c1445920b548bf9c03edf513da8891f5e78155cf5b221f10ba29222ff2700",
+    "executable/stress.py": "0048d5c2f2c71aa2e6d37f3c75739f2217eb77ba5713cf380a0f6de97f5905a8",
+    "executable/model.py": "6df1e6c54fa68e88849c5485204a504e85355c871133d178d105d97b771397b6",
+    "executable/dataset.py": "0236160c59959d73e4b5718094afc69d1980fb818c6f210dafd7e4682eee7098",
+    "executable/experiment.py": "36debf8fa07357476aea4e736f550415fa8f01f27d23f1fa87a19dcaa1d877c8",
+    "executable/edits.py": "b6708e7f3fa84843972f3ea8916da2b7373de013473b05b8f1a06ca3d07f51c4",
+    "executable/compiler_sdk.py": "8cc6c641e33f8c390bce64140b0b2f402dbcf48b4c2cd069b111d0af8c509f5d",
+    "executable/source_policy.py": "942edc430a5487319b6f6587f9cb0b7baaee6906a5e629d0074a548a153635fe",
+    "executable/test_system.py": "8a6f08e046778345cd3b2b7c0d84da6c085972e039ec53ebbf3a06d66a671941",
+    "executable/component_probe.py": "290efbd7525a0960fbba8e8aed6e8b06928a98b6f4a5f2e200487047c70d7fab",
+    "executable/train.py": "8b1267871c4bb30ff63e4fca2b4ccb3d0e1070665bbcb2d5a67974fd5f465941",
+    "executable/contracts.py": "d7a8d18c88b7c8e4a8f04b631603237371d2cec47b85134c5ff25a348a9379e5",
+    "executable/process.py": "e5c8f9b7c8c3c84834c086b64735adebb0ff0d5150290dda99b23e5f0bd10a13",
+    "executable/api_variants.py": "d84746656682eee44cc170ede0f4f7d4efe70a610b7511bd86ad5c0d7a904a0e",
+    "executable/audit_index.py": "661a7ea906f88e9d77a676de31c6775baa0737c5d5db41b3ba6a6e6458935d05",
+    "executable/spec_examples.py": "2b6bb376cd7498a3527a1a105024dac49272fb2332223967c9e984586915d37a",
+    "executable/report.py": "6214fdfd4c29a911e6edc07b57d717d05da0d0c3262f04bde1ee6cc4b67feb8a",
+    "executable/test_verifier_reference.py": "b105a54f20f9b630cdceba753886c312564ee736a8ec572851487450666135fb"
+  }
+}

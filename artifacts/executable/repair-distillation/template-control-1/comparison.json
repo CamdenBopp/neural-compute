@@ -1,0 +1,241 @@
+{
+  "arms": {
+    "base": {
+      "completed": 8,
+      "expected": 8,
+      "success": 0,
+      "compiled": 0,
+      "truncated": 2,
+      "trials": [
+        {
+          "seed": 12001,
+          "success": false,
+          "stage": "interface_or_parse",
+          "tokens": 1293,
+          "generation_seconds": 22.907813750207424,
+          "hit_token_cap": false,
+          "peak_mlx_bytes": 2938145556,
+          "error": "Constrained output requires the documented top-level component interface; remove candidate references to emit_frame",
+          "development_errors": [],
+          "provenance": "artifacts/executable/repair-distillation/template-control-1/base/12001/metrics.json"
+        },
+        {
+          "seed": 12002,
+          "success": false,
+          "stage": "interface_or_parse",
+          "tokens": 1465,
+          "generation_seconds": 25.67334841703996,
+          "hit_token_cap": false,
+          "peak_mlx_bytes": 2938145556,
+          "error": "Constrained output requires the documented top-level component interface; remove candidate references to emit_frame",
+          "development_errors": [],
+          "provenance": "artifacts/executable/repair-distillation/template-control-1/base/12002/metrics.json"
+        },
+        {
+          "seed": 12005,
+          "success": false,
+          "stage": "interface_or_parse",
+          "tokens": 1263,
+          "generation_seconds": 22.283883915748447,
+          "hit_token_cap": false,
+          "peak_mlx_bytes": 2938147072,
+          "error": "Constrained output requires the documented top-level component interface; remove candidate references to emit_frame",
+          "development_errors": [],
+          "provenance": "artifacts/executable/repair-distillation/template-control-1/base/12005/metrics.json"
+        },
+        {
+          "seed": 12006,
+          "success": false,
+          "stage": "compilation",
+          "tokens": 928,
+          "generation_seconds": 16.77709470782429,
+          "hit_token_cap": false,
+          "peak_mlx_bytes": 2938147072,
+          "error": null,
+          "development_errors": [],
+          "provenance": "artifacts/executable/repair-distillation/template-control-1/base/12006/metrics.json"
+        },
+        {
+          "seed": 12011,
+          "success": false,
+          "stage": "interface_or_parse",
+          "tokens": 3600,
+          "generation_seconds": 63.741840541828424,
+          "hit_token_cap": true,
+          "peak_mlx_bytes": 3139154220,
+          "error": "Return a complete fenced C or WAT program",
+          "development_errors": [],
+          "provenance": "artifacts/executable/repair-distillation/template-control-1/base/12011/metrics.json"
+        },
+        {
+          "seed": 12012,
+          "success": false,
+          "stage": "interface_or_parse",
+          "tokens": 3600,
+          "generation_seconds": 63.68976491689682,
+          "hit_token_cap": true,
+          "peak_mlx_bytes": 3139154220,
+          "error": "Return a complete fenced C or WAT program",
+          "development_errors": [],
+          "provenance": "artifacts/executable/repair-distillation/template-control-1/base/12012/metrics.json"
+        },
+        {
+          "seed": 12013,
+          "success": false,
+          "stage": "compilation",
+          "tokens": 1006,
+          "generation_seconds": 18.06182337505743,
+          "hit_token_cap": false,
+          "peak_mlx_bytes": 3139154220,
+          "error": null,
+          "development_errors": [],
+          "provenance": "artifacts/executable/repair-distillation/template-control-1/base/12013/metrics.json"
+        },
+        {
+          "seed": 12014,
+          "success": false,
+          "stage": "compilation",
+          "tokens": 590,
+          "generation_seconds": 11.338699582964182,
+          "hit_token_cap": false,
+          "peak_mlx_bytes": 3139154220,
+          "error": null,
+          "development_errors": [],
+          "provenance": "artifacts/executable/repair-distillation/template-control-1/base/12014/metrics.json"
+        }
+      ]
+    },
+    "adapted": {
+      "completed": 8,
+      "expected": 8,
+      "success": 8,
+      "compiled": 8,
+      "truncated": 0,
+      "trials": [
+        {
+          "seed": 12001,
+          "success": true,
+          "stage": "verified",
+          "tokens": 277,
+          "generation_seconds": 6.677382082678378,
+          "hit_token_cap": false,
+          "peak_mlx_bytes": 2975427340,
+          "error": null,
+          "development_errors": [
+            null,
+            null
+          ],
+          "provenance": "artifacts/executable/repair-distillation/template-control-1/adapted/12001/metrics.json"
+        },
+        {
+          "seed": 12002,
+          "success": true,
+          "stage": "verified",
+          "tokens": 277,
+          "generation_seconds": 6.674431582912803,
+          "hit_token_cap": false,
+          "peak_mlx_bytes": 2977065740,
+          "error": null,
+          "development_errors": [
+            null,
+            null
+          ],
+          "provenance": "artifacts/executable/repair-distillation/template-control-1/adapted/12002/metrics.json"
+        },
+        {
+          "seed": 12005,
+          "success": true,
+          "stage": "verified",
+          "tokens": 278,
+          "generation_seconds": 6.711922792252153,
+          "hit_token_cap": false,
+          "peak_mlx_bytes": 2977066360,
+          "error": null,
+          "development_errors": [
+            null,
+            null
+          ],
+          "provenance": "artifacts/executable/repair-distillation/template-control-1/adapted/12005/metrics.json"
+        },
+        {
+          "seed": 12006,
+          "success": true,
+          "stage": "verified",
+          "tokens": 277,
+          "generation_seconds": 6.690423875115812,
+          "hit_token_cap": false,
+          "peak_mlx_bytes": 2977066360,
+          "error": null,
+          "development_errors": [
+            null,
+            null
+          ],
+          "provenance": "artifacts/executable/repair-distillation/template-control-1/adapted/12006/metrics.json"
+        },
+        {
+          "seed": 12011,
+          "success": true,
+          "stage": "verified",
+          "tokens": 277,
+          "generation_seconds": 6.687197749968618,
+          "hit_token_cap": false,
+          "peak_mlx_bytes": 2977066360,
+          "error": null,
+          "development_errors": [
+            null,
+            null
+          ],
+          "provenance": "artifacts/executable/repair-distillation/template-control-1/adapted/12011/metrics.json"
+        },
+        {
+          "seed": 12012,
+          "success": true,
+          "stage": "verified",
+          "tokens": 278,
+          "generation_seconds": 6.7174924579449,
+          "hit_token_cap": false,
+          "peak_mlx_bytes": 2977066360,
+          "error": null,
+          "development_errors": [
+            null,
+            null
+          ],
+          "provenance": "artifacts/executable/repair-distillation/template-control-1/adapted/12012/metrics.json"
+        },
+        {
+          "seed": 12013,
+          "success": true,
+          "stage": "verified",
+          "tokens": 278,
+          "generation_seconds": 6.70707487501204,
+          "hit_token_cap": false,
+          "peak_mlx_bytes": 2977066360,
+          "error": null,
+          "development_errors": [
+            null,
+            null
+          ],
+          "provenance": "artifacts/executable/repair-distillation/template-control-1/adapted/12013/metrics.json"
+        },
+        {
+          "seed": 12014,
+          "success": true,
+          "stage": "verified",
+          "tokens": 278,
+          "generation_seconds": 6.712997333146632,
+          "hit_token_cap": false,
+          "peak_mlx_bytes": 2977066360,
+          "error": null,
+          "development_errors": [
+            null,
+            null
+          ],
+          "provenance": "artifacts/executable/repair-distillation/template-control-1/adapted/12014/metrics.json"
+        }
+      ]
+    }
+  },
+  "complete": true,
+  "scope": "Selected-cohort template diagnostic, not an untouched replication. Original failed adapter and frozen base trajectories preserved. Frozen base is reused only after all eight full prompt token sequences and underlying numerical weight files match exactly.",
+  "test_seed_policy": "Disjoint whole codebooks. Train/valid use bit 53/61, bit-gap17/23, symbol-gap83/97. Test excludes that timing Cartesian product. Existing seed617 is not a test. Test programs or scores never supplied to training."
+}

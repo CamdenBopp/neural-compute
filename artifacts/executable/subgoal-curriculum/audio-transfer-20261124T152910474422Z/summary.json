@@ -1,0 +1,264 @@
+{
+  "plan": "artifacts/executable/subgoal-curriculum/audio-transfer-plan.json",
+  "curriculum_session": "artifacts/executable/subgoal-curriculum/20261124T152054140119Z",
+  "configuration_match": {
+    "model_manifest": true,
+    "adapter": true,
+    "preset": true,
+    "seeds": true,
+    "only": true,
+    "attempts": true,
+    "temperature": true,
+    "repair_temperature": true,
+    "top_p": true,
+    "top_k": true,
+    "compiler_profile": true,
+    "task_prompt": true,
+    "code_extraction": true,
+    "document_limits": true,
+    "spec_examples": true,
+    "feedback_detail": true,
+    "feedback_paths": true,
+    "repair_context": true,
+    "repair_strategy": true
+  },
+  "arms": [
+    {
+      "arm": "no-reference",
+      "run": "artifacts/executable/runs/20261124T152205392999Z",
+      "analysis": {
+        "run": "artifacts/executable/runs/20261124T152205392999Z",
+        "trials": [
+          {
+            "task": "401-invented-visual",
+            "seed": 401,
+            "kind": "invented",
+            "modality": "visual",
+            "success": false,
+            "pass_at_one": false,
+            "attempts": 3,
+            "attempt_outcomes": [
+              {
+                "attempt": 0,
+                "stage": "extraction_or_harness_failure",
+                "hit_token_cap": true,
+                "finish_reason": "length",
+                "generated_tokens": 3600
+              },
+              {
+                "attempt": 1,
+                "stage": "development_verification_failure",
+                "hit_token_cap": false,
+                "finish_reason": "stop",
+                "generated_tokens": 1288
+              },
+              {
+                "attempt": 2,
+                "stage": "development_verification_failure",
+                "hit_token_cap": false,
+                "finish_reason": "stop",
+                "generated_tokens": 1121
+              }
+            ],
+            "truncated_candidates": 1,
+            "prompt_tokens": 9010,
+            "generated_tokens": 6009,
+            "generation_seconds": 133.7966150417924,
+            "peak_mlx_bytes": 3512532150,
+            "fuel_all_executions": 3172,
+            "worker_seconds_all_executions": 0.38354729069396853,
+            "compile_seconds_where_recorded": 0.9106774586252868,
+            "sources": [
+              {
+                "bytes": 4388,
+                "sha256": "79e2706d83563b2e1f7b381340ba35fe039b8e713acaa7d096aba8e57dc6e48c"
+              },
+              {
+                "bytes": 3802,
+                "sha256": "06f127a609c6ff0b78fa21ff706f3d4b2f24b68b3d6bdb6d8393de90b62e6457"
+              }
+            ],
+            "wasm_bytes_final": 8990
+          }
+        ],
+        "completed_trials": 1,
+        "pass_at_one": 0.0,
+        "repair_or_first_success": 0.0,
+        "caution": "Exploratory per-condition counts. No transfer/internalization claim from this aggregate. Historical freestanding compiler timing was not recorded."
+      }
+    },
+    {
+      "arm": "same-protocol-audio",
+      "reference_sha256": "0602cee7823ba90e42f937a1cf2fe67a599f6fc5d32528e592f23ab10f27f356",
+      "command": [
+        "./.venv-executable/bin/python",
+        "-m",
+        "executable.experiment",
+        "--preset",
+        "v0.1",
+        "--model-manifest",
+        "artifacts/executable/model-qwen3-4b.json",
+        "--attempts",
+        "3",
+        "--only",
+        "invented-visual",
+        "--seeds",
+        "401",
+        "--library-source",
+        "artifacts/executable/runs/20261124T152054895741Z/401-invented-audio/attempt-1/program.c"
+      ],
+      "run": "artifacts/executable/runs/20261124T152911245773Z",
+      "analysis": {
+        "run": "artifacts/executable/runs/20261124T152911245773Z",
+        "trials": [
+          {
+            "task": "401-invented-visual",
+            "seed": 401,
+            "kind": "invented",
+            "modality": "visual",
+            "success": false,
+            "pass_at_one": false,
+            "attempts": 3,
+            "attempt_outcomes": [
+              {
+                "attempt": 0,
+                "stage": "development_verification_failure",
+                "hit_token_cap": false,
+                "finish_reason": "stop",
+                "generated_tokens": 861
+              },
+              {
+                "attempt": 1,
+                "stage": "development_verification_failure",
+                "hit_token_cap": false,
+                "finish_reason": "stop",
+                "generated_tokens": 1234
+              },
+              {
+                "attempt": 2,
+                "stage": "development_verification_failure",
+                "hit_token_cap": false,
+                "finish_reason": "stop",
+                "generated_tokens": 1637
+              }
+            ],
+            "truncated_candidates": 0,
+            "prompt_tokens": 13784,
+            "generated_tokens": 3732,
+            "generation_seconds": 111.22444545896724,
+            "peak_mlx_bytes": 3701537978,
+            "fuel_all_executions": 165514,
+            "worker_seconds_all_executions": 0.5971085829660296,
+            "compile_seconds_where_recorded": 1.6975546260364354,
+            "sources": [
+              {
+                "bytes": 2882,
+                "sha256": "1e6d3c47046492894cd56150e7923f51d13abf74eaf70899ab31822fe341a9d7"
+              },
+              {
+                "bytes": 2814,
+                "sha256": "23cdcdb75ecb21254c48634397851cc781758f17cfe1093d5a00eebc1972c4f7"
+              },
+              {
+                "bytes": 2816,
+                "sha256": "d5cf53e38d59fa15149a4a49cca2b83fe7b73253e214f2507fe115306e15e6d9"
+              }
+            ],
+            "wasm_bytes_final": 11874
+          }
+        ],
+        "completed_trials": 1,
+        "pass_at_one": 0.0,
+        "repair_or_first_success": 0.0,
+        "caution": "Exploratory per-condition counts. No transfer/internalization claim from this aggregate. Historical freestanding compiler timing was not recorded."
+      }
+    },
+    {
+      "arm": "unrelated-dtmf",
+      "reference_sha256": "c98725e6bbd851b47d7a04c4ae7474fa498b3454353f88c556e58f5cc7492951",
+      "command": [
+        "./.venv-executable/bin/python",
+        "-m",
+        "executable.experiment",
+        "--preset",
+        "v0.1",
+        "--model-manifest",
+        "artifacts/executable/model-qwen3-4b.json",
+        "--attempts",
+        "3",
+        "--only",
+        "invented-visual",
+        "--seeds",
+        "401",
+        "--library-source",
+        "artifacts/executable/library/c77f614ffe1c65064c520abd4f5708204efec74112197b2b80fef28aa88d24b9/program.c"
+      ],
+      "run": "artifacts/executable/runs/20261124T153106213820Z",
+      "analysis": {
+        "run": "artifacts/executable/runs/20261124T153106213820Z",
+        "trials": [
+          {
+            "task": "401-invented-visual",
+            "seed": 401,
+            "kind": "invented",
+            "modality": "visual",
+            "success": false,
+            "pass_at_one": false,
+            "attempts": 3,
+            "attempt_outcomes": [
+              {
+                "attempt": 0,
+                "stage": "compilation_failure",
+                "hit_token_cap": false,
+                "finish_reason": "stop",
+                "generated_tokens": 1273
+              },
+              {
+                "attempt": 1,
+                "stage": "compilation_failure",
+                "hit_token_cap": false,
+                "finish_reason": "stop",
+                "generated_tokens": 1185
+              },
+              {
+                "attempt": 2,
+                "stage": "compilation_failure",
+                "hit_token_cap": false,
+                "finish_reason": "stop",
+                "generated_tokens": 1185
+              }
+            ],
+            "truncated_candidates": 0,
+            "prompt_tokens": 10264,
+            "generated_tokens": 3643,
+            "generation_seconds": 93.59767612535506,
+            "peak_mlx_bytes": 3428482294,
+            "fuel_all_executions": 0,
+            "worker_seconds_all_executions": 0.0,
+            "compile_seconds_where_recorded": 0.29961808351799846,
+            "sources": [
+              {
+                "bytes": 4324,
+                "sha256": "25495cf33c52088c9f2ca0cf1dd6e1fb8aa77a1fd72a05bb29214bd6a3b7fd39"
+              },
+              {
+                "bytes": 4014,
+                "sha256": "fb7f859c5820c70edf441206ead38b6fa0e355c4c6f3634a1486cd893613b150"
+              },
+              {
+                "bytes": 4004,
+                "sha256": "9b1a2cfdeb8b80fe1ad1cb3cea15ffefdbe8a3951825beb94690d74954cd7517"
+              }
+            ],
+            "wasm_bytes_final": null
+          }
+        ],
+        "completed_trials": 1,
+        "pass_at_one": 0.0,
+        "repair_or_first_success": 0.0,
+        "caution": "Exploratory per-condition counts. No transfer/internalization claim from this aggregate. Historical freestanding compiler timing was not recorded."
+      }
+    }
+  ],
+  "interpretation": "Single-seed source-library reuse pilot. References differ in length; report actual prompt/action costs. No weight-level learning or general transfer claim."
+}

@@ -1,0 +1,687 @@
+{
+  "complete": true,
+  "policies": [
+    {
+      "policy": "single-7101",
+      "families": [
+        {
+          "family": "echo",
+          "expected": 3,
+          "arms": {
+            "base": {
+              "completed": 3,
+              "success": 3
+            },
+            "adapted": {
+              "completed": 3,
+              "success": 3
+            }
+          },
+          "matched": 3,
+          "base_only_success": 0,
+          "adapted_only_success": 0
+        },
+        {
+          "family": "oscillator",
+          "expected": 3,
+          "arms": {
+            "base": {
+              "completed": 3,
+              "success": 2
+            },
+            "adapted": {
+              "completed": 3,
+              "success": 1
+            }
+          },
+          "matched": 3,
+          "base_only_success": 1,
+          "adapted_only_success": 0
+        },
+        {
+          "family": "dtmf",
+          "expected": 3,
+          "arms": {
+            "base": {
+              "completed": 3,
+              "success": 0
+            },
+            "adapted": {
+              "completed": 3,
+              "success": 0
+            }
+          },
+          "matched": 3,
+          "base_only_success": 0,
+          "adapted_only_success": 0
+        },
+        {
+          "family": "dtmf-reference",
+          "expected": 3,
+          "arms": {
+            "base": {
+              "completed": 3,
+              "success": 1
+            },
+            "adapted": {
+              "completed": 3,
+              "success": 0
+            }
+          },
+          "matched": 3,
+          "base_only_success": 1,
+          "adapted_only_success": 0
+        },
+        {
+          "family": "morse",
+          "expected": 3,
+          "arms": {
+            "base": {
+              "completed": 3,
+              "success": 0
+            },
+            "adapted": {
+              "completed": 3,
+              "success": 0
+            }
+          },
+          "matched": 3,
+          "base_only_success": 0,
+          "adapted_only_success": 0
+        },
+        {
+          "family": "invented-text",
+          "expected": 3,
+          "arms": {
+            "base": {
+              "completed": 3,
+              "success": 1
+            },
+            "adapted": {
+              "completed": 3,
+              "success": 1
+            }
+          },
+          "matched": 3,
+          "base_only_success": 1,
+          "adapted_only_success": 1
+        }
+      ],
+      "comparison_sha256": "8d3f15ec4832eaffb42cdfb8a92533299f71d33b9c88a69c7c085840920eb9a7",
+      "matched_request_checks": 18
+    },
+    {
+      "policy": "alternating-7101",
+      "families": [
+        {
+          "family": "echo",
+          "expected": 3,
+          "arms": {
+            "base": {
+              "completed": 3,
+              "success": 3
+            },
+            "adapted": {
+              "completed": 3,
+              "success": 2
+            }
+          },
+          "matched": 3,
+          "base_only_success": 1,
+          "adapted_only_success": 0
+        },
+        {
+          "family": "oscillator",
+          "expected": 3,
+          "arms": {
+            "base": {
+              "completed": 3,
+              "success": 2
+            },
+            "adapted": {
+              "completed": 3,
+              "success": 2
+            }
+          },
+          "matched": 3,
+          "base_only_success": 1,
+          "adapted_only_success": 1
+        },
+        {
+          "family": "dtmf",
+          "expected": 3,
+          "arms": {
+            "base": {
+              "completed": 3,
+              "success": 0
+            },
+            "adapted": {
+              "completed": 3,
+              "success": 0
+            }
+          },
+          "matched": 3,
+          "base_only_success": 0,
+          "adapted_only_success": 0
+        },
+        {
+          "family": "dtmf-reference",
+          "expected": 3,
+          "arms": {
+            "base": {
+              "completed": 3,
+              "success": 1
+            },
+            "adapted": {
+              "completed": 3,
+              "success": 0
+            }
+          },
+          "matched": 3,
+          "base_only_success": 1,
+          "adapted_only_success": 0
+        },
+        {
+          "family": "morse",
+          "expected": 3,
+          "arms": {
+            "base": {
+              "completed": 3,
+              "success": 0
+            },
+            "adapted": {
+              "completed": 3,
+              "success": 0
+            }
+          },
+          "matched": 3,
+          "base_only_success": 0,
+          "adapted_only_success": 0
+        },
+        {
+          "family": "invented-text",
+          "expected": 3,
+          "arms": {
+            "base": {
+              "completed": 3,
+              "success": 1
+            },
+            "adapted": {
+              "completed": 3,
+              "success": 1
+            }
+          },
+          "matched": 3,
+          "base_only_success": 1,
+          "adapted_only_success": 1
+        }
+      ],
+      "comparison_sha256": "1d69221105b56a4942fdb7413a3d3a7af0a39c78bb42e2be016265a5e7b3f1d1",
+      "matched_request_checks": 18
+    },
+    {
+      "policy": "single-7102",
+      "families": [
+        {
+          "family": "echo",
+          "expected": 3,
+          "arms": {
+            "base": {
+              "completed": 3,
+              "success": 3
+            },
+            "adapted": {
+              "completed": 3,
+              "success": 3
+            }
+          },
+          "matched": 3,
+          "base_only_success": 0,
+          "adapted_only_success": 0
+        },
+        {
+          "family": "oscillator",
+          "expected": 3,
+          "arms": {
+            "base": {
+              "completed": 3,
+              "success": 2
+            },
+            "adapted": {
+              "completed": 3,
+              "success": 0
+            }
+          },
+          "matched": 3,
+          "base_only_success": 2,
+          "adapted_only_success": 0
+        },
+        {
+          "family": "dtmf",
+          "expected": 3,
+          "arms": {
+            "base": {
+              "completed": 3,
+              "success": 0
+            },
+            "adapted": {
+              "completed": 3,
+              "success": 0
+            }
+          },
+          "matched": 3,
+          "base_only_success": 0,
+          "adapted_only_success": 0
+        },
+        {
+          "family": "dtmf-reference",
+          "expected": 3,
+          "arms": {
+            "base": {
+              "completed": 3,
+              "success": 1
+            },
+            "adapted": {
+              "completed": 3,
+              "success": 0
+            }
+          },
+          "matched": 3,
+          "base_only_success": 1,
+          "adapted_only_success": 0
+        },
+        {
+          "family": "morse",
+          "expected": 3,
+          "arms": {
+            "base": {
+              "completed": 3,
+              "success": 0
+            },
+            "adapted": {
+              "completed": 3,
+              "success": 0
+            }
+          },
+          "matched": 3,
+          "base_only_success": 0,
+          "adapted_only_success": 0
+        },
+        {
+          "family": "invented-text",
+          "expected": 3,
+          "arms": {
+            "base": {
+              "completed": 3,
+              "success": 1
+            },
+            "adapted": {
+              "completed": 3,
+              "success": 2
+            }
+          },
+          "matched": 3,
+          "base_only_success": 0,
+          "adapted_only_success": 1
+        }
+      ],
+      "comparison_sha256": "0841f11b1d47cb4fa30ce1c607be4b4687447b8071e65cfdc95c71d619443ba0",
+      "matched_request_checks": 18
+    },
+    {
+      "policy": "alternating-7102",
+      "families": [
+        {
+          "family": "echo",
+          "expected": 3,
+          "arms": {
+            "base": {
+              "completed": 3,
+              "success": 3
+            },
+            "adapted": {
+              "completed": 3,
+              "success": 3
+            }
+          },
+          "matched": 3,
+          "base_only_success": 0,
+          "adapted_only_success": 0
+        },
+        {
+          "family": "oscillator",
+          "expected": 3,
+          "arms": {
+            "base": {
+              "completed": 3,
+              "success": 2
+            },
+            "adapted": {
+              "completed": 3,
+              "success": 1
+            }
+          },
+          "matched": 3,
+          "base_only_success": 2,
+          "adapted_only_success": 1
+        },
+        {
+          "family": "dtmf",
+          "expected": 3,
+          "arms": {
+            "base": {
+              "completed": 3,
+              "success": 0
+            },
+            "adapted": {
+              "completed": 3,
+              "success": 0
+            }
+          },
+          "matched": 3,
+          "base_only_success": 0,
+          "adapted_only_success": 0
+        },
+        {
+          "family": "dtmf-reference",
+          "expected": 3,
+          "arms": {
+            "base": {
+              "completed": 3,
+              "success": 1
+            },
+            "adapted": {
+              "completed": 3,
+              "success": 0
+            }
+          },
+          "matched": 3,
+          "base_only_success": 1,
+          "adapted_only_success": 0
+        },
+        {
+          "family": "morse",
+          "expected": 3,
+          "arms": {
+            "base": {
+              "completed": 3,
+              "success": 0
+            },
+            "adapted": {
+              "completed": 3,
+              "success": 0
+            }
+          },
+          "matched": 3,
+          "base_only_success": 0,
+          "adapted_only_success": 0
+        },
+        {
+          "family": "invented-text",
+          "expected": 3,
+          "arms": {
+            "base": {
+              "completed": 3,
+              "success": 1
+            },
+            "adapted": {
+              "completed": 3,
+              "success": 3
+            }
+          },
+          "matched": 3,
+          "base_only_success": 0,
+          "adapted_only_success": 2
+        }
+      ],
+      "comparison_sha256": "24b3b9dffc4d9c36d6489c9df6a373ed69932d1b7a35f438a9f5438b62ab5cb4",
+      "matched_request_checks": 18
+    },
+    {
+      "policy": "aligned-7101",
+      "families": [
+        {
+          "family": "echo",
+          "expected": 3,
+          "arms": {
+            "base": {
+              "completed": 3,
+              "success": 3
+            },
+            "adapted": {
+              "completed": 3,
+              "success": 3
+            }
+          },
+          "matched": 3,
+          "base_only_success": 0,
+          "adapted_only_success": 0
+        },
+        {
+          "family": "oscillator",
+          "expected": 3,
+          "arms": {
+            "base": {
+              "completed": 3,
+              "success": 2
+            },
+            "adapted": {
+              "completed": 3,
+              "success": 1
+            }
+          },
+          "matched": 3,
+          "base_only_success": 2,
+          "adapted_only_success": 1
+        },
+        {
+          "family": "dtmf",
+          "expected": 3,
+          "arms": {
+            "base": {
+              "completed": 3,
+              "success": 0
+            },
+            "adapted": {
+              "completed": 3,
+              "success": 0
+            }
+          },
+          "matched": 3,
+          "base_only_success": 0,
+          "adapted_only_success": 0
+        },
+        {
+          "family": "dtmf-reference",
+          "expected": 3,
+          "arms": {
+            "base": {
+              "completed": 3,
+              "success": 1
+            },
+            "adapted": {
+              "completed": 3,
+              "success": 0
+            }
+          },
+          "matched": 3,
+          "base_only_success": 1,
+          "adapted_only_success": 0
+        },
+        {
+          "family": "morse",
+          "expected": 3,
+          "arms": {
+            "base": {
+              "completed": 3,
+              "success": 0
+            },
+            "adapted": {
+              "completed": 3,
+              "success": 0
+            }
+          },
+          "matched": 3,
+          "base_only_success": 0,
+          "adapted_only_success": 0
+        },
+        {
+          "family": "invented-text",
+          "expected": 3,
+          "arms": {
+            "base": {
+              "completed": 3,
+              "success": 1
+            },
+            "adapted": {
+              "completed": 3,
+              "success": 0
+            }
+          },
+          "matched": 3,
+          "base_only_success": 1,
+          "adapted_only_success": 0
+        }
+      ],
+      "comparison_sha256": "bd384bd94e97c64ee76ff3d1e75ef489fa80f8d49106d3453c2a6685d6335376",
+      "matched_request_checks": 18
+    },
+    {
+      "policy": "aligned-7102",
+      "families": [
+        {
+          "family": "echo",
+          "expected": 3,
+          "arms": {
+            "base": {
+              "completed": 3,
+              "success": 3
+            },
+            "adapted": {
+              "completed": 3,
+              "success": 3
+            }
+          },
+          "matched": 3,
+          "base_only_success": 0,
+          "adapted_only_success": 0
+        },
+        {
+          "family": "oscillator",
+          "expected": 3,
+          "arms": {
+            "base": {
+              "completed": 3,
+              "success": 2
+            },
+            "adapted": {
+              "completed": 3,
+              "success": 0
+            }
+          },
+          "matched": 3,
+          "base_only_success": 2,
+          "adapted_only_success": 0
+        },
+        {
+          "family": "dtmf",
+          "expected": 3,
+          "arms": {
+            "base": {
+              "completed": 3,
+              "success": 0
+            },
+            "adapted": {
+              "completed": 3,
+              "success": 0
+            }
+          },
+          "matched": 3,
+          "base_only_success": 0,
+          "adapted_only_success": 0
+        },
+        {
+          "family": "dtmf-reference",
+          "expected": 3,
+          "arms": {
+            "base": {
+              "completed": 3,
+              "success": 1
+            },
+            "adapted": {
+              "completed": 3,
+              "success": 0
+            }
+          },
+          "matched": 3,
+          "base_only_success": 1,
+          "adapted_only_success": 0
+        },
+        {
+          "family": "morse",
+          "expected": 3,
+          "arms": {
+            "base": {
+              "completed": 3,
+              "success": 0
+            },
+            "adapted": {
+              "completed": 3,
+              "success": 0
+            }
+          },
+          "matched": 3,
+          "base_only_success": 0,
+          "adapted_only_success": 0
+        },
+        {
+          "family": "invented-text",
+          "expected": 3,
+          "arms": {
+            "base": {
+              "completed": 3,
+              "success": 1
+            },
+            "adapted": {
+              "completed": 3,
+              "success": 2
+            }
+          },
+          "matched": 3,
+          "base_only_success": 0,
+          "adapted_only_success": 1
+        }
+      ],
+      "comparison_sha256": "0841f11b1d47cb4fa30ce1c607be4b4687447b8071e65cfdc95c71d619443ba0",
+      "matched_request_checks": 18
+    }
+  ],
+  "frozen_baseline_counted_once": {
+    "echo": {
+      "completed": 3,
+      "success": 3
+    },
+    "oscillator": {
+      "completed": 3,
+      "success": 2
+    },
+    "dtmf": {
+      "completed": 3,
+      "success": 0
+    },
+    "dtmf-reference": {
+      "completed": 3,
+      "success": 1
+    },
+    "morse": {
+      "completed": 3,
+      "success": 0
+    },
+    "invented-text": {
+      "completed": 3,
+      "success": 1
+    }
+  },
+  "registered_plan_sha256": "bc73aef4d88220118fd6ba1f01d10049614ed9b9e8b52c1f31800c4d4282a02e",
+  "scope": "Selected historical retention diagnostic, three stochastic proposals per fixed family. Shared baseline requests/outcomes are not independent replications across adapters. Base-only successes flag possible interference; base failures cannot be labeled forgotten. No long-term accumulation or population forgetting-rate claim."
+}

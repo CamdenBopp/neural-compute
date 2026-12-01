@@ -2,6 +2,8 @@
 
 Neural Compute investigates whether a model can acquire a computational routine in one medium and reuse it in another. The executable experiments train a small code model to generate C, compile it to WebAssembly, and verify its audio and visual output. A separate MLX track studies learned numerical primitives and composition.
 
+[6,000-sentence speech checkpoint, listening samples and evaluation](speech/six-thousand/README.md)
+
 [DECtalk-trained voice, listening samples and spoken replies](speech/README.md)
 
 **First public research snapshot.** On eight matched tasks the frozen code model passed one audio task and zero visual tasks. Two audio-trained adapters each passed five audio tasks. They passed one and three visual tasks, respectively. Software supplies the runtime, output devices and verifier. Generalization varies across training seeds.

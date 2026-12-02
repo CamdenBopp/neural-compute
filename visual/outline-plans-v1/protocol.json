@@ -1,0 +1,18 @@
+{
+  "bits": 384,
+  "train_seed": 310,
+  "arms": [
+    "color",
+    "outline",
+    "lightdark"
+  ],
+  "epochs": 3,
+  "edge": "Mean forward luminance gradient magnitude >20/255 per 4x4 patch",
+  "lightdark": "Mean patch luminance above its transmitted coarse cell luminance",
+  "shuffle": "per-photo random permutation of 144 bits; RGB fixed",
+  "metrics": [
+    "pooled pixel PSNR",
+    "mean held-out correlation of 24x24 gradient magnitudes"
+  ],
+  "sampling": "temperature 1, same seed per batch as planned_patches, one draw per photo"
+}

@@ -2,6 +2,8 @@
 
 Neural Compute investigates whether a model can acquire a computational routine in one medium and reuse it in another. The executable experiments train a small code model to generate C, compile it to WebAssembly, and verify its audio and visual output. A separate MLX track studies learned numerical primitives and composition.
 
+[Visual patch renderer: equal-budget color and outline experiment](visual/outline-plans-v1/README.md)
+
 [6,000-sentence speech checkpoint, listening samples and evaluation](speech/six-thousand/README.md)
 
 [DECtalk-trained voice, listening samples and spoken replies](speech/README.md)

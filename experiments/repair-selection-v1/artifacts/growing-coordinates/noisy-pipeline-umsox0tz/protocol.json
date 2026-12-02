@@ -1,0 +1,24 @@
+{
+  "cohorts": [
+    [
+      "replay",
+      873690,
+      60,
+      "manifest-followup.json"
+    ],
+    [
+      "replication",
+      185762,
+      30,
+      "manifest.json"
+    ]
+  ],
+  "snr_db": 0,
+  "gap_hz": 40,
+  "fit": 192,
+  "verify": 96,
+  "primary": "fully noisy pipeline vs clean pipeline, 10 Hz one-to-one matches on replay then distinct-source replication",
+  "diagnostics": "cross both candidate banks with both verification channels; score noisy initial fit and per-recording best obtainable candidate",
+  "gain": "main selection uses independently peak-normalized magnitude MSE. Diagnostic allows one nonnegative validation-fitted scalar per candidate.",
+  "constraints": "four supplied linear sweeps, 24 one-sided split repairs and original, same coordinates across arms"
+}

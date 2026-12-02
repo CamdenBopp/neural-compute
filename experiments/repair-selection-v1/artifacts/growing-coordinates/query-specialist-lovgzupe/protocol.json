@@ -1,0 +1,29 @@
+{
+  "seed": 276490,
+  "train_seeds": [
+    372951,
+    815072,
+    406219,
+    954183,
+    618437
+  ],
+  "primary": "targeted vs uniform random window on off-center layouts, 10 Hz matches; compare with default and unconditional balanced",
+  "design": "one 192-sample window at 8 kHz per candidate-index disagreement; choose maximal mean squared forecast difference over 129 spectral bins. Compare magnitude error with fitted background restored. Otherwise keep default; ties keep default.",
+  "controls": "all six eligible windows have disjoint raw samples from every fit and initial validation window; normalize by peak of 192 fit magnitudes only. All random actions enumerated offline for expected single-query score.",
+  "frames": [
+    10,
+    50,
+    90,
+    135,
+    175,
+    220
+  ],
+  "candidate_windows": 6,
+  "mixtures": 60,
+  "layouts": [
+    "parallel",
+    "offcenter",
+    "near"
+  ],
+  "backgrounds": "previous 30 evaluation sources; fresh sweep and observation seed"
+}

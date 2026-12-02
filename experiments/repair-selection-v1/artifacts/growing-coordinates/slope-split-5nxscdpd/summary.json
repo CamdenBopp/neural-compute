@@ -1,0 +1,119 @@
+{
+  "parallel": {
+    "totals": {
+      "parallel": [
+        160,
+        210,
+        177
+      ],
+      "slope": [
+        151,
+        205,
+        169
+      ],
+      "mixed": [
+        158,
+        210,
+        177
+      ],
+      "union": [
+        160,
+        208,
+        180
+      ]
+    },
+    "columns": [
+      "selected10",
+      "selected25",
+      "ceiling10"
+    ],
+    "source_bootstrap95_selected_then_ceiling": [
+      [
+        -0.6,
+        -0.5333333333333333
+      ],
+      [
+        -0.03333333333333333,
+        0.0
+      ]
+    ]
+  },
+  "offcenter": {
+    "totals": {
+      "parallel": [
+        186,
+        217,
+        201
+      ],
+      "slope": [
+        186,
+        218,
+        204
+      ],
+      "mixed": [
+        187,
+        217,
+        202
+      ],
+      "union": [
+        187,
+        218,
+        205
+      ]
+    },
+    "columns": [
+      "selected10",
+      "selected25",
+      "ceiling10"
+    ],
+    "source_bootstrap95_selected_then_ceiling": [
+      [
+        -0.23333333333333334,
+        -0.03333333333333333
+      ],
+      [
+        0.26666666666666666,
+        0.23333333333333334
+      ]
+    ]
+  },
+  "near": {
+    "totals": {
+      "parallel": [
+        164,
+        213,
+        187
+      ],
+      "slope": [
+        161,
+        210,
+        183
+      ],
+      "mixed": [
+        159,
+        213,
+        187
+      ],
+      "union": [
+        163,
+        214,
+        189
+      ]
+    },
+    "columns": [
+      "selected10",
+      "selected25",
+      "ceiling10"
+    ],
+    "source_bootstrap95_selected_then_ceiling": [
+      [
+        -0.3,
+        -0.36666666666666664
+      ],
+      [
+        0.1,
+        0.1
+      ]
+    ]
+  }
+}

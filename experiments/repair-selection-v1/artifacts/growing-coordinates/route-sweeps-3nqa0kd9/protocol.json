@@ -1,0 +1,30 @@
+{
+  "training_seed": 87314,
+  "test_seed": 401785,
+  "train_scenes": 60,
+  "test_scenes": 60,
+  "training_rising_counts": [
+    0,
+    2,
+    4
+  ],
+  "test_rising_counts": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "objective": "ridge regression on difference of independent held-out MSE for two branch outputs",
+  "primary": "learned vs alternating, matched tracks at one branch per slot on all test scenes",
+  "controls": [
+    "alternate",
+    "vote",
+    "learned",
+    "both"
+  ],
+  "observations": 192,
+  "feedback_points": 192,
+  "ridge": 0.2,
+  "limitations": "four supplied tracks, supplied line projections and candidate reflections, clean linear chirps"
+}

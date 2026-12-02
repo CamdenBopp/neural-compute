@@ -1,0 +1,21 @@
+{
+  "seed": 849377,
+  "scenes_per_condition": 24,
+  "counts": "four supplied",
+  "fit_points": 192,
+  "test_points": 192,
+  "orientations": [
+    "falling",
+    "rising",
+    "mixed"
+  ],
+  "arms": [
+    "direct",
+    "reflected",
+    "uniform reflected"
+  ],
+  "proposals_per_slot": "two branches of 32",
+  "primary": "matched tracks within 25 Hz in mixed scenes, reflected vs direct",
+  "control": "uniform reflected zeroes output weights and bias of the learned ranker",
+  "pairing": "shared endpoint ranges, phases, amplitudes and sample locations within scene; reverse time endpoints for rising tracks"
+}

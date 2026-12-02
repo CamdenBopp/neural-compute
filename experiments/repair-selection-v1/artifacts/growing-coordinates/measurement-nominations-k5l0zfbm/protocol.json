@@ -1,0 +1,8 @@
+{
+  "train": "nominate-repairs-xy84cy61",
+  "test": "nomination-holdout-eeq6qh14",
+  "primary": "on off-center crossing compare four-slot ceiling and selected 10 Hz matches: predict withheld MSE vs direct first-pass error and true-count training",
+  "method": "same 49 candidates per scene and 20 first-pass features; separate within-scene centered ridge models, shared penalty 0.1. Keep first-pass winner plus top three others, select by pooled first+second MSE.",
+  "controls": "raw and within-scene percentile withheld rewards, true match-count labels, shuffled withheld rewards, nomination by first-pass magnitude error",
+  "limitations": "archived synthetic mixtures on 18 sources disjoint from 30 training sources; same-recording bin splits can share raw waveform samples. Upstream fitter is frozen and pretrained."
+}

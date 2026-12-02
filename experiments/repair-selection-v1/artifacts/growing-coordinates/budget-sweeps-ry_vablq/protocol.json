@@ -1,0 +1,15 @@
+{
+  "train": [
+    719583,
+    75
+  ],
+  "test": [
+    506214,
+    90
+  ],
+  "primary": "held-out matched tracks, learned online allocation vs training-best fixed slot, both five searches",
+  "route": "fixed residual energy vote; evaluate second direction once then select by fit MSE",
+  "learning": "three standardized linear stopping rules, ridge 0.2, target final matched track count from exhaustive training rollouts",
+  "controls": "four searches, each of four fixed allocations, per-scene hindsight upper bound; ties in fixed training totals favor earliest",
+  "counts": "four clean linear sweeps, zero through four rising evenly represented"
+}

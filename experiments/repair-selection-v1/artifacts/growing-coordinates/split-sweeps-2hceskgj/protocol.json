@@ -1,0 +1,15 @@
+{
+  "seed": 750321,
+  "paired_scenes": 48,
+  "gaps_hz": [
+    40,
+    140
+  ],
+  "fit": 192,
+  "validation": 96,
+  "audit": 96,
+  "primary": "joint versus one-sided total unique track matches on 40 Hz scenes",
+  "details": "24 candidate fits per arm plus unchanged fit; move two initial frequencies around the anchor or only one from it; both start 50 Hz apart and share power; jointly optimize all four tracks",
+  "selection": "lowest held-out validation MSE, unchanged wins ties",
+  "control": "same wave amplitudes, phases, slopes, outer tracks and probe coordinates across gaps"
+}

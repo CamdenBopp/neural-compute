@@ -1,0 +1,16 @@
+{
+  "repeats": 3,
+  "pretrain_tasks": 96,
+  "target_tasks": 24,
+  "test_tasks_per_repeat": 40,
+  "arms": [
+    "small audio repeated",
+    "image",
+    "shuffled image",
+    "extra audio",
+    "heuristic"
+  ],
+  "curriculum": "600 pretraining and 200 fine-tuning Adam updates; common normalization from 24 target lessons; pretrain shapes and audio share underlying training geometries, separate from target and test",
+  "labels": "top decile independent numerical RSS window fit; common proposal features excluding explicit heuristic score",
+  "primary": "one-to-one tracks with mean error <=25 Hz, image then audio vs repeated small audio and shuffled image then audio; 32 proposals per slot with frozen exponent four"
+}

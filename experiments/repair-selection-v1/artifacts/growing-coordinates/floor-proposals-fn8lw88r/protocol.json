@@ -1,0 +1,21 @@
+{
+  "cohorts": [
+    [
+      "replay",
+      873690,
+      60,
+      "manifest-followup.json"
+    ],
+    [
+      "replication",
+      185762,
+      30,
+      "manifest.json"
+    ]
+  ],
+  "snr_db": 0,
+  "primary": "10 Hz best obtainable and selected with floor restored, adaptive floor vs prior floor-free pipeline in each cohort",
+  "ablation": "fixed background estimated before first track; adaptive re-estimates before each of four growth steps and once before split repairs",
+  "method": "eight frequency bins of median positive-part residual power shrunk by four global median pseudo-observations. Subtract in power; restore final estimated floor for validation.",
+  "controls": "same signal mixtures, proposal seeds, coordinates, four known tracks and 25 candidates. Historical matched floor-free results reused."
+}

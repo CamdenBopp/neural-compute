@@ -12,6 +12,10 @@ Neural Compute investigates whether a model can acquire a computational routine 
 
 [Listen to a verified model-generated signal](examples/verified-signal/audio.wav) · [Download the MLX adapters](https://huggingface.co/cebopp1/neural-compute) · [Matched results](artifacts/executable/audio-visual-library/width-curriculum-1/paired-audio/RESULTS.md) · [Literature review](docs/LITERATURE.md)
 
+## Learning to choose repairs
+
+The latest release includes 23 studies on visual transfer, repair selection and learning from withheld audio measurements. A selector trained on within-recording error ranks recovered 121 of 144 crossing tracks, matching the true-label training arm on the 18-source cohort. [Results, limitations and replay](experiments/repair-selection-v1/README.md)
+
 ## Acoustic track experiment
 
 On 15 held-out environmental recordings, fitting background and sweeps together reduced unmatched predictions from 45 to 5 while recovering 56 of 75 injected sweeps, down from 59. The release includes the original clips, frozen weights, per-recording decisions and replay instructions. [Experiment and results](experiments/acoustic-tracks-v1/README.md)

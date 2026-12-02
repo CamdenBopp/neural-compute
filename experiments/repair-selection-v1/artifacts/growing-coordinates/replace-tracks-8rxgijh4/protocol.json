@@ -1,0 +1,12 @@
+{
+  "seed": 531806,
+  "scenes": 120,
+  "fit": 192,
+  "select": 96,
+  "audit": 96,
+  "primary": "matched tracks after four leave-one-out replacements vs full restart, eight proposal searches in each arm",
+  "secondary": "one replacement targeting smallest validation loss after deletion vs balanced arbitrary deletion",
+  "gates": "select lowest validation magnitude MSE among original and eligible candidates; unchanged wins ties",
+  "metric": "one-to-one matches at mean absolute frequency error <=25 Hz; four known linear tracks; clean audio",
+  "checkpoints": "three frozen image then audio proposal networks, rotated within each orientation condition"
+}

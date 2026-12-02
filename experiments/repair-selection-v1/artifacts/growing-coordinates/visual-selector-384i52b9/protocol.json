@@ -1,0 +1,8 @@
+{
+  "seed": 827364,
+  "visual_scenes": 60,
+  "primary": "10 Hz matches image-trained selector vs magnitude selector at 40 Hz on frozen audio test; compare 60 audio lessons",
+  "secondary": "30 audio + 30 image vs 30 and 60 audio; test 80 Hz transfer; within-scene shuffled image targets",
+  "constraints": "same feature extraction, ridge penalty, frozen proposal checkpoints and bank size. Four line slopes and layouts share the synthetic audio task prior. Generated 192x128 grayscale Gaussian lines with smooth random background and pixel noise.",
+  "test_source": "learn-select-n2wnlvp3"
+}

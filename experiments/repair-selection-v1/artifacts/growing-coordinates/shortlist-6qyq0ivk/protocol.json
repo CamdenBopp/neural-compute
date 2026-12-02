@@ -1,0 +1,14 @@
+{
+  "source": "slope-split-5nxscdpd",
+  "budgets": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    49
+  ],
+  "primary": "offcenter top four by original loss: oracle and realized 10 Hz recovery after adding 96 disjoint withheld bins",
+  "controls": "shared winning candidate first; alternate families by count (unchanged fit neutral, available at end if not winner); analytic random fill; unpruned same-second-measurement reranker",
+  "cost": "all 48 attempted fits already performed. This only limits second-pass scoring. New bins share a waveform and may overlap STFT windows. Full-spectrogram normalization is inherited."
+}

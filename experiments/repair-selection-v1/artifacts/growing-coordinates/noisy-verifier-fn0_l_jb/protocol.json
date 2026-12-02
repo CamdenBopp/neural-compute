@@ -1,0 +1,22 @@
+{
+  "seed": 873690,
+  "scenes": 60,
+  "gap": 40,
+  "field_manifest": "manifest-followup.json",
+  "snr": [
+    "clean",
+    20,
+    0
+  ],
+  "primary": "10 Hz matched tracks at 0 dB, contiguous local waveform score vs noisy magnitude MSE",
+  "controls": "clean candidate bank; paired noisy measurements for all selectors. Three excerpts of 32 indices each; wider arm samples sparsely from 256. Ridge constant 0.01 per fit sample fixed in advance.",
+  "arms": [
+    "magnitude",
+    "local",
+    "local ridge",
+    "sparse local",
+    "sparse local ridge"
+  ],
+  "magnitude_scale": "per-recording full spectrum peak normalization per prior benchmark",
+  "unit": "one fresh four-sweep scene per row; 15 distinct source clips reused four times"
+}

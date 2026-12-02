@@ -1,0 +1,23 @@
+{
+  "seed": 418147,
+  "powers": [
+    1.0,
+    1.5,
+    2.0,
+    2.5
+  ],
+  "tasks": 72,
+  "fit": 192,
+  "selection": 32,
+  "gate": 32,
+  "audit": 2048,
+  "inputs": "8-bit normalized output, positive coordinate slopes, unit height",
+  "primary": "nonidentical in-menu flank exponents, independently selected vs constrained equal powers, audited accepted count",
+  "cohorts": [
+    "equal",
+    "mixed",
+    "off-grid",
+    "double peak"
+  ],
+  "gate_rule": "same as anonymous forms study"
+}

@@ -1,0 +1,14 @@
+{
+  "seed": 543690,
+  "tasks": 64,
+  "observations": 192,
+  "proposals_per_slot": 32,
+  "primary": "recovered tracks using physical-response search vs late physical refit, same frozen neural ranking",
+  "arms": [
+    "late-window",
+    "visual ranking",
+    "heuristic ranking",
+    "uniform slopes"
+  ],
+  "qualification": "direct search fits endpoint and amplitude at each growth stage, eliminating the image width parameter and its random draw; proposal sequences are not identical"
+}

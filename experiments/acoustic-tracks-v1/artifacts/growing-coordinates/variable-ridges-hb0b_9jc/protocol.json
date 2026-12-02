@@ -1,0 +1,18 @@
+{
+  "seed": 497282,
+  "tasks_per_count": 32,
+  "fit": 192,
+  "pool": 512,
+  "validation": 24,
+  "audit": 4096,
+  "generator": "one through four independently sampled asymmetric ridges joined by maximum",
+  "growth": "greedily add symmetric ridge; tune symmetric backbone; release powers for each size separately",
+  "decisions": [
+    "first failed marginal validation gain",
+    "global validation MSE plus .0001 per component",
+    "fixed two",
+    "supplied count"
+  ],
+  "primary": "global random-validation strict passes and count recovery by true count; matched active queries for validation",
+  "audit_threshold": 0.025
+}

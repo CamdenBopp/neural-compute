@@ -1,0 +1,37 @@
+{
+  "seed": 480236,
+  "tasks": 96,
+  "source": "local-image-repair-_d7alxp1",
+  "budgets": [
+    12,
+    24,
+    48
+  ],
+  "backgrounds": [
+    "plane",
+    "bilinear"
+  ],
+  "cohorts": [
+    "recurring",
+    "novel",
+    "plain"
+  ],
+  "arms": [
+    "joint-plane",
+    "joint-bilinear"
+  ],
+  "measurements": "two-thirds fitting, remainder independent validation; same fit and validation indices per arm",
+  "gate": "apply repair if validation SSE on source columns falls by more than one squared reference pixel vs separate base-only fit",
+  "primary": "keep revised coefficients after component rejection only if original OLS max training residual exceeds one reference pixel; plain vs distorted backgrounds",
+  "test_shape": [
+    137,
+    193
+  ],
+  "gates": [
+    "component",
+    "always-retain",
+    "rounding-retain"
+  ],
+  "fallback": "revert to plain OLS; always keep joint background; select between those by validation SSE; also allow Huber background",
+  "selection": "lowest validation SSE, ties favor original background"
+}

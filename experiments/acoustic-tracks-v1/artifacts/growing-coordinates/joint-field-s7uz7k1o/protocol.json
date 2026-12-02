@@ -1,0 +1,33 @@
+{
+  "fit": 192,
+  "validate": 32,
+  "penalty": "locked targeted from variable-audio-58ngl8sf",
+  "cohorts": [
+    [
+      "existing",
+      "manifest.json",
+      157326,
+      0
+    ],
+    [
+      "fresh",
+      "manifest-followup.json",
+      659328,
+      0
+    ],
+    [
+      "weak",
+      "manifest-followup.json",
+      659328,
+      -15
+    ]
+  ],
+  "primary": "held-out 0 dB matched injected tracks, unmatched predictions and background-only false alarms for coexist vs exclusive",
+  "arms": [
+    "original flexible null competing with six track counts",
+    "add each null profile to every track candidate in power",
+    "also allow one background-subtracted track refit per count"
+  ],
+  "controls": "identical original path, validation coordinates and count penalty; extra background options have no added complexity penalty",
+  "target": "injected sweeps only; center second of each of 15 distinct recordings per source cohort"
+}

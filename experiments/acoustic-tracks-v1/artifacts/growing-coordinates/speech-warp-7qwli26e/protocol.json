@@ -1,0 +1,67 @@
+{
+  "seed": 487261,
+  "clips": [
+    "artifacts/source_filter/human-commands-1/recordings/go/51055bda_nohash_0.wav",
+    "artifacts/source_filter/human-commands-1/recordings/go/51055bda_nohash_1.wav",
+    "artifacts/source_filter/human-commands-1/recordings/go/51055bda_nohash_3.wav",
+    "artifacts/source_filter/human-commands-1/recordings/right/51055bda_nohash_0.wav",
+    "artifacts/source_filter/human-commands-1/recordings/right/51055bda_nohash_1.wav",
+    "artifacts/source_filter/human-commands-1/recordings/stop/51055bda_nohash_0.wav",
+    "artifacts/source_filter/human-commands-1/recordings/stop/51055bda_nohash_3.wav",
+    "artifacts/source_filter/human-commands-1/recordings/stop/51055bda_nohash_4.wav",
+    "artifacts/source_filter/human-commands-1/recordings/yes/51055bda_nohash_1.wav",
+    "artifacts/source_filter/human-commands-1/recordings/yes/51055bda_nohash_2.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ001-0110.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ002-0012.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ004-0023.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ004-0039.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ007-0217.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ011-0173.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ011-0182.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ012-0159.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ015-0254.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ016-0058.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ016-0197.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ016-0388.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ017-0068.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ018-0142.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ020-0090.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ021-0182.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ028-0164.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ033-0017.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ040-0046.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ040-0098.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ042-0104.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ042-0191.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ044-0045.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ045-0155.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ045-0167.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ045-0171.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ045-0173.wav"
+  ],
+  "tasks_per_clip": 2,
+  "budgets": [
+    16,
+    40
+  ],
+  "noise": [
+    0,
+    2
+  ],
+  "source_length": 4093,
+  "queries": "one uniform location per equal time stratum, matched across methods",
+  "candidate_rule": "absolute amplitude error <= noise, known unity gain",
+  "chain": "absolute slope <= 5 plus one source index for rounding",
+  "model": "one visual-bank hinge selected then numerically tuned; minimum four certain labels",
+  "primary": "mean exact held-out index agreement (abstain scores zero), noise 2, 40 queries",
+  "test_lengths": [
+    503,
+    1009,
+    2003
+  ],
+  "comparisons": [
+    "scalar",
+    "chain",
+    "oracle"
+  ]
+}

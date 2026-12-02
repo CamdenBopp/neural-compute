@@ -1,0 +1,21 @@
+{
+  "seed": 645823,
+  "penalty_source": "variable-audio-58ngl8sf",
+  "penalties": {
+    "random": 0.0003,
+    "targeted": 0.001
+  },
+  "counts": [
+    0,
+    1,
+    4,
+    6
+  ],
+  "per_count": 8,
+  "conditions": [
+    "clean",
+    "10 dB SNR"
+  ],
+  "noise": "independent white Gaussian waveform noise; empty uses reference RMS .5 before scaling",
+  "primary": "empty cases assigned spurious tracks and paired changes in F1 at fixed clean penalties, per-recording spectral peak normalization"
+}

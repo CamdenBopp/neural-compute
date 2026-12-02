@@ -1,0 +1,27 @@
+{
+  "seed": 751949,
+  "lessons": 48,
+  "plain_lessons": 16,
+  "teach_fit": 80,
+  "teach_validate": 32,
+  "retain": "improve total validation SSE vs robust background and vs correction removed by >4 squared reference pixels; at least two points with predicted effect >1 pixel",
+  "transfer": "anonymous shuffled lessons, save only selected shape weights, reload; target strength and plane independent",
+  "tests": [
+    "recurring",
+    "novel",
+    "plain"
+  ],
+  "budgets": [
+    12,
+    24,
+    48
+  ],
+  "primary": "recurring changed-region pixel agreement at 24 observations, frozen library vs fresh discovery",
+  "controls": [
+    "background only",
+    "equal-size random shapes",
+    "specific matching entry removed",
+    "fresh grid and local search"
+  ],
+  "scoring": "all target probes fit, no target acceptance gate; imperfect reuse on novel and plain cases included"
+}

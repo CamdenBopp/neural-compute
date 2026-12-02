@@ -12,6 +12,10 @@ Neural Compute investigates whether a model can acquire a computational routine 
 
 [Listen to a verified model-generated signal](examples/verified-signal/audio.wav) · [Download the MLX adapters](https://huggingface.co/cebopp1/neural-compute) · [Matched results](artifacts/executable/audio-visual-library/width-curriculum-1/paired-audio/RESULTS.md) · [Literature review](docs/LITERATURE.md)
 
+## Acoustic track experiment
+
+On 15 held-out environmental recordings, fitting background and sweeps together reduced unmatched predictions from 45 to 5 while recovering 56 of 75 injected sweeps, down from 59. The release includes the original clips, frozen weights, per-recording decisions and replay instructions. [Experiment and results](experiments/acoustic-tracks-v1/README.md)
+
 ## Replay the released executable
 
 On Apple Silicon with Python 3.12, run these commands from this checkout.

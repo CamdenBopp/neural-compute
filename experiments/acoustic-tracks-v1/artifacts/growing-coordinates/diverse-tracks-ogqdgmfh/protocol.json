@@ -1,0 +1,19 @@
+{
+  "source": "acoustic-curriculum-ictwifuh",
+  "seed": 916230,
+  "mixtures_per_repeat": 32,
+  "repeats": 3,
+  "proposals": 32,
+  "cell_width_hz": 25,
+  "arms": [
+    "replacement",
+    "unique-index",
+    "spread"
+  ],
+  "checkpoints": [
+    "image",
+    "small-audio-repeated"
+  ],
+  "primary": "track recovery, path spreading vs replacement with image curriculum; unique-index vs spread isolates grouping",
+  "details": "same eligible pair pool construction and RSS fitter; use weighted ordering without replacement and prefer one entry per start/end frequency cell before second entries"
+}

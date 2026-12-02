@@ -1,0 +1,16 @@
+{
+  "source": "experience-pairs-t5vu832c/without-score.npz",
+  "development_seed": 187437,
+  "test_seed": 845219,
+  "development_tasks": 48,
+  "test_tasks": 96,
+  "budget": 32,
+  "powers": [
+    0.5,
+    1.0,
+    2.0,
+    4.0
+  ],
+  "rule": "choose power independently for each policy by most strict passes then lowest mean RMSE on development; test with fixed choice and default",
+  "primary": "performance of calibrated without-score model vs equally calibrated heuristic, known four-ridge generator"
+}

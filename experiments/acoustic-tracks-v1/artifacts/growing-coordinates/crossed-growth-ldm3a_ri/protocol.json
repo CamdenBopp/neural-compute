@@ -1,0 +1,23 @@
+{
+  "seed": 419327,
+  "tasks": 48,
+  "fit": 192,
+  "select": 32,
+  "audit": 4096,
+  "families": [
+    "single",
+    "crossed tents",
+    "crossed asymmetric",
+    "additive"
+  ],
+  "models": [
+    "one",
+    "two fixed",
+    "two flexible",
+    "selected",
+    "separate targets"
+  ],
+  "select_rule": "keep flexible two-ridge model if validation MSE improves by >(.01)^2 over one flexible ridge",
+  "primary": "crossed asymmetric cases with max audit error <=.025; secondary RMSE and validation growth on single profiles",
+  "solver": "greedy grid initialization; joint bounded Gauss-Newton; max combiner; flanks have independent exponents when flexible"
+}

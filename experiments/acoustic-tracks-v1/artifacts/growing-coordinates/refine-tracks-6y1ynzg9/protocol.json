@@ -1,0 +1,15 @@
+{
+  "seed": 299846,
+  "replicates": 3,
+  "scenes_per_rep": 24,
+  "observations": 192,
+  "proposals": 32,
+  "policies": [
+    "one",
+    "three distinct",
+    "three bins"
+  ],
+  "checkpoint": "image then small audio",
+  "primary": "complete mixtures and matched tracks when refining up to three distinct candidates vs one; exploratory binning at 25 Hz",
+  "selection": "choose least full training error after numerical refinement; same labels but extra optimization"
+}

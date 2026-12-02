@@ -1,0 +1,18 @@
+{
+  "seed": 165982,
+  "tasks": 64,
+  "training": 192,
+  "audit": 4096,
+  "count": 4,
+  "candidates_per_slot": 432,
+  "arms": [
+    "uniform",
+    "center-only",
+    "direction-only",
+    "shuffled",
+    "paired"
+  ],
+  "primary": "separate data-derived center and direction marginal proposals on fresh observations and geometries",
+  "controls": "same amplitude ranking, symmetric geometry stages and final flexible refinement; shuffled permutes candidate directions at each step",
+  "diagnostic": "minimum-L1 permutation of individual responses evaluated offline on audit coordinates; mean number of components with peak absolute discrepancy <=.025"
+}

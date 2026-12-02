@@ -1,0 +1,17 @@
+{
+  "archives": [
+    "empty-library-wewyertr",
+    "empty-library-12909p0y",
+    "empty-library-92n1vlk_"
+  ],
+  "teaching_counts": [
+    64,
+    256,
+    1024
+  ],
+  "seed": 267186,
+  "assumption": "per skill y=max(1-abs(ax+by+c),0), peak one; one head per teaching channel",
+  "solver": "least squares on positive examples for squared affine coefficients followed by rank-one factorization; silence unsupported heads with rank below six",
+  "primary": "24 anonymous recurring probes, all original tasks; compare 256-label structured student with exact library on identical evaluation episodes",
+  "test": "independent 4096-coordinate numerical audit plus new 137x193 grids"
+}

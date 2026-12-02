@@ -1,0 +1,16 @@
+{
+  "seed": 748215,
+  "tasks": 64,
+  "fit": 192,
+  "extra": 24,
+  "pool": 512,
+  "audit": 4096,
+  "primary": "strict audit passes, staged versus direct on fixed 192 observations with generating operator supplied",
+  "controls": "same grid and numerical solver, final extra flexible tune in both arms; teacher-weight start diagnostic",
+  "followup": "select lower training MSE of direct and staged; compare 24 random vs Jacobian D-optimal locations then refit",
+  "cohorts": [
+    "max",
+    "sum"
+  ],
+  "threshold": 0.025
+}

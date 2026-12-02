@@ -1,0 +1,35 @@
+{
+  "seed": 507138,
+  "tasks": 96,
+  "source": "local-image-repair-_d7alxp1",
+  "budgets": [
+    12,
+    24,
+    48
+  ],
+  "backgrounds": [
+    "plane",
+    "bilinear"
+  ],
+  "cohorts": [
+    "recurring",
+    "novel",
+    "plain"
+  ],
+  "arms": [
+    "supplied",
+    "joint-plane",
+    "joint-bilinear"
+  ],
+  "measurements": "two-thirds fitting, remainder independent validation; same fit and validation indices per arm",
+  "gate": "apply repair if validation SSE on source columns falls by more than one squared reference pixel vs separate base-only fit",
+  "primary": "novel repair applications, component-specific and original validation compared on same fit; recurring changed-region cost",
+  "test_shape": [
+    137,
+    193
+  ],
+  "gates": [
+    "original",
+    "component"
+  ]
+}

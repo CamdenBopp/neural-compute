@@ -1,0 +1,19 @@
+{
+  "train_seed": 719468,
+  "train_scenes": 300,
+  "test_seed": 829415,
+  "tasks": 96,
+  "observations": 192,
+  "eligible_pair_pool": 768,
+  "candidates": 32,
+  "arms": [
+    "heuristic",
+    "geometric",
+    "numerical",
+    "uniform-pair"
+  ],
+  "labels": "geometry closeness to unaccounted teacher slots or top decile independent numerical fit with width .055",
+  "training_states": "zero to three perturbed true slots; test states entirely learner generated",
+  "primary": "frozen proposal rules under smaller budgets on identical fresh episodes",
+  "checkpoint_source": "learned-pairs-5zzph0pt"
+}

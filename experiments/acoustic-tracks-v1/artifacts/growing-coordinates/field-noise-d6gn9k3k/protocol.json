@@ -1,0 +1,37 @@
+{
+  "seed": 157326,
+  "sources": [
+    "1-17367-A-10.wav",
+    "2-101676-A-10.wav",
+    "3-132852-A-10.wav",
+    "4-160999-A-10.wav",
+    "5-181766-A-10.wav",
+    "1-28135-A-11.wav",
+    "2-102852-A-11.wav",
+    "3-144827-A-11.wav",
+    "4-167063-A-11.wav",
+    "5-200461-A-11.wav",
+    "1-17150-A-12.wav",
+    "2-18766-A-12.wav",
+    "3-104632-A-12.wav",
+    "4-164661-A-12.wav",
+    "5-186924-A-12.wav"
+  ],
+  "categories": [
+    "rain",
+    "sea_waves",
+    "crackling_fire"
+  ],
+  "synthetic": [],
+  "counts": [
+    1,
+    4
+  ],
+  "snr_db": -15.0,
+  "fit": 192,
+  "validate": 32,
+  "source_selection": "first metadata row for each category and fold, center second, resampled to 8 kHz; recorded categories are background labels, ground truth counts injected sweeps only",
+  "penalties": "locked clean targeted penalty from variable-audio-58ngl8sf",
+  "primary": "paired comparison at weaker signal level using identical recorded clips, injections and probes",
+  "nulls": "zero or flat; flexible adds 8-bin time, 8-bin frequency or separable product, all fit only on training, selected by validation loss"
+}

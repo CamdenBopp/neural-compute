@@ -1,0 +1,16 @@
+{
+  "seed": 316429,
+  "tasks": 72,
+  "fit": 192,
+  "verification": 16,
+  "pool": 512,
+  "audit": 4096,
+  "geometry": "two independently drawn centers, radii, directions, heights and both flank powers",
+  "primary": "paired strict passes for staged vs direct with unknown operator selected by 16 disagreement probes",
+  "secondary": "supplied-operator control; mean errors and overlap measured only after fitting",
+  "op": [
+    "max",
+    "sum"
+  ],
+  "threshold": 0.025
+}

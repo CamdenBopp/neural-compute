@@ -1,0 +1,13 @@
+{
+  "seed": 137924,
+  "tasks": 32,
+  "count": 4,
+  "budgets": [
+    192,
+    384
+  ],
+  "audit": 4096,
+  "primary": "strict passes on nested 192/384 samples; greedy stage vs four leave-one-component-out rebuild proposals at each budget",
+  "diagnostic": "refine from known true parameters, for separating local search failures from sample and quantization effects",
+  "threshold": 0.025
+}

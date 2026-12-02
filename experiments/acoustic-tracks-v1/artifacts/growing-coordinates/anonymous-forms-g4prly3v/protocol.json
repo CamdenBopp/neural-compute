@@ -1,0 +1,31 @@
+{
+  "seed": 572169,
+  "tasks": 60,
+  "fit": [
+    64,
+    192
+  ],
+  "selection": 32,
+  "independent_gate": 32,
+  "test": 2048,
+  "forms": [
+    "linear",
+    "square",
+    "cosine"
+  ],
+  "teachers": [
+    "linear",
+    "square",
+    "cosine",
+    "continuous power",
+    "asymmetric"
+  ],
+  "measurements": [
+    "float",
+    "8-bit"
+  ],
+  "primary": "correct family and validated installations, 192 quantized fitting labels",
+  "gate": "at least three positive verification outputs, maximum verification error <=.025; audit test max error <=.025",
+  "extended": false,
+  "controls": "fixed linear, menu selected by separate validation; paired budgets and same geometry per family"
+}

@@ -1,0 +1,12 @@
+{
+  "seed": 871203,
+  "tasks": 48,
+  "count": 4,
+  "observations": 192,
+  "audit": 4096,
+  "starts": "one full start, four independently drawn 75% subsets for proposal, refit all on full data",
+  "controls": "single full start; replace each component; diagnostic best strict audit within same restart pool",
+  "selective": "run four extra starts only if initial training RMSE > 1/255; select smallest full training MSE",
+  "primary": "strict passes over independent coordinates vs full-data single start; report measured solver seconds",
+  "threshold": 0.025
+}

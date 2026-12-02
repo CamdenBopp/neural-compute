@@ -1,0 +1,18 @@
+{
+  "seed": 681305,
+  "tasks": 48,
+  "initial": 192,
+  "additional": 24,
+  "pool": 768,
+  "audit": 4096,
+  "starts": "one full and two 75% subset proposals, all refit on 192",
+  "policies": [
+    "random",
+    "committee",
+    "local design",
+    "hybrid"
+  ],
+  "hybrid": "12 committee disagreement positions then 12 D-optimal given those positions",
+  "primary": "strict passes after same refit of three candidates, local design vs random; max error <=.025",
+  "channels": "known max of four nonnegative ridge profiles"
+}

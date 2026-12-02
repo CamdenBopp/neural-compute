@@ -1,0 +1,23 @@
+{
+  "seed": 178462,
+  "tasks": 96,
+  "train": 64,
+  "selection": 32,
+  "reference_side": 509,
+  "test_shape": [
+    179,
+    103
+  ],
+  "families": [
+    "plain",
+    "tent",
+    "smooth",
+    "cross-axis tent"
+  ],
+  "distortions": "width uniform .025-.085, signed peak magnitude uniform .025-.075, center .25-.75",
+  "growth": "one local triangular correction along learned base projection, jointly refit parameters",
+  "gate": "choose repair when validation mean squared error on changed channel improves by >=1 reference pixel squared",
+  "primary": "exact held-out source pixels, selected repair vs base, tent family; plain unnecessary growth",
+  "independent_correction_axis": false,
+  "comparison": "matched fresh seed, 96 paired tasks per family, one correction either tied or independently routed"
+}

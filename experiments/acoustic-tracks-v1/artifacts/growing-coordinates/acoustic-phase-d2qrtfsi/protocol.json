@@ -1,0 +1,19 @@
+{
+  "seed": 713456,
+  "tasks": 48,
+  "counts": [
+    192,
+    576
+  ],
+  "policies": [
+    "heuristic",
+    "frozen visual"
+  ],
+  "inputs": [
+    "one mixture",
+    "eight mixture RMS",
+    "isolated-source RMS"
+  ],
+  "primary": "same 192 coordinates and same joints, how many track MAEs <=25 Hz for phase averaging vs single mix",
+  "caveat": "averaging requires eight captures; isolated-source RMS uses otherwise hidden clean sources as a diagnostic"
+}

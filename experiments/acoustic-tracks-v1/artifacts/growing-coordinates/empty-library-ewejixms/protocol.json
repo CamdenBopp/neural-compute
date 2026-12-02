@@ -1,0 +1,28 @@
+{
+  "seed": 120533,
+  "lessons": 48,
+  "plain_lessons": 16,
+  "teach_fit": 80,
+  "teach_validate": 32,
+  "retain": "improve total validation SSE vs robust background and vs correction removed by >4 squared reference pixels; at least two points with predicted effect >1 pixel",
+  "transfer": "anonymous shuffled lessons, save only selected shape weights, reload; target strength and plane independent",
+  "tests": [
+    "recurring",
+    "novel",
+    "plain"
+  ],
+  "budgets": [
+    12,
+    24,
+    48
+  ],
+  "primary": "24 examples, blind three-way routing vs fixed arms by full-grid agreement across equal cohorts",
+  "controls": [
+    "background only",
+    "equal-size random shapes",
+    "specific matching entry removed",
+    "fresh grid and local search"
+  ],
+  "scoring": "all target probes fit, no target acceptance gate; imperfect reuse on novel and plain cases included",
+  "route": "fit base/library/fresh with first two thirds; select by validation SSE, then refit winning method using all probes"
+}

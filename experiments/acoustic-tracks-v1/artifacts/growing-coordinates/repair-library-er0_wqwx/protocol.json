@@ -1,0 +1,32 @@
+{
+  "seed": 325807,
+  "source": "local-image-repair-_d7alxp1",
+  "sha256": "5c9a0a01a1c9706215699bc2c77b92e4eacc4d5b8bfe81085bb868b84726a0d2",
+  "archive": "only validation-selected cross-axis tents; frozen center, radius, direction",
+  "budgets": [
+    8,
+    24,
+    64
+  ],
+  "tasks": 96,
+  "cohorts": [
+    "recurring",
+    "novel",
+    "plain"
+  ],
+  "baseline": "known fresh affine background; same observations and bounded amplitude fit in all arms",
+  "controls": [
+    "no correction",
+    "blind library",
+    "matched entry removed, duplicate substituted",
+    "random equal-sized dictionary from teacher prior",
+    "true shape"
+  ],
+  "primary": "full agreement on novel and plain; changed-region cost on recurring; compare same blind fit with and without rejection",
+  "tests": [
+    137,
+    193
+  ],
+  "metric": "also full exact source-column agreement; rows unchanged; plain has no changed region",
+  "gate": "same 24 probes; keep selected fit only when max residual at most 1 reference pixel and base violates quantization half-bin"
+}

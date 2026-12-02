@@ -1,0 +1,30 @@
+{
+  "development_seed": 324938,
+  "test_seed": 861952,
+  "counts": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "development_per_count": 8,
+  "test_per_count": 16,
+  "fit": 192,
+  "validation": 32,
+  "pool": 512,
+  "proposals": 32,
+  "refinements": 3,
+  "primary": "test macro episode track F1 and exact count for random and disagreement validation, penalties tuned separately on development F1",
+  "penalties": [
+    3e-05,
+    0.0001,
+    0.0003,
+    0.001,
+    0.003
+  ],
+  "metric": "maximum-cardinality one-to-one track matching within 25 Hz mean error; empty/empty F1=1; fixed-four and supplied-count controls",
+  "limitations": "known measurement window and descending linear track model; noiseless silence; all seven candidate sizes evaluated"
+}

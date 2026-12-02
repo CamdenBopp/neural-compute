@@ -1,0 +1,27 @@
+{
+  "seed": 588302,
+  "source": "local-image-repair-_d7alxp1",
+  "tasks": 96,
+  "cohorts": [
+    "recurring",
+    "novel",
+    "plain"
+  ],
+  "budgets": [
+    4,
+    8,
+    16,
+    24
+  ],
+  "initial": 4,
+  "pool": 512,
+  "amplitude_bounds": [
+    -0.1,
+    0.1
+  ],
+  "tolerance": "one pixel at width 509",
+  "policy": "maximize variance across feasible hypothesis endpoints, random fallback if empty",
+  "stopping": "earliest at or after 4: empty library or singleton, base contradicted, amplitude span <=1 pixel at width 193; maximum 24",
+  "primary": "changed-region agreement after 16 adaptive vs 16 random probes in recurring cohort",
+  "secondary": "full-grid accuracy, acceptance and queries consumed by stopping rule"
+}

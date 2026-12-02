@@ -1,0 +1,15 @@
+{
+  "seed": 504132,
+  "tasks": 64,
+  "initial": 96,
+  "additional": 96,
+  "batch": 8,
+  "test": 4096,
+  "arms": [
+    "scatter",
+    "uniform-diagonal",
+    "bend-diagonal"
+  ],
+  "primary": "double peak, fixed 192 total labels; audit success maximum error <=.025",
+  "controls": "all freeze same direction from 96 random examples; uniform vs selected diagonal points isolate location policy; affine convex projection equals t at (t,t)"
+}

@@ -1,0 +1,21 @@
+{
+  "seed": 657183,
+  "tasks": 64,
+  "fit": [
+    192,
+    768
+  ],
+  "gate": 32,
+  "audit": 4096,
+  "cohorts": [
+    "off-grid",
+    "double peak",
+    "crossed peaks"
+  ],
+  "observations": "uniform coordinates and 8-bit responses; peak location, count and teacher direction withheld",
+  "projection": "minimize leave-one-out interpolation MSE over convex x/y mixtures",
+  "free": "insert greatest interpolation residual until <=2/255 or 24 points including endpoints",
+  "control": "same fitted projection and count of uniformly spaced knots with heights fit by least squares",
+  "primary": "double peak, 192 probes: mean max error and audited count at .025 tolerance",
+  "gate_rule": "at least 3 positive gate outputs and maximum discrepancy <=.025"
+}

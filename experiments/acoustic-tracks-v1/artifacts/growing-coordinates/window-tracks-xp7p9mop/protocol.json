@@ -1,0 +1,15 @@
+{
+  "seed": 324168,
+  "tasks": 64,
+  "observations": 192,
+  "proposals": 32,
+  "primary": "uniquely assigned tracks with mean error <=25 Hz, same visual starting fit; window RSS vs original image profile",
+  "arms": [
+    "image",
+    "window max",
+    "window RSS",
+    "known tracks RSS"
+  ],
+  "diagnostic": "true endpoints only for last arm; fixed stationary Hann magnitude template at each frame, RSS neglects coherent interference",
+  "test": "unqueried spectrogram pixels; 101 pitch samples per track"
+}

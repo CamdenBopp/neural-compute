@@ -1,0 +1,22 @@
+{
+  "seed": 621873,
+  "tasks": 96,
+  "train": 16,
+  "validation": [
+    4,
+    16,
+    64
+  ],
+  "reference": 509,
+  "test_shape": [
+    179,
+    103
+  ],
+  "cohorts": [
+    "one bend",
+    "one bend plus local tent displacement"
+  ],
+  "gate": "accept when maximum verification error is at most one pixel per axis",
+  "primary": "acceptance by cohort and fraction of accepted tasks with at least 99% exact held-out pixels",
+  "feature_bank": "64 equally spaced native hinges, five projections, two channels, then tuned"
+}

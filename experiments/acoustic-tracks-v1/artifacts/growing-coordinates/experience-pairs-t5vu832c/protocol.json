@@ -1,0 +1,22 @@
+{
+  "seed": 678219,
+  "source": "experience-pairs-t5vu832c",
+  "reference": "learned-pairs-5zzph0pt",
+  "train_scenes": 300,
+  "test_scenes": 96,
+  "budgets": [
+    32,
+    432
+  ],
+  "arms": [
+    "uniform",
+    "heuristic",
+    "teacher-state",
+    "experience",
+    "without-score"
+  ],
+  "experience": "learner grows 0..3 slots using uniform eligible pair proposals at budget 32; separate numerical observations rank next candidates",
+  "ablation": "without-score excludes explicit log heuristic feature; engineered measurement, residual and geometry features remain",
+  "primary": "32-proposal strict pass count, without-score vs uniform and heuristic; secondary privileged-state vs experienced-state numerical ranking",
+  "audit": "max discrepancy <=.025 at 4096 unseen coordinates; known four-component maximum architecture"
+}

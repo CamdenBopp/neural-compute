@@ -1,0 +1,19 @@
+{
+  "archives": [
+    "empty-library-wewyertr",
+    "empty-library-12909p0y",
+    "empty-library-92n1vlk_"
+  ],
+  "train_seeds": [
+    61381,
+    61382,
+    61383
+  ],
+  "steps": 1500,
+  "batch": 256,
+  "features": 96,
+  "supervision": "only numerical function values on random coordinates, stable output channel per retained skill",
+  "controls": "same shared sine/cosine network and Adam schedule with frequencies frozen or learned, exact archived functions",
+  "primary": "24 sparse probes per anonymous recurring distortion, exact changed source columns vs explicit archive",
+  "tests": "fresh planes, strengths and probes; include failed acquisitions; same explicit least-squares selector across arms"
+}

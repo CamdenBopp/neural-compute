@@ -1,0 +1,28 @@
+{
+  "seed": 396318,
+  "tasks": 48,
+  "checkpoint": "experience-pairs-t5vu832c/without-score.npz",
+  "budgets": [
+    32
+  ],
+  "observations": 192,
+  "source": "four constant-amplitude descending linear frequency sweeps with independent phase, one second at 8000 Hz",
+  "band_hz": [
+    500,
+    1500
+  ],
+  "window": 192,
+  "hop": 32,
+  "fft": 1024,
+  "cohorts": [
+    "matched ideal image",
+    "mixed audio magnitude"
+  ],
+  "policies": [
+    "uniform",
+    "heuristic",
+    "frozen visual"
+  ],
+  "metrics": "primary mean number of four uniquely matched tracks with mean absolute pitch error <=25 Hz; secondary median scene pitch MAE and withheld magnitude RMSE",
+  "selector": "supplied time and frequency coordinates, normalized Hann STFT, four-component max fitter; frozen concentration 4 for neural ranker"
+}

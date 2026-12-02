@@ -1,0 +1,19 @@
+{
+  "seed": 624183,
+  "tasks": 64,
+  "fit": 192,
+  "verification": 16,
+  "pool": 512,
+  "test": 4096,
+  "teachers": [
+    "max",
+    "sum"
+  ],
+  "hypotheses": [
+    "max",
+    "sum"
+  ],
+  "primary": "correct combiner and maximum audit error <=.025 for independent 16 random vs disagreement probes",
+  "control": "both combiners start from same fitted two-profile maximum; both get the same joint refinement budget",
+  "limits": "positive bounded unit profiles, sum clipped to [0,1], flexible flanks in both candidates"
+}

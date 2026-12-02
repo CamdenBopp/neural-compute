@@ -1,0 +1,18 @@
+{
+  "train_seed": 719468,
+  "train_scenes": 300,
+  "test_seed": 249137,
+  "tasks": 96,
+  "observations": 192,
+  "eligible_pair_pool": 768,
+  "candidates": 432,
+  "arms": [
+    "heuristic",
+    "geometric",
+    "numerical",
+    "uniform-pair"
+  ],
+  "labels": "geometry closeness to unaccounted teacher slots or top decile independent numerical fit with width .055",
+  "training_states": "zero to three perturbed true slots; test states entirely learner generated",
+  "primary": "end-to-end .025 maximum error pass count on 4096 unseen coordinates; same pool construction, downstream scoring and optimizer"
+}

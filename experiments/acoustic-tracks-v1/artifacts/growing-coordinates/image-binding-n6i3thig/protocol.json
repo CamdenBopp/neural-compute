@@ -1,0 +1,32 @@
+{
+  "seed": 815972,
+  "bank": "speech-to-columns-zpaa85g8",
+  "examples": 16,
+  "reference_side": 509,
+  "cohorts": [
+    "cardinal",
+    "interior excluding five search directions by at least .04"
+  ],
+  "routing": "five convex x/y projections, two output channels; other coordinate copied",
+  "arms": [
+    "fixed horizontal",
+    "speech search",
+    "grid search",
+    "speech tuned",
+    "grid tuned",
+    "routing supplied"
+  ],
+  "target": "fresh output levels; shared audio bend; all 74 source tasks including missing features",
+  "primary": "exact source-pixel agreement at unseen resolutions; search vs fixed on cardinal and tuned vs search on interior",
+  "tests": [
+    [
+      83,
+      127
+    ],
+    [
+      179,
+      103
+    ]
+  ],
+  "observations": "exact integer pixel correspondences supplied directly"
+}

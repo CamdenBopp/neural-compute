@@ -59,6 +59,18 @@ def measured_controls(clip):
 
 
 class SplitProduction(AcousticProduction):
+    def noise_frequencies(self, generator):
+        return np.linspace(55, 3970, 166)
+
+    def render_noise(self, count, phase_seed, envelope):
+        generator = np.random.default_rng(phase_seed)
+        noise_hz = self.noise_frequencies(generator)
+        phases = generator.uniform(0, 1, len(noise_hz))
+        n, gain = envelope(1, np.broadcast_to(noise_hz, (count, len(noise_hz))))
+        raw = self.oscillator(np.arange(count)[:, None] / RATE * noise_hz + phases)
+        noise = np.sum(raw * n, axis=1) / np.sqrt(np.maximum(.5 * np.sum(n*n, axis=1), 1e-8))
+        return gain * noise
+
     def render(self, controls, count, phase_seed, *, resonant=True):
         clock=np.arange(count)/max(count-1,1)
         locations=np.linspace(0,1,len(controls))
@@ -87,12 +99,7 @@ class SplitProduction(AcousticProduction):
         phase=np.cumsum(pitch)/RATE
         voiced=self.oscillator(phase[:,None]*HARMONICS)
         tone=np.sum(voiced*h,axis=1)/np.sqrt(np.maximum(.5*np.sum(h*h,axis=1),1e-8))
-        noise_hz=np.linspace(55,3970,166)
-        phases=np.random.default_rng(phase_seed).uniform(0,1,len(noise_hz))
-        n,n_gain=envelope(1,np.broadcast_to(noise_hz,(count,len(noise_hz))))
-        raw=self.oscillator(np.arange(count)[:,None]/RATE*noise_hz+phases)
-        noise=np.sum(raw*n,axis=1)/np.sqrt(np.maximum(.5*np.sum(n*n,axis=1),1e-8))
-        return h_gain*tone+n_gain*noise
+        return h_gain * tone + self.render_noise(count, phase_seed, envelope)
 
 
 def run(out):

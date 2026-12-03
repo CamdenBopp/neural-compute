@@ -102,7 +102,7 @@ The new resonance renderer estimates a harmonic component and a residual from ea
 
 Recorded audio remains the practical reference for preserving articulation. Whole-word lookup, known speakers and supplied timings limit all of these arms. The earlier separate held-out-word benchmark remains the test of phonetic composition. The measured controls do not establish text-only synthesis. The neural arms use the recordings to extract training targets or, for the oracle, acoustic descriptors. They replay no recorded waveform during synthesis.
 
-The rendering entry points are `python -m resonance_lab.split_excitation OUT` and `python -m resonance_lab.recording_comparison OUT`. Run `python3.11 -m resonance_lab.word_scores OUT` on both output directories. A local five-part listening reel uses the same timing for each clip of “Put the green cup with the blue coat.” The stock-voice recordings stay local.
+The rendering entry points are `python -m resonance_lab.split_excitation OUT` and `python -m resonance_lab.recording_comparison OUT`. Run `python3.11 -m resonance_lab.word_scores OUT` on both output directories. The five-part listening reel uses the same timing for each clip of “Put the green cup with the blue coat.” The example is for listening and is excluded from claims of human preference.
 
 [Recorded comparison scores](recording-comparison-1/scores.json) · [Resonance comparison scores](split-excitation-1/scores.json)
 
@@ -132,3 +132,66 @@ The independent-alignment experiment was repeated with the 392 isolated recordin
 The original clips work well when replaying familiar words. In this controlled test, carrier recordings gave the better phoneme teacher for generating new words. Both phoneme planners still fail too often on the withheld vocabulary. [Isolated training protocol](teacher-isolated-1/protocol.json) · [Isolated training scores](teacher-isolated-1/scores.json) · [Carrier training scores](teacher-boundaries-1/scores.json)
 
 Rebuild the capacity models with `python -m resonance_lab.control_capacity OUT` after producing the frozen split-excitation baseline. Rebuild the isolated phoneme run with `python -m resonance_lab.teacher_boundaries OUT --library /path/to/libespeak-ng.dylib --recording-bank isolated`. Use `python3.11 -m resonance_lab.word_scores OUT` for both result directories.
+
+## A repeating envelope in the noise source
+
+The split-excitation renderer originally used 166 evenly spaced sinusoids for unvoiced sound. A spacing of 23.73 Hz creates an amplitude-envelope recurrence every 42.1 ms even with random initial phase. In 12 stationary noise-only trials, the median envelope correlation at that lag was 0.929. Jittering the frequency grid brought it to 0.006, and windowed FFT shaping of seeded Gaussian noise brought it to −0.003. Median source RMS stayed within 0.00013 of the 0.1 target for all three methods. A separate oscillator-only control fixed the initial phases across conditions and reproduced the recurrence reduction, from 0.935 to −0.003. This confirms a periodic artifact in the original noise generator under stationary controls. Its audibility in speech needs separate testing.
+
+The speech comparison freezes control trajectories, voiced synthesis, the learned resonance kernel, word boundaries and sample rates. The primary jitter implementation uses a different realization of the initial phases because offsets are drawn from the same random stream. The broadband implementation uses conventional FFT block processing, seeded noise and the shared learned resonance envelope. The grid and jitter branches both synthesize the noise from the learned sine primitive. The loop also checks that the baseline still reproduces the archived PCM exactly.
+
+| Control input | Unvoiced source | Whisper edits / 216 | Wav2vec2 edits / 216 | Join passes / 24 |
+|---|---|---:|---:|---:|
+| Measured | Even grid | 32 | 94 | 1 |
+| Measured | Jittered grid | 30 | 101 | 2 |
+| Measured | Broadband | 36 | 100 | 1 |
+| Source-specific learned fit | Even grid | 51 | 120 | 1 |
+| Source-specific learned fit | Jittered grid | 46 | 118 | 2 |
+| Source-specific learned fit | Broadband | 54 | 119 | 1 |
+
+The jittered learned fit cut five Whisper edits and two wav2vec2 edits. Whisper favored it on eight sentences and favored the original on six, with ten ties. Wav2vec2 scored the jittered measured-control version worse. Removal of the stationary recurrence produced a small and inconsistent change in recognition. This leaves the cause of the perceived sentence-level rasp unresolved.
+
+From the study root, run `python -m resonance_lab.noise_recurrence OUT` and `python3.11 -m resonance_lab.word_scores OUT`. The run consumes frozen `split-excitation-1` and `control-capacity-1` alongside the already collected recordings. The synthesis changes only the unvoiced branch.
+
+[Stationary noise probe](noise-recurrence-2/stationary-probe.json) · [Matched-phase probe](noise-recurrence-2/identical-phase-probe.json) · [Scores](noise-recurrence-2/scores.json)
+
+## Human speech spectral feedback
+
+The observer trained on 24 human recordings from LJ Speech with randomized stationary gain, tilt and two broad resonance-like shifts. The feedback test used six other utterances by Linda Johnson, three from LJ Speech and three from a reserved chapter of *Lodore*. The experimental channel applies hidden shifts. Both methods inspect the waveform after each attempt and take the same bounded proportional action. A small neural observer learns to estimate the shifts from spectral differences. The DSP baseline fits the same known spectral modes by least squares. A different band grid measures error. Three seeds vary the observer fit and perturbations. Each reported mean covers six clips per seed.
+
+| Target on the large-distortion condition | Initial error | After learned feedback | After DSP feedback |
+|---|---:|---:|---:|
+| Clean human recording | 7.44 dB | 0.05 dB | 0.05 dB |
+| Clean frozen neural resynthesis | 7.44 dB | 0.05 dB | 0.05 dB |
+| Human reference from frozen neural resynthesis | 7.40 dB | 1.51 dB | 1.47 dB |
+
+In the first seed, distortion raised wav2vec2 edits from five to seven on 66 words. Both correction methods brought that count back to five. Whisper counted three errors before and after repair. Matching the human spectral profile also left the transcript counts unchanged. This experiment measures equalization of a stationary channel on speech. The target is a stored acoustic reference profile. Phoneme timing, excitation and pitch remain fixed. The learned observer matched the DSP baseline on channel recovery and did not improve on its human-target result.
+
+Run `python -m resonance_lab.speech_feedback OUT --seed SEED` with seeds 21049, 21067 and 21081 and the existing human resynthesis archive. Score a result directory using `python3.11 -m resonance_lab.speech_feedback_scores OUT`. The first render attempt showed clipping on two exported distortions. The scored run uses one shared gain adjustment within each utterance to keep every waveform below clipping without altering the feedback measurements.
+
+[Seed 21049](speech-feedback-2/results.json) · [Seed 21067](speech-feedback-seed-21067/results.json) · [Seed 21081](speech-feedback-seed-21081/results.json) · [Transcription scores](speech-feedback-2/scores.json)
+
+## Listener report on the map and gate example
+
+The listener heard “bath” and “cave” in the learned recordings of “We will stop near the map near the gate,” and described the sound as resembling a low-bitrate call. Whisper also transcribed *bath* in all three learned noise conditions. Wav2vec2 returned variants such as *math*, *nat*, *gay* and *gat*. In the last 48 ms of *gate*, the jittered render had about 33 dB less energy at 4–5.3 kHz than the native reference. The renderer itself operates at 8,192 samples per second, so its useful band ends near 4 kHz. The equivalent missing-energy finding does not hold for *map*. The comparison is one utterance and does not establish a common cause for both substitutions.
+
+I replaced only the final 32 ms of *map* or 48 ms of *gate* with independently recorded same-voice carrier segments. All other PCM samples were verified identical. The map patch restored the correct Whisper transcript. Wav2vec2 still made two errors. Replacing both endings produced three wav2vec2 errors. The donor replacements are diagnostics and do not belong to learned inference. A wider-band renderer with explicit short consonant releases remains a testable hypothesis.
+
+[Carrier patch protocol and energy readings](release-probe-1/protocol.json) · [Recognizer grades](release-probe-1/scores.json)
+
+## Generated high-frequency consonant energy
+
+This comparison adds independently generated noise from 4.0 to 5.23 kHz to the same jittered renderer on all 24 sentences. Three bands have time-varying gain contours extracted from independent carrier words. The measured arm uses these contours directly. The learned arm compresses the contours for 456 known word and voice pairs into a rank-16 basis. Both use the same seeded noise, utterance schedule and lower-band waveform. No donor waveform is added. The native reference filtered near 4 kHz is a bandwidth control. Across both wideband arms and all sentences, the median share of the added signal's energy above 3.9 kHz was 99.98%.
+
+| Method | Whisper edits / 216 | Wav2vec2 edits / 216 | Join passes / 24 |
+|---|---:|---:|---:|
+| Jittered narrowband generator | 46 | 118 | 2 |
+| Added band with measured controls | 37 | 110 | 1 |
+| Added band with rank-16 controls | 40 | 109 | 1 |
+| Native reference filtered near 4 kHz | 4 | 18 | 21 |
+| Native reference | 3 | 12 | 24 |
+
+Both generated high-band variants restored about 14 dB of 4–5.3 kHz energy in the last 48 ms of *gate*. For the listener's example, Whisper recovered the complete sentence in both variants. Wav2vec2 recovered *gate* but still heard *math* in place of *map*. The low-pass native reference remains substantially clearer across the set. The added band helps retain some cues at fixed timing and with familiar vocabulary. The remaining word errors and join scores motivate a test of transient shape and phonetic sequencing beyond bandwidth alone.
+
+Run `python -m resonance_lab.highband_release OUT` from the study root with the prior jittered-renderer outputs and carrier bank available. Run `python3.11 -m resonance_lab.word_scores OUT` to grade it. The optional playback example orders the original narrowband render, the learned high-band render, the measured high-band render and the native reference.
+
+[Full scores](highband-release-1/scores.json) · [Protocol](highband-release-1/protocol.json)

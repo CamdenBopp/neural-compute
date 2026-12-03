@@ -1,0 +1,116 @@
+[
+  {
+    "uid": "new-17",
+    "group": "medium",
+    "voice": "Samantha (English (US))",
+    "arm": "original",
+    "text": "We will stop near the map near the gate.",
+    "transcript": "we will stop near the math near the gat",
+    "errors": 2,
+    "words": 9,
+    "substitutions": [
+      [
+        8,
+        "gate",
+        "gat"
+      ],
+      [
+        5,
+        "map",
+        "math"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-17",
+    "group": "medium",
+    "voice": "Samantha (English (US))",
+    "arm": "full-sentence-reference",
+    "text": "We will stop near the map near the gate.",
+    "transcript": "we will stop near the map near the gate",
+    "errors": 0,
+    "words": 9,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-17",
+    "group": "medium",
+    "voice": "Samantha (English (US))",
+    "arm": "map-release",
+    "text": "We will stop near the map near the gate.",
+    "transcript": "we will stop near the mat near the gat",
+    "errors": 2,
+    "words": 9,
+    "substitutions": [
+      [
+        8,
+        "gate",
+        "gat"
+      ],
+      [
+        5,
+        "map",
+        "mat"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-17",
+    "group": "medium",
+    "voice": "Samantha (English (US))",
+    "arm": "gate-release",
+    "text": "We will stop near the map near the gate.",
+    "transcript": "will stop near the math near the gate",
+    "errors": 2,
+    "words": 9,
+    "substitutions": [
+      [
+        5,
+        "map",
+        "math"
+      ]
+    ],
+    "deletions": [
+      [
+        0,
+        "we"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-17",
+    "group": "medium",
+    "voice": "Samantha (English (US))",
+    "arm": "both-releases",
+    "text": "We will stop near the map near the gate.",
+    "transcript": "will stop near the math near the gat",
+    "errors": 3,
+    "words": 9,
+    "substitutions": [
+      [
+        8,
+        "gate",
+        "gat"
+      ],
+      [
+        5,
+        "map",
+        "math"
+      ]
+    ],
+    "deletions": [
+      [
+        0,
+        "we"
+      ]
+    ],
+    "insertions": []
+  }
+]

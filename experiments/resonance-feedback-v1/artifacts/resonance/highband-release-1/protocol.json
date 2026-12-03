@@ -1,0 +1,27 @@
+{
+  "cases": 24,
+  "known_word_voice_cells": 456,
+  "bands_hz": [
+    [
+      4000,
+      4450
+    ],
+    [
+      4450,
+      4850
+    ],
+    [
+      4850,
+      5230
+    ]
+  ],
+  "rank": 16,
+  "frames": 65,
+  "output_rate": 11025,
+  "teacher": "Relative RMS contours measured from independent carrier words, never the evaluation recordings.",
+  "generator": "Independent seeded noise filtered into three bands, adjusted by the supplied envelopes.",
+  "control": "Identical narrowband generated waveform is used in all three synthetic arms. The reference-lowpass arm filters the native sentence at 4 kHz to test whether bandwidth alone accounts for its score.",
+  "no_recorded_waveforms_added_to_wide_arms": true,
+  "no_runtime_tts": true,
+  "log_contour_rmse": 0.4075144827365875
+}

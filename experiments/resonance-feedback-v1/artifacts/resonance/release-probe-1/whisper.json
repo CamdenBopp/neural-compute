@@ -1,0 +1,79 @@
+[
+  {
+    "uid": "new-17",
+    "arm": "original",
+    "voice": "Samantha (English (US))",
+    "group": "medium",
+    "text": "We will stop near the map near the gate.",
+    "transcript": "We will stop near the bath near the gate.",
+    "errors": 1,
+    "words": 9,
+    "substitutions": [
+      [
+        5,
+        "map",
+        "bath"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-17",
+    "arm": "full-sentence-reference",
+    "voice": "Samantha (English (US))",
+    "group": "medium",
+    "text": "We will stop near the map near the gate.",
+    "transcript": "We will stop near the map near the gate.",
+    "errors": 0,
+    "words": 9,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-17",
+    "arm": "map-release",
+    "voice": "Samantha (English (US))",
+    "group": "medium",
+    "text": "We will stop near the map near the gate.",
+    "transcript": "We will stop near the map near the gate.",
+    "errors": 0,
+    "words": 9,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-17",
+    "arm": "gate-release",
+    "voice": "Samantha (English (US))",
+    "group": "medium",
+    "text": "We will stop near the map near the gate.",
+    "transcript": "We will stop near the bath near the gate.",
+    "errors": 1,
+    "words": 9,
+    "substitutions": [
+      [
+        5,
+        "map",
+        "bath"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-17",
+    "arm": "both-releases",
+    "voice": "Samantha (English (US))",
+    "group": "medium",
+    "text": "We will stop near the map near the gate.",
+    "transcript": "We will stop near the map near the gate.",
+    "errors": 0,
+    "words": 9,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  }
+]

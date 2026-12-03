@@ -18,10 +18,14 @@ def run(folder):
     detached=[]
     frozen=Path("artifacts/resonance/matched-word-1")
     cached={}
-    if folder.resolve()!=frozen.resolve() and (frozen/"whisper-all.json").is_file():
-        cases={r["uid"]:r["files"] for r in load(frozen/"audio.json")}
-        cached={(r["uid"],r["arm"],cases[r["uid"]][r["arm"]]):r
-                for r in load(frozen/"whisper-all.json") if r["arm"] not in ("recorded","say")}
+    archives = (frozen, frozen.parent/"split-excitation-1", frozen.parent/"control-capacity-1",
+                frozen.parent/"noise-recurrence-2")
+    for archive in archives:
+        if folder.resolve()==archive.resolve() or not (archive/"whisper-all.json").is_file():
+            continue
+        cases={r["uid"]:r["files"] for r in load(archive/"audio.json")}
+        cached.update({(r["uid"],r["arm"],cases[r["uid"]][r["arm"]]):r
+                       for r in load(archive/"whisper-all.json") if r["arm"] not in ("recorded","say")})
     selection=BANK/"fresh-50/selected-audio.json"
     if selection.is_file():
         for row in load(selection):

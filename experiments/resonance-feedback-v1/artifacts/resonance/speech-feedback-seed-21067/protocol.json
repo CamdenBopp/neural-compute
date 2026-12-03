@@ -1,0 +1,38 @@
+{
+  "seeds": [
+    21067
+  ],
+  "training_utterances": [
+    "artifacts/source_filter/lj-limited-1/recordings/LJ045-0167.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ045-0173.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ011-0173.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ002-0012.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ012-0159.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ016-0058.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ040-0098.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ004-0039.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ011-0182.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ044-0045.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ042-0104.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ033-0017.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ016-0388.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ045-0155.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ018-0142.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ042-0191.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ021-0182.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ028-0164.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ001-0110.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ017-0068.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ004-0023.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ040-0046.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ015-0254.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ020-0090.wav"
+  ],
+  "analyzer": "Waveform Welch spectra and 18 log-power bands. The learned and DSP observers see the same differences.",
+  "repair": "Observe after each output. Apply the same bounded proportional action to the estimated deviation.",
+  "plant": "Four stationary log-spectrum modes. The planted shifts and candidate corrections enter additively in log gain.",
+  "reference": "Target is a stored clean spectral profile or the human reference profile. Neither observer receives the planted coefficients at inference.",
+  "limits": "One reader across two works. Tooling tests spectral equalization of frozen resynthesis. It does not repair phoneme order, pitch or articulation, or read from a text-only target.",
+  "independent_score": "24 different band definitions and independently sampled FFT bins. This is still a spectral metric.",
+  "wav_export": "One shared attenuation factor per utterance, if needed to prevent digital clipping. Spectral feedback and traces run before playback scaling."
+}

@@ -18,6 +18,12 @@ On the same 216 reference words, playing individual recordings yielded 23 held-b
 
 [Recording comparison](artifacts/resonance/recording-comparison-1/scores.json) · [Capacity ablation](artifacts/resonance/control-capacity-1/scores.json) · [Isolated phoneme training](artifacts/resonance/teacher-isolated-1/scores.json)
 
+## Speech artifacts and feedback follow-up
+
+The evenly spaced generated noise source produced a repeat every 42 ms. Jitter removed the recurrence in 12 frozen-phase trials. A generated upper band improved the learned renderer from 46 to 40 Whisper edits and from 118 to 109 wav2vec2 edits on the same 216 test words. The native low-pass reference remained far clearer. On human-conditioned speech, learned and conventional feedback both corrected planted equalization errors, and the comparison did not establish pronunciation repair.
+
+[Bandwidth comparison](artifacts/resonance/highband-release-1/scores.json) · [Stationary noise example](artifacts/resonance/noise-recurrence-2/stationary-example.wav) · [Human speech feedback](artifacts/resonance/speech-feedback-2/results.json)
+
 ## Replay and rerun
 
 Run from this package directory on Apple Silicon. The verified environment used Python 3.15.2 with MLX 0.32.4. The synthetic replay uses the included learned oscillator, resonance weights and sparse observer. No speech recordings or TTS service are needed.

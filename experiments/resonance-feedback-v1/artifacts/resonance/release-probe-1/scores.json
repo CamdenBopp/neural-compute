@@ -1,0 +1,193 @@
+{
+  "whisper": {
+    "all": {
+      "both-releases": {
+        "errors": 0,
+        "words": 9,
+        "exact": 1,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "wer": 0.0,
+        "clips": 1,
+        "frequent_substitutions": [],
+        "frequent_deletions": []
+      },
+      "full-sentence-reference": {
+        "errors": 0,
+        "words": 9,
+        "exact": 1,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "wer": 0.0,
+        "clips": 1,
+        "frequent_substitutions": [],
+        "frequent_deletions": []
+      },
+      "gate-release": {
+        "errors": 1,
+        "words": 9,
+        "exact": 0,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0,
+        "position_6": 1,
+        "wer": 0.1111111111111111,
+        "clips": 1,
+        "frequent_substitutions": [
+          [
+            "map \u2192 bath",
+            1
+          ]
+        ],
+        "frequent_deletions": []
+      },
+      "map-release": {
+        "errors": 0,
+        "words": 9,
+        "exact": 1,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "wer": 0.0,
+        "clips": 1,
+        "frequent_substitutions": [],
+        "frequent_deletions": []
+      },
+      "original": {
+        "errors": 1,
+        "words": 9,
+        "exact": 0,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0,
+        "position_6": 1,
+        "wer": 0.1111111111111111,
+        "clips": 1,
+        "frequent_substitutions": [
+          [
+            "map \u2192 bath",
+            1
+          ]
+        ],
+        "frequent_deletions": []
+      }
+    }
+  },
+  "ctc": {
+    "all": {
+      "both-releases": {
+        "errors": 3,
+        "words": 9,
+        "exact": 0,
+        "substitutions": 2,
+        "deletions": 1,
+        "insertions": 0,
+        "position_9": 1,
+        "position_6": 1,
+        "position_1": 1,
+        "wer": 0.3333333333333333,
+        "clips": 1,
+        "frequent_substitutions": [
+          [
+            "gate \u2192 gat",
+            1
+          ],
+          [
+            "map \u2192 math",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "we",
+            1
+          ]
+        ]
+      },
+      "full-sentence-reference": {
+        "errors": 0,
+        "words": 9,
+        "exact": 1,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "wer": 0.0,
+        "clips": 1,
+        "frequent_substitutions": [],
+        "frequent_deletions": []
+      },
+      "gate-release": {
+        "errors": 2,
+        "words": 9,
+        "exact": 0,
+        "substitutions": 1,
+        "deletions": 1,
+        "insertions": 0,
+        "position_6": 1,
+        "position_1": 1,
+        "wer": 0.2222222222222222,
+        "clips": 1,
+        "frequent_substitutions": [
+          [
+            "map \u2192 math",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "we",
+            1
+          ]
+        ]
+      },
+      "map-release": {
+        "errors": 2,
+        "words": 9,
+        "exact": 0,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 0,
+        "position_9": 1,
+        "position_6": 1,
+        "wer": 0.2222222222222222,
+        "clips": 1,
+        "frequent_substitutions": [
+          [
+            "gate \u2192 gat",
+            1
+          ],
+          [
+            "map \u2192 mat",
+            1
+          ]
+        ],
+        "frequent_deletions": []
+      },
+      "original": {
+        "errors": 2,
+        "words": 9,
+        "exact": 0,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 0,
+        "position_9": 1,
+        "position_6": 1,
+        "wer": 0.2222222222222222,
+        "clips": 1,
+        "frequent_substitutions": [
+          [
+            "gate \u2192 gat",
+            1
+          ],
+          [
+            "map \u2192 math",
+            1
+          ]
+        ],
+        "frequent_deletions": []
+      }
+    }
+  }
+}

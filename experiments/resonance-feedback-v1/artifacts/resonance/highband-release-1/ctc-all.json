@@ -1,0 +1,4166 @@
+[
+  {
+    "uid": "new-13",
+    "group": "short",
+    "voice": "Rachel",
+    "arm": "say",
+    "text": "You can hear them.",
+    "transcript": "you can hear them",
+    "errors": 0,
+    "words": 4,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-13",
+    "group": "short",
+    "voice": "Rachel",
+    "arm": "recorded",
+    "text": "You can hear them.",
+    "transcript": "you cansear them",
+    "errors": 2,
+    "words": 4,
+    "substitutions": [
+      [
+        2,
+        "hear",
+        "cansear"
+      ]
+    ],
+    "deletions": [
+      [
+        1,
+        "can"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-13",
+    "group": "short",
+    "voice": "Rachel",
+    "arm": "structured-jitter",
+    "text": "You can hear them.",
+    "transcript": "them",
+    "errors": 3,
+    "words": 4,
+    "substitutions": [],
+    "deletions": [
+      [
+        2,
+        "hear"
+      ],
+      [
+        1,
+        "can"
+      ],
+      [
+        0,
+        "you"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-13",
+    "group": "short",
+    "voice": "Rachel",
+    "arm": "wide-measured",
+    "text": "You can hear them.",
+    "transcript": "santer them",
+    "errors": 3,
+    "words": 4,
+    "substitutions": [
+      [
+        2,
+        "hear",
+        "santer"
+      ]
+    ],
+    "deletions": [
+      [
+        1,
+        "can"
+      ],
+      [
+        0,
+        "you"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-13",
+    "group": "short",
+    "voice": "Rachel",
+    "arm": "wide-rank16",
+    "text": "You can hear them.",
+    "transcript": "an ter them",
+    "errors": 3,
+    "words": 4,
+    "substitutions": [
+      [
+        2,
+        "hear",
+        "ter"
+      ],
+      [
+        1,
+        "can",
+        "an"
+      ]
+    ],
+    "deletions": [
+      [
+        0,
+        "you"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-13",
+    "group": "short",
+    "voice": "Rachel",
+    "arm": "reference-lowpass",
+    "text": "You can hear them.",
+    "transcript": "you can hear them",
+    "errors": 0,
+    "words": 4,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-15",
+    "group": "short",
+    "voice": "Alex",
+    "arm": "say",
+    "text": "She can see that.",
+    "transcript": "he can see that",
+    "errors": 1,
+    "words": 4,
+    "substitutions": [
+      [
+        0,
+        "she",
+        "he"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-15",
+    "group": "short",
+    "voice": "Alex",
+    "arm": "recorded",
+    "text": "She can see that.",
+    "transcript": "ye can see that",
+    "errors": 1,
+    "words": 4,
+    "substitutions": [
+      [
+        0,
+        "she",
+        "ye"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-15",
+    "group": "short",
+    "voice": "Alex",
+    "arm": "structured-jitter",
+    "text": "She can see that.",
+    "transcript": "she can sit there",
+    "errors": 2,
+    "words": 4,
+    "substitutions": [
+      [
+        3,
+        "that",
+        "there"
+      ],
+      [
+        2,
+        "see",
+        "sit"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-15",
+    "group": "short",
+    "voice": "Alex",
+    "arm": "wide-measured",
+    "text": "She can see that.",
+    "transcript": "she canci there",
+    "errors": 3,
+    "words": 4,
+    "substitutions": [
+      [
+        3,
+        "that",
+        "there"
+      ],
+      [
+        2,
+        "see",
+        "canci"
+      ]
+    ],
+    "deletions": [
+      [
+        1,
+        "can"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-15",
+    "group": "short",
+    "voice": "Alex",
+    "arm": "wide-rank16",
+    "text": "She can see that.",
+    "transcript": "she cansiv there",
+    "errors": 3,
+    "words": 4,
+    "substitutions": [
+      [
+        3,
+        "that",
+        "there"
+      ],
+      [
+        2,
+        "see",
+        "cansiv"
+      ]
+    ],
+    "deletions": [
+      [
+        1,
+        "can"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-15",
+    "group": "short",
+    "voice": "Alex",
+    "arm": "reference-lowpass",
+    "text": "She can see that.",
+    "transcript": "he can see that",
+    "errors": 1,
+    "words": 4,
+    "substitutions": [
+      [
+        0,
+        "she",
+        "he"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-02",
+    "group": "short",
+    "voice": "Daniel (English (UK))",
+    "arm": "say",
+    "text": "Pack the red cup.",
+    "transcript": "pack  he red com",
+    "errors": 2,
+    "words": 4,
+    "substitutions": [
+      [
+        3,
+        "cup",
+        "com"
+      ],
+      [
+        1,
+        "the",
+        "he"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-02",
+    "group": "short",
+    "voice": "Daniel (English (UK))",
+    "arm": "recorded",
+    "text": "Pack the red cup.",
+    "transcript": "atlegred top",
+    "errors": 4,
+    "words": 4,
+    "substitutions": [
+      [
+        3,
+        "cup",
+        "top"
+      ],
+      [
+        2,
+        "red",
+        "atlegred"
+      ]
+    ],
+    "deletions": [
+      [
+        1,
+        "the"
+      ],
+      [
+        0,
+        "pack"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-02",
+    "group": "short",
+    "voice": "Daniel (English (UK))",
+    "arm": "structured-jitter",
+    "text": "Pack the red cup.",
+    "transcript": "hat my a imsel",
+    "errors": 4,
+    "words": 4,
+    "substitutions": [
+      [
+        3,
+        "cup",
+        "imsel"
+      ],
+      [
+        2,
+        "red",
+        "a"
+      ],
+      [
+        1,
+        "the",
+        "my"
+      ],
+      [
+        0,
+        "pack",
+        "hat"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-02",
+    "group": "short",
+    "voice": "Daniel (English (UK))",
+    "arm": "wide-measured",
+    "text": "Pack the red cup.",
+    "transcript": "at my graimself",
+    "errors": 4,
+    "words": 4,
+    "substitutions": [
+      [
+        3,
+        "cup",
+        "graimself"
+      ],
+      [
+        2,
+        "red",
+        "my"
+      ],
+      [
+        1,
+        "the",
+        "at"
+      ]
+    ],
+    "deletions": [
+      [
+        0,
+        "pack"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-02",
+    "group": "short",
+    "voice": "Daniel (English (UK))",
+    "arm": "wide-rank16",
+    "text": "Pack the red cup.",
+    "transcript": "at my raimself",
+    "errors": 4,
+    "words": 4,
+    "substitutions": [
+      [
+        3,
+        "cup",
+        "raimself"
+      ],
+      [
+        2,
+        "red",
+        "my"
+      ],
+      [
+        1,
+        "the",
+        "at"
+      ]
+    ],
+    "deletions": [
+      [
+        0,
+        "pack"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-02",
+    "group": "short",
+    "voice": "Daniel (English (UK))",
+    "arm": "reference-lowpass",
+    "text": "Pack the red cup.",
+    "transcript": "back to the red cm",
+    "errors": 3,
+    "words": 4,
+    "substitutions": [
+      [
+        3,
+        "cup",
+        "cm"
+      ],
+      [
+        0,
+        "pack",
+        "to"
+      ]
+    ],
+    "deletions": [],
+    "insertions": [
+      [
+        0,
+        "back"
+      ]
+    ]
+  },
+  {
+    "uid": "new-38",
+    "group": "short",
+    "voice": "Ava (Premium)",
+    "arm": "say",
+    "text": "Read the pink book.",
+    "transcript": "read the pink book",
+    "errors": 0,
+    "words": 4,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-38",
+    "group": "short",
+    "voice": "Ava (Premium)",
+    "arm": "recorded",
+    "text": "Read the pink book.",
+    "transcript": "read the pin book",
+    "errors": 1,
+    "words": 4,
+    "substitutions": [
+      [
+        2,
+        "pink",
+        "pin"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-38",
+    "group": "short",
+    "voice": "Ava (Premium)",
+    "arm": "structured-jitter",
+    "text": "Read the pink book.",
+    "transcript": "read a pinvul",
+    "errors": 3,
+    "words": 4,
+    "substitutions": [
+      [
+        3,
+        "book",
+        "pinvul"
+      ],
+      [
+        2,
+        "pink",
+        "a"
+      ]
+    ],
+    "deletions": [
+      [
+        1,
+        "the"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-38",
+    "group": "short",
+    "voice": "Ava (Premium)",
+    "arm": "wide-measured",
+    "text": "Read the pink book.",
+    "transcript": "read the painful",
+    "errors": 2,
+    "words": 4,
+    "substitutions": [
+      [
+        3,
+        "book",
+        "painful"
+      ]
+    ],
+    "deletions": [
+      [
+        2,
+        "pink"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-38",
+    "group": "short",
+    "voice": "Ava (Premium)",
+    "arm": "wide-rank16",
+    "text": "Read the pink book.",
+    "transcript": "read the painful",
+    "errors": 2,
+    "words": 4,
+    "substitutions": [
+      [
+        3,
+        "book",
+        "painful"
+      ]
+    ],
+    "deletions": [
+      [
+        2,
+        "pink"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-38",
+    "group": "short",
+    "voice": "Ava (Premium)",
+    "arm": "reference-lowpass",
+    "text": "Read the pink book.",
+    "transcript": "read the pink bok",
+    "errors": 1,
+    "words": 4,
+    "substitutions": [
+      [
+        3,
+        "book",
+        "bok"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-35",
+    "group": "short",
+    "voice": "Nathan (Enhanced)",
+    "arm": "say",
+    "text": "He did choose that.",
+    "transcript": "he did choose that",
+    "errors": 0,
+    "words": 4,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-35",
+    "group": "short",
+    "voice": "Nathan (Enhanced)",
+    "arm": "recorded",
+    "text": "He did choose that.",
+    "transcript": "e buts choose",
+    "errors": 3,
+    "words": 4,
+    "substitutions": [
+      [
+        1,
+        "did",
+        "buts"
+      ],
+      [
+        0,
+        "he",
+        "e"
+      ]
+    ],
+    "deletions": [
+      [
+        3,
+        "that"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-35",
+    "group": "short",
+    "voice": "Nathan (Enhanced)",
+    "arm": "structured-jitter",
+    "text": "He did choose that.",
+    "transcript": "e mus choosei",
+    "errors": 4,
+    "words": 4,
+    "substitutions": [
+      [
+        3,
+        "that",
+        "choosei"
+      ],
+      [
+        2,
+        "choose",
+        "mus"
+      ],
+      [
+        1,
+        "did",
+        "e"
+      ]
+    ],
+    "deletions": [
+      [
+        0,
+        "he"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-35",
+    "group": "short",
+    "voice": "Nathan (Enhanced)",
+    "arm": "wide-measured",
+    "text": "He did choose that.",
+    "transcript": "e much chos te",
+    "errors": 4,
+    "words": 4,
+    "substitutions": [
+      [
+        3,
+        "that",
+        "te"
+      ],
+      [
+        2,
+        "choose",
+        "chos"
+      ],
+      [
+        1,
+        "did",
+        "much"
+      ],
+      [
+        0,
+        "he",
+        "e"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-35",
+    "group": "short",
+    "voice": "Nathan (Enhanced)",
+    "arm": "wide-rank16",
+    "text": "He did choose that.",
+    "transcript": "he much chos ay",
+    "errors": 3,
+    "words": 4,
+    "substitutions": [
+      [
+        3,
+        "that",
+        "ay"
+      ],
+      [
+        2,
+        "choose",
+        "chos"
+      ],
+      [
+        1,
+        "did",
+        "much"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-35",
+    "group": "short",
+    "voice": "Nathan (Enhanced)",
+    "arm": "reference-lowpass",
+    "text": "He did choose that.",
+    "transcript": "he did choose that",
+    "errors": 0,
+    "words": 4,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-48",
+    "group": "short",
+    "voice": "Tessa",
+    "arm": "say",
+    "text": "She will pack that.",
+    "transcript": "she will pack that",
+    "errors": 0,
+    "words": 4,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-48",
+    "group": "short",
+    "voice": "Tessa",
+    "arm": "recorded",
+    "text": "She will pack that.",
+    "transcript": "she's will's pack there",
+    "errors": 3,
+    "words": 4,
+    "substitutions": [
+      [
+        3,
+        "that",
+        "there"
+      ]
+    ],
+    "deletions": [],
+    "insertions": [
+      [
+        2,
+        "s"
+      ],
+      [
+        1,
+        "s"
+      ]
+    ]
+  },
+  {
+    "uid": "new-48",
+    "group": "short",
+    "voice": "Tessa",
+    "arm": "structured-jitter",
+    "text": "She will pack that.",
+    "transcript": "he li cut ther",
+    "errors": 4,
+    "words": 4,
+    "substitutions": [
+      [
+        3,
+        "that",
+        "ther"
+      ],
+      [
+        2,
+        "pack",
+        "cut"
+      ],
+      [
+        1,
+        "will",
+        "li"
+      ],
+      [
+        0,
+        "she",
+        "he"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-48",
+    "group": "short",
+    "voice": "Tessa",
+    "arm": "wide-measured",
+    "text": "She will pack that.",
+    "transcript": "hesls cut there",
+    "errors": 4,
+    "words": 4,
+    "substitutions": [
+      [
+        3,
+        "that",
+        "there"
+      ],
+      [
+        2,
+        "pack",
+        "cut"
+      ],
+      [
+        1,
+        "will",
+        "hesls"
+      ]
+    ],
+    "deletions": [
+      [
+        0,
+        "she"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-48",
+    "group": "short",
+    "voice": "Tessa",
+    "arm": "wide-rank16",
+    "text": "She will pack that.",
+    "transcript": "hesls cut there",
+    "errors": 4,
+    "words": 4,
+    "substitutions": [
+      [
+        3,
+        "that",
+        "there"
+      ],
+      [
+        2,
+        "pack",
+        "cut"
+      ],
+      [
+        1,
+        "will",
+        "hesls"
+      ]
+    ],
+    "deletions": [
+      [
+        0,
+        "she"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-48",
+    "group": "short",
+    "voice": "Tessa",
+    "arm": "reference-lowpass",
+    "text": "She will pack that.",
+    "transcript": "she will pack that",
+    "errors": 0,
+    "words": 4,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-16",
+    "group": "short",
+    "voice": "Tessa",
+    "arm": "say",
+    "text": "They can read that.",
+    "transcript": "they can read that",
+    "errors": 0,
+    "words": 4,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-16",
+    "group": "short",
+    "voice": "Tessa",
+    "arm": "recorded",
+    "text": "They can read that.",
+    "transcript": "n they can't read there",
+    "errors": 3,
+    "words": 4,
+    "substitutions": [
+      [
+        3,
+        "that",
+        "there"
+      ]
+    ],
+    "deletions": [],
+    "insertions": [
+      [
+        2,
+        "t"
+      ],
+      [
+        0,
+        "n"
+      ]
+    ]
+  },
+  {
+    "uid": "new-16",
+    "group": "short",
+    "voice": "Tessa",
+    "arm": "structured-jitter",
+    "text": "They can read that.",
+    "transcript": "they tant read there",
+    "errors": 2,
+    "words": 4,
+    "substitutions": [
+      [
+        3,
+        "that",
+        "there"
+      ],
+      [
+        1,
+        "can",
+        "tant"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-16",
+    "group": "short",
+    "voice": "Tessa",
+    "arm": "wide-measured",
+    "text": "They can read that.",
+    "transcript": "le cans red there",
+    "errors": 4,
+    "words": 4,
+    "substitutions": [
+      [
+        3,
+        "that",
+        "there"
+      ],
+      [
+        2,
+        "read",
+        "red"
+      ],
+      [
+        1,
+        "can",
+        "cans"
+      ],
+      [
+        0,
+        "they",
+        "le"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-16",
+    "group": "short",
+    "voice": "Tessa",
+    "arm": "wide-rank16",
+    "text": "They can read that.",
+    "transcript": "le cans read thar",
+    "errors": 3,
+    "words": 4,
+    "substitutions": [
+      [
+        3,
+        "that",
+        "thar"
+      ],
+      [
+        1,
+        "can",
+        "cans"
+      ],
+      [
+        0,
+        "they",
+        "le"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-16",
+    "group": "short",
+    "voice": "Tessa",
+    "arm": "reference-lowpass",
+    "text": "They can read that.",
+    "transcript": "they can read that",
+    "errors": 0,
+    "words": 4,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-12",
+    "group": "medium",
+    "voice": "Zoe (Premium)",
+    "arm": "say",
+    "text": "You can hear me from the yard.",
+    "transcript": "you can hear me from the yard",
+    "errors": 0,
+    "words": 7,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-12",
+    "group": "medium",
+    "voice": "Zoe (Premium)",
+    "arm": "recorded",
+    "text": "You can hear me from the yard.",
+    "transcript": "you can hear of me from the guard",
+    "errors": 2,
+    "words": 7,
+    "substitutions": [
+      [
+        6,
+        "yard",
+        "guard"
+      ]
+    ],
+    "deletions": [],
+    "insertions": [
+      [
+        3,
+        "of"
+      ]
+    ]
+  },
+  {
+    "uid": "new-12",
+    "group": "medium",
+    "voice": "Zoe (Premium)",
+    "arm": "structured-jitter",
+    "text": "You can hear me from the yard.",
+    "transcript": "hered me or the guard",
+    "errors": 5,
+    "words": 7,
+    "substitutions": [
+      [
+        6,
+        "yard",
+        "guard"
+      ],
+      [
+        4,
+        "from",
+        "or"
+      ],
+      [
+        2,
+        "hear",
+        "hered"
+      ]
+    ],
+    "deletions": [
+      [
+        1,
+        "can"
+      ],
+      [
+        0,
+        "you"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-12",
+    "group": "medium",
+    "voice": "Zoe (Premium)",
+    "arm": "wide-measured",
+    "text": "You can hear me from the yard.",
+    "transcript": "o sunhered me for the guard",
+    "errors": 5,
+    "words": 7,
+    "substitutions": [
+      [
+        6,
+        "yard",
+        "guard"
+      ],
+      [
+        4,
+        "from",
+        "for"
+      ],
+      [
+        2,
+        "hear",
+        "sunhered"
+      ],
+      [
+        1,
+        "can",
+        "o"
+      ]
+    ],
+    "deletions": [
+      [
+        0,
+        "you"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-12",
+    "group": "medium",
+    "voice": "Zoe (Premium)",
+    "arm": "wide-rank16",
+    "text": "You can hear me from the yard.",
+    "transcript": "o sunhered me fom the guard",
+    "errors": 5,
+    "words": 7,
+    "substitutions": [
+      [
+        6,
+        "yard",
+        "guard"
+      ],
+      [
+        4,
+        "from",
+        "fom"
+      ],
+      [
+        2,
+        "hear",
+        "sunhered"
+      ],
+      [
+        1,
+        "can",
+        "o"
+      ]
+    ],
+    "deletions": [
+      [
+        0,
+        "you"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-12",
+    "group": "medium",
+    "voice": "Zoe (Premium)",
+    "arm": "reference-lowpass",
+    "text": "You can hear me from the yard.",
+    "transcript": "ou can hear me from the yard",
+    "errors": 1,
+    "words": 7,
+    "substitutions": [
+      [
+        0,
+        "you",
+        "ou"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-41",
+    "group": "short",
+    "voice": "Samantha (English (US))",
+    "arm": "say",
+    "text": "Will they stop near me?",
+    "transcript": "will they stop near me",
+    "errors": 0,
+    "words": 5,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-41",
+    "group": "short",
+    "voice": "Samantha (English (US))",
+    "arm": "recorded",
+    "text": "Will they stop near me?",
+    "transcript": "will they stop near me",
+    "errors": 0,
+    "words": 5,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-41",
+    "group": "short",
+    "voice": "Samantha (English (US))",
+    "arm": "structured-jitter",
+    "text": "Will they stop near me?",
+    "transcript": "while they stalked near to me",
+    "errors": 3,
+    "words": 5,
+    "substitutions": [
+      [
+        2,
+        "stop",
+        "stalked"
+      ],
+      [
+        0,
+        "will",
+        "while"
+      ]
+    ],
+    "deletions": [],
+    "insertions": [
+      [
+        4,
+        "to"
+      ]
+    ]
+  },
+  {
+    "uid": "new-41",
+    "group": "short",
+    "voice": "Samantha (English (US))",
+    "arm": "wide-measured",
+    "text": "Will they stop near me?",
+    "transcript": "whell they stalp near o me",
+    "errors": 3,
+    "words": 5,
+    "substitutions": [
+      [
+        2,
+        "stop",
+        "stalp"
+      ],
+      [
+        0,
+        "will",
+        "whell"
+      ]
+    ],
+    "deletions": [],
+    "insertions": [
+      [
+        4,
+        "o"
+      ]
+    ]
+  },
+  {
+    "uid": "new-41",
+    "group": "short",
+    "voice": "Samantha (English (US))",
+    "arm": "wide-rank16",
+    "text": "Will they stop near me?",
+    "transcript": "well they stalk near to me",
+    "errors": 3,
+    "words": 5,
+    "substitutions": [
+      [
+        2,
+        "stop",
+        "stalk"
+      ],
+      [
+        0,
+        "will",
+        "well"
+      ]
+    ],
+    "deletions": [],
+    "insertions": [
+      [
+        4,
+        "to"
+      ]
+    ]
+  },
+  {
+    "uid": "new-41",
+    "group": "short",
+    "voice": "Samantha (English (US))",
+    "arm": "reference-lowpass",
+    "text": "Will they stop near me?",
+    "transcript": "will dhey stalk near me",
+    "errors": 2,
+    "words": 5,
+    "substitutions": [
+      [
+        2,
+        "stop",
+        "stalk"
+      ],
+      [
+        1,
+        "they",
+        "dhey"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-21",
+    "group": "medium",
+    "voice": "Rachel",
+    "arm": "say",
+    "text": "They will read the map near the road.",
+    "transcript": "they will read the map near the road",
+    "errors": 0,
+    "words": 8,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-21",
+    "group": "medium",
+    "voice": "Rachel",
+    "arm": "recorded",
+    "text": "They will read the map near the road.",
+    "transcript": "napls reave the map near the groad",
+    "errors": 4,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "road",
+        "groad"
+      ],
+      [
+        2,
+        "read",
+        "reave"
+      ],
+      [
+        1,
+        "will",
+        "napls"
+      ]
+    ],
+    "deletions": [
+      [
+        0,
+        "they"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-21",
+    "group": "medium",
+    "voice": "Rachel",
+    "arm": "structured-jitter",
+    "text": "They will read the map near the road.",
+    "transcript": "eaedlere the gnat near the groad",
+    "errors": 5,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "road",
+        "groad"
+      ],
+      [
+        4,
+        "map",
+        "gnat"
+      ],
+      [
+        2,
+        "read",
+        "eaedlere"
+      ]
+    ],
+    "deletions": [
+      [
+        1,
+        "will"
+      ],
+      [
+        0,
+        "they"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-21",
+    "group": "medium",
+    "voice": "Rachel",
+    "arm": "wide-measured",
+    "text": "They will read the map near the road.",
+    "transcript": "evles r digmap near the groad",
+    "errors": 6,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "road",
+        "groad"
+      ],
+      [
+        4,
+        "map",
+        "digmap"
+      ],
+      [
+        3,
+        "the",
+        "r"
+      ],
+      [
+        2,
+        "read",
+        "evles"
+      ]
+    ],
+    "deletions": [
+      [
+        1,
+        "will"
+      ],
+      [
+        0,
+        "they"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-21",
+    "group": "medium",
+    "voice": "Rachel",
+    "arm": "wide-rank16",
+    "text": "They will read the map near the road.",
+    "transcript": "eavles re digmap near the groad",
+    "errors": 6,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "road",
+        "groad"
+      ],
+      [
+        4,
+        "map",
+        "digmap"
+      ],
+      [
+        3,
+        "the",
+        "re"
+      ],
+      [
+        2,
+        "read",
+        "eavles"
+      ]
+    ],
+    "deletions": [
+      [
+        1,
+        "will"
+      ],
+      [
+        0,
+        "they"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-21",
+    "group": "medium",
+    "voice": "Rachel",
+    "arm": "reference-lowpass",
+    "text": "They will read the map near the road.",
+    "transcript": "they will read the maf near the road",
+    "errors": 1,
+    "words": 8,
+    "substitutions": [
+      [
+        4,
+        "map",
+        "maf"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-26",
+    "group": "medium",
+    "voice": "Daniel (English (UK))",
+    "arm": "say",
+    "text": "What can we hear from the shop?",
+    "transcript": "what can we hear from the shock",
+    "errors": 1,
+    "words": 7,
+    "substitutions": [
+      [
+        6,
+        "shop",
+        "shock"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-26",
+    "group": "medium",
+    "voice": "Daniel (English (UK))",
+    "arm": "recorded",
+    "text": "What can we hear from the shop?",
+    "transcript": "wat an't we hear from the shore",
+    "errors": 4,
+    "words": 7,
+    "substitutions": [
+      [
+        6,
+        "shop",
+        "shore"
+      ],
+      [
+        1,
+        "can",
+        "t"
+      ],
+      [
+        0,
+        "what",
+        "an"
+      ]
+    ],
+    "deletions": [],
+    "insertions": [
+      [
+        0,
+        "wat"
+      ]
+    ]
+  },
+  {
+    "uid": "new-26",
+    "group": "medium",
+    "voice": "Daniel (English (UK))",
+    "arm": "structured-jitter",
+    "text": "What can we hear from the shop?",
+    "transcript": "what can we hear from the shaw",
+    "errors": 1,
+    "words": 7,
+    "substitutions": [
+      [
+        6,
+        "shop",
+        "shaw"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-26",
+    "group": "medium",
+    "voice": "Daniel (English (UK))",
+    "arm": "wide-measured",
+    "text": "What can we hear from the shop?",
+    "transcript": "what can't we hear from the shaw",
+    "errors": 2,
+    "words": 7,
+    "substitutions": [
+      [
+        6,
+        "shop",
+        "shaw"
+      ]
+    ],
+    "deletions": [],
+    "insertions": [
+      [
+        2,
+        "t"
+      ]
+    ]
+  },
+  {
+    "uid": "new-26",
+    "group": "medium",
+    "voice": "Daniel (English (UK))",
+    "arm": "wide-rank16",
+    "text": "What can we hear from the shop?",
+    "transcript": "what cant we hear from the shaw",
+    "errors": 2,
+    "words": 7,
+    "substitutions": [
+      [
+        6,
+        "shop",
+        "shaw"
+      ],
+      [
+        1,
+        "can",
+        "cant"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-26",
+    "group": "medium",
+    "voice": "Daniel (English (UK))",
+    "arm": "reference-lowpass",
+    "text": "What can we hear from the shop?",
+    "transcript": "what can we hear from the shok",
+    "errors": 1,
+    "words": 7,
+    "substitutions": [
+      [
+        6,
+        "shop",
+        "shok"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-37",
+    "group": "medium",
+    "voice": "Rachel",
+    "arm": "say",
+    "text": "We can walk from the gate to the shop.",
+    "transcript": "we can walk from the gate to the shop",
+    "errors": 0,
+    "words": 9,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-37",
+    "group": "medium",
+    "voice": "Rachel",
+    "arm": "recorded",
+    "text": "We can walk from the gate to the shop.",
+    "transcript": "we can walk from the gate to the job",
+    "errors": 1,
+    "words": 9,
+    "substitutions": [
+      [
+        8,
+        "shop",
+        "job"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-37",
+    "group": "medium",
+    "voice": "Rachel",
+    "arm": "structured-jitter",
+    "text": "We can walk from the gate to the shop.",
+    "transcript": "me to lock from the gate to the chilb",
+    "errors": 4,
+    "words": 9,
+    "substitutions": [
+      [
+        8,
+        "shop",
+        "chilb"
+      ],
+      [
+        2,
+        "walk",
+        "lock"
+      ],
+      [
+        1,
+        "can",
+        "to"
+      ],
+      [
+        0,
+        "we",
+        "me"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-37",
+    "group": "medium",
+    "voice": "Rachel",
+    "arm": "wide-measured",
+    "text": "We can walk from the gate to the shop.",
+    "transcript": "we is off from the gate to the jab",
+    "errors": 3,
+    "words": 9,
+    "substitutions": [
+      [
+        8,
+        "shop",
+        "jab"
+      ],
+      [
+        2,
+        "walk",
+        "off"
+      ],
+      [
+        1,
+        "can",
+        "is"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-37",
+    "group": "medium",
+    "voice": "Rachel",
+    "arm": "wide-rank16",
+    "text": "We can walk from the gate to the shop.",
+    "transcript": "ek is off from the gate to the jab",
+    "errors": 4,
+    "words": 9,
+    "substitutions": [
+      [
+        8,
+        "shop",
+        "jab"
+      ],
+      [
+        2,
+        "walk",
+        "off"
+      ],
+      [
+        1,
+        "can",
+        "is"
+      ],
+      [
+        0,
+        "we",
+        "ek"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-37",
+    "group": "medium",
+    "voice": "Rachel",
+    "arm": "reference-lowpass",
+    "text": "We can walk from the gate to the shop.",
+    "transcript": "we can walk from the gate to the shop",
+    "errors": 0,
+    "words": 9,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-03",
+    "group": "medium",
+    "voice": "Nathan (Enhanced)",
+    "arm": "say",
+    "text": "He will read the name from the book.",
+    "transcript": "he will read the name from the book",
+    "errors": 0,
+    "words": 8,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-03",
+    "group": "medium",
+    "voice": "Nathan (Enhanced)",
+    "arm": "recorded",
+    "text": "He will read the name from the book.",
+    "transcript": "heedles read the name from the globe",
+    "errors": 3,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "book",
+        "globe"
+      ],
+      [
+        1,
+        "will",
+        "heedles"
+      ]
+    ],
+    "deletions": [
+      [
+        0,
+        "he"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-03",
+    "group": "medium",
+    "voice": "Nathan (Enhanced)",
+    "arm": "structured-jitter",
+    "text": "He will read the name from the book.",
+    "transcript": "hewill swaye the names from the bor",
+    "errors": 5,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "book",
+        "bor"
+      ],
+      [
+        4,
+        "name",
+        "names"
+      ],
+      [
+        2,
+        "read",
+        "swaye"
+      ],
+      [
+        1,
+        "will",
+        "hewill"
+      ]
+    ],
+    "deletions": [
+      [
+        0,
+        "he"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-03",
+    "group": "medium",
+    "voice": "Nathan (Enhanced)",
+    "arm": "wide-measured",
+    "text": "He will read the name from the book.",
+    "transcript": "he'll swaye the name from the book",
+    "errors": 2,
+    "words": 8,
+    "substitutions": [
+      [
+        2,
+        "read",
+        "swaye"
+      ],
+      [
+        1,
+        "will",
+        "ll"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-03",
+    "group": "medium",
+    "voice": "Nathan (Enhanced)",
+    "arm": "wide-rank16",
+    "text": "He will read the name from the book.",
+    "transcript": "he'll sway the name from the bok",
+    "errors": 3,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "book",
+        "bok"
+      ],
+      [
+        2,
+        "read",
+        "sway"
+      ],
+      [
+        1,
+        "will",
+        "ll"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-03",
+    "group": "medium",
+    "voice": "Nathan (Enhanced)",
+    "arm": "reference-lowpass",
+    "text": "He will read the name from the book.",
+    "transcript": "he will read the name from the book",
+    "errors": 0,
+    "words": 8,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-23",
+    "group": "medium",
+    "voice": "Alex",
+    "arm": "say",
+    "text": "Put the green cup with the blue coat.",
+    "transcript": "put the green cop with the blue cout",
+    "errors": 2,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "coat",
+        "cout"
+      ],
+      [
+        3,
+        "cup",
+        "cop"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-23",
+    "group": "medium",
+    "voice": "Alex",
+    "arm": "recorded",
+    "text": "Put the green cup with the blue coat.",
+    "transcript": "put tthe green cock with the gloume coat",
+    "errors": 3,
+    "words": 8,
+    "substitutions": [
+      [
+        6,
+        "blue",
+        "gloume"
+      ],
+      [
+        3,
+        "cup",
+        "cock"
+      ],
+      [
+        1,
+        "the",
+        "tthe"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-23",
+    "group": "medium",
+    "voice": "Alex",
+    "arm": "structured-jitter",
+    "text": "Put the green cup with the blue coat.",
+    "transcript": "e green cotwet a lv her",
+    "errors": 7,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "coat",
+        "her"
+      ],
+      [
+        6,
+        "blue",
+        "lv"
+      ],
+      [
+        5,
+        "the",
+        "a"
+      ],
+      [
+        4,
+        "with",
+        "cotwet"
+      ],
+      [
+        1,
+        "the",
+        "e"
+      ]
+    ],
+    "deletions": [
+      [
+        3,
+        "cup"
+      ],
+      [
+        0,
+        "put"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-23",
+    "group": "medium",
+    "voice": "Alex",
+    "arm": "wide-measured",
+    "text": "Put the green cup with the blue coat.",
+    "transcript": "the green cotwet a gloe so",
+    "errors": 6,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "coat",
+        "so"
+      ],
+      [
+        6,
+        "blue",
+        "gloe"
+      ],
+      [
+        5,
+        "the",
+        "a"
+      ],
+      [
+        4,
+        "with",
+        "cotwet"
+      ]
+    ],
+    "deletions": [
+      [
+        3,
+        "cup"
+      ],
+      [
+        0,
+        "put"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-23",
+    "group": "medium",
+    "voice": "Alex",
+    "arm": "wide-rank16",
+    "text": "Put the green cup with the blue coat.",
+    "transcript": "lthe green cot wet ta glow so",
+    "errors": 7,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "coat",
+        "so"
+      ],
+      [
+        6,
+        "blue",
+        "glow"
+      ],
+      [
+        5,
+        "the",
+        "ta"
+      ],
+      [
+        4,
+        "with",
+        "wet"
+      ],
+      [
+        3,
+        "cup",
+        "cot"
+      ],
+      [
+        1,
+        "the",
+        "lthe"
+      ]
+    ],
+    "deletions": [
+      [
+        0,
+        "put"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-23",
+    "group": "medium",
+    "voice": "Alex",
+    "arm": "reference-lowpass",
+    "text": "Put the green cup with the blue coat.",
+    "transcript": "put the green coppe with the blue cout",
+    "errors": 2,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "coat",
+        "cout"
+      ],
+      [
+        3,
+        "cup",
+        "coppe"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-20",
+    "group": "medium",
+    "voice": "Zoe (Premium)",
+    "arm": "say",
+    "text": "She can turn to see him near the farm.",
+    "transcript": "she can turn to see him near the farm",
+    "errors": 0,
+    "words": 9,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-20",
+    "group": "medium",
+    "voice": "Zoe (Premium)",
+    "arm": "recorded",
+    "text": "She can turn to see him near the farm.",
+    "transcript": "she cin turn to seet him near the farm",
+    "errors": 2,
+    "words": 9,
+    "substitutions": [
+      [
+        4,
+        "see",
+        "seet"
+      ],
+      [
+        1,
+        "can",
+        "cin"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-20",
+    "group": "medium",
+    "voice": "Zoe (Premium)",
+    "arm": "structured-jitter",
+    "text": "She can turn to see him near the farm.",
+    "transcript": "es in turn to see hem near than farm",
+    "errors": 4,
+    "words": 9,
+    "substitutions": [
+      [
+        7,
+        "the",
+        "than"
+      ],
+      [
+        5,
+        "him",
+        "hem"
+      ],
+      [
+        1,
+        "can",
+        "in"
+      ],
+      [
+        0,
+        "she",
+        "es"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-20",
+    "group": "medium",
+    "voice": "Zoe (Premium)",
+    "arm": "wide-measured",
+    "text": "She can turn to see him near the farm.",
+    "transcript": "she's in turn to see lim near than far",
+    "errors": 5,
+    "words": 9,
+    "substitutions": [
+      [
+        8,
+        "farm",
+        "far"
+      ],
+      [
+        7,
+        "the",
+        "than"
+      ],
+      [
+        5,
+        "him",
+        "lim"
+      ],
+      [
+        1,
+        "can",
+        "in"
+      ]
+    ],
+    "deletions": [],
+    "insertions": [
+      [
+        1,
+        "s"
+      ]
+    ]
+  },
+  {
+    "uid": "new-20",
+    "group": "medium",
+    "voice": "Zoe (Premium)",
+    "arm": "wide-rank16",
+    "text": "She can turn to see him near the farm.",
+    "transcript": "shes in turn to see lim near than far",
+    "errors": 5,
+    "words": 9,
+    "substitutions": [
+      [
+        8,
+        "farm",
+        "far"
+      ],
+      [
+        7,
+        "the",
+        "than"
+      ],
+      [
+        5,
+        "him",
+        "lim"
+      ],
+      [
+        1,
+        "can",
+        "in"
+      ],
+      [
+        0,
+        "she",
+        "shes"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-20",
+    "group": "medium",
+    "voice": "Zoe (Premium)",
+    "arm": "reference-lowpass",
+    "text": "She can turn to see him near the farm.",
+    "transcript": "she can turn to see him near the farm",
+    "errors": 0,
+    "words": 9,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-17",
+    "group": "medium",
+    "voice": "Samantha (English (US))",
+    "arm": "say",
+    "text": "We will stop near the map near the gate.",
+    "transcript": "we will stop near the map near the gate",
+    "errors": 0,
+    "words": 9,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-17",
+    "group": "medium",
+    "voice": "Samantha (English (US))",
+    "arm": "recorded",
+    "text": "We will stop near the map near the gate.",
+    "transcript": "we will stop near the mafnear the gate",
+    "errors": 2,
+    "words": 9,
+    "substitutions": [
+      [
+        6,
+        "near",
+        "mafnear"
+      ]
+    ],
+    "deletions": [
+      [
+        5,
+        "map"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-17",
+    "group": "medium",
+    "voice": "Samantha (English (US))",
+    "arm": "structured-jitter",
+    "text": "We will stop near the map near the gate.",
+    "transcript": "we will stop near the math near the gat",
+    "errors": 2,
+    "words": 9,
+    "substitutions": [
+      [
+        8,
+        "gate",
+        "gat"
+      ],
+      [
+        5,
+        "map",
+        "math"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-17",
+    "group": "medium",
+    "voice": "Samantha (English (US))",
+    "arm": "wide-measured",
+    "text": "We will stop near the map near the gate.",
+    "transcript": "we will stop near the math near the gate",
+    "errors": 1,
+    "words": 9,
+    "substitutions": [
+      [
+        5,
+        "map",
+        "math"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-17",
+    "group": "medium",
+    "voice": "Samantha (English (US))",
+    "arm": "wide-rank16",
+    "text": "We will stop near the map near the gate.",
+    "transcript": "we will stop near the math near the gate",
+    "errors": 1,
+    "words": 9,
+    "substitutions": [
+      [
+        5,
+        "map",
+        "math"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-17",
+    "group": "medium",
+    "voice": "Samantha (English (US))",
+    "arm": "reference-lowpass",
+    "text": "We will stop near the map near the gate.",
+    "transcript": "we will stop near the maf near the gate",
+    "errors": 1,
+    "words": 9,
+    "substitutions": [
+      [
+        5,
+        "map",
+        "maf"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-29",
+    "group": "long",
+    "voice": "Rachel",
+    "arm": "say",
+    "text": "Will you choose the blue book though they can keep the pink cup near the gate?",
+    "transcript": "will you choose the blue book though they can keep the pink cut near the gate",
+    "errors": 1,
+    "words": 16,
+    "substitutions": [
+      [
+        12,
+        "cup",
+        "cut"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-29",
+    "group": "long",
+    "voice": "Rachel",
+    "arm": "recorded",
+    "text": "Will you choose the blue book though they can keep the pink cup near the gate?",
+    "transcript": "ell new true said blugo tone can seeif the pin cuf near the gate",
+    "errors": 11,
+    "words": 16,
+    "substitutions": [
+      [
+        12,
+        "cup",
+        "cuf"
+      ],
+      [
+        11,
+        "pink",
+        "pin"
+      ],
+      [
+        9,
+        "keep",
+        "seeif"
+      ],
+      [
+        7,
+        "they",
+        "tone"
+      ],
+      [
+        6,
+        "though",
+        "blugo"
+      ],
+      [
+        5,
+        "book",
+        "said"
+      ],
+      [
+        4,
+        "blue",
+        "true"
+      ],
+      [
+        3,
+        "the",
+        "new"
+      ],
+      [
+        2,
+        "choose",
+        "ell"
+      ]
+    ],
+    "deletions": [
+      [
+        1,
+        "you"
+      ],
+      [
+        0,
+        "will"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-29",
+    "group": "long",
+    "voice": "Rachel",
+    "arm": "structured-jitter",
+    "text": "Will you choose the blue book though they can keep the pink cup near the gate?",
+    "transcript": "il be drue the blus ol filliesn't you've bee ping copnyor to ge",
+    "errors": 15,
+    "words": 16,
+    "substitutions": [
+      [
+        15,
+        "gate",
+        "ge"
+      ],
+      [
+        14,
+        "the",
+        "to"
+      ],
+      [
+        13,
+        "near",
+        "copnyor"
+      ],
+      [
+        12,
+        "cup",
+        "ping"
+      ],
+      [
+        11,
+        "pink",
+        "bee"
+      ],
+      [
+        10,
+        "the",
+        "ve"
+      ],
+      [
+        9,
+        "keep",
+        "you"
+      ],
+      [
+        8,
+        "can",
+        "t"
+      ],
+      [
+        7,
+        "they",
+        "filliesn"
+      ],
+      [
+        6,
+        "though",
+        "ol"
+      ],
+      [
+        5,
+        "book",
+        "blus"
+      ],
+      [
+        2,
+        "choose",
+        "drue"
+      ],
+      [
+        1,
+        "you",
+        "be"
+      ],
+      [
+        0,
+        "will",
+        "il"
+      ]
+    ],
+    "deletions": [
+      [
+        4,
+        "blue"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-29",
+    "group": "long",
+    "voice": "Rachel",
+    "arm": "wide-measured",
+    "text": "Will you choose the blue book though they can keep the pink cup near the gate?",
+    "transcript": "oly truseday bleuchalk fily can yeep the pen cop ne are the gay",
+    "errors": 14,
+    "words": 16,
+    "substitutions": [
+      [
+        15,
+        "gate",
+        "gay"
+      ],
+      [
+        13,
+        "near",
+        "are"
+      ],
+      [
+        12,
+        "cup",
+        "ne"
+      ],
+      [
+        11,
+        "pink",
+        "cop"
+      ],
+      [
+        9,
+        "keep",
+        "yeep"
+      ],
+      [
+        7,
+        "they",
+        "fily"
+      ],
+      [
+        6,
+        "though",
+        "bleuchalk"
+      ],
+      [
+        5,
+        "book",
+        "truseday"
+      ],
+      [
+        4,
+        "blue",
+        "oly"
+      ]
+    ],
+    "deletions": [
+      [
+        3,
+        "the"
+      ],
+      [
+        2,
+        "choose"
+      ],
+      [
+        1,
+        "you"
+      ],
+      [
+        0,
+        "will"
+      ]
+    ],
+    "insertions": [
+      [
+        11,
+        "pen"
+      ]
+    ]
+  },
+  {
+    "uid": "new-29",
+    "group": "long",
+    "voice": "Rachel",
+    "arm": "wide-rank16",
+    "text": "Will you choose the blue book though they can keep the pink cup near the gate?",
+    "transcript": "ily true day blughal ilny can keep the kin cop ne ar the gay",
+    "errors": 13,
+    "words": 16,
+    "substitutions": [
+      [
+        15,
+        "gate",
+        "gay"
+      ],
+      [
+        13,
+        "near",
+        "ar"
+      ],
+      [
+        12,
+        "cup",
+        "ne"
+      ],
+      [
+        11,
+        "pink",
+        "cop"
+      ],
+      [
+        7,
+        "they",
+        "ilny"
+      ],
+      [
+        6,
+        "though",
+        "blughal"
+      ],
+      [
+        5,
+        "book",
+        "day"
+      ],
+      [
+        4,
+        "blue",
+        "true"
+      ],
+      [
+        3,
+        "the",
+        "ily"
+      ]
+    ],
+    "deletions": [
+      [
+        2,
+        "choose"
+      ],
+      [
+        1,
+        "you"
+      ],
+      [
+        0,
+        "will"
+      ]
+    ],
+    "insertions": [
+      [
+        11,
+        "kin"
+      ]
+    ]
+  },
+  {
+    "uid": "new-29",
+    "group": "long",
+    "voice": "Rachel",
+    "arm": "reference-lowpass",
+    "text": "Will you choose the blue book though they can keep the pink cup near the gate?",
+    "transcript": "will you choose the blue book though they can keep the pink cup near the gate",
+    "errors": 0,
+    "words": 16,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-11",
+    "group": "long",
+    "voice": "Nathan (Enhanced)",
+    "arm": "say",
+    "text": "She will pack the book with the map, then turn near the shop.",
+    "transcript": "she will pack a book with the map then turn near the shop",
+    "errors": 1,
+    "words": 13,
+    "substitutions": [
+      [
+        3,
+        "the",
+        "a"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-11",
+    "group": "long",
+    "voice": "Nathan (Enhanced)",
+    "arm": "recorded",
+    "text": "She will pack the book with the map, then turn near the shop.",
+    "transcript": "shs hagne book with the map then turn near them shop",
+    "errors": 5,
+    "words": 13,
+    "substitutions": [
+      [
+        11,
+        "the",
+        "them"
+      ],
+      [
+        3,
+        "the",
+        "hagne"
+      ],
+      [
+        2,
+        "pack",
+        "shs"
+      ]
+    ],
+    "deletions": [
+      [
+        1,
+        "will"
+      ],
+      [
+        0,
+        "she"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-11",
+    "group": "long",
+    "voice": "Nathan (Enhanced)",
+    "arm": "structured-jitter",
+    "text": "She will pack the book with the map, then turn near the shop.",
+    "transcript": "eetles have a book with a glap then turn near the shop",
+    "errors": 6,
+    "words": 13,
+    "substitutions": [
+      [
+        7,
+        "map",
+        "glap"
+      ],
+      [
+        6,
+        "the",
+        "a"
+      ],
+      [
+        3,
+        "the",
+        "a"
+      ],
+      [
+        2,
+        "pack",
+        "have"
+      ],
+      [
+        1,
+        "will",
+        "eetles"
+      ]
+    ],
+    "deletions": [
+      [
+        0,
+        "she"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-11",
+    "group": "long",
+    "voice": "Nathan (Enhanced)",
+    "arm": "wide-measured",
+    "text": "She will pack the book with the map, then turn near the shop.",
+    "transcript": "she ut hav a book wit i lat then turn near the shop",
+    "errors": 6,
+    "words": 13,
+    "substitutions": [
+      [
+        7,
+        "map",
+        "lat"
+      ],
+      [
+        6,
+        "the",
+        "i"
+      ],
+      [
+        5,
+        "with",
+        "wit"
+      ],
+      [
+        3,
+        "the",
+        "a"
+      ],
+      [
+        2,
+        "pack",
+        "hav"
+      ],
+      [
+        1,
+        "will",
+        "ut"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-11",
+    "group": "long",
+    "voice": "Nathan (Enhanced)",
+    "arm": "wide-rank16",
+    "text": "She will pack the book with the map, then turn near the shop.",
+    "transcript": "shesls havy book with a lab then turn near the shop",
+    "errors": 6,
+    "words": 13,
+    "substitutions": [
+      [
+        7,
+        "map",
+        "lab"
+      ],
+      [
+        6,
+        "the",
+        "a"
+      ],
+      [
+        3,
+        "the",
+        "havy"
+      ],
+      [
+        2,
+        "pack",
+        "shesls"
+      ]
+    ],
+    "deletions": [
+      [
+        1,
+        "will"
+      ],
+      [
+        0,
+        "she"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-11",
+    "group": "long",
+    "voice": "Nathan (Enhanced)",
+    "arm": "reference-lowpass",
+    "text": "She will pack the book with the map, then turn near the shop.",
+    "transcript": "she will pack a book with the map then turn near the shop",
+    "errors": 1,
+    "words": 13,
+    "substitutions": [
+      [
+        3,
+        "the",
+        "a"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-19",
+    "group": "long",
+    "voice": "Nathan (Enhanced)",
+    "arm": "say",
+    "text": "Can you see the green chair near the tree though they will move the coat?",
+    "transcript": "can you see the green chair near the tree though they will move the coat",
+    "errors": 0,
+    "words": 15,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-19",
+    "group": "long",
+    "voice": "Nathan (Enhanced)",
+    "arm": "recorded",
+    "text": "Can you see the green chair near the tree though they will move the coat?",
+    "transcript": "you see the green chair near the train though thy sill smove i the coat",
+    "errors": 6,
+    "words": 15,
+    "substitutions": [
+      [
+        12,
+        "move",
+        "i"
+      ],
+      [
+        11,
+        "will",
+        "smove"
+      ],
+      [
+        10,
+        "they",
+        "sill"
+      ],
+      [
+        8,
+        "tree",
+        "train"
+      ]
+    ],
+    "deletions": [
+      [
+        0,
+        "can"
+      ]
+    ],
+    "insertions": [
+      [
+        10,
+        "thy"
+      ]
+    ]
+  },
+  {
+    "uid": "new-19",
+    "group": "long",
+    "voice": "Nathan (Enhanced)",
+    "arm": "structured-jitter",
+    "text": "Can you see the green chair near the tree though they will move the coat?",
+    "transcript": "you see the gren chairnear the grat of atles moving co",
+    "errors": 11,
+    "words": 15,
+    "substitutions": [
+      [
+        14,
+        "coat",
+        "co"
+      ],
+      [
+        13,
+        "the",
+        "moving"
+      ],
+      [
+        12,
+        "move",
+        "atles"
+      ],
+      [
+        11,
+        "will",
+        "of"
+      ],
+      [
+        10,
+        "they",
+        "grat"
+      ],
+      [
+        6,
+        "near",
+        "chairnear"
+      ],
+      [
+        5,
+        "chair",
+        "gren"
+      ]
+    ],
+    "deletions": [
+      [
+        9,
+        "though"
+      ],
+      [
+        8,
+        "tree"
+      ],
+      [
+        4,
+        "green"
+      ],
+      [
+        0,
+        "can"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-19",
+    "group": "long",
+    "voice": "Nathan (Enhanced)",
+    "arm": "wide-measured",
+    "text": "Can you see the green chair near the tree though they will move the coat?",
+    "transcript": "you see the green chair near the tree of atls moving co",
+    "errors": 7,
+    "words": 15,
+    "substitutions": [
+      [
+        14,
+        "coat",
+        "co"
+      ],
+      [
+        13,
+        "the",
+        "moving"
+      ],
+      [
+        12,
+        "move",
+        "atls"
+      ],
+      [
+        11,
+        "will",
+        "of"
+      ]
+    ],
+    "deletions": [
+      [
+        10,
+        "they"
+      ],
+      [
+        9,
+        "though"
+      ],
+      [
+        0,
+        "can"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-19",
+    "group": "long",
+    "voice": "Nathan (Enhanced)",
+    "arm": "wide-rank16",
+    "text": "Can you see the green chair near the tree though they will move the coat?",
+    "transcript": "you see the green chair near the tree of atls moving co",
+    "errors": 7,
+    "words": 15,
+    "substitutions": [
+      [
+        14,
+        "coat",
+        "co"
+      ],
+      [
+        13,
+        "the",
+        "moving"
+      ],
+      [
+        12,
+        "move",
+        "atls"
+      ],
+      [
+        11,
+        "will",
+        "of"
+      ]
+    ],
+    "deletions": [
+      [
+        10,
+        "they"
+      ],
+      [
+        9,
+        "though"
+      ],
+      [
+        0,
+        "can"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-19",
+    "group": "long",
+    "voice": "Nathan (Enhanced)",
+    "arm": "reference-lowpass",
+    "text": "Can you see the green chair near the tree though they will move the coat?",
+    "transcript": "can you see the green chair near the tree though they will move the coat",
+    "errors": 0,
+    "words": 15,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-10",
+    "group": "long",
+    "voice": "Daniel (English (UK))",
+    "arm": "say",
+    "text": "Can he read the name near the farm though they walk from the tree?",
+    "transcript": "and he read the name near the farm though they walked from the tree",
+    "errors": 2,
+    "words": 14,
+    "substitutions": [
+      [
+        10,
+        "walk",
+        "walked"
+      ],
+      [
+        0,
+        "can",
+        "and"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-10",
+    "group": "long",
+    "voice": "Daniel (English (UK))",
+    "arm": "recorded",
+    "text": "Can he read the name near the farm though they walk from the tree?",
+    "transcript": "can't he read the name near the farm though they walk from the trie",
+    "errors": 2,
+    "words": 14,
+    "substitutions": [
+      [
+        13,
+        "tree",
+        "trie"
+      ]
+    ],
+    "deletions": [],
+    "insertions": [
+      [
+        1,
+        "t"
+      ]
+    ]
+  },
+  {
+    "uid": "new-10",
+    "group": "long",
+    "voice": "Daniel (English (UK))",
+    "arm": "structured-jitter",
+    "text": "Can he read the name near the farm though they walk from the tree?",
+    "transcript": "antisretening near the gan though theywlk from the tree",
+    "errors": 8,
+    "words": 14,
+    "substitutions": [
+      [
+        10,
+        "walk",
+        "theywlk"
+      ],
+      [
+        7,
+        "farm",
+        "gan"
+      ],
+      [
+        4,
+        "name",
+        "antisretening"
+      ]
+    ],
+    "deletions": [
+      [
+        9,
+        "they"
+      ],
+      [
+        3,
+        "the"
+      ],
+      [
+        2,
+        "read"
+      ],
+      [
+        1,
+        "he"
+      ],
+      [
+        0,
+        "can"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-10",
+    "group": "long",
+    "voice": "Daniel (English (UK))",
+    "arm": "wide-measured",
+    "text": "Can he read the name near the farm though they walk from the tree?",
+    "transcript": "canty readename near the gan though they walkd from the tree",
+    "errors": 7,
+    "words": 14,
+    "substitutions": [
+      [
+        10,
+        "walk",
+        "walkd"
+      ],
+      [
+        7,
+        "farm",
+        "gan"
+      ],
+      [
+        4,
+        "name",
+        "readename"
+      ],
+      [
+        3,
+        "the",
+        "canty"
+      ]
+    ],
+    "deletions": [
+      [
+        2,
+        "read"
+      ],
+      [
+        1,
+        "he"
+      ],
+      [
+        0,
+        "can"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-10",
+    "group": "long",
+    "voice": "Daniel (English (UK))",
+    "arm": "wide-rank16",
+    "text": "Can he read the name near the farm though they walk from the tree?",
+    "transcript": "canty readename near the gan though they wilk from the tree",
+    "errors": 7,
+    "words": 14,
+    "substitutions": [
+      [
+        10,
+        "walk",
+        "wilk"
+      ],
+      [
+        7,
+        "farm",
+        "gan"
+      ],
+      [
+        4,
+        "name",
+        "readename"
+      ],
+      [
+        3,
+        "the",
+        "canty"
+      ]
+    ],
+    "deletions": [
+      [
+        2,
+        "read"
+      ],
+      [
+        1,
+        "he"
+      ],
+      [
+        0,
+        "can"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-10",
+    "group": "long",
+    "voice": "Daniel (English (UK))",
+    "arm": "reference-lowpass",
+    "text": "Can he read the name near the farm though they walk from the tree?",
+    "transcript": "an he read the name near the farm though they walke rom the tree",
+    "errors": 3,
+    "words": 14,
+    "substitutions": [
+      [
+        11,
+        "from",
+        "rom"
+      ],
+      [
+        10,
+        "walk",
+        "walke"
+      ],
+      [
+        0,
+        "can",
+        "an"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-50",
+    "group": "long",
+    "voice": "Daniel (English (UK))",
+    "arm": "say",
+    "text": "Did they run to the shop then turn though they can see the road?",
+    "transcript": "did they run to the shop then turn though they can see the road",
+    "errors": 0,
+    "words": 14,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-50",
+    "group": "long",
+    "voice": "Daniel (English (UK))",
+    "arm": "recorded",
+    "text": "Did they run to the shop then turn though they can see the road?",
+    "transcript": "did they run to the sharp then turned though they cant see the groad",
+    "errors": 4,
+    "words": 14,
+    "substitutions": [
+      [
+        13,
+        "road",
+        "groad"
+      ],
+      [
+        10,
+        "can",
+        "cant"
+      ],
+      [
+        7,
+        "turn",
+        "turned"
+      ],
+      [
+        5,
+        "shop",
+        "sharp"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-50",
+    "group": "long",
+    "voice": "Daniel (English (UK))",
+    "arm": "structured-jitter",
+    "text": "Did they run to the shop then turn though they can see the road?",
+    "transcript": "did they run to the shop then san though they caldn't see them road",
+    "errors": 4,
+    "words": 14,
+    "substitutions": [
+      [
+        12,
+        "the",
+        "them"
+      ],
+      [
+        10,
+        "can",
+        "t"
+      ],
+      [
+        7,
+        "turn",
+        "san"
+      ]
+    ],
+    "deletions": [],
+    "insertions": [
+      [
+        10,
+        "caldn"
+      ]
+    ]
+  },
+  {
+    "uid": "new-50",
+    "group": "long",
+    "voice": "Daniel (English (UK))",
+    "arm": "wide-measured",
+    "text": "Did they run to the shop then turn though they can see the road?",
+    "transcript": "did they run to the shop then san though they can't see them road",
+    "errors": 3,
+    "words": 14,
+    "substitutions": [
+      [
+        12,
+        "the",
+        "them"
+      ],
+      [
+        7,
+        "turn",
+        "san"
+      ]
+    ],
+    "deletions": [],
+    "insertions": [
+      [
+        11,
+        "t"
+      ]
+    ]
+  },
+  {
+    "uid": "new-50",
+    "group": "long",
+    "voice": "Daniel (English (UK))",
+    "arm": "wide-rank16",
+    "text": "Did they run to the shop then turn though they can see the road?",
+    "transcript": "did they run to the shop then san though they cant see them road",
+    "errors": 3,
+    "words": 14,
+    "substitutions": [
+      [
+        12,
+        "the",
+        "them"
+      ],
+      [
+        10,
+        "can",
+        "cant"
+      ],
+      [
+        7,
+        "turn",
+        "san"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-50",
+    "group": "long",
+    "voice": "Daniel (English (UK))",
+    "arm": "reference-lowpass",
+    "text": "Did they run to the shop then turn though they can see the road?",
+    "transcript": "did they run to the shop then turn though they can see the road",
+    "errors": 0,
+    "words": 14,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-07",
+    "group": "long",
+    "voice": "Alex",
+    "arm": "say",
+    "text": "Did he see the pink coat with the blue shirt near the road to the farm?",
+    "transcript": "did he see the pink coat with te blue shirt near the road to the farm",
+    "errors": 1,
+    "words": 16,
+    "substitutions": [
+      [
+        7,
+        "the",
+        "te"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-07",
+    "group": "long",
+    "voice": "Alex",
+    "arm": "recorded",
+    "text": "Did he see the pink coat with the blue shirt near the road to the farm?",
+    "transcript": "ill he see the cancoat with te gloomeshirt near the groad to the var",
+    "errors": 8,
+    "words": 16,
+    "substitutions": [
+      [
+        15,
+        "farm",
+        "var"
+      ],
+      [
+        12,
+        "road",
+        "groad"
+      ],
+      [
+        9,
+        "shirt",
+        "gloomeshirt"
+      ],
+      [
+        8,
+        "blue",
+        "te"
+      ],
+      [
+        5,
+        "coat",
+        "cancoat"
+      ],
+      [
+        0,
+        "did",
+        "ill"
+      ]
+    ],
+    "deletions": [
+      [
+        7,
+        "the"
+      ],
+      [
+        4,
+        "pink"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-07",
+    "group": "long",
+    "voice": "Alex",
+    "arm": "structured-jitter",
+    "text": "Did he see the pink coat with the blue shirt near the road to the farm?",
+    "transcript": "ll he see the paincoat with  low sharp near the glow othen far",
+    "errors": 10,
+    "words": 16,
+    "substitutions": [
+      [
+        15,
+        "farm",
+        "far"
+      ],
+      [
+        14,
+        "the",
+        "othen"
+      ],
+      [
+        13,
+        "to",
+        "glow"
+      ],
+      [
+        9,
+        "shirt",
+        "sharp"
+      ],
+      [
+        8,
+        "blue",
+        "low"
+      ],
+      [
+        5,
+        "coat",
+        "paincoat"
+      ],
+      [
+        0,
+        "did",
+        "ll"
+      ]
+    ],
+    "deletions": [
+      [
+        12,
+        "road"
+      ],
+      [
+        7,
+        "the"
+      ],
+      [
+        4,
+        "pink"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-07",
+    "group": "long",
+    "voice": "Alex",
+    "arm": "wide-measured",
+    "text": "Did he see the pink coat with the blue shirt near the road to the farm?",
+    "transcript": "ill he see te paincoat with  glowsharp near the gow tothenfar",
+    "errors": 11,
+    "words": 16,
+    "substitutions": [
+      [
+        15,
+        "farm",
+        "tothenfar"
+      ],
+      [
+        14,
+        "the",
+        "gow"
+      ],
+      [
+        9,
+        "shirt",
+        "glowsharp"
+      ],
+      [
+        5,
+        "coat",
+        "paincoat"
+      ],
+      [
+        4,
+        "pink",
+        "te"
+      ],
+      [
+        0,
+        "did",
+        "ill"
+      ]
+    ],
+    "deletions": [
+      [
+        13,
+        "to"
+      ],
+      [
+        12,
+        "road"
+      ],
+      [
+        8,
+        "blue"
+      ],
+      [
+        7,
+        "the"
+      ],
+      [
+        3,
+        "the"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-07",
+    "group": "long",
+    "voice": "Alex",
+    "arm": "wide-rank16",
+    "text": "Did he see the pink coat with the blue shirt near the road to the farm?",
+    "transcript": "ill he see the pain coat with  glow sharp near the gow to thenfar",
+    "errors": 8,
+    "words": 16,
+    "substitutions": [
+      [
+        15,
+        "farm",
+        "thenfar"
+      ],
+      [
+        12,
+        "road",
+        "gow"
+      ],
+      [
+        9,
+        "shirt",
+        "sharp"
+      ],
+      [
+        8,
+        "blue",
+        "glow"
+      ],
+      [
+        4,
+        "pink",
+        "pain"
+      ],
+      [
+        0,
+        "did",
+        "ill"
+      ]
+    ],
+    "deletions": [
+      [
+        14,
+        "the"
+      ],
+      [
+        7,
+        "the"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-07",
+    "group": "long",
+    "voice": "Alex",
+    "arm": "reference-lowpass",
+    "text": "Did he see the pink coat with the blue shirt near the road to the farm?",
+    "transcript": "did he see the pink coat with the blue shirt near the road to the farm",
+    "errors": 0,
+    "words": 16,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-42",
+    "group": "long",
+    "voice": "Daniel (English (UK))",
+    "arm": "say",
+    "text": "She will hear the joke near the gate, then read the name from the book.",
+    "transcript": "she will hear the joke near the gates then read the name from the book",
+    "errors": 1,
+    "words": 15,
+    "substitutions": [
+      [
+        7,
+        "gate",
+        "gates"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-42",
+    "group": "long",
+    "voice": "Daniel (English (UK))",
+    "arm": "recorded",
+    "text": "She will hear the joke near the gate, then read the name from the book.",
+    "transcript": "she will hear the joke near the gate then read the name from the gug",
+    "errors": 1,
+    "words": 15,
+    "substitutions": [
+      [
+        14,
+        "book",
+        "gug"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-42",
+    "group": "long",
+    "voice": "Daniel (English (UK))",
+    "arm": "structured-jitter",
+    "text": "She will hear the joke near the gate, then read the name from the book.",
+    "transcript": "shew'll hear the joke near the gate then read the name from the golf",
+    "errors": 3,
+    "words": 15,
+    "substitutions": [
+      [
+        14,
+        "book",
+        "golf"
+      ],
+      [
+        1,
+        "will",
+        "ll"
+      ],
+      [
+        0,
+        "she",
+        "shew"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-42",
+    "group": "long",
+    "voice": "Daniel (English (UK))",
+    "arm": "wide-measured",
+    "text": "She will hear the joke near the gate, then read the name from the book.",
+    "transcript": "she will hear the joke near the gate then read the name from the golf",
+    "errors": 1,
+    "words": 15,
+    "substitutions": [
+      [
+        14,
+        "book",
+        "golf"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-42",
+    "group": "long",
+    "voice": "Daniel (English (UK))",
+    "arm": "wide-rank16",
+    "text": "She will hear the joke near the gate, then read the name from the book.",
+    "transcript": "she will hear the joke near the gate then read the name from the golf",
+    "errors": 1,
+    "words": 15,
+    "substitutions": [
+      [
+        14,
+        "book",
+        "golf"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-42",
+    "group": "long",
+    "voice": "Daniel (English (UK))",
+    "arm": "reference-lowpass",
+    "text": "She will hear the joke near the gate, then read the name from the book.",
+    "transcript": "she will hear the joke near the gates then read the name from the book",
+    "errors": 1,
+    "words": 15,
+    "substitutions": [
+      [
+        7,
+        "gate",
+        "gates"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-32",
+    "group": "long",
+    "voice": "Tessa",
+    "arm": "say",
+    "text": "We can keep the blue coat with the green shirt, then run to the lake.",
+    "transcript": "we can keep the blue coat with the green shirt then run to the lake",
+    "errors": 0,
+    "words": 15,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-32",
+    "group": "long",
+    "voice": "Tessa",
+    "arm": "recorded",
+    "text": "We can keep the blue coat with the green shirt, then run to the lake.",
+    "transcript": "we cans keep the blue coat with the green shirt then run to the glade",
+    "errors": 2,
+    "words": 15,
+    "substitutions": [
+      [
+        14,
+        "lake",
+        "glade"
+      ],
+      [
+        1,
+        "can",
+        "cans"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-32",
+    "group": "long",
+    "voice": "Tessa",
+    "arm": "structured-jitter",
+    "text": "We can keep the blue coat with the green shirt, then run to the lake.",
+    "transcript": "we can keep the blue coat with the green shirt taying round to the blake",
+    "errors": 3,
+    "words": 15,
+    "substitutions": [
+      [
+        14,
+        "lake",
+        "blake"
+      ],
+      [
+        11,
+        "run",
+        "round"
+      ],
+      [
+        10,
+        "then",
+        "taying"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-32",
+    "group": "long",
+    "voice": "Tessa",
+    "arm": "wide-measured",
+    "text": "We can keep the blue coat with the green shirt, then run to the lake.",
+    "transcript": "we can keep the blue coat with the green shirts saying rund to the plake",
+    "errors": 4,
+    "words": 15,
+    "substitutions": [
+      [
+        14,
+        "lake",
+        "plake"
+      ],
+      [
+        11,
+        "run",
+        "rund"
+      ],
+      [
+        10,
+        "then",
+        "saying"
+      ],
+      [
+        9,
+        "shirt",
+        "shirts"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-32",
+    "group": "long",
+    "voice": "Tessa",
+    "arm": "wide-rank16",
+    "text": "We can keep the blue coat with the green shirt, then run to the lake.",
+    "transcript": "wes cankeep the blue coat with the green shirts saying run to the plate",
+    "errors": 6,
+    "words": 15,
+    "substitutions": [
+      [
+        14,
+        "lake",
+        "plate"
+      ],
+      [
+        10,
+        "then",
+        "saying"
+      ],
+      [
+        9,
+        "shirt",
+        "shirts"
+      ],
+      [
+        2,
+        "keep",
+        "cankeep"
+      ],
+      [
+        1,
+        "can",
+        "wes"
+      ]
+    ],
+    "deletions": [
+      [
+        0,
+        "we"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-32",
+    "group": "long",
+    "voice": "Tessa",
+    "arm": "reference-lowpass",
+    "text": "We can keep the blue coat with the green shirt, then run to the lake.",
+    "transcript": "we can keep the blue coat with the green shirt then run to the lake",
+    "errors": 0,
+    "words": 15,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  }
+]

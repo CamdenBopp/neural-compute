@@ -1,0 +1,10 @@
+{
+  "cases": 24,
+  "stationary_trials_per_renderer": 12,
+  "matched": "Same controls, pitch renderer, trained resonance kernel, phase seeds and sentence timing",
+  "jitter": "Same learned sine source and same nominal spectral spacing with sub-bin jitter. Drawing the offsets advances the seeded random stream before drawing phases.",
+  "broadband": "Seeded Gaussian noise, shaped by the same envelopes in windowed FFT blocks",
+  "acoustic_probe": "Noise-only analytic magnitude autocorrelation at the original frequency grid recurrence",
+  "no_inference_tts": true,
+  "voiced_lane_unchanged": true
+}

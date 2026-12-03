@@ -1,0 +1,450 @@
+{
+  "whisper": {
+    "all": {
+      "clean-resynthesis": {
+        "errors": 3,
+        "words": 66,
+        "exact": 5,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 1,
+        "position_17": 1,
+        "position_16": 1,
+        "wer": 0.045454545454545456,
+        "clips": 6,
+        "frequent_substitutions": [
+          [
+            "own \u2192 open",
+            1
+          ],
+          [
+            "its \u2192 s",
+            1
+          ]
+        ],
+        "frequent_deletions": []
+      },
+      "distorted-resynthesis": {
+        "errors": 3,
+        "words": 66,
+        "exact": 5,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 1,
+        "position_17": 1,
+        "position_16": 1,
+        "wer": 0.045454545454545456,
+        "clips": 6,
+        "frequent_substitutions": [
+          [
+            "own \u2192 open",
+            1
+          ],
+          [
+            "its \u2192 s",
+            1
+          ]
+        ],
+        "frequent_deletions": []
+      },
+      "human": {
+        "errors": 5,
+        "words": 66,
+        "exact": 4,
+        "substitutions": 2,
+        "deletions": 3,
+        "insertions": 0,
+        "position_3": 1,
+        "position_2": 1,
+        "position_1": 1,
+        "position_17": 1,
+        "position_16": 1,
+        "wer": 0.07575757575757576,
+        "clips": 6,
+        "frequent_substitutions": [
+          [
+            "own \u2192 s",
+            1
+          ],
+          [
+            "its \u2192 it",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "shortest",
+            1
+          ],
+          [
+            "the",
+            1
+          ],
+          [
+            "finished",
+            1
+          ]
+        ]
+      },
+      "learned-observer": {
+        "errors": 3,
+        "words": 66,
+        "exact": 5,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 1,
+        "position_17": 1,
+        "position_16": 1,
+        "wer": 0.045454545454545456,
+        "clips": 6,
+        "frequent_substitutions": [
+          [
+            "own \u2192 open",
+            1
+          ],
+          [
+            "its \u2192 s",
+            1
+          ]
+        ],
+        "frequent_deletions": []
+      },
+      "learned-observer-human-target": {
+        "errors": 3,
+        "words": 66,
+        "exact": 5,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 1,
+        "position_17": 1,
+        "position_16": 1,
+        "wer": 0.045454545454545456,
+        "clips": 6,
+        "frequent_substitutions": [
+          [
+            "own \u2192 open",
+            1
+          ],
+          [
+            "its \u2192 s",
+            1
+          ]
+        ],
+        "frequent_deletions": []
+      },
+      "proportional-dsp": {
+        "errors": 3,
+        "words": 66,
+        "exact": 5,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 1,
+        "position_17": 1,
+        "position_16": 1,
+        "wer": 0.045454545454545456,
+        "clips": 6,
+        "frequent_substitutions": [
+          [
+            "own \u2192 open",
+            1
+          ],
+          [
+            "its \u2192 s",
+            1
+          ]
+        ],
+        "frequent_deletions": []
+      },
+      "proportional-dsp-human-target": {
+        "errors": 3,
+        "words": 66,
+        "exact": 5,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 1,
+        "position_17": 1,
+        "position_16": 1,
+        "wer": 0.045454545454545456,
+        "clips": 6,
+        "frequent_substitutions": [
+          [
+            "own \u2192 open",
+            1
+          ],
+          [
+            "its \u2192 s",
+            1
+          ]
+        ],
+        "frequent_deletions": []
+      }
+    }
+  },
+  "ctc": {
+    "all": {
+      "clean-resynthesis": {
+        "errors": 5,
+        "words": 66,
+        "exact": 2,
+        "substitutions": 4,
+        "deletions": 1,
+        "insertions": 0,
+        "position_5": 1,
+        "position_1": 2,
+        "position_13": 1,
+        "position_17": 1,
+        "wer": 0.07575757575757576,
+        "clips": 6,
+        "frequent_substitutions": [
+          [
+            "say \u2192 sad",
+            1
+          ],
+          [
+            "they \u2192 e",
+            1
+          ],
+          [
+            "after \u2192 anser",
+            1
+          ],
+          [
+            "own \u2192 o",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "she",
+            1
+          ]
+        ]
+      },
+      "distorted-resynthesis": {
+        "errors": 7,
+        "words": 66,
+        "exact": 2,
+        "substitutions": 6,
+        "deletions": 1,
+        "insertions": 0,
+        "position_5": 1,
+        "position_3": 1,
+        "position_1": 1,
+        "position_4": 1,
+        "position_13": 1,
+        "position_17": 1,
+        "position_20": 1,
+        "wer": 0.10606060606060606,
+        "clips": 6,
+        "frequent_substitutions": [
+          [
+            "say \u2192 sead",
+            1
+          ],
+          [
+            "on \u2192 ot",
+            1
+          ],
+          [
+            "they \u2192 ey",
+            1
+          ],
+          [
+            "sentence \u2192 plantins",
+            1
+          ],
+          [
+            "own \u2192 o",
+            1
+          ],
+          [
+            "in \u2192 bein",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "she",
+            1
+          ]
+        ]
+      },
+      "human": {
+        "errors": 2,
+        "words": 66,
+        "exact": 4,
+        "substitutions": 1,
+        "deletions": 1,
+        "insertions": 0,
+        "position_13": 1,
+        "position_17": 1,
+        "wer": 0.030303030303030304,
+        "clips": 6,
+        "frequent_substitutions": [
+          [
+            "she \u2192 sh",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "own",
+            1
+          ]
+        ]
+      },
+      "learned-observer": {
+        "errors": 5,
+        "words": 66,
+        "exact": 2,
+        "substitutions": 4,
+        "deletions": 1,
+        "insertions": 0,
+        "position_5": 1,
+        "position_1": 2,
+        "position_13": 1,
+        "position_17": 1,
+        "wer": 0.07575757575757576,
+        "clips": 6,
+        "frequent_substitutions": [
+          [
+            "say \u2192 sad",
+            1
+          ],
+          [
+            "they \u2192 e",
+            1
+          ],
+          [
+            "after \u2192 anser",
+            1
+          ],
+          [
+            "own \u2192 o",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "she",
+            1
+          ]
+        ]
+      },
+      "learned-observer-human-target": {
+        "errors": 5,
+        "words": 66,
+        "exact": 2,
+        "substitutions": 4,
+        "deletions": 1,
+        "insertions": 0,
+        "position_5": 1,
+        "position_1": 2,
+        "position_13": 1,
+        "position_17": 1,
+        "wer": 0.07575757575757576,
+        "clips": 6,
+        "frequent_substitutions": [
+          [
+            "say \u2192 serv",
+            1
+          ],
+          [
+            "they \u2192 ee",
+            1
+          ],
+          [
+            "after \u2192 anser",
+            1
+          ],
+          [
+            "own \u2192 o",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "she",
+            1
+          ]
+        ]
+      },
+      "proportional-dsp": {
+        "errors": 5,
+        "words": 66,
+        "exact": 2,
+        "substitutions": 4,
+        "deletions": 1,
+        "insertions": 0,
+        "position_5": 1,
+        "position_1": 2,
+        "position_13": 1,
+        "position_17": 1,
+        "wer": 0.07575757575757576,
+        "clips": 6,
+        "frequent_substitutions": [
+          [
+            "say \u2192 sad",
+            1
+          ],
+          [
+            "they \u2192 e",
+            1
+          ],
+          [
+            "after \u2192 anser",
+            1
+          ],
+          [
+            "own \u2192 o",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "she",
+            1
+          ]
+        ]
+      },
+      "proportional-dsp-human-target": {
+        "errors": 5,
+        "words": 66,
+        "exact": 2,
+        "substitutions": 4,
+        "deletions": 1,
+        "insertions": 0,
+        "position_5": 1,
+        "position_1": 2,
+        "position_13": 1,
+        "position_17": 1,
+        "wer": 0.07575757575757576,
+        "clips": 6,
+        "frequent_substitutions": [
+          [
+            "say \u2192 sa",
+            1
+          ],
+          [
+            "they \u2192 ee",
+            1
+          ],
+          [
+            "after \u2192 anser",
+            1
+          ],
+          [
+            "own \u2192 o",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "she",
+            1
+          ]
+        ]
+      }
+    }
+  }
+}

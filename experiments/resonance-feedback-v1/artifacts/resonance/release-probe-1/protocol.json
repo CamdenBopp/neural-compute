@@ -1,0 +1,51 @@
+{
+  "positions": {
+    "map": [
+      13164,
+      13517
+    ],
+    "gate": [
+      21220,
+      21749
+    ]
+  },
+  "durations_ms": {
+    "map": 32,
+    "gate": 48
+  },
+  "profiles_db": {
+    "map": {
+      "generated": [
+        -63.77309543438206,
+        -83.5064403569323,
+        -90.27414440369492,
+        -108.54764830170495
+      ],
+      "reference": [
+        -69.1712519600249,
+        -97.81198015995679,
+        -99.01459112825864,
+        -107.22213347449524
+      ]
+    },
+    "gate": {
+      "generated": [
+        -62.578270000101774,
+        -84.20118999250215,
+        -90.96105033929119,
+        -112.2387968000273
+      ],
+      "reference": [
+        -73.66747917144758,
+        -74.66240777456512,
+        -86.85122210451809,
+        -79.51229581255103
+      ]
+    }
+  },
+  "carriers": {
+    "map": "We can see the map near the tree.",
+    "gate": "We can see the gate near the tree."
+  },
+  "purpose": "Single utterance diagnostic using separately recorded same-voice releases. The reference waveform is used for measurements and scoring only. This explicit waveform patch does not belong to the learned synthesis path."
+}

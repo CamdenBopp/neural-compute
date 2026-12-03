@@ -104,7 +104,7 @@ Recorded audio remains the practical reference for preserving articulation. Whol
 
 The rendering entry points are `python -m resonance_lab.split_excitation OUT` and `python -m resonance_lab.recording_comparison OUT`. Run `python3.11 -m resonance_lab.word_scores OUT` on both output directories. The five-part listening reel uses the same timing for each clip of “Put the green cup with the blue coat.” The example is for listening and is excluded from claims of human preference.
 
-[Recorded comparison scores](recording-comparison-1/scores.json) · [Resonance comparison scores](split-excitation-1/scores.json)
+[Recorded comparison scores](recording-comparison-1/scores.json) · [Resonance comparison scores](split-excitation-1/scores.json) · [Five-part listening reel](recording-comparison-1/listen-new-23.wav) · [Listening order](recording-comparison-1/listen-new-23.json)
 
 ## What gets lost when compressing the acoustic controls
 
@@ -152,7 +152,7 @@ The jittered learned fit cut five Whisper edits and two wav2vec2 edits. Whisper 
 
 From the study root, run `python -m resonance_lab.noise_recurrence OUT` and `python3.11 -m resonance_lab.word_scores OUT`. The run consumes frozen `split-excitation-1` and `control-capacity-1` alongside the already collected recordings. The synthesis changes only the unvoiced branch.
 
-[Stationary noise probe](noise-recurrence-2/stationary-probe.json) · [Matched-phase probe](noise-recurrence-2/identical-phase-probe.json) · [Scores](noise-recurrence-2/scores.json)
+[Stationary noise probe](noise-recurrence-2/stationary-probe.json) · [Matched-phase probe](noise-recurrence-2/identical-phase-probe.json) · [Scores](noise-recurrence-2/scores.json) · [Listen to grid, jitter and broadband in order](noise-recurrence-2/listen-new-17.wav)
 
 ## Human speech spectral feedback
 
@@ -194,7 +194,7 @@ Both generated high-band variants restored about 14 dB of 4–5.3 kHz energy in 
 
 Run `python -m resonance_lab.highband_release OUT` from the study root with the prior jittered-renderer outputs and carrier bank available. Run `python3.11 -m resonance_lab.word_scores OUT` to grade it. The optional playback example orders the original narrowband render, the learned high-band render, the measured high-band render and the native reference.
 
-[Full scores](highband-release-1/scores.json) · [Protocol](highband-release-1/protocol.json)
+[Full scores](highband-release-1/scores.json) · [Protocol](highband-release-1/protocol.json) · [Four-way local listening comparison](highband-release-1/listen-map-gate.wav)
 
 ## Predicting high-band energy for withheld words
 
@@ -212,7 +212,7 @@ The basic upper-band predictor lowered whole-sentence edits for both recognizers
 
 Run `python -m resonance_lab.phoneme_highband OUT --library /path/to/libespeak-ng.dylib` with the frozen independent-alignment results and then `python3.11 -m resonance_lab.word_scores OUT`. The scorer outputs separate substitution, deletion and unassigned insertion counts for the withheld-word comparison.
 
-[Word scores](phoneme-highband-1/scores.json) · [Withheld-word audit](phoneme-highband-1/held-word-audit.json) · [Phone context coverage](phoneme-highband-1/phone-context-audit.json)
+[Word scores](phoneme-highband-1/scores.json) · [Withheld-word audit](phoneme-highband-1/held-word-audit.json) · [Phone context coverage](phoneme-highband-1/phone-context-audit.json) · [Five local versions of the map and gate sentence](phoneme-highband-1/listen-new-17.wav)
 
 ## Does one neighboring sound transfer to unseen words?
 
@@ -252,7 +252,7 @@ The targeted narrowband arm did better than the matched data control on both mea
 
 From the study root, use `python3.11 -m resonance_lab.context_recordings PLAN RECORDINGS`, `python -m resonance_lab.context_recording_audit PLAN RECORDINGS --library /path/to/libespeak-ng.dylib`, `python -m resonance_lab.context_training OUT --plan PLAN --recordings RECORDINGS --library /path/to/libespeak-ng.dylib` and `python3.11 -m resonance_lab.word_scores OUT`. The existing independent-alignment and generated high-band archives supply the frozen baselines.
 
-[Capture audit](context-recordings-1/capture-summary.json) · [Relative pronunciation evidence](context-recordings-1/relative-pronunciation-audit.json) · [Scores](context-training-1/scores.json) · [Per-word counts](context-training-1/held-word-audit.json)
+[Capture audit](context-recordings-1/capture-summary.json) · [Relative pronunciation evidence](context-recordings-1/relative-pronunciation-audit.json) · [Scores](context-training-1/scores.json) · [Per-word counts](context-training-1/held-word-audit.json) · [Four local versions of the map and gate sentence](context-training-1/listen-new-17.wav)
 
 ## Can a separate listener repair generated words?
 
@@ -287,7 +287,7 @@ Substitutions and deletions determine the two word-group columns. Median text-dr
 
 To reproduce, freeze prompts with `python3.11 -m resonance_lab.prospective_plan PLAN freeze`, capture separate references with `python3.11 -m resonance_lab.prospective_plan PLAN references`, and fit the duration checkpoint with `python -m resonance_lab.phone_text CLOCK`. Render with `python -m resonance_lab.phone_text OUT --plan PLAN --clock CLOCK`; add `--timed` and a different output directory for the timed control. Run `python3.11 -m resonance_lab.prospective_scores SCORES --plan PLAN --clock CLOCK --free FREE --timed TIMED` for grading. Direct local synthesis accepts `--text`, a registered `--voice-id`, and `--clock`; use `--pronunciations` to supply new spellings in JSON.
 
-[Prospective word scores](prospective-scores-1/scores.json) · [Word groups and timing](prospective-scores-1/word-groups.json)
+[Prospective word scores](prospective-scores-1/scores.json) · [Word groups and timing](prospective-scores-1/word-groups.json) · [Four local versions of a fresh sentence](prospective-scores-1/listen-prospective-03.wav)
 
 ## Scaling connected-word examples without changing the renderer
 
@@ -303,7 +303,7 @@ In the small arm Whisper inserted 102 words on a single sentence, which remains 
 
 Extract the nested corpus with `python3.11 -m resonance_lab.archive_word_segments ARCHIVE`. Run `python -m resonance_lab.archive_scale OUT --archive ARCHIVE --library /path/to/libespeak-ng.dylib`, `python3.11 -m resonance_lab.speech_feedback_scores OUT`, then `python3.11 -m resonance_lab.archive_scale_audit OUT --archive ARCHIVE`. The archived 6,000 teacher recordings remain local. The extraction uses the saved manifest and matches the eight-voice inventory's Ava, Nathan and Daniel IDs to their archive voice IDs.
 
-[Scores](archive-scale-1/scores.json) · [Per-voice and vocabulary breakdown](archive-scale-1/scale-audit.json) · [Selection protocol](archive-word-segments-1/protocol.json)
+[Scores](archive-scale-1/scores.json) · [Per-voice and vocabulary breakdown](archive-scale-1/scale-audit.json) · [Selection protocol](archive-word-segments-1/protocol.json) · [Four local versions of the pack and map sentence](archive-scale-1/listen-prospective-03.wav)
 
 ## First phoneme-specific auditory error map and correction trial
 
@@ -345,7 +345,7 @@ Many planned substitutions failed to produce a recognizable alternate sound. The
 
 Run `python3.11 -m resonance_lab.phone_contrast_plan PLAN freeze` and `python3.11 -m resonance_lab.phone_contrast_plan PLAN references` for calibration recordings. Run `python -m resonance_lab.phone_contrast PLAN OUT` with the previous text production and consonant feedback checkpoints available. Score with `python -m resonance_lab.phone_contrast_score PLAN OUT SCORES` and `python -m resonance_lab.phone_contrast_audit SCORES` in the pinned CTC environment described above.
 
-[Contrast scores](phone-contrast-scores-1/scores.json) · [Paired repair audit](phone-contrast-scores-1/audit.json)
+[Contrast scores](phone-contrast-scores-1/scores.json) · [Paired repair audit](phone-contrast-scores-1/audit.json) · [Local map and mat example](phone-contrast-1/listen-map-mat.wav)
 
 ## Training the controller with neighboring sounds present
 
@@ -362,7 +362,7 @@ Context-trained listening improved over the previous isolated feedback arm and p
 
 Run `python -m resonance_lab.contextual_phone_repair PLAN OUT --library /path/to/libespeak-ng.dylib`. Use `python -m resonance_lab.phone_contrast_score PLAN OUT SCORES --reuse PREVIOUS_SCORES --old-renders PREVIOUS_RENDERS` to reuse only path-matched immutable calibration and planted grades. Then run `python -m resonance_lab.phone_contrast_audit SCORES` and `python -m resonance_lab.contextual_phone_audit OUT SCORES` in the same independent verifier environment.
 
-[Independent contrast scores](contextual-phone-scores-1/scores.json) · [Paired repairs](contextual-phone-scores-1/audit.json) · [Observer audit](contextual-phone-scores-1/observer-audit.json)
+[Independent contrast scores](contextual-phone-scores-1/scores.json) · [Paired repairs](contextual-phone-scores-1/audit.json) · [Observer audit](contextual-phone-scores-1/observer-audit.json) · [Single recovered example in four local versions](contextual-phone-repair-1/listen-recovered-example.wav)
 
 ## Learning when to abstain from a proposed pronunciation repair
 
@@ -399,7 +399,7 @@ The energy-spread arm recovered two planted cases under both recognizers and los
 
 Run `python -m resonance_lab.stop_release PLAN OUT --library /path/to/libespeak-ng.dylib` to produce all interventions. Use `--reuse-releases PREVIOUS_RENDER` to keep already generated, path-matched timed and spread audio. Grade with `python -m resonance_lab.phone_contrast_score PLAN OUT PHONETIC --match-arm planted-closure-release`, then `python3.11 -m resonance_lab.stop_release_audit PLAN OUT PHONETIC AUDIT` for the two-recognizer comparison.
 
-[Two-recognizer results](stop-release-audit-2/scores.json) · [Per-case grades](stop-release-audit-2/grades.json)
+[Two-recognizer results](stop-release-audit-2/scores.json) · [Per-case grades](stop-release-audit-2/grades.json) · [Local example with the baseline, timed burst, spread energy, closure and release, and native reference](stop-release-2/listen-map.mat.wav)
 
 ## Carrying phase and control state through word joins
 
@@ -417,7 +417,7 @@ Carrying phase and noise reduced both total edit counts under supplied word timi
 
 Run `python -m resonance_lab.continuous_excitation OUT --cohort matched` with `python3.11 -m resonance_lab.word_scores OUT`. Use `--cohort prospective` with `python3.11 -m resonance_lab.speech_feedback_scores OUT` and `python3.11 -m resonance_lab.continuous_excitation_audit OUT PLAN`. The commands consume the previously frozen phone and prospective recordings listed in their manifests.
 
-[Reference-timed scores](continuous-matched-1/scores.json) · [Text-only results](continuous-free-1/scores.json) · [Word-group audit](continuous-free-1/excitation-audit.json)
+[Reference-timed scores](continuous-matched-1/scores.json) · [Text-only results](continuous-free-1/scores.json) · [Word-group audit](continuous-free-1/excitation-audit.json) · [Local comparison of the same phrase](continuous-matched-1/listen-new-17.wav)
 
 ## Learning controls across word boundaries
 
@@ -433,7 +433,7 @@ In the text-only set, Whisper improved on six of 16 sentences with the context a
 
 Run `python3.11 -m resonance_lab.boundary_training_plan SELECTED_UTTERANCES TRAINING_PLAN` and `python -m resonance_lab.learned_joins WEIGHTS --training-timelines TRAINING_PLAN/training-timelines.json`. Render with `python -m resonance_lab.learned_joins OUT --weights WEIGHTS --cohort matched` or `--cohort prospective`. Use `word_scores` and `join_feature_audit` in Python 3.11 for the matched case. Use `speech_feedback_scores` and `continuous_excitation_audit` in Python 3.11 for the prospective case.
 
-[Reference-timed scores](learned-join-matched-1/scores.json) · [Text-only scores](learned-join-free-1/scores.json) · [Join measurements](learned-join-matched-1/join-component-audit.json)
+[Reference-timed scores](learned-join-matched-1/scores.json) · [Text-only scores](learned-join-free-1/scores.json) · [Join measurements](learned-join-matched-1/join-component-audit.json) · [Local listening comparison](learned-join-matched-1/listen-new-17.wav)
 
 ## Matched human and stock-voice training audio
 
@@ -449,4 +449,87 @@ The acoustic test compares time-normalized spectral shape after removing average
 
 Run `python3.11 -m resonance_lab.paired_human_data PAIRS` with the local LJ Speech subset. Then run `python -m resonance_lab.human_data_effect OUT --paired PAIRS --library /path/to/libespeak-ng.dylib` and `python3.11 -m resonance_lab.speech_feedback_scores OUT`. The shared upper-band model and clock are from the prior prospective experiment. A held human waveform is read only for acoustic scoring after synthesis.
 
-[Paired training protocol](paired-human-data-1/protocol.json) · [Prospective recognizer scores](human-data-effect-1/scores.json) · [Native acoustic distance](human-data-effect-1/human-acoustic-scores.json)
+[Paired training protocol](paired-human-data-1/protocol.json) · [Prospective recognizer scores](human-data-effect-1/scores.json) · [Native acoustic distance](human-data-effect-1/human-acoustic-scores.json) · [Local four-way listening comparison](human-data-effect-1/listen-prospective-03.wav)
+
+## Learning and verifying an echo-question pitch cue
+
+Two stock voices read 24 declarative sentences as statements and as echo questions. The 16 training texts and eight held-out texts are disjoint. The learned generator estimates a voice-conditioned pitch change over the last two words from paired measurements in voiced training frames. Two controls add a fixed four-semitone ramp or a one-parameter ramp calibrated on those same training recordings for each voice. At generation, the same words, word intervals and non-pitch control trajectories are used in all arms. The unconditioned pair replays identical PCM. No held reference audio is used during generation. An independent short-window pitch tracker measures movement from the penultimate word to the final voiced part of the last word.
+
+| Question condition | Median extra ending rise | Median absolute error against native pair difference | Correct rise/fall direction / 16 |
+|---|---:|---:|---:|
+| Unconditioned | 0.00 semitones | 11.86 semitones | 0 |
+| Fixed four-semitone ramp | 2.85 | 8.97 | 15 |
+| Training-calibrated ramp | 7.66 | 4.42 | 15 |
+| Learned two-word contour | 7.14 | 5.46 | 15 |
+| Native reference | 11.86 | — | — |
+
+The native question rose relative to the paired statement in 15 of 16 cases. The calibrated ramp matched the reference difference more closely than the learned two-word contour on 14 of 16 pairs. This is a result for pitch direction in echo questions with fixed timings and two known synthetic voices. It does not establish perceived naturalness, emphasis control, pause placement or timing adaptation.
+
+On the same 124 words, Whisper and wav2vec2 counted 36 and 81 errors for the unmodified statement, 30 and 82 for the four-semitone rise, 37 and 73 for the calibrated ramp, and 40 and 81 for the learned contour. This does not identify a shared improvement in word recognition. The pitched variants use the original phone content, and both speech recognizers grade the resulting waveform.
+
+Run `python3.11 -m resonance_lab.prosody_plan PLAN`, `python -m resonance_lab.prosody_model PLAN WEIGHTS`, and `python -m resonance_lab.prosody_model PLAN RENDER --weights WEIGHTS`. Run `python3.11 -m resonance_lab.prosody_audit PLAN RENDER AUDIT --word-score-out WORDS` and `python3.11 -m resonance_lab.speech_feedback_scores WORDS` for verification.
+
+[Pitch and direction scores](prosody-audit-2/scores.json)
+
+## Comma timing with held-out sentences
+
+Two stock voices read 24 prompts with and without an internal comma. The fit used 16 distinct texts per voice and the evaluation used the other eight. The unmodified text renderer, a fixed 90 ms pause plus 15% lengthening, training-calibrated voice averages, and a ridge model conditioned on voice and clause type were compared. The controlled changes affect only the marked boundary and the word before it. The generated schedule comes from the learned word clock, and no reference waveform or reference interval enters synthesis.
+
+| Arm | Aligned gap change error | Waveform quiet-gap change error | Error in log word-length ratio | Whisper errors / 176 | wav2vec2 errors / 176 |
+|---|---:|---:|---:|---:|---:|
+| Unmodified | 115.8 ms | 176.6 ms | 0.436 | 54 | 125 |
+| Fixed | 90.0 ms | 89.8 ms | 0.296 | 48 | 114 |
+| Calibrated per voice | 45.5 ms | 28.9 ms | 0.079 | 53 | 108 |
+| Voice and clause type | 45.5 ms | 28.9 ms | 0.108 | 55 | 110 |
+| Stock voice, no comma | — | — | — | 1 | 5 |
+| Stock voice, with comma | — | — | — | 0 | 7 |
+
+Timing errors are medians of absolute errors in the within-pair change. The native waveform had more quiet at the comma in all 16 pairs. Energy alignment retained an explicit gap increase in 10 pairs, since that aligner only retains qualifying quiet runs of at least 52 ms. The separate waveform audit measures contiguous quiet around the junction with an 8 ms RMS window at an RMS threshold of 0.004. The word-length result compares prescribed spans to aligned native spans. The calibrated voice averages performed as well as the context model on both gap measures and better on length. The recognizers chose different winners, and the native references remained much clearer.
+
+Run `python3.11 -m resonance_lab.rhythm PLAN`, `python -m resonance_lab.rhythm PLAN --render RENDER`, and `python3.11 -m resonance_lab.speech_feedback_scores RENDER/recognition`.
+
+[Timing scores](rhythm-render-1/scores.json)
+
+## DSP verification with controlled distortions
+
+Speech verification now has a separate acoustic audit. It uses standard STOI on time-synchronized modifications of the same reference signal. Two local probes measure relative 3.4–5.1 kHz energy and a peak in the multiband amplitude-envelope spectrum at the historical 42.1 ms recurrence period. The envelope probe uses five acoustic bands between 150 and 5,100 Hz, 4 ms power averages and a Welch spectrum up to a one-second window. Its reported score is the power near the target recurrence frequency relative to surrounding bins. The threshold tests are specific to this benchmark. [Taal et al., 2011](https://sps.ewi.tudelft.nl/pubs/Taal2011_1.pdf) · [Kates et al., 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10257526/)
+
+Two thresholds were set using twelve unmodified stock readings. The other twelve stock readings and 24 deduplicated human recordings were held out. All perturbations preserved sample count. The strong bandwidth control kept 300–3,100 Hz. The flutter control applied sinusoidal amplitude modulation at 23.75 Hz and depth 0.45. Negative controls used the original waveform and a gain change with polarity inversion.
+
+| Controlled distortion | Stock bandwidth flags / 12 | Human bandwidth flags / 24 | Stock flutter flags / 12 | Human flutter flags / 24 | Median STOI stock / human |
+|---|---:|---:|---:|---:|---:|
+| Clean | 4 | 0 | 1 | 0 | 1.000 / 1.000 |
+| Gain and polarity | 4 | 0 | 1 | 0 | 1.000 / 1.000 |
+| Narrow band | 12 | 24 | 1 | 0 | 0.876 / 0.879 |
+| Flutter | 4 | 0 | 12 | 24 | 0.915 / 0.929 |
+| Both | 12 | 24 | 12 | 24 | 0.820 / 0.815 |
+
+The bandwidth threshold has a 4/12 clean false-alarm count in the stock test. The flutter probe detects strong whole-speech modulation at the selected frequency. In actual archived speech, it flagged four of twelve source-specific renders with the original oscillator grid and one of twelve after jitter. The excitation-only autocorrelation probe remains more direct when the renderer exposes its noise track. The human files come from the existing paired-data evaluation archive and primarily represent one reader.
+
+For “We will stop near the map near the gate,” the jittered render measured −32.9 dB in the upper band. The generated upper-band extension reached −27.9 dB and the stock reference measured −28.7 dB. That matches the overall energy band while leaving room for the wrong sound to occupy that band. The earlier independent recognizer still misidentified “map.” The report omits STOI between separately synthesized utterances and clean speech because the underlying signals differ. STOI is an intelligibility estimate, and naturalness remains a listening outcome.
+
+The next controlled consonant audit should score release and voicing events separately. Stop onset timing should be measured relative to the release and the start of periodic voicing on labeled word-initial stops. Word-final targets such as the consonants in “map” and “gate” need a separate check for released versus unreleased variants and for short-window spectral shape. Positive controls should flatten or shift a release at constant total energy, with legitimate unreleased stops retained as negative controls. Use the existing phonetic and orthographic recognizers as independent gates and preserve listener judgments when they disagree. [Lisker and Abramson, 1964](https://www.haskinslaboratories.org/vot) · [Stevens and Blumstein, 1978](https://pubmed.ncbi.nlm.nih.gov/512211/)
+
+ViSQOL v3 is a candidate codec-quality comparison for aligned reference material. Its authors describe limitations when applying full-reference metrics to generative speech. No ViSQOL results are included here. The project is Apache-2.0 licensed. The implemented STOI dependency is the MIT-licensed `pystoi==0.4.1`, installed without copying implementation files into this repository. [ViSQOL v3 paper](https://arxiv.org/abs/2004.09584) · [ViSQOL license](https://github.com/google/visqol/blob/master/LICENSE) · [pystoi license](https://github.com/mpariente/pystoi/blob/master/LICENSE)
+
+Run `python -m pip install pystoi==0.4.1` and `python -m resonance_lab.dsp_verifier OUT` from the project root with the preceding local archives. The new scores are diagnostic, and the experiment did not modify the renderer, the speech training reward, or pass thresholds.
+
+[DSP summary](dsp-verification-2/scores.json) · [Case-level measurements](dsp-verification-2/measurements.json) · [Map and gate case](dsp-verification-2/map-gate.json)
+
+## Short-time verification of stop-release interventions
+
+An independent DSP probe scanned the scheduled target region, using four bands from 850 to 5,200 Hz. It measured the fraction of energy in the strongest six-millisecond window, the contrast with the preceding twelve milliseconds, and the four-band energy distribution at the peak. The probe sees the waveform and the search region. It gets the programmed burst center only for calculating placement error after detection. The short windows follow established phonetic work on stop consonants and retain the limitations of a program-defined search region. [Stevens and Blumstein, 1978](https://pubmed.ncbi.nlm.nih.gov/512211/) · [Haskins Laboratories on voice onset time](https://www.haskinslaboratories.org/vot)
+
+The 80 held phrases each have intended and planted pronunciation variants. All 160 timed and spread intervention pairs match within 1 dB of total isolated edit energy after subtracting the frozen base waveform.
+
+| Comparison | Cases where timed had greater peak concentration / 160 | Median increase in energy fraction | Median error in programmed peak position |
+|---|---:|---:|---:|
+| Isolated timed edit vs isolated spread edit | 160 | 0.439 | 0.78 ms |
+| Full wave with timed edit vs full wave with spread edit | 124 | 0.055 | 1.69 ms |
+| Full wave with timed edit vs no addition | 91 | 0.007 | 1.69 ms |
+
+Greater local concentration can verify that an intended signal intervention occurred. It did not establish better pronunciation. On the 80 intended variants, the phonetic judge got 39 timed cases and 40 spread cases correct. The independent grapheme judge got 49 correct in each arm. Both target regions in the “map” and “gate” sentence have descriptive measurements. Their peak locations do not have manual release labels, and a final stop can be intelligible without an audible release. This test does not estimate voice onset time or validate a general release-presence threshold for native speech.
+
+Run `python -m resonance_lab.release_verifier OUT` with the archived stop-release renders and recognizer grades. The publication also supplies a deterministic synthetic replay that verifies equal-energy burst concentration and checks a known time shift without a recording.
+
+[Release scores](release-verifier-2/scores.json) · [Per-intervention measurements](release-verifier-2/measurements.json)

@@ -60,6 +60,14 @@ A paired data experiment compared human and stock speech with matching transcrip
 
 [Phase and noise comparison](artifacts/resonance/continuous-matched-1/scores.json) · [Learned join controls](artifacts/resonance/learned-join-matched-1/join-component-audit.json) · [Matched human supervision](artifacts/resonance/human-data-effect-1/human-acoustic-scores.json)
 
+## Acoustic verification and punctuation
+
+The acoustic audit adds STOI on synchronized controls and separate bandwidth, flutter and stop-release probes. The 42 ms probe detected all 36 planted flutter cases, with one flag among 36 clean controls. On 160 archived render pairs, short-window concentration distinguished a timed burst from an energy-matched spread in 124 cases. The phoneme and grapheme judges showed no intelligibility gain from the timed bursts. Echo-question and comma tests retain the simpler calibration controls, which matched or beat the more complex learned variants on the respective acoustic targets.
+
+[DSP scores](artifacts/resonance/dsp-verification-2/scores.json) · [Stop-release verification](artifacts/resonance/release-verifier-2/scores.json) · [Pitch audit](artifacts/resonance/prosody-audit-2/scores.json) · [Comma audit](artifacts/resonance/rhythm-render-1/scores.json)
+
+The recording-free release verifier replay is available with `python -m resonance_lab.release_verifier_replay`. Speech data and fitted speech weights are required to rerun the corpus experiments locally.
+
 ## Replay and rerun
 
 Run from this package directory on Apple Silicon. The verified environment used Python 3.15.2 with MLX 0.32.4. The synthetic replay uses the included learned oscillator, resonance weights and sparse observer. No speech recordings or TTS service are needed.

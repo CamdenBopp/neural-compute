@@ -1,0 +1,6 @@
+{
+  "train": "phase-track-verifier-7zmqr19f",
+  "test": "nonlinear-phase-rw89wtfz",
+  "primary": "Ridge using both scores versus fixed guarded phase in each of linear, curved and interrupted held-out scenes. Freeze before training. Four edits per scene; predict change in 10 Hz matches, keep incumbent when every prediction <=0.",
+  "controls": "Phase-only using the five phase statistics, within-scene shuffled edit rewards (one seed). Standardize on training only; ridge penalty 0.01 times number of training edits. Uses true synthetic training labels."
+}

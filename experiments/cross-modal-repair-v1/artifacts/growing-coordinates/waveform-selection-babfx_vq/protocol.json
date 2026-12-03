@@ -1,0 +1,20 @@
+{
+  "seed": 395172,
+  "scenes": 48,
+  "gaps": [
+    40,
+    140
+  ],
+  "fit": 192,
+  "selection": 96,
+  "arms": [
+    "magnitude",
+    "one excerpt",
+    "three excerpts shared phase",
+    "three excerpts local phase"
+  ],
+  "primary": "total 10 Hz matches at 40 Hz separation, three excerpts local phase vs magnitude",
+  "method": "same original and 24 one-sided split candidates for all arms. For waveform selection fit eight linear quadrature coefficients using two of every three samples and score on remaining third. Local phase fits coefficients separately per excerpt.",
+  "controls": "96 PCM samples per waveform arm; indices centered in one 96-sample excerpt or three 32-sample excerpts at 15%,50%,85% of the recording; float PCM and quantized STFT magnitudes have different information content",
+  "sampling_variant": "paired sparse control, same seed and candidates. Draw the same number of samples without replacement from windows eight times as wide, then sort by time. Fixed sampling seed 55874."
+}

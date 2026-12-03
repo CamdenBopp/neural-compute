@@ -1,0 +1,5 @@
+{
+  "primary": "Joint 10 Hz total over three equally weighted foreground families on newly generated seeds: adaptive threshold vs both fixed thresholds. Report every family. Known-family comparator isolates classification error.",
+  "learning": "For each evaluation cohort train one balanced ridge curvature classifier on the opposite source cohort from replay seeds 49301/49302. Mean and standard deviation of ten strip-derived features over four components. Fixed 0.05 ridge penalty, predicted probability boundary 0.5. Relax only predicted-curved bends with positive waveform gain.",
+  "check": "Evaluate archived seeds 84207/84208 and prospective seeds 58631/58632 without changing weights or policy. Synthetic labels in training only, except evaluation oracle. Same previously used real backgrounds."
+}

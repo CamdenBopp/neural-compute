@@ -1,0 +1,5 @@
+{
+  "primary": "Train on linear plus curved and interrupted scenes from 18 sources; test pooled model on 27 disjoint sources. 10 Hz curved matches versus frozen straight-trained sequential router. Also check opposite direction of split.",
+  "controls": "One candidate check per scene. Compare against architecture-only sequential ranking trained on the same outcome labels and features, and shuffled within-scene joint labels. Fit ridge 0.03*N within scene centered features and targets. Do not supply foreground family to decision.",
+  "scope": "Offline enumeration supplies potential training outcomes. Inference uses only strip features. Both evaluated cohorts previously studied."
+}

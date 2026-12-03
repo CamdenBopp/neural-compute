@@ -1,0 +1,266 @@
+{
+  "parallel": {
+    "totals": {
+      "image_parallel": [
+        169,
+        217
+      ],
+      "image_balanced": [
+        162,
+        212
+      ],
+      "image_center": [
+        144,
+        187
+      ],
+      "audio_parallel": [
+        170,
+        218
+      ],
+      "audio_balanced": [
+        165,
+        215
+      ],
+      "audio_center": [
+        160,
+        208
+      ],
+      "magnitude": [
+        162,
+        206
+      ],
+      "weakest_support": [
+        158,
+        202
+      ]
+    },
+    "central": {
+      "image_parallel": 63,
+      "image_balanced": 57,
+      "image_center": 46,
+      "audio_parallel": 63,
+      "audio_balanced": 58,
+      "audio_center": 54,
+      "magnitude": 53,
+      "weakest_support": 59
+    },
+    "ceiling": 180,
+    "contrasts": {
+      "image": {
+        "gain": -7,
+        "win_tie_loss": [
+          0,
+          28,
+          2
+        ],
+        "mean_per_eight": -0.23333333333333334,
+        "interval": [
+          -0.6,
+          0.0
+        ]
+      },
+      "audio": {
+        "gain": -5,
+        "win_tie_loss": [
+          1,
+          26,
+          3
+        ],
+        "mean_per_eight": -0.16666666666666666,
+        "interval": [
+          -0.43333333333333335,
+          0.03333333333333333
+        ]
+      },
+      "image_minus_audio": {
+        "gain": -2,
+        "win_tie_loss": [
+          1,
+          27,
+          2
+        ],
+        "mean_per_eight": -0.06666666666666667,
+        "interval": [
+          -0.23333333333333334,
+          0.06666666666666667
+        ]
+      }
+    }
+  },
+  "offcenter": {
+    "totals": {
+      "image_parallel": [
+        179,
+        226
+      ],
+      "image_balanced": [
+        182,
+        221
+      ],
+      "image_center": [
+        176,
+        208
+      ],
+      "audio_parallel": [
+        180,
+        222
+      ],
+      "audio_balanced": [
+        183,
+        225
+      ],
+      "audio_center": [
+        180,
+        217
+      ],
+      "magnitude": [
+        177,
+        218
+      ],
+      "weakest_support": [
+        170,
+        209
+      ]
+    },
+    "central": {
+      "image_parallel": 71,
+      "image_balanced": 75,
+      "image_center": 75,
+      "audio_parallel": 73,
+      "audio_balanced": 75,
+      "audio_center": 73,
+      "magnitude": 71,
+      "weakest_support": 69
+    },
+    "ceiling": 190,
+    "contrasts": {
+      "image": {
+        "gain": 3,
+        "win_tie_loss": [
+          4,
+          24,
+          2
+        ],
+        "mean_per_eight": 0.1,
+        "interval": [
+          -0.06666666666666667,
+          0.3
+        ]
+      },
+      "audio": {
+        "gain": 3,
+        "win_tie_loss": [
+          3,
+          27,
+          0
+        ],
+        "mean_per_eight": 0.1,
+        "interval": [
+          0.0,
+          0.2
+        ]
+      },
+      "image_minus_audio": {
+        "gain": 0,
+        "win_tie_loss": [
+          3,
+          24,
+          3
+        ],
+        "mean_per_eight": 0.0,
+        "interval": [
+          -0.16666666666666666,
+          0.16666666666666666
+        ]
+      }
+    }
+  },
+  "near": {
+    "totals": {
+      "image_parallel": [
+        180,
+        220
+      ],
+      "image_balanced": [
+        179,
+        217
+      ],
+      "image_center": [
+        160,
+        198
+      ],
+      "audio_parallel": [
+        181,
+        221
+      ],
+      "audio_balanced": [
+        180,
+        219
+      ],
+      "audio_center": [
+        172,
+        210
+      ],
+      "magnitude": [
+        171,
+        214
+      ],
+      "weakest_support": [
+        161,
+        199
+      ]
+    },
+    "central": {
+      "image_parallel": 76,
+      "image_balanced": 75,
+      "image_center": 62,
+      "audio_parallel": 76,
+      "audio_balanced": 74,
+      "audio_center": 67,
+      "magnitude": 63,
+      "weakest_support": 64
+    },
+    "ceiling": 193,
+    "contrasts": {
+      "image": {
+        "gain": -1,
+        "win_tie_loss": [
+          1,
+          27,
+          2
+        ],
+        "mean_per_eight": -0.03333333333333333,
+        "interval": [
+          -0.16666666666666666,
+          0.06666666666666667
+        ]
+      },
+      "audio": {
+        "gain": -1,
+        "win_tie_loss": [
+          2,
+          25,
+          3
+        ],
+        "mean_per_eight": -0.03333333333333333,
+        "interval": [
+          -0.16666666666666666,
+          0.1
+        ]
+      },
+      "image_minus_audio": {
+        "gain": 0,
+        "win_tie_loss": [
+          3,
+          25,
+          2
+        ],
+        "mean_per_eight": 0.0,
+        "interval": [
+          -0.2,
+          0.16666666666666666
+        ]
+      }
+    }
+  }
+}

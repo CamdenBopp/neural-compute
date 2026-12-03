@@ -1,0 +1,12 @@
+{
+  "cohorts": {
+    "third": [
+      "local-nominations-w5x3xim5",
+      "phase-third-cohort-mg2awel1",
+      "nomination-holdout-eeq6qh14"
+    ]
+  },
+  "primary": "10 Hz selected matches for complex vs magnitude-only FFT error, component-diverse shortlist. Same four blocks, same fitted coefficients and best-candidate acceptance guard. Report both cohorts separately.",
+  "method": "Four nonoverlapping excerpts of 256 samples near 12.5,37.5,62.5,87.5 percent of the mixture. In each, fit linear sine and cosine coefficients on first half and predict the second half. Retain incumbent unless paired mean block gain exceeds one block standard error. Threshold is a heuristic.",
+  "secondary": "Ungated decisions and global-error shortlist; published spectrogram guard uses a different observation budget. Neither arm receives clean foreground audio."
+}

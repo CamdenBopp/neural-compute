@@ -12,9 +12,13 @@ Neural Compute investigates whether a model can acquire a computational routine 
 
 [Listen to a verified model-generated signal](examples/verified-signal/audio.wav) · [Download the MLX adapters](https://huggingface.co/cebopp1/neural-compute) · [Matched results](artifacts/executable/audio-visual-library/width-curriculum-1/paired-audio/RESULTS.md) · [Literature review](docs/LITERATURE.md)
 
+## Cross-modal repair experiments
+
+A bend learned from 128 grayscale drawings recovered 245 of 432 curved audio tracks, matching the exact mathematical bend. Follow-up experiments tested which track to edit, when to leave it alone and how to verify the result from the waveform. [Release, results and replay instructions](experiments/cross-modal-repair-v1/README.md)
+
 ## Learning to choose repairs
 
-The latest release includes 23 studies on visual transfer, repair selection and learning from withheld audio measurements. A selector trained on within-recording error ranks recovered 121 of 144 crossing tracks, matching the true-label training arm on the 18-source cohort. [Results, limitations and replay](experiments/repair-selection-v1/README.md)
+The repair-selection-v1 release includes 23 studies on visual transfer, repair selection and learning from withheld audio measurements. A selector trained on within-recording error ranks recovered 121 of 144 crossing tracks, matching the true-label training arm on the 18-source cohort. [Results, limitations and replay](experiments/repair-selection-v1/README.md)
 
 ## Acoustic track experiment
 

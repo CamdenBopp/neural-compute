@@ -1,0 +1,5 @@
+{
+  "primary": "On fresh 30-source cohort preserve more clean tracks than original while retaining >=90% of its correct damaged repairs. Compare learned gate with score margin calibrated to the same validation target.",
+  "development": "18-source archived cohort, seeded partition of 9 fit and 9 calibration sources. Gate predicts utility +1 for correct proposed edit, -1 for editing a clean track, 0 otherwise. Fit on nonzero proposals only, 6 standardized features, ridge 0.03*N. Thresholds chosen only on calibration sources.",
+  "tests": "First check archived 27-source cohort, primary fresh 30-source environmental cohort with new scene seeds. All sources disjoint; keep original signed action or abstain. Gates use labeled audio outcomes in development. Template baseline does not use these labels."
+}

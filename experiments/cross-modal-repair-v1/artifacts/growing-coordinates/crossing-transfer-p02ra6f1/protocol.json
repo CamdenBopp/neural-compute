@@ -1,0 +1,10 @@
+{
+  "seed": 491376,
+  "weights": "visual-selector-384i52b9",
+  "backgrounds": "floor-holdout-hghul_du",
+  "scenes": 60,
+  "primary": "10 Hz matches image60 vs magnitude on crossing scenes",
+  "control": "corresponding parallel scenes. Mean separation over continuous normalized time is 40 Hz for both. Identical random draws for two outer sweeps, pair center path, amplitudes, phases, probe indices and field crop.",
+  "budgets": "same frozen adaptive fitter, 192 fitting and 96 validation values, 25 repairs per scene and 0 dB RMS SNR",
+  "scope": "two fresh synthetic scenes per previously used evaluation background; four known linear tracks; pair crosses halfway through recording"
+}

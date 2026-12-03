@@ -1,0 +1,95 @@
+{
+  "archive": "gate-on-fits-9h5r02_2",
+  "totals": {
+    "shifted": {
+      "visual": [
+        353,
+        479
+      ],
+      "template": [
+        359,
+        479
+      ],
+      "oracle": [
+        384,
+        479
+      ],
+      "trained": [
+        377,
+        480
+      ],
+      "shuffled": [
+        352,
+        479
+      ],
+      "uniform": [
+        359.0,
+        479.5
+      ],
+      "untouched": [
+        351,
+        479
+      ]
+    },
+    "third": {
+      "visual": [
+        284,
+        364
+      ],
+      "template": [
+        287,
+        364
+      ],
+      "oracle": [
+        298,
+        364
+      ],
+      "trained": [
+        291,
+        364
+      ],
+      "shuffled": [
+        279,
+        364
+      ],
+      "uniform": [
+        282.25,
+        363.75
+      ],
+      "untouched": [
+        277,
+        364
+      ]
+    },
+    "environmental": {
+      "visual": [
+        457,
+        596
+      ],
+      "template": [
+        463,
+        596
+      ],
+      "oracle": [
+        479,
+        594
+      ],
+      "trained": [
+        465,
+        596
+      ],
+      "shuffled": [
+        454,
+        594
+      ],
+      "uniform": [
+        459.0,
+        594.75
+      ],
+      "untouched": [
+        453,
+        594
+      ]
+    }
+  }
+}

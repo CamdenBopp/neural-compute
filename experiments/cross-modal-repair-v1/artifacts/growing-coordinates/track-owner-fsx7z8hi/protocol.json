@@ -1,0 +1,7 @@
+{
+  "seed": 927146,
+  "followup": "Best single first-pass edit determines owner as an additional heuristic, after original run track-owner-nkphr2bz.",
+  "primary": "On damaged scenes, fixed true-owner vs first-pass global top four, 10 Hz stable-ID recovery, paired across recording sources.",
+  "secondary": "Visually trained ridge and shuffled-label ridge, random owner, clean-control regressions. Four second-pass edits plus incumbent; global ranks all edits on first pass. Oracle knows owner alone. Clean oracle has independent sham owner.",
+  "setup": "Same previously used 27 background clips; new mixture seed. For each layout inject one rigid displacement into one of four exact, randomly reordered trajectories. Correct shift in vocabulary. Fit nuisance amplitudes once at incumbent on independent 192 bins. Nominate on 96 bins and select solely on last 96. Adjacent bins may share waveform samples."
+}

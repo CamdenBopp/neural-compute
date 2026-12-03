@@ -1,0 +1,14 @@
+{
+  "cohorts": {
+    "environmental": "nomination-holdout-eeq6qh14",
+    "shifted": "repair-category-shift-e3un_esn"
+  },
+  "seeds": [
+    852301,
+    852302
+  ],
+  "weights_sha256": "0ef174705422de929b278977a1ec85c8dd0bef2ced4c7b3541d6f862815daeac",
+  "primary": "Trained vs exact uniform owner at 10 Hz in each curved and interrupted cohort; paired linear control. Compare template, visual margin, shuffled training labels and best possible owner. 25 Hz secondary.",
+  "design": "Same 4 underlying tracks, noise clip, 0 dB RMS ratio, sampling coordinates and frozen checkpoint rotation across conditions. Curvature +/-32 Hz at midpoint or one separate 170 ms pause per track. Score on active times. Raw pre-verification features choose one owner; unchanged visual action rule and phase guard.",
+  "diagnostic": "Retain midpoint windows for translations, compare fixed, max-RMS and min-RMS displacement windows for bends at identical sample budgets."
+}

@@ -1,0 +1,258 @@
+{
+  "image": {
+    "parallel": {
+      "totals": {
+        "full": [
+          93.4,
+          131.4
+        ],
+        "first": [
+          93.2,
+          131.4
+        ],
+        "two_errors": [
+          97.4,
+          127.4
+        ],
+        "proxy": [
+          96.2,
+          126.8
+        ],
+        "magnitude": [
+          99.0,
+          129.6
+        ],
+        "visual": [
+          87.4,
+          129.2
+        ]
+      },
+      "ceiling": 101.8,
+      "differences": [
+        -5.0,
+        -8.0,
+        -5.0,
+        -4.0,
+        -6.0
+      ],
+      "mean_scenes_improved": 1.8,
+      "mean_scenes_harmed": 5.4,
+      "interval_per_eight": [
+        -0.7,
+        0.044444444444444446
+      ]
+    },
+    "offcenter": {
+      "totals": {
+        "full": [
+          119.4,
+          137.0
+        ],
+        "first": [
+          119.6,
+          137.2
+        ],
+        "two_errors": [
+          118.0,
+          132.6
+        ],
+        "proxy": [
+          119.8,
+          135.8
+        ],
+        "magnitude": [
+          119.8,
+          134.2
+        ],
+        "visual": [
+          119.0,
+          136.6
+        ]
+      },
+      "ceiling": 124.6,
+      "differences": [
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "mean_scenes_improved": 3.0,
+      "mean_scenes_harmed": 3.6,
+      "interval_per_eight": [
+        -0.3333333333333333,
+        0.2777777777777778
+      ]
+    },
+    "near": {
+      "totals": {
+        "full": [
+          109.2,
+          133.2
+        ],
+        "first": [
+          108.8,
+          133.2
+        ],
+        "two_errors": [
+          107.2,
+          129.8
+        ],
+        "proxy": [
+          109.6,
+          133.8
+        ],
+        "magnitude": [
+          107.6,
+          132.6
+        ],
+        "visual": [
+          102.8,
+          129.8
+        ]
+      },
+      "ceiling": 111.0,
+      "differences": [
+        3.0,
+        1.0,
+        2.0,
+        -1.0,
+        3.0
+      ],
+      "mean_scenes_improved": 3.2,
+      "mean_scenes_harmed": 1.6,
+      "interval_per_eight": [
+        -0.15555555555555556,
+        0.3888888888888889
+      ]
+    }
+  },
+  "error": {
+    "parallel": {
+      "totals": {
+        "full": [
+          92.0,
+          124.0
+        ],
+        "first": [
+          93.0,
+          124.0
+        ],
+        "two_errors": [
+          96.0,
+          124.0
+        ],
+        "proxy": [
+          94.0,
+          124.0
+        ],
+        "magnitude": [
+          95.0,
+          125.0
+        ],
+        "visual": [
+          97.0,
+          125.6
+        ]
+      },
+      "ceiling": 101.0,
+      "differences": [
+        -3.0,
+        -3.0,
+        -3.0,
+        -3.0,
+        -3.0
+      ],
+      "mean_scenes_improved": 1.0,
+      "mean_scenes_harmed": 3.0,
+      "interval_per_eight": [
+        -0.4444444444444444,
+        0.05555555555555555
+      ]
+    },
+    "offcenter": {
+      "totals": {
+        "full": [
+          118.0,
+          133.0
+        ],
+        "first": [
+          117.0,
+          134.0
+        ],
+        "two_errors": [
+          119.0,
+          132.0
+        ],
+        "proxy": [
+          118.0,
+          134.0
+        ],
+        "magnitude": [
+          119.0,
+          132.0
+        ],
+        "visual": [
+          117.8,
+          134.0
+        ]
+      },
+      "ceiling": 120.0,
+      "differences": [
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0,
+        -1.0
+      ],
+      "mean_scenes_improved": 1.0,
+      "mean_scenes_harmed": 2.0,
+      "interval_per_eight": [
+        -0.2222222222222222,
+        0.1111111111111111
+      ]
+    },
+    "near": {
+      "totals": {
+        "full": [
+          107.0,
+          129.0
+        ],
+        "first": [
+          107.0,
+          129.0
+        ],
+        "two_errors": [
+          109.0,
+          131.0
+        ],
+        "proxy": [
+          108.0,
+          130.0
+        ],
+        "magnitude": [
+          109.0,
+          131.0
+        ],
+        "visual": [
+          106.2,
+          130.2
+        ]
+      },
+      "ceiling": 109.0,
+      "differences": [
+        -2.0,
+        -2.0,
+        -2.0,
+        -2.0,
+        -2.0
+      ],
+      "mean_scenes_improved": 0.0,
+      "mean_scenes_harmed": 2.0,
+      "interval_per_eight": [
+        -0.2777777777777778,
+        0.0
+      ]
+    }
+  }
+}

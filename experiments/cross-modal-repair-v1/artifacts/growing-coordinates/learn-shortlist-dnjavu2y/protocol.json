@@ -1,0 +1,8 @@
+{
+  "train": "nominate-repairs-xy84cy61",
+  "test": "nomination-holdout-eeq6qh14",
+  "primary": "learned final choice vs pooled magnitude MSE on identical balanced-image shortlists, off-center crossing, 10 Hz matches",
+  "training": "separate centered ridge for each fixed seed and nomination family using 180 training scenes each; supplied matched counts, ridge coefficient 0.1, no tuning",
+  "comparisons": "full: archived 19 features plus first and second magnitude MSE; first pass only: first 20 features; error pair only: two MSEs; proxy: first 20 features predict negative withheld MSE on training; pure image rank; identical design on error-only shortlists",
+  "scope": "archival source-disjoint evaluation; test cohort previously studied; no new acquisition"
+}

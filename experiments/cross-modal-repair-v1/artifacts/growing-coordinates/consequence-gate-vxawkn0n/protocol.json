@@ -1,0 +1,6 @@
+{
+  "train": "30 environmental sources",
+  "primary": "Train on single-edit changes in actual 10 Hz matches. Same six features, ridge 0.03*N, accept positive predicted gain. Test vs untouched on 27 shifted sources. Third 18-source cohort checks replication.",
+  "secondary": "Add phase features from 1024 waveform samples; compare to a fixed positive one-standard-error phase rule with exactly the same samples. Shuffled-target control for combined features. Final scores rematch four tracks jointly. No cutoff tuning.",
+  "limitations": "Archived real backgrounds and synthetic linear sweeps. Third sources were used in previous artificial-defect gate development. No third source fits train this gate."
+}

@@ -1,0 +1,6 @@
+{
+  "primary": "Five-way visual classifier accuracy vs shuffled visual labels and fixed closest-template rule in paired linear and curved acoustic scenes. Secondary: final 10 Hz trajectory matches and clean regressions.",
+  "construction": "Known target track supplied; each scene crossed with five signed corrections (including keep) in two geometries. True track minus the requested correction is the incumbent. All five actions share the same sparse local samples. Correct inverse guaranteed. No refinement or second verifier.",
+  "signals": "18 existing 0 dB field backgrounds, two fresh mixture seeds, three layouts, 32 time columns x 29 spectral samples. Quantized bilinear spectrogram readout. Macro-average equally across states; this availability and prevalence are designed.",
+  "training": "2000 procedural grayscale strip examples; 5-way ridge classifier on displacement centroids and their squares. No audio training. Native template baseline minimizes squared difference between observed centroids and template. RMS size of shift 16 Hz; bend about 14 Hz."
+}

@@ -1,0 +1,60 @@
+{
+  "environmental": {
+    "fixed": {
+      "bends": 39,
+      "accepted": 8,
+      "beneficial": 1,
+      "harmful": 0,
+      "gain": 1,
+      "always_gain": 11,
+      "randomized_expected_gain": 1.5
+    },
+    "high": {
+      "bends": 39,
+      "accepted": 18,
+      "beneficial": 3,
+      "harmful": 0,
+      "gain": 3,
+      "always_gain": 11,
+      "randomized_expected_gain": 4.428571428571429
+    },
+    "low": {
+      "bends": 39,
+      "accepted": 12,
+      "beneficial": 7,
+      "harmful": 0,
+      "gain": 7,
+      "always_gain": 11,
+      "randomized_expected_gain": 4.357142857142857
+    }
+  },
+  "shifted": {
+    "fixed": {
+      "bends": 62,
+      "accepted": 20,
+      "beneficial": 1,
+      "harmful": 0,
+      "gain": 1,
+      "always_gain": 7,
+      "randomized_expected_gain": 2.058823529411765
+    },
+    "high": {
+      "bends": 62,
+      "accepted": 28,
+      "beneficial": 2,
+      "harmful": 0,
+      "gain": 2,
+      "always_gain": 7,
+      "randomized_expected_gain": 2.607843137254902
+    },
+    "low": {
+      "bends": 62,
+      "accepted": 23,
+      "beneficial": 7,
+      "harmful": 0,
+      "gain": 7,
+      "always_gain": 7,
+      "randomized_expected_gain": 2.333333333333333
+    }
+  }
+}

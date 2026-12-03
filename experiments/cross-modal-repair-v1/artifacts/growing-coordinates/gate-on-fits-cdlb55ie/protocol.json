@@ -1,0 +1,16 @@
+{
+  "cohorts": {
+    "shifted": [
+      "fitted-track-verifier-oipsjwwv",
+      "repair-category-shift-e3un_esn"
+    ],
+    "environmental": [
+      "component-replication-5lkpreos",
+      "floor-holdout-hghul_du"
+    ]
+  },
+  "primary": "Frozen learned gate vs unguarded visual and untouched fits, joint one-to-one 10 Hz matches; secondary 25 Hz, clean components with proposed edits and edits vetoed.",
+  "definition": "Incumbent component counted clean if assigned within 10 Hz under maximum-cardinality matching, with minimum total error as tie-break. Final evaluation rematches all four components. Every component is assessed separately and all accepted edits applied simultaneously.",
+  "limitations": "Existing cached fits on known four-linear-sweep foregrounds in real backgrounds. No injected damage. No phase verifier or retuning. Gate development used distinct sources.",
+  "followup": "Using truth for diagnosis only, compute best subset of proposed visual edits and best joint choice over all 625 combinations. Compare individual proposed edit to incumbent holding other three paths fixed."
+}

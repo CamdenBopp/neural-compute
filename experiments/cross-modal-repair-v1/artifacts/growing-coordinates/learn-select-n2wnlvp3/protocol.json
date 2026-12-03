@@ -1,0 +1,18 @@
+{
+  "train_seed": 182654,
+  "test_seed": 632197,
+  "train_gaps": [
+    40
+  ],
+  "test_gaps": [
+    40,
+    80
+  ],
+  "train_scenes": 60,
+  "test_scenes_per_gap": 60,
+  "primary": "selected 10 Hz matches learned full vs existing adaptive magnitude verifier on disjoint test sources at 40 Hz",
+  "shift": "80 Hz spacing, same test scenes otherwise; no adaptation",
+  "features": "5 magnitude residual statistics, 6 pairwise endpoint distances, 4 amplitudes and 4 absolute slopes, sorted within each geometry group",
+  "learning": "within-scene centered ridge regression on true matched counts from synthetic training labels, penalty 0.1; no tuning",
+  "control": "errors only and geometry only; all selectors see same 25 hypotheses; 0 dB"
+}

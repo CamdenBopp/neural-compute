@@ -1,0 +1,138 @@
+{
+  "environmental": {
+    "linear": {
+      "uniform": {
+        "gain": 7.25,
+        "wins": 10,
+        "ties": 5,
+        "losses": 3,
+        "interval_per_source": [
+          0.18055555555555555,
+          0.625
+        ]
+      },
+      "template": {
+        "gain": 6.0,
+        "wins": 5,
+        "ties": 13,
+        "losses": 0,
+        "interval_per_source": [
+          0.1111111111111111,
+          0.6111111111111112
+        ]
+      }
+    },
+    "curved": {
+      "uniform": {
+        "gain": -0.25,
+        "wins": 1,
+        "ties": 14,
+        "losses": 3,
+        "interval_per_source": [
+          -0.08333333333333333,
+          0.06944444444444445
+        ]
+      },
+      "template": {
+        "gain": 0.0,
+        "wins": 1,
+        "ties": 16,
+        "losses": 1,
+        "interval_per_source": [
+          -0.16666666666666666,
+          0.16666666666666666
+        ]
+      }
+    },
+    "interrupted": {
+      "uniform": {
+        "gain": 6.25,
+        "wins": 9,
+        "ties": 3,
+        "losses": 6,
+        "interval_per_source": [
+          0.08333333333333333,
+          0.625
+        ]
+      },
+      "template": {
+        "gain": 3.0,
+        "wins": 5,
+        "ties": 11,
+        "losses": 2,
+        "interval_per_source": [
+          -0.1111111111111111,
+          0.4444444444444444
+        ]
+      }
+    }
+  },
+  "shifted": {
+    "linear": {
+      "uniform": {
+        "gain": 5.75,
+        "wins": 11,
+        "ties": 11,
+        "losses": 5,
+        "interval_per_source": [
+          -0.009259259259259259,
+          0.4166666666666667
+        ]
+      },
+      "template": {
+        "gain": 3.0,
+        "wins": 7,
+        "ties": 16,
+        "losses": 4,
+        "interval_per_source": [
+          -0.1111111111111111,
+          0.3333333333333333
+        ]
+      }
+    },
+    "curved": {
+      "uniform": {
+        "gain": 2.0,
+        "wins": 4,
+        "ties": 18,
+        "losses": 5,
+        "interval_per_source": [
+          -0.037037037037037035,
+          0.21296296296296297
+        ]
+      },
+      "template": {
+        "gain": 3.0,
+        "wins": 3,
+        "ties": 23,
+        "losses": 1,
+        "interval_per_source": [
+          -0.07407407407407407,
+          0.3333333333333333
+        ]
+      }
+    },
+    "interrupted": {
+      "uniform": {
+        "gain": 4.0,
+        "wins": 9,
+        "ties": 15,
+        "losses": 3,
+        "interval_per_source": [
+          -0.018518518518518517,
+          0.3055555555555556
+        ]
+      },
+      "template": {
+        "gain": 3.0,
+        "wins": 4,
+        "ties": 22,
+        "losses": 1,
+        "interval_per_source": [
+          -0.037037037037037035,
+          0.25925925925925924
+        ]
+      }
+    }
+  }
+}

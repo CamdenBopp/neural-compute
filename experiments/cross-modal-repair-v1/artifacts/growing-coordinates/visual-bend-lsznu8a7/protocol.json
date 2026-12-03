@@ -1,0 +1,10 @@
+{
+  "primary": "Curved foreground: visual vs translate and coordinate-shuffled visual at 10 Hz, exact centered bend as positive control. Linear specificity control. Source-paired.",
+  "supervision": "128 rendered grayscale lines supply column centroids, signed lesson strengths and residuals after line removal. Fit 13 weights on linear interpolation basis. Audio supplies axis mapping, sizes and application; no audio training.",
+  "budget": "One edit per component from four signed sizes (16 screened, 4 plus incumbent verified). Phase guard and 1024 PCM samples shared. Fixed foreground bend +/-32 Hz, two fresh seeds; repeated background recordings.",
+  "seeds": [
+    26087,
+    26088
+  ],
+  "cohort": "nomination-holdout-eeq6qh14"
+}

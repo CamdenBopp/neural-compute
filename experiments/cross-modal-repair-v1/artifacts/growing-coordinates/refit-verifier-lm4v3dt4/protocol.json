@@ -1,0 +1,15 @@
+{
+  "seeds": [
+    71934,
+    71935,
+    71936
+  ],
+  "cohorts": {
+    "environmental": "floor-holdout-hghul_du",
+    "shifted": "repair-category-shift-e3un_esn"
+  },
+  "primary": "Shifted cohort, combined clean and damaged stable-ID matches at 10 Hz, refit vs fixed; report each condition and paired source totals. Environmental cohort checks robustness.",
+  "intervention": "Fit four amplitudes per shortlisted candidate on original 192 fit bins; global top four edits nominated on 96 bins, frozen for all arms. Five final MSE evaluations on another 96 bins.",
+  "guard": "Exploratory: require mean paired squared-error reduction larger than one sample standard deviation divided by sqrt(96). Correlated bins preclude interpreting this as a confidence bound.",
+  "construction": "Same four-offset repair menu with inverse guaranteed, 50% clean paired scenes; new synthesis seeds on previously used recording sources."
+}

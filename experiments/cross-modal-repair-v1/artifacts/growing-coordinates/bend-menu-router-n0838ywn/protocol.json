@@ -1,0 +1,21 @@
+{
+  "splits": {
+    "training": [
+      "floor-holdout-hghul_du",
+      [
+        30081,
+        30082
+      ]
+    ],
+    "evaluation": [
+      "nomination-holdout-eeq6qh14",
+      [
+        73611,
+        73612
+      ]
+    ]
+  },
+  "primary": "10 Hz selected matches: utility-supervised ridge vs training-best fixed menu, on disjoint sources and seeds. Balanced linear and curved scenes. One menu executed per routed prediction; both potential outcomes evaluated offline.",
+  "alternatives": "Ridge for scene family vs within-paired-scene shuffled utility, each trained using the same 13 features and ridge penalty; fixed menus, known-family and best-outcome oracles.",
+  "budget": "Shared features use four extra forward evaluations at 1 Hz perturbations on existing 288 observed bins. Routed policy then screens 16 edits, verifies four plus incumbent. Data are synthetic linear and +/-32 Hz parabolic foregrounds in previously used recordings."
+}

@@ -1,0 +1,63 @@
+{
+  "fresh": "factorial-routing-n9o9rj2d",
+  "columns": [
+    "clean_preserved",
+    "damaged_correct"
+  ],
+  "scores": {
+    "calibration": {
+      "original": [
+        54,
+        326
+      ],
+      "template": [
+        64,
+        318
+      ],
+      "margin": [
+        76,
+        294
+      ],
+      "learned": [
+        73,
+        294
+      ]
+    },
+    "archived": {
+      "original": [
+        137,
+        968
+      ],
+      "template": [
+        205,
+        962
+      ],
+      "margin": [
+        212,
+        823
+      ],
+      "learned": [
+        204,
+        865
+      ]
+    },
+    "fresh": {
+      "original": [
+        195,
+        1145
+      ],
+      "template": [
+        245,
+        1129
+      ],
+      "margin": [
+        257,
+        982
+      ],
+      "learned": [
+        276,
+        1008
+      ]
+    }
+  }
+}

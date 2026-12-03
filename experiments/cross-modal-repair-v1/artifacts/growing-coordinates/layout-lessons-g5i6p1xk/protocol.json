@@ -1,0 +1,9 @@
+{
+  "train_seed": 936189,
+  "test_seed": 297418,
+  "lessons": 60,
+  "primary": "image balanced vs image parallel on offcenter 10 Hz audio matches. Secondary near misses, parallel retention, equivalent audio interventions.",
+  "layouts": "center crossing at 1/2 during training. Test parallel, crossing at 1/4 or 3/4, converging/diverging near miss. Continuous mean absolute separation 40 Hz in all cases.",
+  "controls": "crossing sign and near-miss direction time reversed on alternating audio scenes. Same scene draws per layout. One matched training seed, half crossing in balanced curricula, rotated within each background. No tuning.",
+  "test": "30 field sources disjoint from audio training, previously used as project test backgrounds; fresh sweep seeds"
+}

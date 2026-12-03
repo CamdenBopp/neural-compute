@@ -1,0 +1,6 @@
+{
+  "parent": "fitted-track-verifier-oipsjwwv",
+  "primary": "protected vs global shortlist ceiling at 10 Hz, plus selected matches with identical guarded refit verifier",
+  "rules": "Fixed incumbent amplitudes at nomination. Gaussian local weights use distance to nearer old/new center and width RATE/WINDOW (41.67 Hz). Protected subtracts mean adverse error change weighted around nearest unchanged center. Per-component control uses global ranking within each of four components.",
+  "design": "Archived 162 paired scenes from 27 sources, two mixture seeds. No labels used until evaluation. Incumbent plus four edits per arm. Independent final bin set may share waveform samples with first pass."
+}

@@ -1,0 +1,132 @@
+{
+  "replay": {
+    "linear": {
+      "guard": [
+        692,
+        865
+      ],
+      "mean": [
+        691,
+        865
+      ],
+      "symmetric_guard": [
+        692,
+        865
+      ],
+      "always": [
+        681,
+        865
+      ],
+      "helpful_bends": 0,
+      "rejected_for_score": 0,
+      "rejected_for_threshold": 0
+    },
+    "curved": {
+      "guard": [
+        584,
+        861
+      ],
+      "mean": [
+        585,
+        861
+      ],
+      "symmetric_guard": [
+        583,
+        861
+      ],
+      "always": [
+        587,
+        861
+      ],
+      "helpful_bends": 11,
+      "rejected_for_score": 2,
+      "rejected_for_threshold": 2
+    },
+    "interrupted": {
+      "guard": [
+        563,
+        814
+      ],
+      "mean": [
+        560,
+        815
+      ],
+      "symmetric_guard": [
+        563,
+        814
+      ],
+      "always": [
+        537,
+        815
+      ],
+      "helpful_bends": 1,
+      "rejected_for_score": 0,
+      "rejected_for_threshold": 0
+    }
+  },
+  "fresh": {
+    "linear": {
+      "guard": [
+        691,
+        859
+      ],
+      "mean": [
+        690,
+        859
+      ],
+      "symmetric_guard": [
+        691,
+        859
+      ],
+      "always": [
+        685,
+        859
+      ],
+      "helpful_bends": 0,
+      "rejected_for_score": 0,
+      "rejected_for_threshold": 0
+    },
+    "curved": {
+      "guard": [
+        566,
+        855
+      ],
+      "mean": [
+        575,
+        855
+      ],
+      "symmetric_guard": [
+        567,
+        855
+      ],
+      "always": [
+        576,
+        855
+      ],
+      "helpful_bends": 12,
+      "rejected_for_score": 1,
+      "rejected_for_threshold": 9
+    },
+    "interrupted": {
+      "guard": [
+        527,
+        810
+      ],
+      "mean": [
+        527,
+        811
+      ],
+      "symmetric_guard": [
+        527,
+        810
+      ],
+      "always": [
+        496,
+        811
+      ],
+      "helpful_bends": 0,
+      "rejected_for_score": 0,
+      "rejected_for_threshold": 0
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "model": "facebook/wav2vec2-lv-60-espeak-cv-ft",
+  "revision": "ae45363bf3413b374fecd9dc8bc1df0e24c3b7f4",
+  "all_cases": {
+    "intended": {
+      "cases": 88,
+      "correct": 53,
+      "median_margin": 0.6943397521972656
+    },
+    "planted": {
+      "cases": 88,
+      "correct": 30,
+      "median_margin": -0.9867668151855469
+    },
+    "context-listening": {
+      "cases": 76,
+      "correct": 34,
+      "median_margin": -0.5282497406005859
+    },
+    "context-state-only": {
+      "cases": 76,
+      "correct": 34,
+      "median_margin": -0.4907379150390625
+    }
+  },
+  "repair_matched": {
+    "intended": {
+      "cases": 76,
+      "correct": 51,
+      "median_margin": 1.2029762268066406
+    },
+    "planted": {
+      "cases": 76,
+      "correct": 29,
+      "median_margin": -0.7859210968017578
+    },
+    "context-listening": {
+      "cases": 76,
+      "correct": 34,
+      "median_margin": -0.5282497406005859
+    },
+    "context-state-only": {
+      "cases": 76,
+      "correct": 34,
+      "median_margin": -0.4907379150390625
+    }
+  },
+  "note": "Positive log-likelihood margin favors the intended pronunciation. Two shared prefix pronunciations are allowed identically for each word option. This is an acoustic forced-choice score, not open-transcript phone accuracy."
+}

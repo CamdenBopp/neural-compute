@@ -1,0 +1,119 @@
+{
+  "model": "facebook/wav2vec2-lv-60-espeak-cv-ft",
+  "revision": "ae45363bf3413b374fecd9dc8bc1df0e24c3b7f4",
+  "all_cases": {
+    "native": {
+      "cases": 112,
+      "correct": 109,
+      "median_margin": 6.3409828543663025
+    },
+    "intended": {
+      "cases": 112,
+      "correct": 63,
+      "median_margin": 0.7963733673095703
+    },
+    "planted": {
+      "cases": 112,
+      "correct": 52,
+      "median_margin": -0.6505794525146484
+    },
+    "intended-timed": {
+      "cases": 80,
+      "correct": 39,
+      "median_margin": -0.2144794464111328
+    },
+    "intended-spread": {
+      "cases": 80,
+      "correct": 40,
+      "median_margin": 0.012403488159179688
+    },
+    "planted-timed": {
+      "cases": 80,
+      "correct": 28,
+      "median_margin": -1.5463809967041016
+    },
+    "planted-spread": {
+      "cases": 80,
+      "correct": 33,
+      "median_margin": -1.046701431274414
+    },
+    "intended-closure": {
+      "cases": 80,
+      "correct": 40,
+      "median_margin": -0.07564926147460938
+    },
+    "intended-closure-release": {
+      "cases": 80,
+      "correct": 37,
+      "median_margin": -0.3620738983154297
+    },
+    "planted-closure": {
+      "cases": 80,
+      "correct": 27,
+      "median_margin": -2.2019405364990234
+    },
+    "planted-closure-release": {
+      "cases": 80,
+      "correct": 28,
+      "median_margin": -1.5121803283691406
+    }
+  },
+  "repair_matched": {
+    "native": {
+      "cases": 80,
+      "correct": 77,
+      "median_margin": 5.668190002441406
+    },
+    "intended": {
+      "cases": 80,
+      "correct": 39,
+      "median_margin": -0.37198829650878906
+    },
+    "planted": {
+      "cases": 80,
+      "correct": 28,
+      "median_margin": -1.9167957305908203
+    },
+    "intended-timed": {
+      "cases": 80,
+      "correct": 39,
+      "median_margin": -0.2144794464111328
+    },
+    "intended-spread": {
+      "cases": 80,
+      "correct": 40,
+      "median_margin": 0.012403488159179688
+    },
+    "planted-timed": {
+      "cases": 80,
+      "correct": 28,
+      "median_margin": -1.5463809967041016
+    },
+    "planted-spread": {
+      "cases": 80,
+      "correct": 33,
+      "median_margin": -1.046701431274414
+    },
+    "intended-closure": {
+      "cases": 80,
+      "correct": 40,
+      "median_margin": -0.07564926147460938
+    },
+    "intended-closure-release": {
+      "cases": 80,
+      "correct": 37,
+      "median_margin": -0.3620738983154297
+    },
+    "planted-closure": {
+      "cases": 80,
+      "correct": 27,
+      "median_margin": -2.2019405364990234
+    },
+    "planted-closure-release": {
+      "cases": 80,
+      "correct": 28,
+      "median_margin": -1.5121803283691406
+    }
+  },
+  "note": "Positive log-likelihood margin favors the intended pronunciation. Two shared prefix pronunciations are allowed identically for each word option. This is an acoustic forced-choice score, not open-transcript phone accuracy."
+}

@@ -1,0 +1,37 @@
+{
+  "confidence-only-gate": {
+    "cases": 48,
+    "both_correct": 24,
+    "both_wrong": 12,
+    "only_phonetic": 11,
+    "only_grapheme": 1
+  },
+  "context-listening": {
+    "cases": 48,
+    "both_correct": 23,
+    "both_wrong": 12,
+    "only_phonetic": 10,
+    "only_grapheme": 3
+  },
+  "learned-gate": {
+    "cases": 48,
+    "both_correct": 23,
+    "both_wrong": 12,
+    "only_phonetic": 10,
+    "only_grapheme": 3
+  },
+  "native": {
+    "cases": 48,
+    "both_correct": 43,
+    "both_wrong": 2,
+    "only_phonetic": 3,
+    "only_grapheme": 0
+  },
+  "planted": {
+    "cases": 48,
+    "both_correct": 22,
+    "both_wrong": 12,
+    "only_phonetic": 13,
+    "only_grapheme": 1
+  }
+}

@@ -44,6 +44,14 @@ An isolated consonant feedback loop did not reliably outperform a controller wit
 
 [Consonant correction experiment](artifacts/resonance/phone-feedback-2/independent-phoneme-scores.json) · [Whole-word contrast scores](artifacts/resonance/phone-contrast-scores-1/scores.json) · [Paired repair audit](artifacts/resonance/phone-contrast-scores-1/audit.json)
 
+## Contextual repair, abstention, and stop cues
+
+A contextual feedback controller recovered one of 13 independently detected substitutions and created three new errors. An abstention model trained on separate word pairs did not improve the held-out decisions. Its confidence-only baseline retained phonetic accuracy and slightly improved the separate grapheme judgment.
+
+The stop-release comparison uses energy-matched generated noise. On 80 planted contrasts, concentrated bursts scored 28 and 30 correct with the phonetic and grapheme recognizers. The energy-spread controls scored 33 and 34. Adding a learned closure to the timed burst scored 28 and 31. The matched native references scored 77 and 75.
+
+[Contextual repair](artifacts/resonance/contextual-phone-scores-1/audit.json) · [Repair gate](artifacts/resonance/repair-gate-evaluation-1/held-scores.json) · [Stop-release comparison](artifacts/resonance/stop-release-audit-2/scores.json)
+
 ## Replay and rerun
 
 Run from this package directory on Apple Silicon. The verified environment used Python 3.15.2 with MLX 0.32.4. The synthetic replay uses the included learned oscillator, resonance weights and sparse observer. No speech recordings or TTS service are needed.

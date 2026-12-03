@@ -1,0 +1,22 @@
+{
+  "dev_word_pairs": 11,
+  "dev_candidates": 76,
+  "dev_source": "Disjoint word-pair contrasts graded by frozen phonetic CTC.",
+  "objective": "Predict +1 for recovery, -1 for harm, and 0 for no change on the development contrast. Tune the action threshold on leave-one-word-pair-out predictions only.",
+  "regularizer": 8,
+  "threshold": -0.4593737572982384,
+  "confidence_threshold": 0.00045436620712280273,
+  "crossfit_learned": {
+    "accepted": 43,
+    "net_recoveries": 5,
+    "gains": 6,
+    "harms": 1
+  },
+  "calibrated_confidence_only": {
+    "accepted": 38,
+    "net_recoveries": 6,
+    "gains": 6,
+    "harms": 0
+  },
+  "inference_inputs": "Generated word audio before and after the edit, and the existing observer trace. No audio recording, held labels or external recognition calls enter the gate."
+}

@@ -346,3 +346,57 @@ Many planned substitutions failed to produce a recognizable alternate sound. The
 Run `python3.11 -m resonance_lab.phone_contrast_plan PLAN freeze` and `python3.11 -m resonance_lab.phone_contrast_plan PLAN references` for calibration recordings. Run `python -m resonance_lab.phone_contrast PLAN OUT` with the previous text production and consonant feedback checkpoints available. Score with `python -m resonance_lab.phone_contrast_score PLAN OUT SCORES` and `python -m resonance_lab.phone_contrast_audit SCORES` in the pinned CTC environment described above.
 
 [Contrast scores](phone-contrast-scores-1/scores.json) · [Paired repair audit](phone-contrast-scores-1/audit.json)
+
+## Training the controller with neighboring sounds present
+
+This trial trained a fresh observer and two controllers on synthesized word contexts derived from 240 aligned native donor phoneme segments. The corpus excludes all 14 contrast spellings, the original held-out words, and the two reserved controller voices. Each training perturbation changes one local gesture while leaving its neighbors intact. The observer sees the generated word acoustics around the phone interval. Both controllers share 480 correction examples, the same architecture and update budget, and the same three-step inference budget. The listening controller observes each waveform and gates proposed changes using its own expected-phone score. The state-only arm masks waveform features and takes each proposed step. The text, upper-band waveform controls, time slots and external grader match the preceding complete-phrase experiment.
+
+| Method | Correct out of 48 | Recovered from 13 initially wrong | Newly wrong out of 35 initially correct |
+|---|---:|---:|---:|
+| Planted baseline | 35 | 0 | 0 |
+| Previous isolated-gesture listening controller | 31 | 0 | 4 |
+| Context-trained state-only controller | 30 | 2 | 7 |
+| Context-trained listening controller | 33 | 1 | 3 |
+
+Context-trained listening improved over the previous isolated feedback arm and preserved more correct cases than its matched state-only control. It failed to improve the planted baseline. Its own target score rose in 29 of 48 cases, while the held-back CTC margin rose in 16. The initial local score had Spearman correlation 0.56 with the independent whole-phrase margin. This confirms some diagnostic signal and exposes a gap between an observer's confidence and whether its chosen action helps the utterance. The same overall pattern holds when only native-calibrated pairs are counted. On the 12 cases in reserved controller voices, the planted output scored 9/12, while both repaired arms scored 8/12.
+
+Run `python -m resonance_lab.contextual_phone_repair PLAN OUT --library /path/to/libespeak-ng.dylib`. Use `python -m resonance_lab.phone_contrast_score PLAN OUT SCORES --reuse PREVIOUS_SCORES --old-renders PREVIOUS_RENDERS` to reuse only path-matched immutable calibration and planted grades. Then run `python -m resonance_lab.phone_contrast_audit SCORES` and `python -m resonance_lab.contextual_phone_audit OUT SCORES` in the same independent verifier environment.
+
+[Independent contrast scores](contextual-phone-scores-1/scores.json) · [Paired repairs](contextual-phone-scores-1/audit.json) · [Observer audit](contextual-phone-scores-1/observer-audit.json)
+
+## Learning when to abstain from a proposed pronunciation repair
+
+A disjoint set of 11 development word pairs across four voices yielded 76 repair proposals. The gate learned the expected signed change in correctness from generated audio before and after editing and the local observer trace. Positive labels are recoveries, negative labels are newly wrong words, and all other cases are neutral. The operating threshold was set from predictions made while withholding each development word pair. A simpler gate used only the increase in the local observer score. Neither gate used held-out labels, a recorded target or an external recognition call to choose edits. A separate grapheme CTC checkpoint, trained to recognize spelling, supplies an additional held-out acoustic forced-choice score.
+
+| Policy | Changed proposals accepted on held set | Phonetic CTC correct / 48 | Grapheme CTC correct / 48 | Both correct / 48 |
+|---|---:|---:|---:|---:|
+| Keep planted output | 0 | 35 | 23 | 22 |
+| Context listening, no extra gate | 29 | 33 | 26 | 23 |
+| Learned abstention gate | 29 | 33 | 26 | 23 |
+| Confidence-only gate | 24 | 35 | 25 | 24 |
+| Native calibration | — | 46 | 43 | 43 |
+
+The learned gate had five net recoveries on cross-fit development predictions but accepted every waveform-changing proposal on the held set. It reproduced the original contextual controller's decisions there. The confidence-only gate skipped five changes. It maintained phonetic correctness and increased grapheme correctness by two cases. Both judges agreed on one recovery from the planted output and disagreed on some other edits. The two judges were each substantially more successful on native audio than on the generated phrases. The current results do not establish robust pronunciation repair or a reliable learned abstention mechanism.
+
+Run `python3.11 -m resonance_lab.repair_gate_plan DEV_PLAN --held HELD_PLAN`. Render it with `python -m resonance_lab.phone_contrast DEV_PLAN DEV_BASE --no-repair` and `python -m resonance_lab.contextual_phone_repair DEV_PLAN DEV_RENDER --render-from CONTEXT_CHECKPOINT --baseline DEV_BASE`. Grade these with the pinned phonetic CTC evaluator using `--synthetic-only`. Run `python -m resonance_lab.repair_gate DEV_RENDER DEV_SCORES HELD_RENDER GATE_OUT` and `python3.11 -m resonance_lab.repair_gate_audit GATE_OUT --frozen HELD_SCORES --native HELD_PLAN`.
+
+[Gate protocol and development threshold](repair-gate-evaluation-1/protocol.json) · [Held-out verifier results](repair-gate-evaluation-1/held-scores.json) · [Verifier agreement](repair-gate-evaluation-1/judge-agreement.json)
+
+## Stop closure and release versus energy-matched spread
+
+A ridge fit estimated release position and four band amplitudes from 181 aligned stop segments in the carrier bank. None of the 14 contrast words or the original held-out words entered the fit. At synthesis, the model adds fresh band-filtered noise to the last word's selected phone interval. The timed arm concentrates energy near the learned release instant. The spread arm distributes the same energy across the interval, with the same seed and energy matched separately in each source band. The follow-up learns the pre-release amplitude from the native segments and attenuates the generated waveform over a short local closure, either alone or with the same timed release. It preserves the fixed synthesis timeline and does not replay any native waveform at inference.
+
+| Intervention on 80 complete-phrase contrasts | Phonetic CTC, direct intended render | Grapheme CTC, direct intended render | Phonetic CTC, planted alternate | Grapheme CTC, planted alternate |
+|---|---:|---:|---:|---:|
+| Frozen waveform | 39 | 48 | 28 | 27 |
+| Timed release | 39 | 49 | 28 | 30 |
+| Energy-matched spread | 40 | 49 | 33 | 34 |
+| Learned closure only | 40 | 52 | 27 | 31 |
+| Learned closure with timed release | 37 | 52 | 28 | 31 |
+| Native reference | 77 | 75 | 77 | 75 |
+
+The energy-spread arm recovered two planted cases under both recognizers and lost none of the cases they both originally judged correct. The timed release recovered one such case and lost one. The closure-plus-release arm recovered two and lost one. Closure alone helped grapheme scoring on directly generated words while leaving phonetic scoring nearly unchanged. These are tests of an additive release and local attenuation on a frozen renderer, with approximate phone boundaries and fixed burst width. They do not establish that native stop releases are unnecessary. They show that concentrated bursts at the currently estimated timings do not outperform the energy control here. Per-band energy matching and PCM locality were verified before comparison.
+
+Run `python -m resonance_lab.stop_release PLAN OUT --library /path/to/libespeak-ng.dylib` to produce all interventions. Use `--reuse-releases PREVIOUS_RENDER` to keep already generated, path-matched timed and spread audio. Grade with `python -m resonance_lab.phone_contrast_score PLAN OUT PHONETIC --match-arm planted-closure-release`, then `python3.11 -m resonance_lab.stop_release_audit PLAN OUT PHONETIC AUDIT` for the two-recognizer comparison.
+
+[Two-recognizer results](stop-release-audit-2/scores.json) · [Per-case grades](stop-release-audit-2/grades.json)

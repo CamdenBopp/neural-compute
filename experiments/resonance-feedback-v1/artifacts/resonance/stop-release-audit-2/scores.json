@@ -1,0 +1,148 @@
+{
+  "phonetic_ctc": {
+    "intended": {
+      "correct": 39,
+      "cases": 80,
+      "median_margin": -0.37198829650878906
+    },
+    "planted": {
+      "correct": 28,
+      "cases": 80,
+      "median_margin": -1.9167957305908203
+    },
+    "intended-timed": {
+      "correct": 39,
+      "cases": 80,
+      "median_margin": -0.2144794464111328,
+      "recovered": 2,
+      "newly_wrong": 2
+    },
+    "intended-spread": {
+      "correct": 40,
+      "cases": 80,
+      "median_margin": 0.012403488159179688,
+      "recovered": 3,
+      "newly_wrong": 2
+    },
+    "intended-closure": {
+      "correct": 40,
+      "cases": 80,
+      "median_margin": -0.07564926147460938,
+      "recovered": 2,
+      "newly_wrong": 1
+    },
+    "intended-closure-release": {
+      "correct": 37,
+      "cases": 80,
+      "median_margin": -0.3620738983154297,
+      "recovered": 1,
+      "newly_wrong": 3
+    },
+    "planted-timed": {
+      "correct": 28,
+      "cases": 80,
+      "median_margin": -1.5463809967041016,
+      "recovered": 1,
+      "newly_wrong": 1
+    },
+    "planted-spread": {
+      "correct": 33,
+      "cases": 80,
+      "median_margin": -1.046701431274414,
+      "recovered": 5,
+      "newly_wrong": 0
+    },
+    "planted-closure": {
+      "correct": 27,
+      "cases": 80,
+      "median_margin": -2.2019405364990234,
+      "recovered": 0,
+      "newly_wrong": 1
+    },
+    "planted-closure-release": {
+      "correct": 28,
+      "cases": 80,
+      "median_margin": -1.5121803283691406,
+      "recovered": 2,
+      "newly_wrong": 2
+    },
+    "native": {
+      "correct": 77,
+      "cases": 80,
+      "median_margin": 5.668190002441406
+    }
+  },
+  "grapheme_ctc": {
+    "intended": {
+      "correct": 48,
+      "cases": 80,
+      "median_margin": 0.401275634765625
+    },
+    "planted": {
+      "correct": 27,
+      "cases": 80,
+      "median_margin": -0.8249340057373047
+    },
+    "intended-timed": {
+      "correct": 49,
+      "cases": 80,
+      "median_margin": 0.7116327285766602,
+      "recovered": 5,
+      "newly_wrong": 4
+    },
+    "intended-spread": {
+      "correct": 49,
+      "cases": 80,
+      "median_margin": 0.7588939666748047,
+      "recovered": 5,
+      "newly_wrong": 4
+    },
+    "intended-closure": {
+      "correct": 52,
+      "cases": 80,
+      "median_margin": 0.6843967437744141,
+      "recovered": 4,
+      "newly_wrong": 0
+    },
+    "intended-closure-release": {
+      "correct": 52,
+      "cases": 80,
+      "median_margin": 0.6879463195800781,
+      "recovered": 8,
+      "newly_wrong": 4
+    },
+    "planted-timed": {
+      "correct": 30,
+      "cases": 80,
+      "median_margin": -0.706995964050293,
+      "recovered": 5,
+      "newly_wrong": 2
+    },
+    "planted-spread": {
+      "correct": 34,
+      "cases": 80,
+      "median_margin": -0.6911706924438477,
+      "recovered": 8,
+      "newly_wrong": 1
+    },
+    "planted-closure": {
+      "correct": 31,
+      "cases": 80,
+      "median_margin": -0.881230354309082,
+      "recovered": 4,
+      "newly_wrong": 0
+    },
+    "planted-closure-release": {
+      "correct": 31,
+      "cases": 80,
+      "median_margin": -0.5125312805175781,
+      "recovered": 5,
+      "newly_wrong": 1
+    },
+    "native": {
+      "correct": 75,
+      "cases": 80,
+      "median_margin": 7.926856994628906
+    }
+  }
+}

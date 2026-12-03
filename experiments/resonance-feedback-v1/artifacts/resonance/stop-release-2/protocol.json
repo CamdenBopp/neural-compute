@@ -1,0 +1,35 @@
+{
+  "cases": 112,
+  "release_cases": 80,
+  "phones": [
+    "p",
+    "t",
+    "k",
+    "b",
+    "d",
+    "g"
+  ],
+  "bands_hz": [
+    [
+      850,
+      1600
+    ],
+    [
+      1600,
+      2700
+    ],
+    [
+      2700,
+      4000
+    ],
+    [
+      4000,
+      5200
+    ]
+  ],
+  "trial": "Target-conditioned four-band generated burst, compared with equal energy per source band spread across the same span. Same timing, phase seeds and frozen waveform underneath.",
+  "training": "Ridge regression on normalized release timing and four log band energies from carrier segments.",
+  "closure": "Additional arms learn native pre-release attenuation, with or without the same timed burst.",
+  "explicit": "Burst width, filter operations and additive mixing are fixed. No recorded waveform is used as a release.",
+  "inference_reference_recording": false
+}

@@ -77,10 +77,10 @@ def synthesize(engine,spec,low,high,ordinal):
     return extend(wave,spec["intervals"],words,voice,tracks,ordinal)
 
 
-def run(plan,out):
+def run(plan,out,repair_enabled=True):
     out.mkdir(parents=True,exist_ok=False)
     engine=PhoneText(ROOT/"prospective-clock-1",load(plan/"extra-pronunciations.json"))
-    repair=Repair(ROOT/"phone-feedback-2",engine.engine)
+    repair=Repair(ROOT/"phone-feedback-2",engine.engine) if repair_enabled else None
     output=[]
     for ordinal,row in enumerate(load(plan/"prompts.json")):
         voice=row["voice_index"]
@@ -91,7 +91,7 @@ def run(plan,out):
         sounds={"intended":intended,"planted":synthesize(engine,altered,low,high,ordinal)}
         expected=engine.lexicon[row["word"]][row["changed_phone"]]
         traces={}
-        if expected in PHONES:
+        if repair is not None and expected in PHONES:
             zones=prior_edges(engine.lexicon[row["alternate"]],engine.prior)
             first,last=zones[row["changed_phone"]:row["changed_phone"]+2]
             initial=resize(low[-1,first:last])
@@ -125,5 +125,6 @@ if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("plan",type=Path)
     parser.add_argument("out",type=Path)
+    parser.add_argument("--no-repair",action="store_true")
     args=parser.parse_args()
-    run(args.plan,args.out)
+    run(args.plan,args.out,not args.no_repair)

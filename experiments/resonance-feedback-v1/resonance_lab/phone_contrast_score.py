@@ -25,7 +25,7 @@ def scores(log_prob,length,hypotheses,blank):
 
 
 @torch.inference_mode()
-def run(plan,renders,out,native_only=False):
+def run(plan,renders,out,native_only=False,reuse=None,old_renders=None,synthetic_only=False,match_arm=None):
     out.mkdir(parents=True,exist_ok=True)
     torch.set_num_threads(4)
     device="mps" if torch.backends.mps.is_available() else "cpu"
@@ -37,10 +37,23 @@ def run(plan,renders,out,native_only=False):
     if native_only:
         rows=load(plan/"native-audio.json")
     else:
-        rows=[] if cache.is_file() else load(plan/"native-audio.json")
+        rows=[] if cache.is_file() or synthetic_only else load(plan/"native-audio.json")
         rows+=load(renders/"audio.json")
-    files=[(row,arm,file) for row in rows for arm,file in row["files"].items()]
+    saved={}
+    if reuse is not None:
+        previous=load(plan/"native-audio.json")+load(old_renders/"audio.json")
+        locations={(r["uid"],arm):file for r in previous for arm,file in r["files"].items()}
+        saved={(g["uid"],g["arm"],locations[g["uid"],g["arm"]],g["expected"],g["competitor"]):g
+               for g in load(reuse/"grades.json")}
+    files=[]
     result=[]
+    for row in rows:
+        for arm,file in row["files"].items():
+            old=saved.get((row["uid"],arm,file,row["word"],row["alternate"]))
+            if old is None:
+                files.append((row,arm,file))
+            else:
+                result.append(old)
     for first in range(0,len(files),8):
         batch=files[first:first+8]
         waves=[]
@@ -82,7 +95,9 @@ def run(plan,renders,out,native_only=False):
     summary=defaultdict(list)
     for row in result:
         summary[row["arm"]].append(row)
-    matched={r["uid"] for r in summary["closed-loop"]}
+    if match_arm is None:
+        match_arm="context-listening" if "context-listening" in summary else "closed-loop"
+    matched={r["uid"] for r in summary[match_arm]}
     def table(records,subset):
         rows=[r for r in records if subset is None or r["uid"] in subset]
         return dict(cases=len(rows),correct=sum(r["correct"] for r in rows),
@@ -102,5 +117,13 @@ if __name__=="__main__":
     parser.add_argument("renders",type=Path)
     parser.add_argument("out",type=Path)
     parser.add_argument("--native-only",action="store_true")
+    parser.add_argument("--synthetic-only",action="store_true")
+    parser.add_argument("--reuse",type=Path)
+    parser.add_argument("--old-renders",type=Path)
+    parser.add_argument("--match-arm")
     args=parser.parse_args()
-    run(args.plan,args.renders,args.out,args.native_only)
+    if (args.reuse is None)!=(args.old_renders is None):
+        parser.error("Provide both previous scores and previous render manifest for reuse")
+    if args.native_only and args.synthetic_only:
+        parser.error("Choose one source filter")
+    run(args.plan,args.renders,args.out,args.native_only,args.reuse,args.old_renders,args.synthetic_only,args.match_arm)

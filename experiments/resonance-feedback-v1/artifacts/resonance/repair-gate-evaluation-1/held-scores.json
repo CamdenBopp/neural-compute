@@ -1,0 +1,76 @@
+{
+  "phonetic_ctc": {
+    "planted": {
+      "cases": 48,
+      "correct": 35,
+      "median_margin": 1.9338569641113281,
+      "recovered": 0,
+      "newly_wrong": 0
+    },
+    "context-listening": {
+      "cases": 48,
+      "correct": 33,
+      "median_margin": 2.2923126220703125,
+      "recovered": 1,
+      "newly_wrong": 3
+    },
+    "learned-gate": {
+      "cases": 48,
+      "correct": 33,
+      "median_margin": 2.2923126220703125,
+      "recovered": 1,
+      "newly_wrong": 3
+    },
+    "confidence-only-gate": {
+      "cases": 48,
+      "correct": 35,
+      "median_margin": 2.220874786376953,
+      "recovered": 1,
+      "newly_wrong": 1
+    },
+    "native": {
+      "cases": 48,
+      "correct": 46,
+      "median_margin": 6.1012619733810425,
+      "recovered": 11,
+      "newly_wrong": 0
+    }
+  },
+  "grapheme_ctc": {
+    "planted": {
+      "cases": 48,
+      "correct": 23,
+      "median_margin": -0.2940664291381836,
+      "recovered": 0,
+      "newly_wrong": 0
+    },
+    "context-listening": {
+      "cases": 48,
+      "correct": 26,
+      "median_margin": 0.3348264694213867,
+      "recovered": 3,
+      "newly_wrong": 0
+    },
+    "learned-gate": {
+      "cases": 48,
+      "correct": 26,
+      "median_margin": 0.3348264694213867,
+      "recovered": 3,
+      "newly_wrong": 0
+    },
+    "confidence-only-gate": {
+      "cases": 48,
+      "correct": 25,
+      "median_margin": 0.23721599578857422,
+      "recovered": 2,
+      "newly_wrong": 0
+    },
+    "native": {
+      "cases": 48,
+      "correct": 43,
+      "median_margin": 7.377818822860718,
+      "recovered": 20,
+      "newly_wrong": 0
+    }
+  }
+}

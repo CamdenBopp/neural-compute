@@ -1,0 +1,15 @@
+{
+  "expected_input": "Phone identity, current controls and local audible word context",
+  "generations": 88,
+  "repair_cases": 76,
+  "repair_passes": 3,
+  "upper_band_frozen": true,
+  "target_recording_access": false,
+  "independent_evaluator_used_in_training": false,
+  "held_voices": [
+    12,
+    48
+  ],
+  "matching": "Same source examples, architecture, optimization and update limit for masked and listening arms. Only the listening arm observes the waveform and gates proposals.",
+  "training_labels": "Clean and corrupted synthesized words derived from native aligned donor clips. Strong swaps are labeled by the substituted phone for the local observer."
+}

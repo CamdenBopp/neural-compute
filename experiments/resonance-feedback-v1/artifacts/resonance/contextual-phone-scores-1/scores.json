@@ -1,0 +1,59 @@
+{
+  "model": "facebook/wav2vec2-lv-60-espeak-cv-ft",
+  "revision": "ae45363bf3413b374fecd9dc8bc1df0e24c3b7f4",
+  "all_cases": {
+    "native": {
+      "cases": 112,
+      "correct": 109,
+      "median_margin": 6.3409828543663025
+    },
+    "intended": {
+      "cases": 112,
+      "correct": 63,
+      "median_margin": 0.7963733673095703
+    },
+    "planted": {
+      "cases": 112,
+      "correct": 52,
+      "median_margin": -0.6505794525146484
+    },
+    "context-listening": {
+      "cases": 48,
+      "correct": 33,
+      "median_margin": 2.2923126220703125
+    },
+    "context-state-only": {
+      "cases": 48,
+      "correct": 30,
+      "median_margin": 1.9676275253295898
+    }
+  },
+  "repair_matched": {
+    "native": {
+      "cases": 48,
+      "correct": 46,
+      "median_margin": 6.1012619733810425
+    },
+    "intended": {
+      "cases": 48,
+      "correct": 43,
+      "median_margin": 4.294866561889648
+    },
+    "planted": {
+      "cases": 48,
+      "correct": 35,
+      "median_margin": 1.9338569641113281
+    },
+    "context-listening": {
+      "cases": 48,
+      "correct": 33,
+      "median_margin": 2.2923126220703125
+    },
+    "context-state-only": {
+      "cases": 48,
+      "correct": 30,
+      "median_margin": 1.9676275253295898
+    }
+  },
+  "note": "Positive log-likelihood margin favors the intended pronunciation. Two shared prefix pronunciations are allowed identically for each word option. This is an acoustic forced-choice score, not open-transcript phone accuracy."
+}

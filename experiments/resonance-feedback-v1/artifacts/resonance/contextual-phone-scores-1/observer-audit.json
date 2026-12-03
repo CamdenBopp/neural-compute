@@ -1,0 +1,58 @@
+{
+  "all": {
+    "cases": 48,
+    "arms": {
+      "planted": {
+        "correct": 35,
+        "median_margin": 1.9338569641113281
+      },
+      "context-listening": {
+        "correct": 33,
+        "median_margin": 2.2923126220703125
+      },
+      "context-state-only": {
+        "correct": 30,
+        "median_margin": 1.9676275253295898
+      },
+      "intended": {
+        "correct": 43,
+        "median_margin": 4.294866561889648
+      },
+      "native": {
+        "correct": 46,
+        "median_margin": 6.1012619733810425
+      }
+    },
+    "initial_observer_score_spearman": 0.5590534085974815,
+    "local_improved": 29,
+    "independent_margin_improved": 16
+  },
+  "held_control_voices": {
+    "cases": 12,
+    "arms": {
+      "planted": {
+        "correct": 9,
+        "median_margin": 2.2923126220703125
+      },
+      "context-listening": {
+        "correct": 8,
+        "median_margin": 2.2923126220703125
+      },
+      "context-state-only": {
+        "correct": 8,
+        "median_margin": 2.3433494567871094
+      },
+      "intended": {
+        "correct": 11,
+        "median_margin": 4.45402717590332
+      },
+      "native": {
+        "correct": 11,
+        "median_margin": 5.750743567943573
+      }
+    },
+    "initial_observer_score_spearman": 0.6853146853146854,
+    "local_improved": 6,
+    "independent_margin_improved": 4
+  }
+}

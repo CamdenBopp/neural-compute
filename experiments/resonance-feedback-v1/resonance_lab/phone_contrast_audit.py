@@ -14,11 +14,13 @@ def run(folder):
             native[row["pair_id"],row["voice_index"]].append(row)
     calibrated={key for key,pair in native.items() if len(pair)==2 and all(r["correct"] for r in pair)}
     report=dict(calibrated_pair_voice_cells=len(calibrated),total_pair_voice_cells=len(native),comparisons={})
-    eligible=[row for row in rows if row["arm"]=="closed-loop"]
+    arms=("context-listening","context-state-only") if any(row["arm"]=="context-listening" for row in rows) else (
+        "closed-loop","state-only")
+    eligible=[row for row in rows if row["arm"]==arms[0]]
     for subset,details in (("all_repair_cases",eligible),("native_calibrated",[row for row in eligible
             if (row["pair_id"],row["voice_index"]) in calibrated])):
         choices={}
-        for arm in ("closed-loop","state-only"):
+        for arm in arms:
             flips=[]
             for row in details:
                 uid=row["uid"]

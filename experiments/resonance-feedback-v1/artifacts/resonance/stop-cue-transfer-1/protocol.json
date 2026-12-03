@@ -1,0 +1,8 @@
+{
+  "cases": 48,
+  "candidates": 240,
+  "feature_fit": "Ridge regression predicts signed change in grapheme CTC margin from candidate cue differences, base cues and arm. We hold out all cases sharing the target pair or voice.",
+  "minimum_gain": 0.25,
+  "whisper_used_in_selection": false,
+  "selection_sha256": "a1443c4d0967f00af1cbfacfb18cca8f785c1288a8be2ed0e01bb950f8191c89"
+}

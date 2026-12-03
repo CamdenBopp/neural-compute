@@ -1,0 +1,198 @@
+{
+  "cases": 48,
+  "policies": {
+    "base": {
+      "whisper_correct": 0,
+      "whisper_other": 0,
+      "whisper_exact": 0,
+      "grapheme_correct": 33,
+      "whisper_rescues": 0,
+      "whisper_regressions": 0,
+      "switches": 0,
+      "whisper_correct_by_phone": {
+        "p": 0,
+        "b": 0
+      }
+    },
+    "timing": {
+      "whisper_correct": 0,
+      "whisper_other": 0,
+      "whisper_exact": 0,
+      "grapheme_correct": 29,
+      "whisper_rescues": 0,
+      "whisper_regressions": 0,
+      "switches": 32,
+      "whisper_correct_by_phone": {
+        "p": 0,
+        "b": 0
+      }
+    },
+    "multiple": {
+      "whisper_correct": 0,
+      "whisper_other": 0,
+      "whisper_exact": 0,
+      "grapheme_correct": 31,
+      "whisper_rescues": 0,
+      "whisper_regressions": 0,
+      "switches": 30,
+      "whisper_correct_by_phone": {
+        "p": 0,
+        "b": 0
+      }
+    },
+    "fixed_by_phone": {
+      "whisper_correct": 0,
+      "whisper_other": 0,
+      "whisper_exact": 0,
+      "grapheme_correct": 32,
+      "whisper_rescues": 0,
+      "whisper_regressions": 0,
+      "switches": 29,
+      "whisper_correct_by_phone": {
+        "p": 0,
+        "b": 0
+      }
+    },
+    "ranker": {
+      "whisper_correct": 0,
+      "whisper_other": 0,
+      "whisper_exact": 0,
+      "grapheme_correct": 35,
+      "whisper_rescues": 0,
+      "whisper_regressions": 0,
+      "switches": 25,
+      "whisper_correct_by_phone": {
+        "p": 0,
+        "b": 0
+      }
+    },
+    "guarded_ranker": {
+      "whisper_correct": 0,
+      "whisper_other": 0,
+      "whisper_exact": 0,
+      "grapheme_correct": 33,
+      "whisper_rescues": 0,
+      "whisper_regressions": 0,
+      "switches": 20,
+      "whisper_correct_by_phone": {
+        "p": 0,
+        "b": 0
+      }
+    }
+  },
+  "whisper_hindsight_candidate_bound": 0,
+  "word_family_diagnostic": {
+    "timing": {
+      "paired_word_family_gains": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "two_sided_sign_flip_p": 1.0
+    },
+    "multiple": {
+      "paired_word_family_gains": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "two_sided_sign_flip_p": 1.0
+    },
+    "fixed_by_phone": {
+      "paired_word_family_gains": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "two_sided_sign_flip_p": 1.0
+    },
+    "ranker": {
+      "paired_word_family_gains": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "two_sided_sign_flip_p": 1.0
+    },
+    "guarded_ranker": {
+      "paired_word_family_gains": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "two_sided_sign_flip_p": 1.0
+    }
+  },
+  "transcript_diagnostics": {
+    "carrier_prefix_exact": 127,
+    "stops_at_carrier": 22,
+    "common_endings": [
+      [
+        "that",
+        66
+      ],
+      [
+        "say",
+        27
+      ],
+      [
+        "it",
+        23
+      ],
+      [
+        "see",
+        17
+      ],
+      [
+        "good",
+        11
+      ],
+      [
+        "<empty>",
+        7
+      ],
+      [
+        "them",
+        6
+      ],
+      [
+        "cut",
+        5
+      ],
+      [
+        "you",
+        5
+      ],
+      [
+        "no",
+        4
+      ],
+      [
+        "t",
+        4
+      ],
+      [
+        "this",
+        4
+      ]
+    ]
+  },
+  "whisper_target": "Last decoded token must match the intended word. Full exact transcript is also counted.",
+  "judge_roles": "Grapheme CTC is a surrogate label for training. Whisper small transcribes independently and was not used for any selected candidate or parameter.",
+  "status": "Six word families share four voices. Sign-flips summarize family sensitivity rather than providing confirmatory inference. Neither automated transcript score is a human listening judgment."
+}

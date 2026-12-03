@@ -1,0 +1,10 @@
+{
+  "cases": 24,
+  "gaps_ms": [
+    0,
+    50
+  ],
+  "splice_ms": 6,
+  "condition_order": "Names list carrier first, target second, then the inserted gap in ms.",
+  "controls": "Every splice source is frozen and undergoes the same edge fades and level matching. The stock boundaries are forced aligned. Generated boundaries come from the reproduced clock. This diagnostic uses stock recordings in hybrid arms only."
+}

@@ -597,3 +597,69 @@ Feedback moved the observer estimate closer to target on 17 of 24 pairs against 
 Run `python -m resonance_lab.vot_text FIXTURES OUT`. Score phonetic CTC with `python -m resonance_lab.phone_contrast_score PRIOR_PLAN OUT PHONE --synthetic-only --match-arm feedback_vot`. Run `python3.11 -m resonance_lab.vot_text_audit OUT GRAPHEME --grade-grapheme`, then `python -m resonance_lab.vot_text_audit OUT GRAPHEME PAIRED` for the independent comparison.
 
 [Generated observer scores](vot-text-1/scores.json) · [Phonetic scores](vot-text-phonetic-1/scores.json) · [Grapheme paired audit](vot-text-grapheme-paired-1/scores.json)
+
+## Selecting generated stops using closure, release and aspiration
+
+A multi-cue observer scores /p/ versus /b/ from measured voice onset time and relative band energy during closure, release and aspiration. It compares those energies with a later vowel window. The timing-only baseline fits the same logistic readout using VOT alone. The event detector uses the coarse word start and a neutral timing prior. It receives neither the intended phone class nor a phone-specific timing boundary.
+
+On 132 eligible human recordings, the timing readout classified 122 correctly and the multi-cue readout classified 130 correctly. In this two-speaker benchmark the event detector held out the test speaker. The readout held out the test speaker and target spelling. The generated test spellings were excluded across the calibration. Both readouts were trained on features anchored by the training annotations and tested on features measured from acoustic event predictions.
+
+The generated benchmark contains both members of six word pairs, four voices and five same-length candidates per target. Candidates include the unmodified model, a short and long voicing delay around a common burst, and the same short and long settings with closure attenuation and different burst gains. The short and long delays are source medians of about 10 and 75 ms. Both observers selected from the same frozen audio, with a separate phonetic CTC and grapheme CTC judging the actual requested word. No recognition score participated in selection. Explicit timing, closure and burst controls remain in the renderer. The learned components are the observation and contrast readout.
+
+| Selection rule | Grapheme CTC correct / 48 | Phonetic CTC correct / 48 | Grapheme rescues | Grapheme regressions |
+|---|---:|---:|---:|---:|
+| Unmodified renderer | 33 | 25 | 0 | 0 |
+| VOT-only selector | 29 | 24 | 2 | 6 |
+| Multi-cue selector | 31 | 24 | 4 | 6 |
+| Best candidate by the grapheme judge, in hindsight | 42 | 24 | 9 | 0 |
+| Best candidate by the phonetic judge, in hindsight | 31 | 25 | 3 | 5 |
+
+The multi-cue selector recovered two of the four cases lost relative to baseline by timing-only selection in aggregate. It still underperformed the unmodified renderer. The phonetic judge recognized only one of the 24 /b/ inputs even with hindsight selection, which makes its combined score unsuitable as evidence for a balanced distinction. The grapheme judge found nine baseline mistakes with an alternative available in the candidate bank. Its hindsight choices only bound this one judge; they do not provide independent evidence that those candidates are intelligible to a listener.
+
+Run `python -m resonance_lab.stop_cue_selection FIXTURES RENDER`, `python -m resonance_lab.phone_contrast_score PRIOR_PLAN RENDER PHONE --synthetic-only --match-arm base`, `python3.11 -m resonance_lab.stop_cue_audit RENDER GRAPHEME --grade-grapheme`, then `python -m resonance_lab.stop_cue_audit RENDER PHONE GRAPHEME OUT`. An exploratory run conditioned the observer on phone identity and is excluded from these results. The reported observer uses a neutral timing prior and holds the evaluated speaker out of calibration fits.
+
+[Calibration and candidate protocol](stop-cue-selection-2/protocol.json) · [Paired recognition results](stop-cue-audit-2/scores.json) · [Candidate-level recognition margins](stop-cue-audit-2/measurements.json)
+
+## Calibrating candidate selection on generated speech
+
+The same five-candidate bank was scored by a selector fit on generated examples. Each evaluation held out its entire minimal-pair family and renderer voice. This left 30 source cases and 120 nonbaseline candidate comparisons per fit. A ridge readout predicts the improvement in grapheme CTC log margin relative to the original render. Its inputs are differences in acoustic cues, the original cue vector, the target phone and the candidate-control indicators. Targets are clipped at ±3 and the original render has predicted gain zero. A conservative arm requires predicted gain above 0.25. A matched simple control chooses a fixed arm per phone using the same 30 cases. Human-calibrated VOT and multi-cue selectors are retained.
+
+Candidate selections were frozen before independent Whisper small transcription. Whisper decoded all candidates without a prompt, and the audit reports target-word and full-sentence correctness. The grapheme outcomes are a held-out test of the training surrogate. The stock voices provide a separate positive control on identical sentences, with no effect on policy fitting or decisions.
+
+| Selection rule | Held-out grapheme surrogate correct / 48 | Whisper open target correct / 48 |
+|---|---:|---:|
+| Unmodified renderer | 33 | 0 |
+| Timing-only native selector | 29 | 0 |
+| Multi-cue native selector | 31 | 0 |
+| Fixed candidate per phone | 32 | 0 |
+| Generated-domain ridge selector | 35 | 0 |
+| Ridge selector with the 0.25 gain gate | 33 | 0 |
+
+None of the 240 generated candidates decoded to the intended word, and none decoded to the paired competitor as its last token. Whisper often returned unrelated words or stopped after the carrier. The stock-voice control got 12 of 24 words right with the same carrier. Errors such as “We can save it” for “We can say pit” make open Whisper a low-sensitivity verifier for this specific challenge. Its zero-candidate upper bound still rules out treating the gain on the grapheme surrogate as a verified open transcribing improvement.
+
+[Cross-judge open transcription](stop-cue-transfer-1/scores.json) · [Selection receipts](stop-cue-transfer-1/selections.json) · [Stock controls](stop-cue-transfer-anchors-1/scores.json)
+
+Whisper reproduced the exact carrier prefix in 127 of 240 generated candidates. It stopped at the carrier in 22 and ended with “that” in 66. This provides a stronger failure description than the target-word count alone.
+
+A follow-up forced contrast compared Whisper's likelihood for each minimal-pair sentence from the first differing token through end of text. It also reported a variant that subtracts the likelihood difference measured on silence. The same checkpoint favored the intended stock word on all 24 matched controls under both forced readouts. On the synthetic bank, the raw forced readout favored the intended word in 33 of 48 base renders and 32 after generated-domain ranking. With silence adjustment, the counts were 31 of 48 for the base and 25 for the ranker. The raw and adjusted readouts therefore both failed to confirm an improvement, even though the ranker raised grapheme-surrogate accuracy. Forced recognition tests whether the waveform favors one supplied alternative. It does not establish open transcription or listener intelligibility.
+
+Run `python -m resonance_lab.stop_cue_transfer prepare BANK AUDIT OUT` to freeze selection. Run `python3.11 -m resonance_lab.stop_cue_transfer grade OUT` and `python3.11 -m resonance_lab.stop_cue_transfer summarize OUT AUDIT`. The same module provides `prepare-anchors BANK ANCHORS`, `grade ANCHORS` and `summarize-anchors ANCHORS`. Run `python3.11 -m resonance_lab.stop_cue_whisper_contrast BANK ANCHORS OUT CONTRAST` for the forced readout.
+
+[Whisper forced contrast](stop-cue-transfer-contrast-1/scores.json) · [Forced-contrast candidate measurements](stop-cue-transfer-contrast-1/grades.json)
+
+## Factorial carrier and target-word swaps
+
+A waveform swap isolated the generated target word from its carrier on 24 matched “We can say WORD” prompts using two voices and six pairs of words. The generated boundaries reproduce the base waveforms byte for byte using the recorded model revision and seed. Stock boundaries come from forced alignment and energy snapping. All spliced arms use the same per-unit level matching, six-millisecond fades and either a zero or 50 ms inserted gap. Native and generated parts retain their original durations.
+
+| Carrier → target | Open Whisper at 0 ms / 24 | Open Whisper at 50 ms / 24 | Forced grapheme at 0 ms / 24 | Forced grapheme at 50 ms / 24 |
+|---|---:|---:|---:|---:|
+| Generated → generated | 0 | 0 | 18 | 18 |
+| Stock → generated | 0 | 0 | 22 | 20 |
+| Generated → stock | 13 | 18 | 23 | 23 |
+| Stock → stock | 14 | 17 | 24 | 24 |
+
+The continuous originals yielded 0/24 generated target words and 12/24 stock words on open Whisper. In this controlled comparison, replacing the target recovered substantially more than replacing the carrier or adding a pause. The generated target also ran substantially shorter, with a median duration of 218 ms compared with 352 ms for the stock target. The swap leaves internal timing, articulation, and spectral differences bundled. It identifies the target region as the main source of the tested failure and does not explain which property of that region is causal. Spliced examples are diagnostic and use stock speech explicitly.
+
+Run `python -m resonance_lab.word_boundary_swap freeze-clock BANK ANCHORS CLOCK`, then `python3.11 -m resonance_lab.word_boundary_swap swap BANK ANCHORS CLOCK OUT`. Run `python3.11 -m resonance_lab.stop_cue_transfer grade OUT`, `python3.11 -m resonance_lab.stop_cue_audit OUT GRAPHEME --grade-grapheme`, and `python3.11 -m resonance_lab.word_boundary_swap evaluate OUT BANK_WHISPER STOCK_WHISPER --contrast GRAPHEME/grades.json`.
+
+[Factorial recognition scores](word-boundary-swap-1/scores.json) · [Stock and generated boundary receipts](word-boundary-swap-1/boundaries.json)

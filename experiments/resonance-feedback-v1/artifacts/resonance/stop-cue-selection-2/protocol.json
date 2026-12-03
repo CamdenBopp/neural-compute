@@ -1,0 +1,23 @@
+{
+  "calibration": {
+    "cases": 132,
+    "classification": {
+      "timing": 122,
+      "multiple": 130
+    }
+  },
+  "targets_short_long_ms": [
+    9.986661046253676,
+    74.79053031795775
+  ],
+  "generated_cases": 48,
+  "candidate_arms": [
+    "base",
+    "short",
+    "long",
+    "short_shaped",
+    "long_shaped"
+  ],
+  "external_tts_calls": 0,
+  "protocol": "Compare two selectors over identical generated proposals. Native speech fits the observer and classifier. The classifier measures predicted VOT plus closure, release and aspiration band energies relative to a later vowel. Generated proposals never train the classifier."
+}

@@ -1,0 +1,818 @@
+[
+  {
+    "uid": "0-5-p",
+    "stock_intervals": [
+      [
+        0,
+        2059
+      ],
+      [
+        2059,
+        4128
+      ],
+      [
+        4128,
+        7264
+      ],
+      [
+        7264,
+        11275
+      ]
+    ],
+    "generated_target_samples": [
+      7366,
+      10077
+    ],
+    "generated_carrier_end": 7366,
+    "carrier_samples": {
+      "stock": 7264,
+      "generated": 7366
+    },
+    "target_samples": {
+      "stock": 4011,
+      "generated": 2711
+    }
+  },
+  {
+    "uid": "0-5-b",
+    "stock_intervals": [
+      [
+        0,
+        2059
+      ],
+      [
+        2059,
+        4128
+      ],
+      [
+        4128,
+        6752
+      ],
+      [
+        6752,
+        11117
+      ]
+    ],
+    "generated_target_samples": [
+      7366,
+      10028
+    ],
+    "generated_carrier_end": 7366,
+    "carrier_samples": {
+      "stock": 6752,
+      "generated": 7366
+    },
+    "target_samples": {
+      "stock": 4365,
+      "generated": 2662
+    }
+  },
+  {
+    "uid": "0-48-p",
+    "stock_intervals": [
+      [
+        0,
+        1750
+      ],
+      [
+        1750,
+        4192
+      ],
+      [
+        4192,
+        7083
+      ],
+      [
+        7083,
+        11386
+      ]
+    ],
+    "generated_target_samples": [
+      6706,
+      9174
+    ],
+    "generated_carrier_end": 6706,
+    "carrier_samples": {
+      "stock": 7083,
+      "generated": 6706
+    },
+    "target_samples": {
+      "stock": 4303,
+      "generated": 2468
+    }
+  },
+  {
+    "uid": "0-48-b",
+    "stock_intervals": [
+      [
+        0,
+        1750
+      ],
+      [
+        1750,
+        4192
+      ],
+      [
+        4192,
+        7002
+      ],
+      [
+        7002,
+        10911
+      ]
+    ],
+    "generated_target_samples": [
+      6706,
+      9130
+    ],
+    "generated_carrier_end": 6706,
+    "carrier_samples": {
+      "stock": 7002,
+      "generated": 6706
+    },
+    "target_samples": {
+      "stock": 3909,
+      "generated": 2424
+    }
+  },
+  {
+    "uid": "1-5-p",
+    "stock_intervals": [
+      [
+        0,
+        2059
+      ],
+      [
+        2059,
+        4049
+      ],
+      [
+        4049,
+        7264
+      ],
+      [
+        7264,
+        10637
+      ]
+    ],
+    "generated_target_samples": [
+      7366,
+      9622
+    ],
+    "generated_carrier_end": 7366,
+    "carrier_samples": {
+      "stock": 7264,
+      "generated": 7366
+    },
+    "target_samples": {
+      "stock": 3373,
+      "generated": 2256
+    }
+  },
+  {
+    "uid": "1-5-b",
+    "stock_intervals": [
+      [
+        0,
+        2059
+      ],
+      [
+        2059,
+        4199
+      ],
+      [
+        4199,
+        6932
+      ],
+      [
+        6932,
+        10955
+      ]
+    ],
+    "generated_target_samples": [
+      7366,
+      9581
+    ],
+    "generated_carrier_end": 7366,
+    "carrier_samples": {
+      "stock": 6932,
+      "generated": 7366
+    },
+    "target_samples": {
+      "stock": 4023,
+      "generated": 2215
+    }
+  },
+  {
+    "uid": "1-48-p",
+    "stock_intervals": [
+      [
+        0,
+        1750
+      ],
+      [
+        1750,
+        4192
+      ],
+      [
+        4192,
+        6963
+      ],
+      [
+        6963,
+        11225
+      ]
+    ],
+    "generated_target_samples": [
+      6706,
+      8760
+    ],
+    "generated_carrier_end": 6706,
+    "carrier_samples": {
+      "stock": 6963,
+      "generated": 6706
+    },
+    "target_samples": {
+      "stock": 4262,
+      "generated": 2054
+    }
+  },
+  {
+    "uid": "1-48-b",
+    "stock_intervals": [
+      [
+        0,
+        1750
+      ],
+      [
+        1750,
+        4192
+      ],
+      [
+        4192,
+        7002
+      ],
+      [
+        7002,
+        10719
+      ]
+    ],
+    "generated_target_samples": [
+      6706,
+      8723
+    ],
+    "generated_carrier_end": 6706,
+    "carrier_samples": {
+      "stock": 7002,
+      "generated": 6706
+    },
+    "target_samples": {
+      "stock": 3717,
+      "generated": 2017
+    }
+  },
+  {
+    "uid": "2-5-p",
+    "stock_intervals": [
+      [
+        0,
+        2059
+      ],
+      [
+        2059,
+        4199
+      ],
+      [
+        4199,
+        7414
+      ],
+      [
+        7414,
+        10449
+      ]
+    ],
+    "generated_target_samples": [
+      7366,
+      9385
+    ],
+    "generated_carrier_end": 7366,
+    "carrier_samples": {
+      "stock": 7414,
+      "generated": 7366
+    },
+    "target_samples": {
+      "stock": 3035,
+      "generated": 2019
+    }
+  },
+  {
+    "uid": "2-5-b",
+    "stock_intervals": [
+      [
+        0,
+        2059
+      ],
+      [
+        2059,
+        4128
+      ],
+      [
+        4128,
+        7282
+      ],
+      [
+        7282,
+        10598
+      ]
+    ],
+    "generated_target_samples": [
+      7366,
+      9348
+    ],
+    "generated_carrier_end": 7366,
+    "carrier_samples": {
+      "stock": 7282,
+      "generated": 7366
+    },
+    "target_samples": {
+      "stock": 3316,
+      "generated": 1982
+    }
+  },
+  {
+    "uid": "2-48-p",
+    "stock_intervals": [
+      [
+        0,
+        1750
+      ],
+      [
+        1750,
+        4192
+      ],
+      [
+        4192,
+        6973
+      ],
+      [
+        6973,
+        10334
+      ]
+    ],
+    "generated_target_samples": [
+      6706,
+      8544
+    ],
+    "generated_carrier_end": 6706,
+    "carrier_samples": {
+      "stock": 6973,
+      "generated": 6706
+    },
+    "target_samples": {
+      "stock": 3361,
+      "generated": 1838
+    }
+  },
+  {
+    "uid": "2-48-b",
+    "stock_intervals": [
+      [
+        0,
+        1750
+      ],
+      [
+        1750,
+        4192
+      ],
+      [
+        4192,
+        6987
+      ],
+      [
+        6987,
+        10639
+      ]
+    ],
+    "generated_target_samples": [
+      6706,
+      8511
+    ],
+    "generated_carrier_end": 6706,
+    "carrier_samples": {
+      "stock": 6987,
+      "generated": 6706
+    },
+    "target_samples": {
+      "stock": 3652,
+      "generated": 1805
+    }
+  },
+  {
+    "uid": "3-5-p",
+    "stock_intervals": [
+      [
+        0,
+        2059
+      ],
+      [
+        2059,
+        4128
+      ],
+      [
+        4128,
+        7111
+      ],
+      [
+        7111,
+        10990
+      ]
+    ],
+    "generated_target_samples": [
+      7366,
+      10039
+    ],
+    "generated_carrier_end": 7366,
+    "carrier_samples": {
+      "stock": 7111,
+      "generated": 7366
+    },
+    "target_samples": {
+      "stock": 3879,
+      "generated": 2673
+    }
+  },
+  {
+    "uid": "3-5-b",
+    "stock_intervals": [
+      [
+        0,
+        2059
+      ],
+      [
+        2059,
+        4128
+      ],
+      [
+        4128,
+        6811
+      ],
+      [
+        6811,
+        10287
+      ]
+    ],
+    "generated_target_samples": [
+      7366,
+      9991
+    ],
+    "generated_carrier_end": 7366,
+    "carrier_samples": {
+      "stock": 6811,
+      "generated": 7366
+    },
+    "target_samples": {
+      "stock": 3476,
+      "generated": 2625
+    }
+  },
+  {
+    "uid": "3-48-p",
+    "stock_intervals": [
+      [
+        0,
+        1750
+      ],
+      [
+        1750,
+        4192
+      ],
+      [
+        4192,
+        6963
+      ],
+      [
+        6963,
+        11118
+      ]
+    ],
+    "generated_target_samples": [
+      6706,
+      9140
+    ],
+    "generated_carrier_end": 6706,
+    "carrier_samples": {
+      "stock": 6963,
+      "generated": 6706
+    },
+    "target_samples": {
+      "stock": 4155,
+      "generated": 2434
+    }
+  },
+  {
+    "uid": "3-48-b",
+    "stock_intervals": [
+      [
+        0,
+        1750
+      ],
+      [
+        1750,
+        4192
+      ],
+      [
+        4192,
+        7002
+      ],
+      [
+        7002,
+        10625
+      ]
+    ],
+    "generated_target_samples": [
+      6706,
+      9096
+    ],
+    "generated_carrier_end": 6706,
+    "carrier_samples": {
+      "stock": 7002,
+      "generated": 6706
+    },
+    "target_samples": {
+      "stock": 3623,
+      "generated": 2390
+    }
+  },
+  {
+    "uid": "4-5-p",
+    "stock_intervals": [
+      [
+        0,
+        2059
+      ],
+      [
+        2059,
+        4049
+      ],
+      [
+        4049,
+        7304
+      ],
+      [
+        7304,
+        11469
+      ]
+    ],
+    "generated_target_samples": [
+      7366,
+      9927
+    ],
+    "generated_carrier_end": 7366,
+    "carrier_samples": {
+      "stock": 7304,
+      "generated": 7366
+    },
+    "target_samples": {
+      "stock": 4165,
+      "generated": 2561
+    }
+  },
+  {
+    "uid": "4-5-b",
+    "stock_intervals": [
+      [
+        0,
+        2059
+      ],
+      [
+        2059,
+        4128
+      ],
+      [
+        4128,
+        7282
+      ],
+      [
+        7282,
+        11203
+      ]
+    ],
+    "generated_target_samples": [
+      7366,
+      9881
+    ],
+    "generated_carrier_end": 7366,
+    "carrier_samples": {
+      "stock": 7282,
+      "generated": 7366
+    },
+    "target_samples": {
+      "stock": 3921,
+      "generated": 2515
+    }
+  },
+  {
+    "uid": "4-48-p",
+    "stock_intervals": [
+      [
+        0,
+        1750
+      ],
+      [
+        1750,
+        4192
+      ],
+      [
+        4192,
+        7083
+      ],
+      [
+        7083,
+        10545
+      ]
+    ],
+    "generated_target_samples": [
+      6706,
+      9038
+    ],
+    "generated_carrier_end": 6706,
+    "carrier_samples": {
+      "stock": 7083,
+      "generated": 6706
+    },
+    "target_samples": {
+      "stock": 3462,
+      "generated": 2332
+    }
+  },
+  {
+    "uid": "4-48-b",
+    "stock_intervals": [
+      [
+        0,
+        1750
+      ],
+      [
+        1750,
+        4192
+      ],
+      [
+        4192,
+        6951
+      ],
+      [
+        6951,
+        10073
+      ]
+    ],
+    "generated_target_samples": [
+      6706,
+      8996
+    ],
+    "generated_carrier_end": 6706,
+    "carrier_samples": {
+      "stock": 6951,
+      "generated": 6706
+    },
+    "target_samples": {
+      "stock": 3122,
+      "generated": 2290
+    }
+  },
+  {
+    "uid": "5-5-p",
+    "stock_intervals": [
+      [
+        0,
+        2059
+      ],
+      [
+        2059,
+        4199
+      ],
+      [
+        4199,
+        7096
+      ],
+      [
+        7096,
+        11279
+      ]
+    ],
+    "generated_target_samples": [
+      7366,
+      10013
+    ],
+    "generated_carrier_end": 7366,
+    "carrier_samples": {
+      "stock": 7096,
+      "generated": 7366
+    },
+    "target_samples": {
+      "stock": 4183,
+      "generated": 2647
+    }
+  },
+  {
+    "uid": "5-5-b",
+    "stock_intervals": [
+      [
+        0,
+        2059
+      ],
+      [
+        2059,
+        4415
+      ],
+      [
+        4415,
+        7265
+      ],
+      [
+        7265,
+        10613
+      ]
+    ],
+    "generated_target_samples": [
+      7366,
+      9966
+    ],
+    "generated_carrier_end": 7366,
+    "carrier_samples": {
+      "stock": 7265,
+      "generated": 7366
+    },
+    "target_samples": {
+      "stock": 3348,
+      "generated": 2600
+    }
+  },
+  {
+    "uid": "5-48-p",
+    "stock_intervals": [
+      [
+        0,
+        1750
+      ],
+      [
+        1750,
+        4192
+      ],
+      [
+        4192,
+        6973
+      ],
+      [
+        6973,
+        11409
+      ]
+    ],
+    "generated_target_samples": [
+      6706,
+      9117
+    ],
+    "generated_carrier_end": 6706,
+    "carrier_samples": {
+      "stock": 6973,
+      "generated": 6706
+    },
+    "target_samples": {
+      "stock": 4436,
+      "generated": 2411
+    }
+  },
+  {
+    "uid": "5-48-b",
+    "stock_intervals": [
+      [
+        0,
+        1750
+      ],
+      [
+        1750,
+        4192
+      ],
+      [
+        4192,
+        7005
+      ],
+      [
+        7005,
+        10894
+      ]
+    ],
+    "generated_target_samples": [
+      6706,
+      9073
+    ],
+    "generated_carrier_end": 6706,
+    "carrier_samples": {
+      "stock": 7005,
+      "generated": 6706
+    },
+    "target_samples": {
+      "stock": 3889,
+      "generated": 2367
+    }
+  }
+]

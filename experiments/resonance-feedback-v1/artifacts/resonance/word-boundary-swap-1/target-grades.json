@@ -1,0 +1,2402 @@
+[
+  {
+    "uid": "0-5-p",
+    "arm": "stock_stock_0",
+    "expected": "pack",
+    "other": "back",
+    "transcript": "We can say pack.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "0-5-p",
+    "arm": "stock_stock_50",
+    "expected": "pack",
+    "other": "back",
+    "transcript": "We can say pack.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "0-5-p",
+    "arm": "stock_generated_0",
+    "expected": "pack",
+    "other": "back",
+    "transcript": "We can save her.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "0-5-p",
+    "arm": "stock_generated_50",
+    "expected": "pack",
+    "other": "back",
+    "transcript": "We can say",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "0-5-p",
+    "arm": "generated_stock_0",
+    "expected": "pack",
+    "other": "back",
+    "transcript": "We can say pack.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "0-5-p",
+    "arm": "generated_stock_50",
+    "expected": "pack",
+    "other": "back",
+    "transcript": "We can say pack.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "0-5-p",
+    "arm": "generated_generated_0",
+    "expected": "pack",
+    "other": "back",
+    "transcript": "We can say that.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "0-5-p",
+    "arm": "generated_generated_50",
+    "expected": "pack",
+    "other": "back",
+    "transcript": "We can say yes.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "0-5-b",
+    "arm": "stock_stock_0",
+    "expected": "back",
+    "other": "pack",
+    "transcript": "We can say back.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "0-5-b",
+    "arm": "stock_stock_50",
+    "expected": "back",
+    "other": "pack",
+    "transcript": "We can say back.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "0-5-b",
+    "arm": "stock_generated_0",
+    "expected": "back",
+    "other": "pack",
+    "transcript": "We can save them.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "0-5-b",
+    "arm": "stock_generated_50",
+    "expected": "back",
+    "other": "pack",
+    "transcript": "We can say, hmm.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "0-5-b",
+    "arm": "generated_stock_0",
+    "expected": "back",
+    "other": "pack",
+    "transcript": "We can say back.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "0-5-b",
+    "arm": "generated_stock_50",
+    "expected": "back",
+    "other": "pack",
+    "transcript": "We can say back.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "0-5-b",
+    "arm": "generated_generated_0",
+    "expected": "back",
+    "other": "pack",
+    "transcript": "We can say, huh?",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "0-5-b",
+    "arm": "generated_generated_50",
+    "expected": "back",
+    "other": "pack",
+    "transcript": "We can say, huh?",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "0-48-p",
+    "arm": "stock_stock_0",
+    "expected": "pack",
+    "other": "back",
+    "transcript": "We can say pack.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "0-48-p",
+    "arm": "stock_stock_50",
+    "expected": "pack",
+    "other": "back",
+    "transcript": "We can save pack.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "0-48-p",
+    "arm": "stock_generated_0",
+    "expected": "pack",
+    "other": "back",
+    "transcript": "We can say that",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "0-48-p",
+    "arm": "stock_generated_50",
+    "expected": "pack",
+    "other": "back",
+    "transcript": "We can save pe-",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "0-48-p",
+    "arm": "generated_stock_0",
+    "expected": "pack",
+    "other": "back",
+    "transcript": "we can say pack.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "0-48-p",
+    "arm": "generated_stock_50",
+    "expected": "pack",
+    "other": "back",
+    "transcript": "We can say pack.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "0-48-p",
+    "arm": "generated_generated_0",
+    "expected": "pack",
+    "other": "back",
+    "transcript": "We can say that.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "0-48-p",
+    "arm": "generated_generated_50",
+    "expected": "pack",
+    "other": "back",
+    "transcript": "We can say, cuck...",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "0-48-b",
+    "arm": "stock_stock_0",
+    "expected": "back",
+    "other": "pack",
+    "transcript": "We can say back.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "0-48-b",
+    "arm": "stock_stock_50",
+    "expected": "back",
+    "other": "pack",
+    "transcript": "We can say back.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "0-48-b",
+    "arm": "stock_generated_0",
+    "expected": "back",
+    "other": "pack",
+    "transcript": "We can say but",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "0-48-b",
+    "arm": "stock_generated_50",
+    "expected": "back",
+    "other": "pack",
+    "transcript": "We can say, but...",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "0-48-b",
+    "arm": "generated_stock_0",
+    "expected": "back",
+    "other": "pack",
+    "transcript": "we can say back.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "0-48-b",
+    "arm": "generated_stock_50",
+    "expected": "back",
+    "other": "pack",
+    "transcript": "we can say back.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "0-48-b",
+    "arm": "generated_generated_0",
+    "expected": "back",
+    "other": "pack",
+    "transcript": "we can say that.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "0-48-b",
+    "arm": "generated_generated_50",
+    "expected": "back",
+    "other": "pack",
+    "transcript": "We can say that.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "1-5-p",
+    "arm": "stock_stock_0",
+    "expected": "pat",
+    "other": "bat",
+    "transcript": "We can say Pat.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "1-5-p",
+    "arm": "stock_stock_50",
+    "expected": "pat",
+    "other": "bat",
+    "transcript": "We can say pet.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "1-5-p",
+    "arm": "stock_generated_0",
+    "expected": "pat",
+    "other": "bat",
+    "transcript": "We can save her.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "1-5-p",
+    "arm": "stock_generated_50",
+    "expected": "pat",
+    "other": "bat",
+    "transcript": "We can say p-",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "1-5-p",
+    "arm": "generated_stock_0",
+    "expected": "pat",
+    "other": "bat",
+    "transcript": "We can say Pat.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "1-5-p",
+    "arm": "generated_stock_50",
+    "expected": "pat",
+    "other": "bat",
+    "transcript": "We can say, Pat.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "1-5-p",
+    "arm": "generated_generated_0",
+    "expected": "pat",
+    "other": "bat",
+    "transcript": "We can say that.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "1-5-p",
+    "arm": "generated_generated_50",
+    "expected": "pat",
+    "other": "bat",
+    "transcript": "We can say that.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "1-5-b",
+    "arm": "stock_stock_0",
+    "expected": "bat",
+    "other": "pat",
+    "transcript": "We can say that.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "1-5-b",
+    "arm": "stock_stock_50",
+    "expected": "bat",
+    "other": "pat",
+    "transcript": "We can say that.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "1-5-b",
+    "arm": "stock_generated_0",
+    "expected": "bat",
+    "other": "pat",
+    "transcript": "We can save them.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "1-5-b",
+    "arm": "stock_generated_50",
+    "expected": "bat",
+    "other": "pat",
+    "transcript": "We can save them.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "1-5-b",
+    "arm": "generated_stock_0",
+    "expected": "bat",
+    "other": "pat",
+    "transcript": "We can say that.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "1-5-b",
+    "arm": "generated_stock_50",
+    "expected": "bat",
+    "other": "pat",
+    "transcript": "We can say that.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "1-5-b",
+    "arm": "generated_generated_0",
+    "expected": "bat",
+    "other": "pat",
+    "transcript": "We can save them.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "1-5-b",
+    "arm": "generated_generated_50",
+    "expected": "bat",
+    "other": "pat",
+    "transcript": "We can say, huh?",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "1-48-p",
+    "arm": "stock_stock_0",
+    "expected": "pat",
+    "other": "bat",
+    "transcript": "We can say Pat.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "1-48-p",
+    "arm": "stock_stock_50",
+    "expected": "pat",
+    "other": "bat",
+    "transcript": "We can save Pat.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "1-48-p",
+    "arm": "stock_generated_0",
+    "expected": "pat",
+    "other": "bat",
+    "transcript": "We can say that",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "1-48-p",
+    "arm": "stock_generated_50",
+    "expected": "pat",
+    "other": "bat",
+    "transcript": "We can save pet-",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "1-48-p",
+    "arm": "generated_stock_0",
+    "expected": "pat",
+    "other": "bat",
+    "transcript": "we can say that.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "1-48-p",
+    "arm": "generated_stock_50",
+    "expected": "pat",
+    "other": "bat",
+    "transcript": "We can say, Pat.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "1-48-p",
+    "arm": "generated_generated_0",
+    "expected": "pat",
+    "other": "bat",
+    "transcript": "We can say that.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "1-48-p",
+    "arm": "generated_generated_50",
+    "expected": "pat",
+    "other": "bat",
+    "transcript": "We can say that.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "1-48-b",
+    "arm": "stock_stock_0",
+    "expected": "bat",
+    "other": "pat",
+    "transcript": "We can say that.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "1-48-b",
+    "arm": "stock_stock_50",
+    "expected": "bat",
+    "other": "pat",
+    "transcript": "We can say bet.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "1-48-b",
+    "arm": "stock_generated_0",
+    "expected": "bat",
+    "other": "pat",
+    "transcript": "We can say but",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "1-48-b",
+    "arm": "stock_generated_50",
+    "expected": "bat",
+    "other": "pat",
+    "transcript": "We can say but",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "1-48-b",
+    "arm": "generated_stock_0",
+    "expected": "bat",
+    "other": "pat",
+    "transcript": "We can say that.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "1-48-b",
+    "arm": "generated_stock_50",
+    "expected": "bat",
+    "other": "pat",
+    "transcript": "We can say that.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "1-48-b",
+    "arm": "generated_generated_0",
+    "expected": "bat",
+    "other": "pat",
+    "transcript": "We can say that.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "1-48-b",
+    "arm": "generated_generated_50",
+    "expected": "bat",
+    "other": "pat",
+    "transcript": "We can say that.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "2-5-p",
+    "arm": "stock_stock_0",
+    "expected": "pit",
+    "other": "bit",
+    "transcript": "We can save it.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "2-5-p",
+    "arm": "stock_stock_50",
+    "expected": "pit",
+    "other": "bit",
+    "transcript": "We can save pit.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "2-5-p",
+    "arm": "stock_generated_0",
+    "expected": "pit",
+    "other": "bit",
+    "transcript": "We can save it.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "2-5-p",
+    "arm": "stock_generated_50",
+    "expected": "pit",
+    "other": "bit",
+    "transcript": "We can save people.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "2-5-p",
+    "arm": "generated_stock_0",
+    "expected": "pit",
+    "other": "bit",
+    "transcript": "We can save it.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "2-5-p",
+    "arm": "generated_stock_50",
+    "expected": "pit",
+    "other": "bit",
+    "transcript": "We can say pit.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "2-5-p",
+    "arm": "generated_generated_0",
+    "expected": "pit",
+    "other": "bit",
+    "transcript": "",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "2-5-p",
+    "arm": "generated_generated_50",
+    "expected": "pit",
+    "other": "bit",
+    "transcript": "We can see it.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "2-5-b",
+    "arm": "stock_stock_0",
+    "expected": "bit",
+    "other": "pit",
+    "transcript": "We can say bit.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "2-5-b",
+    "arm": "stock_stock_50",
+    "expected": "bit",
+    "other": "pit",
+    "transcript": "We can say bit.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "2-5-b",
+    "arm": "stock_generated_0",
+    "expected": "bit",
+    "other": "pit",
+    "transcript": "We can save them.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "2-5-b",
+    "arm": "stock_generated_50",
+    "expected": "bit",
+    "other": "pit",
+    "transcript": "We can say B.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "2-5-b",
+    "arm": "generated_stock_0",
+    "expected": "bit",
+    "other": "pit",
+    "transcript": "We can say bit.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "2-5-b",
+    "arm": "generated_stock_50",
+    "expected": "bit",
+    "other": "pit",
+    "transcript": "We can say, bit.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "2-5-b",
+    "arm": "generated_generated_0",
+    "expected": "bit",
+    "other": "pit",
+    "transcript": "",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "2-5-b",
+    "arm": "generated_generated_50",
+    "expected": "bit",
+    "other": "pit",
+    "transcript": "We can save them.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "2-48-p",
+    "arm": "stock_stock_0",
+    "expected": "pit",
+    "other": "bit",
+    "transcript": "We can save it.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "2-48-p",
+    "arm": "stock_stock_50",
+    "expected": "pit",
+    "other": "bit",
+    "transcript": "We can save pit.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "2-48-p",
+    "arm": "stock_generated_0",
+    "expected": "pit",
+    "other": "bit",
+    "transcript": "We can say good-",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "2-48-p",
+    "arm": "stock_generated_50",
+    "expected": "pit",
+    "other": "bit",
+    "transcript": "We can say good-",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "2-48-p",
+    "arm": "generated_stock_0",
+    "expected": "pit",
+    "other": "bit",
+    "transcript": "we can say pit.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "2-48-p",
+    "arm": "generated_stock_50",
+    "expected": "pit",
+    "other": "bit",
+    "transcript": "We can say, PIT.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "2-48-p",
+    "arm": "generated_generated_0",
+    "expected": "pit",
+    "other": "bit",
+    "transcript": "We can't take a...",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "2-48-p",
+    "arm": "generated_generated_50",
+    "expected": "pit",
+    "other": "bit",
+    "transcript": "We can say c-",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "2-48-b",
+    "arm": "stock_stock_0",
+    "expected": "bit",
+    "other": "pit",
+    "transcript": "We can save it.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "2-48-b",
+    "arm": "stock_stock_50",
+    "expected": "bit",
+    "other": "pit",
+    "transcript": "We can say bit.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "2-48-b",
+    "arm": "stock_generated_0",
+    "expected": "bit",
+    "other": "pit",
+    "transcript": "We can say boo.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "2-48-b",
+    "arm": "stock_generated_50",
+    "expected": "bit",
+    "other": "pit",
+    "transcript": "We can say boop.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "2-48-b",
+    "arm": "generated_stock_0",
+    "expected": "bit",
+    "other": "pit",
+    "transcript": "we can save it.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "2-48-b",
+    "arm": "generated_stock_50",
+    "expected": "bit",
+    "other": "pit",
+    "transcript": "We can say bit.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "2-48-b",
+    "arm": "generated_generated_0",
+    "expected": "bit",
+    "other": "pit",
+    "transcript": "We can say good.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "2-48-b",
+    "arm": "generated_generated_50",
+    "expected": "bit",
+    "other": "pit",
+    "transcript": "We can say boop.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "3-5-p",
+    "arm": "stock_stock_0",
+    "expected": "peck",
+    "other": "beck",
+    "transcript": "We can say Peck.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "3-5-p",
+    "arm": "stock_stock_50",
+    "expected": "peck",
+    "other": "beck",
+    "transcript": "We can say peck.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "3-5-p",
+    "arm": "stock_generated_0",
+    "expected": "peck",
+    "other": "beck",
+    "transcript": "We can save this.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "3-5-p",
+    "arm": "stock_generated_50",
+    "expected": "peck",
+    "other": "beck",
+    "transcript": "We can save this.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "3-5-p",
+    "arm": "generated_stock_0",
+    "expected": "peck",
+    "other": "beck",
+    "transcript": "We can say, heck.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "3-5-p",
+    "arm": "generated_stock_50",
+    "expected": "peck",
+    "other": "beck",
+    "transcript": "We can say, Peck.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "3-5-p",
+    "arm": "generated_generated_0",
+    "expected": "peck",
+    "other": "beck",
+    "transcript": "We can say that.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "3-5-p",
+    "arm": "generated_generated_50",
+    "expected": "peck",
+    "other": "beck",
+    "transcript": "We can say that.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "3-5-b",
+    "arm": "stock_stock_0",
+    "expected": "beck",
+    "other": "peck",
+    "transcript": "We can say back.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "3-5-b",
+    "arm": "stock_stock_50",
+    "expected": "beck",
+    "other": "peck",
+    "transcript": "We can say back.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "3-5-b",
+    "arm": "stock_generated_0",
+    "expected": "beck",
+    "other": "peck",
+    "transcript": "We can save them.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "3-5-b",
+    "arm": "stock_generated_50",
+    "expected": "beck",
+    "other": "peck",
+    "transcript": "We can save them.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "3-5-b",
+    "arm": "generated_stock_0",
+    "expected": "beck",
+    "other": "peck",
+    "transcript": "We can say back.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "3-5-b",
+    "arm": "generated_stock_50",
+    "expected": "beck",
+    "other": "peck",
+    "transcript": "We can say back.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "3-5-b",
+    "arm": "generated_generated_0",
+    "expected": "beck",
+    "other": "peck",
+    "transcript": "We can save it.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "3-5-b",
+    "arm": "generated_generated_50",
+    "expected": "beck",
+    "other": "peck",
+    "transcript": "We can see them.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "3-48-p",
+    "arm": "stock_stock_0",
+    "expected": "peck",
+    "other": "beck",
+    "transcript": "We can say PEC.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "3-48-p",
+    "arm": "stock_stock_50",
+    "expected": "peck",
+    "other": "beck",
+    "transcript": "We can save pecs.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "3-48-p",
+    "arm": "stock_generated_0",
+    "expected": "peck",
+    "other": "beck",
+    "transcript": "We can see pe-",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "3-48-p",
+    "arm": "stock_generated_50",
+    "expected": "peck",
+    "other": "beck",
+    "transcript": "We can save pe-",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "3-48-p",
+    "arm": "generated_stock_0",
+    "expected": "peck",
+    "other": "beck",
+    "transcript": "We can say pack.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "3-48-p",
+    "arm": "generated_stock_50",
+    "expected": "peck",
+    "other": "beck",
+    "transcript": "We can say, pack.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "3-48-p",
+    "arm": "generated_generated_0",
+    "expected": "peck",
+    "other": "beck",
+    "transcript": "We can see that.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "3-48-p",
+    "arm": "generated_generated_50",
+    "expected": "peck",
+    "other": "beck",
+    "transcript": "We can see. OK.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "3-48-b",
+    "arm": "stock_stock_0",
+    "expected": "beck",
+    "other": "peck",
+    "transcript": "We can say back.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "3-48-b",
+    "arm": "stock_stock_50",
+    "expected": "beck",
+    "other": "peck",
+    "transcript": "We can say back.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "3-48-b",
+    "arm": "stock_generated_0",
+    "expected": "beck",
+    "other": "peck",
+    "transcript": "We can save it.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "3-48-b",
+    "arm": "stock_generated_50",
+    "expected": "beck",
+    "other": "peck",
+    "transcript": "We can say but",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "3-48-b",
+    "arm": "generated_stock_0",
+    "expected": "beck",
+    "other": "peck",
+    "transcript": "We can say back.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "3-48-b",
+    "arm": "generated_stock_50",
+    "expected": "beck",
+    "other": "peck",
+    "transcript": "we can say back.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "3-48-b",
+    "arm": "generated_generated_0",
+    "expected": "beck",
+    "other": "peck",
+    "transcript": "We can save it.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "3-48-b",
+    "arm": "generated_generated_50",
+    "expected": "beck",
+    "other": "peck",
+    "transcript": "We can save the...",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "4-5-p",
+    "arm": "stock_stock_0",
+    "expected": "pill",
+    "other": "bill",
+    "transcript": "We can save Hill.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "4-5-p",
+    "arm": "stock_stock_50",
+    "expected": "pill",
+    "other": "bill",
+    "transcript": "We can say pill.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "4-5-p",
+    "arm": "stock_generated_0",
+    "expected": "pill",
+    "other": "bill",
+    "transcript": "We can sapen.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "4-5-p",
+    "arm": "stock_generated_50",
+    "expected": "pill",
+    "other": "bill",
+    "transcript": "We can save them.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "4-5-p",
+    "arm": "generated_stock_0",
+    "expected": "pill",
+    "other": "bill",
+    "transcript": "We can say pill.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "4-5-p",
+    "arm": "generated_stock_50",
+    "expected": "pill",
+    "other": "bill",
+    "transcript": "We can say pill.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "4-5-p",
+    "arm": "generated_generated_0",
+    "expected": "pill",
+    "other": "bill",
+    "transcript": "We can say that.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "4-5-p",
+    "arm": "generated_generated_50",
+    "expected": "pill",
+    "other": "bill",
+    "transcript": "We can say peace.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "4-5-b",
+    "arm": "stock_stock_0",
+    "expected": "bill",
+    "other": "pill",
+    "transcript": "We can say Bill.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "4-5-b",
+    "arm": "stock_stock_50",
+    "expected": "bill",
+    "other": "pill",
+    "transcript": "We can say Bill.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "4-5-b",
+    "arm": "stock_generated_0",
+    "expected": "bill",
+    "other": "pill",
+    "transcript": "we can say both.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "4-5-b",
+    "arm": "stock_generated_50",
+    "expected": "bill",
+    "other": "pill",
+    "transcript": "We can say bull.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "4-5-b",
+    "arm": "generated_stock_0",
+    "expected": "bill",
+    "other": "pill",
+    "transcript": "We can say Bill.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "4-5-b",
+    "arm": "generated_stock_50",
+    "expected": "bill",
+    "other": "pill",
+    "transcript": "We can say Bill.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "4-5-b",
+    "arm": "generated_generated_0",
+    "expected": "bill",
+    "other": "pill",
+    "transcript": "We can say.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "4-5-b",
+    "arm": "generated_generated_50",
+    "expected": "bill",
+    "other": "pill",
+    "transcript": "We can say...",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "4-48-p",
+    "arm": "stock_stock_0",
+    "expected": "pill",
+    "other": "bill",
+    "transcript": "We can say pill.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "4-48-p",
+    "arm": "stock_stock_50",
+    "expected": "pill",
+    "other": "bill",
+    "transcript": "We can save pill.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "4-48-p",
+    "arm": "stock_generated_0",
+    "expected": "pill",
+    "other": "bill",
+    "transcript": "We can save you.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "4-48-p",
+    "arm": "stock_generated_50",
+    "expected": "pill",
+    "other": "bill",
+    "transcript": "We can save...",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "4-48-p",
+    "arm": "generated_stock_0",
+    "expected": "pill",
+    "other": "bill",
+    "transcript": "we can say pill.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "4-48-p",
+    "arm": "generated_stock_50",
+    "expected": "pill",
+    "other": "bill",
+    "transcript": "we can say pill.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "4-48-p",
+    "arm": "generated_generated_0",
+    "expected": "pill",
+    "other": "bill",
+    "transcript": "We can say ghost.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "4-48-p",
+    "arm": "generated_generated_50",
+    "expected": "pill",
+    "other": "bill",
+    "transcript": "We can say ghost.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "4-48-b",
+    "arm": "stock_stock_0",
+    "expected": "bill",
+    "other": "pill",
+    "transcript": "We can say Bill.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "4-48-b",
+    "arm": "stock_stock_50",
+    "expected": "bill",
+    "other": "pill",
+    "transcript": "We can say Bill.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "4-48-b",
+    "arm": "stock_generated_0",
+    "expected": "bill",
+    "other": "pill",
+    "transcript": "We can say boost.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "4-48-b",
+    "arm": "stock_generated_50",
+    "expected": "bill",
+    "other": "pill",
+    "transcript": "We can say bo-",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "4-48-b",
+    "arm": "generated_stock_0",
+    "expected": "bill",
+    "other": "pill",
+    "transcript": "we can say Bill.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "4-48-b",
+    "arm": "generated_stock_50",
+    "expected": "bill",
+    "other": "pill",
+    "transcript": "we can say Bill.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "4-48-b",
+    "arm": "generated_generated_0",
+    "expected": "bill",
+    "other": "pill",
+    "transcript": "We can say boo.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "4-48-b",
+    "arm": "generated_generated_50",
+    "expected": "bill",
+    "other": "pill",
+    "transcript": "We can say both.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "5-5-p",
+    "arm": "stock_stock_0",
+    "expected": "puck",
+    "other": "buck",
+    "transcript": "We can say puck.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "5-5-p",
+    "arm": "stock_stock_50",
+    "expected": "puck",
+    "other": "buck",
+    "transcript": "We can say puck.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "5-5-p",
+    "arm": "stock_generated_0",
+    "expected": "puck",
+    "other": "buck",
+    "transcript": "We can save her.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "5-5-p",
+    "arm": "stock_generated_50",
+    "expected": "puck",
+    "other": "buck",
+    "transcript": "We can save.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "5-5-p",
+    "arm": "generated_stock_0",
+    "expected": "puck",
+    "other": "buck",
+    "transcript": "We can say puck.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "5-5-p",
+    "arm": "generated_stock_50",
+    "expected": "puck",
+    "other": "buck",
+    "transcript": "We can say, Puck.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "5-5-p",
+    "arm": "generated_generated_0",
+    "expected": "puck",
+    "other": "buck",
+    "transcript": "",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "5-5-p",
+    "arm": "generated_generated_50",
+    "expected": "puck",
+    "other": "buck",
+    "transcript": "",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "5-5-b",
+    "arm": "stock_stock_0",
+    "expected": "buck",
+    "other": "puck",
+    "transcript": "We can say buck.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "5-5-b",
+    "arm": "stock_stock_50",
+    "expected": "buck",
+    "other": "puck",
+    "transcript": "We can say buck.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "5-5-b",
+    "arm": "stock_generated_0",
+    "expected": "buck",
+    "other": "puck",
+    "transcript": "We can stable.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "5-5-b",
+    "arm": "stock_generated_50",
+    "expected": "buck",
+    "other": "puck",
+    "transcript": "we can save.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "5-5-b",
+    "arm": "generated_stock_0",
+    "expected": "buck",
+    "other": "puck",
+    "transcript": "We can say fuck.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "5-5-b",
+    "arm": "generated_stock_50",
+    "expected": "buck",
+    "other": "puck",
+    "transcript": "We can say BUCK.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "5-5-b",
+    "arm": "generated_generated_0",
+    "expected": "buck",
+    "other": "puck",
+    "transcript": "",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "5-5-b",
+    "arm": "generated_generated_50",
+    "expected": "buck",
+    "other": "puck",
+    "transcript": "We can say, okay.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "5-48-p",
+    "arm": "stock_stock_0",
+    "expected": "puck",
+    "other": "buck",
+    "transcript": "We can say Puck.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "5-48-p",
+    "arm": "stock_stock_50",
+    "expected": "puck",
+    "other": "buck",
+    "transcript": "We can say Puck.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "5-48-p",
+    "arm": "stock_generated_0",
+    "expected": "puck",
+    "other": "buck",
+    "transcript": "We can say cook.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "5-48-p",
+    "arm": "stock_generated_50",
+    "expected": "puck",
+    "other": "buck",
+    "transcript": "We can say cook.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "5-48-p",
+    "arm": "generated_stock_0",
+    "expected": "puck",
+    "other": "buck",
+    "transcript": "We can say Puck.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "5-48-p",
+    "arm": "generated_stock_50",
+    "expected": "puck",
+    "other": "buck",
+    "transcript": "We can say Puck.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "5-48-p",
+    "arm": "generated_generated_0",
+    "expected": "puck",
+    "other": "buck",
+    "transcript": "We can say cut.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "5-48-p",
+    "arm": "generated_generated_50",
+    "expected": "puck",
+    "other": "buck",
+    "transcript": "We can say cut.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "5-48-b",
+    "arm": "stock_stock_0",
+    "expected": "buck",
+    "other": "puck",
+    "transcript": "We can say box.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "5-48-b",
+    "arm": "stock_stock_50",
+    "expected": "buck",
+    "other": "puck",
+    "transcript": "We can say Bucks.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "5-48-b",
+    "arm": "stock_generated_0",
+    "expected": "buck",
+    "other": "puck",
+    "transcript": "we can say book.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "5-48-b",
+    "arm": "stock_generated_50",
+    "expected": "buck",
+    "other": "puck",
+    "transcript": "We can say book.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "5-48-b",
+    "arm": "generated_stock_0",
+    "expected": "buck",
+    "other": "puck",
+    "transcript": "We can say fuck.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "5-48-b",
+    "arm": "generated_stock_50",
+    "expected": "buck",
+    "other": "puck",
+    "transcript": "We can say fuck.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "5-48-b",
+    "arm": "generated_generated_0",
+    "expected": "buck",
+    "other": "puck",
+    "transcript": "We can say good.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "5-48-b",
+    "arm": "generated_generated_50",
+    "expected": "buck",
+    "other": "puck",
+    "transcript": "We can say, but...",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "0-5-p",
+    "arm": "generated_original",
+    "expected": "pack",
+    "other": "back",
+    "transcript": "We can say that.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "0-5-b",
+    "arm": "generated_original",
+    "expected": "back",
+    "other": "pack",
+    "transcript": "We can say, huh?",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "0-48-p",
+    "arm": "generated_original",
+    "expected": "pack",
+    "other": "back",
+    "transcript": "We can't say that.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "0-48-b",
+    "arm": "generated_original",
+    "expected": "back",
+    "other": "pack",
+    "transcript": "we can say that.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "1-5-p",
+    "arm": "generated_original",
+    "expected": "pat",
+    "other": "bat",
+    "transcript": "We can say that.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "1-5-b",
+    "arm": "generated_original",
+    "expected": "bat",
+    "other": "pat",
+    "transcript": "We can save them.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "1-48-p",
+    "arm": "generated_original",
+    "expected": "pat",
+    "other": "bat",
+    "transcript": "We can say cut.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "1-48-b",
+    "arm": "generated_original",
+    "expected": "bat",
+    "other": "pat",
+    "transcript": "We can say that.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "2-5-p",
+    "arm": "generated_original",
+    "expected": "pit",
+    "other": "bit",
+    "transcript": "be safe.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "2-5-b",
+    "arm": "generated_original",
+    "expected": "bit",
+    "other": "pit",
+    "transcript": "We can save him.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "2-48-p",
+    "arm": "generated_original",
+    "expected": "pit",
+    "other": "bit",
+    "transcript": "We can't say c-",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "2-48-b",
+    "arm": "generated_original",
+    "expected": "bit",
+    "other": "pit",
+    "transcript": "We can say good.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "3-5-p",
+    "arm": "generated_original",
+    "expected": "peck",
+    "other": "beck",
+    "transcript": "We can say that.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "3-5-b",
+    "arm": "generated_original",
+    "expected": "beck",
+    "other": "peck",
+    "transcript": "We can save it.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "3-48-p",
+    "arm": "generated_original",
+    "expected": "peck",
+    "other": "beck",
+    "transcript": "We can see that.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "3-48-b",
+    "arm": "generated_original",
+    "expected": "beck",
+    "other": "peck",
+    "transcript": "We can save it.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "4-5-p",
+    "arm": "generated_original",
+    "expected": "pill",
+    "other": "bill",
+    "transcript": "We can say that.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "4-5-b",
+    "arm": "generated_original",
+    "expected": "bill",
+    "other": "pill",
+    "transcript": "We can say.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "4-48-p",
+    "arm": "generated_original",
+    "expected": "pill",
+    "other": "bill",
+    "transcript": "We can say ghost.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "4-48-b",
+    "arm": "generated_original",
+    "expected": "bill",
+    "other": "pill",
+    "transcript": "We can save you.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "5-5-p",
+    "arm": "generated_original",
+    "expected": "puck",
+    "other": "buck",
+    "transcript": "",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "5-5-b",
+    "arm": "generated_original",
+    "expected": "buck",
+    "other": "puck",
+    "transcript": "We can say who.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "5-48-p",
+    "arm": "generated_original",
+    "expected": "puck",
+    "other": "buck",
+    "transcript": "We can say cut.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "5-48-b",
+    "arm": "generated_original",
+    "expected": "buck",
+    "other": "puck",
+    "transcript": "We can say good.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "0-5-p",
+    "arm": "stock_original",
+    "expected": "pack",
+    "other": "back",
+    "transcript": "We can say pack.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "0-5-b",
+    "arm": "stock_original",
+    "expected": "back",
+    "other": "pack",
+    "transcript": "We can say back.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "0-48-p",
+    "arm": "stock_original",
+    "expected": "pack",
+    "other": "back",
+    "transcript": "We can say pack.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "0-48-b",
+    "arm": "stock_original",
+    "expected": "back",
+    "other": "pack",
+    "transcript": "We can say back.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "1-5-p",
+    "arm": "stock_original",
+    "expected": "pat",
+    "other": "bat",
+    "transcript": "We can say pad.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "1-5-b",
+    "arm": "stock_original",
+    "expected": "bat",
+    "other": "pat",
+    "transcript": "We can say that.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "1-48-p",
+    "arm": "stock_original",
+    "expected": "pat",
+    "other": "bat",
+    "transcript": "We can say Pat.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "1-48-b",
+    "arm": "stock_original",
+    "expected": "bat",
+    "other": "pat",
+    "transcript": "We can say that.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "2-5-p",
+    "arm": "stock_original",
+    "expected": "pit",
+    "other": "bit",
+    "transcript": "We can save it.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "2-5-b",
+    "arm": "stock_original",
+    "expected": "bit",
+    "other": "pit",
+    "transcript": "We can say bit.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "2-48-p",
+    "arm": "stock_original",
+    "expected": "pit",
+    "other": "bit",
+    "transcript": "We can save it.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "2-48-b",
+    "arm": "stock_original",
+    "expected": "bit",
+    "other": "pit",
+    "transcript": "We can save it.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "3-5-p",
+    "arm": "stock_original",
+    "expected": "peck",
+    "other": "beck",
+    "transcript": "We can say Peck.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "3-5-b",
+    "arm": "stock_original",
+    "expected": "beck",
+    "other": "peck",
+    "transcript": "We can say back.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "3-48-p",
+    "arm": "stock_original",
+    "expected": "peck",
+    "other": "beck",
+    "transcript": "We can say pack.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "3-48-b",
+    "arm": "stock_original",
+    "expected": "beck",
+    "other": "peck",
+    "transcript": "We can say back.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "4-5-p",
+    "arm": "stock_original",
+    "expected": "pill",
+    "other": "bill",
+    "transcript": "We can save Hill.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "4-5-b",
+    "arm": "stock_original",
+    "expected": "bill",
+    "other": "pill",
+    "transcript": "We can say Bill.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "4-48-p",
+    "arm": "stock_original",
+    "expected": "pill",
+    "other": "bill",
+    "transcript": "We can say pill.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "4-48-b",
+    "arm": "stock_original",
+    "expected": "bill",
+    "other": "pill",
+    "transcript": "We can say Bill.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "5-5-p",
+    "arm": "stock_original",
+    "expected": "puck",
+    "other": "buck",
+    "transcript": "We can say puck.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "5-5-b",
+    "arm": "stock_original",
+    "expected": "buck",
+    "other": "puck",
+    "transcript": "We can say bug.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  },
+  {
+    "uid": "5-48-p",
+    "arm": "stock_original",
+    "expected": "puck",
+    "other": "buck",
+    "transcript": "We can say Puck.",
+    "target_correct": true,
+    "target_other": false,
+    "exact": true
+  },
+  {
+    "uid": "5-48-b",
+    "arm": "stock_original",
+    "expected": "buck",
+    "other": "puck",
+    "transcript": "We can say box.",
+    "target_correct": false,
+    "target_other": false,
+    "exact": false
+  }
+]

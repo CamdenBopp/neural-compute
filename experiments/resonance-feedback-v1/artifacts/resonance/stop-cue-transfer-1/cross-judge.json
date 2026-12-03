@@ -1,0 +1,5138 @@
+[
+  {
+    "uid": "0-2-p",
+    "word": "pack",
+    "phone": "p",
+    "voice": 2,
+    "pair_id": 0,
+    "selected": {
+      "base": "base",
+      "timing": "long_shaped",
+      "multiple": "long_shaped",
+      "fixed_by_phone": "base",
+      "ranker": "base",
+      "guarded_ranker": "base"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say c-",
+        "grapheme_correct": true,
+        "grapheme_margin": 3.1059303283691406
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.8172836303710938
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.8172836303710938
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say c-",
+        "grapheme_correct": true,
+        "grapheme_margin": 3.1059303283691406
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say c-",
+        "grapheme_correct": true,
+        "grapheme_margin": 3.1059303283691406
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say c-",
+        "grapheme_correct": true,
+        "grapheme_margin": 3.1059303283691406
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say c-",
+        "grapheme_correct": true,
+        "grapheme_margin": 3.1059303283691406
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.9893436431884766
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.39844512939453125
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.1015052795410156
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.8172836303710938
+      }
+    }
+  },
+  {
+    "uid": "0-2-b",
+    "word": "back",
+    "phone": "b",
+    "voice": 2,
+    "pair_id": 0,
+    "selected": {
+      "base": "base",
+      "timing": "short",
+      "multiple": "base",
+      "fixed_by_phone": "short",
+      "ranker": "short",
+      "guarded_ranker": "short"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can take off.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.4266548156738281
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can say no.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.5459136962890625
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can take off.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.4266548156738281
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can say no.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.5459136962890625
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can say no.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.5459136962890625
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can say no.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.5459136962890625
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can take off.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.4266548156738281
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can say no.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.5459136962890625
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say talk.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.8129997253417969
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say talk.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.6507682800292969
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say talk.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.8002605438232422
+      }
+    }
+  },
+  {
+    "uid": "0-5-p",
+    "word": "pack",
+    "phone": "p",
+    "voice": 5,
+    "pair_id": 0,
+    "selected": {
+      "base": "base",
+      "timing": "long_shaped",
+      "multiple": "long_shaped",
+      "fixed_by_phone": "base",
+      "ranker": "base",
+      "guarded_ranker": "base"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 3.3642101287841797
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say yes.",
+        "grapheme_correct": true,
+        "grapheme_margin": 3.7817344665527344
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say yes.",
+        "grapheme_correct": true,
+        "grapheme_margin": 3.7817344665527344
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 3.3642101287841797
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 3.3642101287841797
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 3.3642101287841797
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 3.3642101287841797
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.620603561401367
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 4.286123275756836
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.9567070007324219
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say yes.",
+        "grapheme_correct": true,
+        "grapheme_margin": 3.7817344665527344
+      }
+    }
+  },
+  {
+    "uid": "0-5-b",
+    "word": "back",
+    "phone": "b",
+    "voice": 5,
+    "pair_id": 0,
+    "selected": {
+      "base": "base",
+      "timing": "base",
+      "multiple": "base",
+      "fixed_by_phone": "long_shaped",
+      "ranker": "long_shaped",
+      "guarded_ranker": "long_shaped"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say, huh?",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.1912384033203125
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say, huh?",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.1912384033203125
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say, huh?",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.1912384033203125
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.036296844482421875
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.036296844482421875
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.036296844482421875
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say, huh?",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.1912384033203125
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say, huh?",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.25734710693359375
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.21480560302734375
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say, huh?",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.12158584594726562
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.036296844482421875
+      }
+    }
+  },
+  {
+    "uid": "0-38-p",
+    "word": "pack",
+    "phone": "p",
+    "voice": 38,
+    "pair_id": 0,
+    "selected": {
+      "base": "base",
+      "timing": "long_shaped",
+      "multiple": "long_shaped",
+      "fixed_by_phone": "base",
+      "ranker": "base",
+      "guarded_ranker": "base"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.6482086181640625
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.924724578857422
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.924724578857422
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.6482086181640625
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.6482086181640625
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.6482086181640625
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.6482086181640625
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save time.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.2712593078613281
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.5623779296875
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save time.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.4606513977050781
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.924724578857422
+      }
+    }
+  },
+  {
+    "uid": "0-38-b",
+    "word": "back",
+    "phone": "b",
+    "voice": 38,
+    "pair_id": 0,
+    "selected": {
+      "base": "base",
+      "timing": "base",
+      "multiple": "base",
+      "fixed_by_phone": "long",
+      "ranker": "long",
+      "guarded_ranker": "base"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "Please can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.24440383911132812
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "Please can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.24440383911132812
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "Please can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.24440383911132812
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.8603992462158203
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.8603992462158203
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "Please can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.24440383911132812
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "Please can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.24440383911132812
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say top",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.19140243530273438
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.8603992462158203
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say to-",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.13364410400390625
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.3446884155273438
+      }
+    }
+  },
+  {
+    "uid": "0-48-p",
+    "word": "pack",
+    "phone": "p",
+    "voice": 48,
+    "pair_id": 0,
+    "selected": {
+      "base": "base",
+      "timing": "long_shaped",
+      "multiple": "long",
+      "fixed_by_phone": "long",
+      "ranker": "base",
+      "guarded_ranker": "base"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can't say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.039188385009765625
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can't say.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.6840229034423828
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can't say.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.4835491180419922
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can't say.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.4835491180419922
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can't say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.039188385009765625
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can't say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.039188385009765625
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can't say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.039188385009765625
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can't say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.20073890686035156
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can't say.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.4835491180419922
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.7790012359619141
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can't say.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.6840229034423828
+      }
+    }
+  },
+  {
+    "uid": "0-48-b",
+    "word": "back",
+    "phone": "b",
+    "voice": 48,
+    "pair_id": 0,
+    "selected": {
+      "base": "base",
+      "timing": "short_shaped",
+      "multiple": "base",
+      "fixed_by_phone": "short",
+      "ranker": "long",
+      "guarded_ranker": "long"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 4.079479217529297
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 4.52900505065918
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 4.079479217529297
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 4.322244644165039
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.912839889526367
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.912839889526367
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 4.079479217529297
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 4.322244644165039
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.912839889526367
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 4.52900505065918
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.7240962982177734
+      }
+    }
+  },
+  {
+    "uid": "1-2-p",
+    "word": "pat",
+    "phone": "p",
+    "voice": 2,
+    "pair_id": 1,
+    "selected": {
+      "base": "base",
+      "timing": "long_shaped",
+      "multiple": "long_shaped",
+      "fixed_by_phone": "base",
+      "ranker": "long",
+      "guarded_ranker": "base"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can say hi.",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.6323966979980469
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say ta-",
+        "grapheme_correct": false,
+        "grapheme_margin": -2.8343191146850586
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say ta-",
+        "grapheme_correct": false,
+        "grapheme_margin": -2.8343191146850586
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can say hi.",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.6323966979980469
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.672182559967041
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can say hi.",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.6323966979980469
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can say hi.",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.6323966979980469
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can say that",
+        "grapheme_correct": false,
+        "grapheme_margin": -3.620828628540039
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.672182559967041
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can say that",
+        "grapheme_correct": false,
+        "grapheme_margin": -3.857111930847168
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say ta-",
+        "grapheme_correct": false,
+        "grapheme_margin": -2.8343191146850586
+      }
+    }
+  },
+  {
+    "uid": "1-2-b",
+    "word": "bat",
+    "phone": "b",
+    "voice": 2,
+    "pair_id": 1,
+    "selected": {
+      "base": "base",
+      "timing": "base",
+      "multiple": "base",
+      "fixed_by_phone": "short",
+      "ranker": "long",
+      "guarded_ranker": "long"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say no.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.6908512115478516
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say no.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.6908512115478516
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say no.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.6908512115478516
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say don't.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.179351806640625
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say t-",
+        "grapheme_correct": true,
+        "grapheme_margin": 4.525757789611816
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say t-",
+        "grapheme_correct": true,
+        "grapheme_margin": 4.525757789611816
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say no.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.6908512115478516
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say don't.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.179351806640625
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say t-",
+        "grapheme_correct": true,
+        "grapheme_margin": 4.525757789611816
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.1680030822753906
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say to-",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.8383255004882812
+      }
+    }
+  },
+  {
+    "uid": "1-5-p",
+    "word": "pat",
+    "phone": "p",
+    "voice": 5,
+    "pair_id": 1,
+    "selected": {
+      "base": "base",
+      "timing": "base",
+      "multiple": "long_shaped",
+      "fixed_by_phone": "base",
+      "ranker": "base",
+      "guarded_ranker": "base"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.9763736724853516
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.9763736724853516
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.29145240783691406
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.9763736724853516
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.9763736724853516
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.9763736724853516
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.9763736724853516
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.347442626953125
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.3905353546142578
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.9737005233764648
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.29145240783691406
+      }
+    }
+  },
+  {
+    "uid": "1-5-b",
+    "word": "bat",
+    "phone": "b",
+    "voice": 5,
+    "pair_id": 1,
+    "selected": {
+      "base": "base",
+      "timing": "base",
+      "multiple": "base",
+      "fixed_by_phone": "long",
+      "ranker": "long_shaped",
+      "guarded_ranker": "long_shaped"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save them.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.6620635986328125
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save them.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.6620635986328125
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save them.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.6620635986328125
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.9372844696044922
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.406026840209961
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.406026840209961
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save them.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.6620635986328125
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save them.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.527029037475586
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.9372844696044922
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save them.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.9992103576660156
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.406026840209961
+      }
+    }
+  },
+  {
+    "uid": "1-38-p",
+    "word": "pat",
+    "phone": "p",
+    "voice": 38,
+    "pair_id": 1,
+    "selected": {
+      "base": "base",
+      "timing": "long_shaped",
+      "multiple": "long_shaped",
+      "fixed_by_phone": "base",
+      "ranker": "base",
+      "guarded_ranker": "base"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.2936534881591797
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.036163330078125
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.036163330078125
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.2936534881591797
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.2936534881591797
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.2936534881591797
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.2936534881591797
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.2928276062011719
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.40621185302734375
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.285858154296875
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.036163330078125
+      }
+    }
+  },
+  {
+    "uid": "1-38-b",
+    "word": "bat",
+    "phone": "b",
+    "voice": 38,
+    "pair_id": 1,
+    "selected": {
+      "base": "base",
+      "timing": "long",
+      "multiple": "base",
+      "fixed_by_phone": "long",
+      "ranker": "base",
+      "guarded_ranker": "base"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "Please, and safety.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.0228271484375
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.144601821899414
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "Please, and safety.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.0228271484375
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.144601821899414
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "Please, and safety.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.0228271484375
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "Please, and safety.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.0228271484375
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "Please, and safety.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.0228271484375
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "Please, and safety.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.161712646484375
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.144601821899414
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "Please, and safety.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.3055419921875
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save it.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.288198471069336
+      }
+    }
+  },
+  {
+    "uid": "1-48-p",
+    "word": "pat",
+    "phone": "p",
+    "voice": 48,
+    "pair_id": 1,
+    "selected": {
+      "base": "base",
+      "timing": "long_shaped",
+      "multiple": "long",
+      "fixed_by_phone": "long",
+      "ranker": "base",
+      "guarded_ranker": "base"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say cut.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.6822547912597656
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.0908203125
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can't say.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.7028541564941406
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can't say.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.7028541564941406
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say cut.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.6822547912597656
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say cut.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.6822547912597656
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say cut.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.6822547912597656
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can't say cut.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.350494384765625
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can't say.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.7028541564941406
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.4660568237304688
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.0908203125
+      }
+    }
+  },
+  {
+    "uid": "1-48-b",
+    "word": "bat",
+    "phone": "b",
+    "voice": 48,
+    "pair_id": 1,
+    "selected": {
+      "base": "base",
+      "timing": "short",
+      "multiple": "short",
+      "fixed_by_phone": "long",
+      "ranker": "long",
+      "guarded_ranker": "long"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 4.3951005935668945
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 4.854458808898926
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 4.854458808898926
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": true,
+        "grapheme_margin": 3.1137819290161133
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": true,
+        "grapheme_margin": 3.1137819290161133
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": true,
+        "grapheme_margin": 3.1137819290161133
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 4.3951005935668945
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 4.854458808898926
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": true,
+        "grapheme_margin": 3.1137819290161133
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 3.946939468383789
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.977842330932617
+      }
+    }
+  },
+  {
+    "uid": "2-2-p",
+    "word": "pit",
+    "phone": "p",
+    "voice": 2,
+    "pair_id": 2,
+    "selected": {
+      "base": "base",
+      "timing": "long_shaped",
+      "multiple": "long",
+      "fixed_by_phone": "base",
+      "ranker": "long",
+      "guarded_ranker": "long"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can take it.",
+        "grapheme_correct": false,
+        "grapheme_margin": -2.1724205017089844
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can take it.",
+        "grapheme_correct": false,
+        "grapheme_margin": -2.7567901611328125
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can take it.",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.7596435546875
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can take it.",
+        "grapheme_correct": false,
+        "grapheme_margin": -2.1724205017089844
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can take it.",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.7596435546875
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can take it.",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.7596435546875
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can take it.",
+        "grapheme_correct": false,
+        "grapheme_margin": -2.1724205017089844
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can take it.",
+        "grapheme_correct": false,
+        "grapheme_margin": -3.2259902954101562
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can take it.",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.7596435546875
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can take it.",
+        "grapheme_correct": false,
+        "grapheme_margin": -3.821239471435547
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can take it.",
+        "grapheme_correct": false,
+        "grapheme_margin": -2.7567901611328125
+      }
+    }
+  },
+  {
+    "uid": "2-2-b",
+    "word": "bit",
+    "phone": "b",
+    "voice": 2,
+    "pair_id": 2,
+    "selected": {
+      "base": "base",
+      "timing": "base",
+      "multiple": "base",
+      "fixed_by_phone": "long",
+      "ranker": "long_shaped",
+      "guarded_ranker": "long_shaped"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can take it.",
+        "grapheme_correct": false,
+        "grapheme_margin": -2.4834938049316406
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can take it.",
+        "grapheme_correct": false,
+        "grapheme_margin": -2.4834938049316406
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can take it.",
+        "grapheme_correct": false,
+        "grapheme_margin": -2.4834938049316406
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can take it.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.24718093872070312
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can take it.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.8626213073730469
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can take it.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.8626213073730469
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can take it.",
+        "grapheme_correct": false,
+        "grapheme_margin": -2.4834938049316406
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can take it.",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.8046112060546875
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can take it.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.24718093872070312
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can take it.",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.9444198608398438
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can take it.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.8626213073730469
+      }
+    }
+  },
+  {
+    "uid": "2-5-p",
+    "word": "pit",
+    "phone": "p",
+    "voice": 5,
+    "pair_id": 2,
+    "selected": {
+      "base": "base",
+      "timing": "short_shaped",
+      "multiple": "long_shaped",
+      "fixed_by_phone": "base",
+      "ranker": "long",
+      "guarded_ranker": "base"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "be safe.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.6343841552734375
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.4940299987792969
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.5328769683837891
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "be safe.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.6343841552734375
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.44056129455566406
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "be safe.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.6343841552734375
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "be safe.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.6343841552734375
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.8152599334716797
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.44056129455566406
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.4940299987792969
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.5328769683837891
+      }
+    }
+  },
+  {
+    "uid": "2-5-b",
+    "word": "bit",
+    "phone": "b",
+    "voice": 5,
+    "pair_id": 2,
+    "selected": {
+      "base": "base",
+      "timing": "base",
+      "multiple": "base",
+      "fixed_by_phone": "long_shaped",
+      "ranker": "long_shaped",
+      "guarded_ranker": "long_shaped"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save him.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.0031566619873046875
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save him.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.0031566619873046875
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save him.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.0031566619873046875
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.2624187469482422
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.2624187469482422
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.2624187469482422
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save him.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.0031566619873046875
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.6019611358642578
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.9640388488769531
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save it.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.7471256256103516
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.2624187469482422
+      }
+    }
+  },
+  {
+    "uid": "2-38-p",
+    "word": "pit",
+    "phone": "p",
+    "voice": 38,
+    "pair_id": 2,
+    "selected": {
+      "base": "base",
+      "timing": "short_shaped",
+      "multiple": "long_shaped",
+      "fixed_by_phone": "base",
+      "ranker": "base",
+      "guarded_ranker": "base"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save it.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.9288597106933594
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save it.",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.1973381042480469
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save you.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.6861381530761719
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save it.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.9288597106933594
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save it.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.9288597106933594
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save it.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.9288597106933594
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save it.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.9288597106933594
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save it.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.6871185302734375
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We've been safe.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.8238372802734375
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save it.",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.1973381042480469
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save you.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.6861381530761719
+      }
+    }
+  },
+  {
+    "uid": "2-38-b",
+    "word": "bit",
+    "phone": "b",
+    "voice": 38,
+    "pair_id": 2,
+    "selected": {
+      "base": "base",
+      "timing": "short",
+      "multiple": "short_shaped",
+      "fixed_by_phone": "long",
+      "ranker": "base",
+      "guarded_ranker": "base"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "Please, don't say it.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.2659149169921875
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "Please don't say P-",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.8990592956542969
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "Please don't say it.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.4299430847167969
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save you.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.6787452697753906
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "Please, don't say it.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.2659149169921875
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "Please, don't say it.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.2659149169921875
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "Please, don't say it.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.2659149169921875
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "Please don't say P-",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.8990592956542969
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save you.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.6787452697753906
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "Please don't say it.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.4299430847167969
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save you.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.4924125671386719
+      }
+    }
+  },
+  {
+    "uid": "2-48-p",
+    "word": "pit",
+    "phone": "p",
+    "voice": 48,
+    "pair_id": 2,
+    "selected": {
+      "base": "base",
+      "timing": "long",
+      "multiple": "long",
+      "fixed_by_phone": "long",
+      "ranker": "base",
+      "guarded_ranker": "base"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can't say c-",
+        "grapheme_correct": false,
+        "grapheme_margin": -3.150278091430664
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can't say.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.7960529327392578
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can't say.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.7960529327392578
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can't say.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.7960529327392578
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can't say c-",
+        "grapheme_correct": false,
+        "grapheme_margin": -3.150278091430664
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can't say c-",
+        "grapheme_correct": false,
+        "grapheme_margin": -3.150278091430664
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can't say c-",
+        "grapheme_correct": false,
+        "grapheme_margin": -3.150278091430664
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can't say good-",
+        "grapheme_correct": false,
+        "grapheme_margin": -2.9340715408325195
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can't say.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.7960529327392578
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can't say good-",
+        "grapheme_correct": false,
+        "grapheme_margin": -4.043271064758301
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can't say.",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.2906265258789062
+      }
+    }
+  },
+  {
+    "uid": "2-48-b",
+    "word": "bit",
+    "phone": "b",
+    "voice": 48,
+    "pair_id": 2,
+    "selected": {
+      "base": "base",
+      "timing": "base",
+      "multiple": "base",
+      "fixed_by_phone": "long",
+      "ranker": "long",
+      "guarded_ranker": "long"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say good.",
+        "grapheme_correct": true,
+        "grapheme_margin": 5.085573196411133
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say good.",
+        "grapheme_correct": true,
+        "grapheme_margin": 5.085573196411133
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say good.",
+        "grapheme_correct": true,
+        "grapheme_margin": 5.085573196411133
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.063566207885742
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.063566207885742
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.063566207885742
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say good.",
+        "grapheme_correct": true,
+        "grapheme_margin": 5.085573196411133
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say good.",
+        "grapheme_correct": true,
+        "grapheme_margin": 4.823835372924805
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.063566207885742
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say good.",
+        "grapheme_correct": true,
+        "grapheme_margin": 5.078058242797852
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": true,
+        "grapheme_margin": 3.8610877990722656
+      }
+    }
+  },
+  {
+    "uid": "3-2-p",
+    "word": "peck",
+    "phone": "p",
+    "voice": 2,
+    "pair_id": 3,
+    "selected": {
+      "base": "base",
+      "timing": "long_shaped",
+      "multiple": "long",
+      "fixed_by_phone": "base",
+      "ranker": "base",
+      "guarded_ranker": "base"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.2729949951171875
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.4872016906738281
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.9584808349609375
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.2729949951171875
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.2729949951171875
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.2729949951171875
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.2729949951171875
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.9085121154785156
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.9584808349609375
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.7045783996582031
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.4872016906738281
+      }
+    }
+  },
+  {
+    "uid": "3-2-b",
+    "word": "beck",
+    "phone": "b",
+    "voice": 2,
+    "pair_id": 3,
+    "selected": {
+      "base": "base",
+      "timing": "base",
+      "multiple": "base",
+      "fixed_by_phone": "short",
+      "ranker": "short",
+      "guarded_ranker": "short"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.0697975158691406
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.0697975158691406
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.0697975158691406
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.6116523742675781
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.6116523742675781
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.6116523742675781
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.0697975158691406
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.6116523742675781
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.709909439086914
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.43792724609375
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.9721336364746094
+      }
+    }
+  },
+  {
+    "uid": "3-5-p",
+    "word": "peck",
+    "phone": "p",
+    "voice": 5,
+    "pair_id": 3,
+    "selected": {
+      "base": "base",
+      "timing": "long_shaped",
+      "multiple": "long",
+      "fixed_by_phone": "base",
+      "ranker": "base",
+      "guarded_ranker": "base"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.7624893188476562
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say yes.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.6601581573486328
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say yes.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.9352760314941406
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.7624893188476562
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.7624893188476562
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.7624893188476562
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.7624893188476562
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -2.7412891387939453
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say yes.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.9352760314941406
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -2.6491146087646484
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say yes.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.6601581573486328
+      }
+    }
+  },
+  {
+    "uid": "3-5-b",
+    "word": "beck",
+    "phone": "b",
+    "voice": 5,
+    "pair_id": 3,
+    "selected": {
+      "base": "base",
+      "timing": "short",
+      "multiple": "base",
+      "fixed_by_phone": "long",
+      "ranker": "long_shaped",
+      "guarded_ranker": "long_shaped"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save it.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.01495361328125
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see it.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.3868751525878906
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save it.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.01495361328125
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.21391677856445312
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.2792396545410156
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.2792396545410156
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save it.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.01495361328125
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see it.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.3868751525878906
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.21391677856445312
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save it.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.4295158386230469
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.2792396545410156
+      }
+    }
+  },
+  {
+    "uid": "3-38-p",
+    "word": "peck",
+    "phone": "p",
+    "voice": 38,
+    "pair_id": 3,
+    "selected": {
+      "base": "base",
+      "timing": "long_shaped",
+      "multiple": "long",
+      "fixed_by_phone": "base",
+      "ranker": "base",
+      "guarded_ranker": "base"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -3.858623504638672
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -3.7235050201416016
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -4.417728424072266
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -3.858623504638672
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -3.858623504638672
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -3.858623504638672
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -3.858623504638672
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -3.4724578857421875
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -4.417728424072266
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -3.521251678466797
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -3.7235050201416016
+      }
+    }
+  },
+  {
+    "uid": "3-38-b",
+    "word": "beck",
+    "phone": "b",
+    "voice": 38,
+    "pair_id": 3,
+    "selected": {
+      "base": "base",
+      "timing": "base",
+      "multiple": "base",
+      "fixed_by_phone": "long",
+      "ranker": "long_shaped",
+      "guarded_ranker": "long_shaped"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save them.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.758636474609375
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save them.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.758636474609375
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save them.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.758636474609375
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save it.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.871013641357422
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save it.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.7919654846191406
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save it.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.7919654846191406
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save them.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.758636474609375
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save them.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.8842010498046875
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save it.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.871013641357422
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save them.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.9977378845214844
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save it.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.7919654846191406
+      }
+    }
+  },
+  {
+    "uid": "3-48-p",
+    "word": "peck",
+    "phone": "p",
+    "voice": 48,
+    "pair_id": 3,
+    "selected": {
+      "base": "base",
+      "timing": "long_shaped",
+      "multiple": "long",
+      "fixed_by_phone": "long",
+      "ranker": "base",
+      "guarded_ranker": "base"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.07818603515625
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.9472141265869141
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.9749851226806641
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.9749851226806641
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.07818603515625
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.07818603515625
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.07818603515625
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can't say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.8401679992675781
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.9749851226806641
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can't say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -2.3093223571777344
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.9472141265869141
+      }
+    }
+  },
+  {
+    "uid": "3-48-b",
+    "word": "beck",
+    "phone": "b",
+    "voice": 48,
+    "pair_id": 3,
+    "selected": {
+      "base": "base",
+      "timing": "short_shaped",
+      "multiple": "short_shaped",
+      "fixed_by_phone": "long",
+      "ranker": "long",
+      "guarded_ranker": "long"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save it.",
+        "grapheme_correct": true,
+        "grapheme_margin": 4.2003173828125
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 4.217334747314453
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 4.217334747314453
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": true,
+        "grapheme_margin": 3.9330196380615234
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": true,
+        "grapheme_margin": 3.9330196380615234
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": true,
+        "grapheme_margin": 3.9330196380615234
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save it.",
+        "grapheme_correct": true,
+        "grapheme_margin": 4.2003173828125
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 4.213718414306641
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": true,
+        "grapheme_margin": 3.9330196380615234
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 4.217334747314453
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": true,
+        "grapheme_margin": 4.382122039794922
+      }
+    }
+  },
+  {
+    "uid": "4-2-p",
+    "word": "pill",
+    "phone": "p",
+    "voice": 2,
+    "pair_id": 4,
+    "selected": {
+      "base": "base",
+      "timing": "long_shaped",
+      "multiple": "long_shaped",
+      "fixed_by_phone": "base",
+      "ranker": "long",
+      "guarded_ranker": "long"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can cycle.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.8112430572509766
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can cycle.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.9587268829345703
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can cycle.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.9587268829345703
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can cycle.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.8112430572509766
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can cycle.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.0355453491210938
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can cycle.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.0355453491210938
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can cycle.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.8112430572509766
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.3729400634765625
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can cycle.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.0355453491210938
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.09873580932617188
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can cycle.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.9587268829345703
+      }
+    }
+  },
+  {
+    "uid": "4-2-b",
+    "word": "bill",
+    "phone": "b",
+    "voice": 2,
+    "pair_id": 4,
+    "selected": {
+      "base": "base",
+      "timing": "base",
+      "multiple": "base",
+      "fixed_by_phone": "long",
+      "ranker": "long",
+      "guarded_ranker": "long"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.7218151092529297
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.7218151092529297
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.7218151092529297
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 3.7062149047851562
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 3.7062149047851562
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 3.7062149047851562
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.7218151092529297
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say good.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.612945556640625
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 3.7062149047851562
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say who.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.2990074157714844
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say both.",
+        "grapheme_correct": true,
+        "grapheme_margin": 3.5120697021484375
+      }
+    }
+  },
+  {
+    "uid": "4-5-p",
+    "word": "pill",
+    "phone": "p",
+    "voice": 5,
+    "pair_id": 4,
+    "selected": {
+      "base": "base",
+      "timing": "short_shaped",
+      "multiple": "long_shaped",
+      "fixed_by_phone": "base",
+      "ranker": "base",
+      "guarded_ranker": "base"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.9327812194824219
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say this.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.4187030792236328
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say to-",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.134654998779297
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.9327812194824219
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.9327812194824219
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.9327812194824219
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.9327812194824219
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.0729484558105469
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say it's...",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.3550567626953125
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say this.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.4187030792236328
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say to-",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.134654998779297
+      }
+    }
+  },
+  {
+    "uid": "4-5-b",
+    "word": "bill",
+    "phone": "b",
+    "voice": 5,
+    "pair_id": 4,
+    "selected": {
+      "base": "base",
+      "timing": "long",
+      "multiple": "long",
+      "fixed_by_phone": "long",
+      "ranker": "base",
+      "guarded_ranker": "base"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.636241912841797
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.611644744873047
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.611644744873047
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.611644744873047
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.636241912841797
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.636241912841797
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.636241912841797
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 3.2201309204101562
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.611644744873047
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 3.6236515045166016
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.2226486206054688
+      }
+    }
+  },
+  {
+    "uid": "4-38-p",
+    "word": "pill",
+    "phone": "p",
+    "voice": 38,
+    "pair_id": 4,
+    "selected": {
+      "base": "base",
+      "timing": "short_shaped",
+      "multiple": "long_shaped",
+      "fixed_by_phone": "base",
+      "ranker": "base",
+      "guarded_ranker": "base"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save this.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.12548065185546875
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save this.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.11876296997070312
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say plus.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.6342201232910156
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save this.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.12548065185546875
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save this.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.12548065185546875
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save this.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.12548065185546875
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save this.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.12548065185546875
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save us.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.300933837890625
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say plus.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.6296920776367188
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save this.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.11876296997070312
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say plus.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.6342201232910156
+      }
+    }
+  },
+  {
+    "uid": "4-38-b",
+    "word": "bill",
+    "phone": "b",
+    "voice": 38,
+    "pair_id": 4,
+    "selected": {
+      "base": "base",
+      "timing": "short",
+      "multiple": "short_shaped",
+      "fixed_by_phone": "long",
+      "ranker": "base",
+      "guarded_ranker": "base"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save this.",
+        "grapheme_correct": false,
+        "grapheme_margin": -2.0727996826171875
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say no.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.7158584594726562
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say no.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.4045028686523438
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.4126052856445312
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save this.",
+        "grapheme_correct": false,
+        "grapheme_margin": -2.0727996826171875
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save this.",
+        "grapheme_correct": false,
+        "grapheme_margin": -2.0727996826171875
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save this.",
+        "grapheme_correct": false,
+        "grapheme_margin": -2.0727996826171875
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say no.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.7158584594726562
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.4126052856445312
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say no.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.4045028686523438
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.8705253601074219
+      }
+    }
+  },
+  {
+    "uid": "4-48-p",
+    "word": "pill",
+    "phone": "p",
+    "voice": 48,
+    "pair_id": 4,
+    "selected": {
+      "base": "base",
+      "timing": "long_shaped",
+      "multiple": "long_shaped",
+      "fixed_by_phone": "base",
+      "ranker": "base",
+      "guarded_ranker": "base"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say ghost.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.7656326293945312
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say toast.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.9572525024414062
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say toast.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.9572525024414062
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say ghost.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.7656326293945312
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say ghost.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.7656326293945312
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say ghost.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.7656326293945312
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say ghost.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.7656326293945312
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say those.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.16738510131835938
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.057674407958984375
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say those.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.3162822723388672
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say toast.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.9572525024414062
+      }
+    }
+  },
+  {
+    "uid": "4-48-b",
+    "word": "bill",
+    "phone": "b",
+    "voice": 48,
+    "pair_id": 4,
+    "selected": {
+      "base": "base",
+      "timing": "base",
+      "multiple": "base",
+      "fixed_by_phone": "long",
+      "ranker": "long",
+      "guarded_ranker": "long"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save you.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.8862361907958984
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save you.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.8862361907958984
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save you.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.8862361907958984
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.9262371063232422
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.9262371063232422
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.9262371063232422
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save you.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.8862361907958984
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say, oh.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.9931221008300781
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.9262371063232422
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say, oh.",
+        "grapheme_correct": true,
+        "grapheme_margin": 3.4191951751708984
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.8714256286621094
+      }
+    }
+  },
+  {
+    "uid": "5-2-p",
+    "word": "puck",
+    "phone": "p",
+    "voice": 2,
+    "pair_id": 5,
+    "selected": {
+      "base": "base",
+      "timing": "long_shaped",
+      "multiple": "long_shaped",
+      "fixed_by_phone": "base",
+      "ranker": "long_shaped",
+      "guarded_ranker": "base"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can take her.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.2729167938232422
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can take.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.3138236999511719
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can take.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.3138236999511719
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can take her.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.2729167938232422
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can take.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.3138236999511719
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can take her.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.2729167938232422
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can take her.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.2729167938232422
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can take her.",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.79095458984375
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can take.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.14025497436523438
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can take her.",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.4389572143554688
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can take.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.3138236999511719
+      }
+    }
+  },
+  {
+    "uid": "5-2-b",
+    "word": "buck",
+    "phone": "b",
+    "voice": 2,
+    "pair_id": 5,
+    "selected": {
+      "base": "base",
+      "timing": "base",
+      "multiple": "base",
+      "fixed_by_phone": "short",
+      "ranker": "short",
+      "guarded_ranker": "base"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say but-",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.5582160949707031
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say but-",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.5582160949707031
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say but-",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.5582160949707031
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say good.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.3588523864746094
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say good.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.3588523864746094
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say but-",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.5582160949707031
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say but-",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.5582160949707031
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say good.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.3588523864746094
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can take.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.5562095642089844
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say good.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.15642547607421875
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "we can take",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.3880882263183594
+      }
+    }
+  },
+  {
+    "uid": "5-5-p",
+    "word": "puck",
+    "phone": "p",
+    "voice": 5,
+    "pair_id": 5,
+    "selected": {
+      "base": "base",
+      "timing": "long_shaped",
+      "multiple": "long_shaped",
+      "fixed_by_phone": "base",
+      "ranker": "base",
+      "guarded_ranker": "base"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "",
+        "grapheme_correct": true,
+        "grapheme_margin": 3.029989242553711
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say touch.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.9656906127929688
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say touch.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.9656906127929688
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "",
+        "grapheme_correct": true,
+        "grapheme_margin": 3.029989242553711
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "",
+        "grapheme_correct": true,
+        "grapheme_margin": 3.029989242553711
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "",
+        "grapheme_correct": true,
+        "grapheme_margin": 3.029989242553711
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "",
+        "grapheme_correct": true,
+        "grapheme_margin": 3.029989242553711
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.069368362426758
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.8857154846191406
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.8794479370117188
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say touch.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.9656906127929688
+      }
+    }
+  },
+  {
+    "uid": "5-5-b",
+    "word": "buck",
+    "phone": "b",
+    "voice": 5,
+    "pair_id": 5,
+    "selected": {
+      "base": "base",
+      "timing": "base",
+      "multiple": "base",
+      "fixed_by_phone": "long_shaped",
+      "ranker": "long_shaped",
+      "guarded_ranker": "long_shaped"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say who.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.3196830749511719
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say who.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.3196830749511719
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say who.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.3196830749511719
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.01465606689453125
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.01465606689453125
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.01465606689453125
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say who.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.3196830749511719
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say, don't.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.4638328552246094
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say thank you.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.4737873077392578
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say, don't.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.4726829528808594
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.01465606689453125
+      }
+    }
+  },
+  {
+    "uid": "5-38-p",
+    "word": "puck",
+    "phone": "p",
+    "voice": 38,
+    "pair_id": 5,
+    "selected": {
+      "base": "base",
+      "timing": "long_shaped",
+      "multiple": "long_shaped",
+      "fixed_by_phone": "base",
+      "ranker": "base",
+      "guarded_ranker": "base"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.5019035339355469
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.4957714080810547
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.4957714080810547
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.5019035339355469
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.5019035339355469
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.5019035339355469
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.5019035339355469
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.1875228881835938
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.201395034790039
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.4742317199707031
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say that.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.4957714080810547
+      }
+    }
+  },
+  {
+    "uid": "5-38-b",
+    "word": "buck",
+    "phone": "b",
+    "voice": 38,
+    "pair_id": 5,
+    "selected": {
+      "base": "base",
+      "timing": "base",
+      "multiple": "base",
+      "fixed_by_phone": "long",
+      "ranker": "long_shaped",
+      "guarded_ranker": "long_shaped"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save up.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.11998748779296875
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save up.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.11998748779296875
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save up.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.11998748779296875
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save up.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.071399688720703
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save-",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.1479263305664062
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save-",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.1479263305664062
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save up.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.11998748779296875
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save up.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.0084991455078125
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save up.",
+        "grapheme_correct": true,
+        "grapheme_margin": 2.071399688720703
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save up.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.0588760375976562
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can save-",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.1479263305664062
+      }
+    }
+  },
+  {
+    "uid": "5-48-p",
+    "word": "puck",
+    "phone": "p",
+    "voice": 48,
+    "pair_id": 5,
+    "selected": {
+      "base": "base",
+      "timing": "long_shaped",
+      "multiple": "long",
+      "fixed_by_phone": "long",
+      "ranker": "base",
+      "guarded_ranker": "base"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say cut.",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.482940673828125
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.2208881378173828
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.07927322387695312
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.07927322387695312
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say cut.",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.482940673828125
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say cut.",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.482940673828125
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say cut.",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.482940673828125
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say cut.",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.417409896850586
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.07927322387695312
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say cut.",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.6474990844726562
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can see.",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.2208881378173828
+      }
+    }
+  },
+  {
+    "uid": "5-48-b",
+    "word": "buck",
+    "phone": "b",
+    "voice": 48,
+    "pair_id": 5,
+    "selected": {
+      "base": "base",
+      "timing": "base",
+      "multiple": "short_shaped",
+      "fixed_by_phone": "long",
+      "ranker": "long",
+      "guarded_ranker": "long"
+    },
+    "applied": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say good.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.5169868469238281
+      },
+      "timing": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say good.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.5169868469238281
+      },
+      "multiple": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say good.",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.2038898468017578
+      },
+      "fixed_by_phone": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We fancy.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.0184326171875
+      },
+      "ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We fancy.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.0184326171875
+      },
+      "guarded_ranker": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We fancy.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.0184326171875
+      }
+    },
+    "candidates": {
+      "base": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say good.",
+        "grapheme_correct": false,
+        "grapheme_margin": -0.5169868469238281
+      },
+      "short": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say good.",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.1781196594238281
+      },
+      "long": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We fancy.",
+        "grapheme_correct": true,
+        "grapheme_margin": 1.0184326171875
+      },
+      "short_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We can say good.",
+        "grapheme_correct": false,
+        "grapheme_margin": -1.2038898468017578
+      },
+      "long_shaped": {
+        "whisper_correct": false,
+        "whisper_other": false,
+        "whisper_exact": false,
+        "whisper_transcript": "We fancy.",
+        "grapheme_correct": true,
+        "grapheme_margin": 0.4303112030029297
+      }
+    }
+  }
+]

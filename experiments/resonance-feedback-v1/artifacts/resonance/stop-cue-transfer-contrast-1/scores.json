@@ -1,0 +1,90 @@
+{
+  "checkpoint": "small.pt",
+  "systems": {
+    "raw_margin": {
+      "stock": {
+        "correct": 24,
+        "cases": 24
+      },
+      "base": {
+        "correct": 33,
+        "cases": 48,
+        "rescues": 0,
+        "regressions": 0
+      },
+      "timing": {
+        "correct": 28,
+        "cases": 48,
+        "rescues": 3,
+        "regressions": 8
+      },
+      "multiple": {
+        "correct": 31,
+        "cases": 48,
+        "rescues": 4,
+        "regressions": 6
+      },
+      "fixed_by_phone": {
+        "correct": 31,
+        "cases": 48,
+        "rescues": 1,
+        "regressions": 3
+      },
+      "ranker": {
+        "correct": 32,
+        "cases": 48,
+        "rescues": 1,
+        "regressions": 2
+      },
+      "guarded_ranker": {
+        "correct": 32,
+        "cases": 48,
+        "rescues": 1,
+        "regressions": 2
+      }
+    },
+    "silence_adjusted_margin": {
+      "stock": {
+        "correct": 24,
+        "cases": 24
+      },
+      "base": {
+        "correct": 31,
+        "cases": 48,
+        "rescues": 0,
+        "regressions": 0
+      },
+      "timing": {
+        "correct": 32,
+        "cases": 48,
+        "rescues": 4,
+        "regressions": 3
+      },
+      "multiple": {
+        "correct": 31,
+        "cases": 48,
+        "rescues": 3,
+        "regressions": 3
+      },
+      "fixed_by_phone": {
+        "correct": 24,
+        "cases": 48,
+        "rescues": 1,
+        "regressions": 8
+      },
+      "ranker": {
+        "correct": 25,
+        "cases": 48,
+        "rescues": 2,
+        "regressions": 8
+      },
+      "guarded_ranker": {
+        "correct": 25,
+        "cases": 48,
+        "rescues": 1,
+        "regressions": 7
+      }
+    }
+  },
+  "note": "Compare the two full sentence hypotheses from their first differing token through end of text. Silence adjustment subtracts their margin with zero audio. Contrast scores are diagnostic and use the same uncalibrated Whisper checkpoint as the open-transcript test."
+}

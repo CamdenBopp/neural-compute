@@ -1,0 +1,120 @@
+{
+  "cases": 48,
+  "judge_results": {
+    "phonetic": {
+      "base": {
+        "correct": 25,
+        "correct_by_phone": {
+          "p": 24,
+          "b": 1
+        },
+        "median_margin": 0.9246139526367188,
+        "rescues": 0,
+        "regressions": 0,
+        "switches": 0
+      },
+      "timing": {
+        "correct": 24,
+        "correct_by_phone": {
+          "p": 23,
+          "b": 1
+        },
+        "median_margin": 0.33315467834472656,
+        "rescues": 0,
+        "regressions": 1,
+        "switches": 32
+      },
+      "multiple": {
+        "correct": 24,
+        "correct_by_phone": {
+          "p": 23,
+          "b": 1
+        },
+        "median_margin": 0.33315467834472656,
+        "rescues": 0,
+        "regressions": 1,
+        "switches": 30
+      },
+      "grapheme_best": {
+        "correct": 24,
+        "correct_by_phone": {
+          "p": 23,
+          "b": 1
+        },
+        "median_margin": 0.33315467834472656,
+        "rescues": 0,
+        "regressions": 1,
+        "switches": 34
+      },
+      "phonetic_best": {
+        "correct": 25,
+        "correct_by_phone": {
+          "p": 24,
+          "b": 1
+        },
+        "median_margin": 1.3596839904785156,
+        "rescues": 0,
+        "regressions": 0,
+        "switches": 36
+      }
+    },
+    "grapheme": {
+      "base": {
+        "correct": 33,
+        "correct_by_phone": {
+          "p": 14,
+          "b": 19
+        },
+        "median_margin": 0.29629993438720703,
+        "rescues": 0,
+        "regressions": 0,
+        "switches": 0
+      },
+      "timing": {
+        "correct": 29,
+        "correct_by_phone": {
+          "p": 9,
+          "b": 20
+        },
+        "median_margin": 0.27911376953125,
+        "rescues": 2,
+        "regressions": 6,
+        "switches": 32
+      },
+      "multiple": {
+        "correct": 31,
+        "correct_by_phone": {
+          "p": 11,
+          "b": 20
+        },
+        "median_margin": 0.2679281234741211,
+        "rescues": 4,
+        "regressions": 6,
+        "switches": 30
+      },
+      "grapheme_best": {
+        "correct": 42,
+        "correct_by_phone": {
+          "p": 18,
+          "b": 24
+        },
+        "median_margin": 1.4341678619384766,
+        "rescues": 9,
+        "regressions": 0,
+        "switches": 34
+      },
+      "phonetic_best": {
+        "correct": 31,
+        "correct_by_phone": {
+          "p": 12,
+          "b": 19
+        },
+        "median_margin": 0.28173160552978516,
+        "rescues": 3,
+        "regressions": 5,
+        "switches": 36
+      }
+    }
+  },
+  "note": "Recognizer-best rows are hindsight bounds and are not deployed selectors. Each target uses the same candidate audio for all selection policies."
+}

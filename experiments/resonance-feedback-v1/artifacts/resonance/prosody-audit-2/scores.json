@@ -1,0 +1,37 @@
+{
+  "held_pairs": 16,
+  "native_measurable": 16,
+  "native_rising_questions": 15,
+  "native_median_question_minus_statement_st": 11.862652917287477,
+  "systems": {
+    "generated-unconditioned-question": {
+      "valid_pairs": 16,
+      "median_question_minus_statement_st": 0.0,
+      "median_absolute_native_delta_error_st": 11.862652917287477,
+      "rising_cue": 0,
+      "direction_agreement": 0
+    },
+    "generated-fixed-rise": {
+      "valid_pairs": 16,
+      "median_question_minus_statement_st": 2.8528401188449095,
+      "median_absolute_native_delta_error_st": 8.97260476343267,
+      "rising_cue": 16,
+      "direction_agreement": 15
+    },
+    "generated-calibrated-rise": {
+      "valid_pairs": 16,
+      "median_question_minus_statement_st": 7.66086155218666,
+      "median_absolute_native_delta_error_st": 4.418724684241774,
+      "rising_cue": 16,
+      "direction_agreement": 15
+    },
+    "generated-learned-question": {
+      "valid_pairs": 16,
+      "median_question_minus_statement_st": 7.1433527870107625,
+      "median_absolute_native_delta_error_st": 5.460653952374614,
+      "rising_cue": 16,
+      "direction_agreement": 15
+    }
+  },
+  "method": "Autocorrelation pitch track independent of the training fit. Compare the last half of reliably voiced frames in the final word to the voiced frames in the penultimate word. End movement is measured separately for statement and question. No perceptual naturalness ratings."
+}

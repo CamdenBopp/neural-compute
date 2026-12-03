@@ -1,0 +1,37 @@
+{
+  "held_pairs": 16,
+  "native_median": {
+    "gap_ms": 115.82766439909298,
+    "quiet_ms": 176.5986394557823,
+    "log_length_ratio": 0.43594927476964346
+  },
+  "native_positive": {
+    "gap_ms": 10,
+    "quiet_ms": 16,
+    "log_length_ratio": 16
+  },
+  "median_absolute_error": {
+    "plain": {
+      "gap_ms": 115.82766439909298,
+      "quiet_ms": 176.5986394557823,
+      "log_length_ratio": 0.43594927476964346
+    },
+    "fixed": {
+      "gap_ms": 89.97732426303854,
+      "quiet_ms": 89.79591836734693,
+      "log_length_ratio": 0.29617831046710147
+    },
+    "calibrated": {
+      "gap_ms": 45.53287981859411,
+      "quiet_ms": 28.934240362811785,
+      "log_length_ratio": 0.07857060711400184
+    },
+    "contextual": {
+      "gap_ms": 45.53287981859411,
+      "quiet_ms": 28.93424036281177,
+      "log_length_ratio": 0.10804892109259846
+    }
+  },
+  "runtime_tts_calls": 0,
+  "reference_used_by_renderer": false
+}

@@ -1,0 +1,49 @@
+{
+  "train_pairs": 32,
+  "train_families": 16,
+  "per_bin_voiced_pairs": [
+    19,
+    17,
+    19,
+    19,
+    23,
+    27,
+    29,
+    29,
+    31,
+    31,
+    30,
+    28,
+    27,
+    25,
+    23,
+    16,
+    14,
+    15,
+    17,
+    22,
+    30,
+    31,
+    31,
+    31,
+    32,
+    30,
+    29,
+    25,
+    22,
+    16,
+    14,
+    0
+  ],
+  "bins_per_word": 16,
+  "target": "Paired log-F0 difference on the final two words. Fit each bin only when both teacher readings are voiced.",
+  "ramp_calibration_st": [
+    10.780447160117976,
+    18.204064660002075
+  ],
+  "voice_ids": [
+    5,
+    48
+  ],
+  "training_used_held_recordings": false
+}

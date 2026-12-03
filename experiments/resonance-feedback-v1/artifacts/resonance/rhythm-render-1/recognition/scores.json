@@ -1,0 +1,765 @@
+{
+  "whisper": {
+    "all": {
+      "calibrated": {
+        "errors": 53,
+        "words": 176,
+        "exact": 0,
+        "substitutions": 44,
+        "deletions": 4,
+        "insertions": 5,
+        "position_6": 4,
+        "position_5": 3,
+        "position_3": 11,
+        "position_2": 3,
+        "position_1": 3,
+        "position_8": 7,
+        "position_4": 3,
+        "position_12": 4,
+        "position_9": 4,
+        "position_7": 4,
+        "position_11": 1,
+        "position_13": 1,
+        "wer": 0.30113636363636365,
+        "clips": 16,
+        "frequent_substitutions": [
+          [
+            "he \u2192 you",
+            4
+          ],
+          [
+            "red \u2192 great",
+            2
+          ],
+          [
+            "pack \u2192 have",
+            2
+          ],
+          [
+            "the \u2192 a",
+            2
+          ],
+          [
+            "though \u2192 so",
+            2
+          ],
+          [
+            "shirt \u2192 shard",
+            1
+          ],
+          [
+            "will \u2192 angels",
+            1
+          ],
+          [
+            "they \u2192 the",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "pink",
+            2
+          ],
+          [
+            "though",
+            1
+          ],
+          [
+            "red",
+            1
+          ]
+        ]
+      },
+      "contextual": {
+        "errors": 55,
+        "words": 176,
+        "exact": 0,
+        "substitutions": 45,
+        "deletions": 7,
+        "insertions": 3,
+        "position_10": 1,
+        "position_9": 6,
+        "position_6": 4,
+        "position_5": 2,
+        "position_4": 5,
+        "position_3": 11,
+        "position_2": 3,
+        "position_1": 3,
+        "position_8": 9,
+        "position_7": 3,
+        "position_12": 3,
+        "position_11": 1,
+        "position_13": 1,
+        "wer": 0.3125,
+        "clips": 16,
+        "frequent_substitutions": [
+          [
+            "he \u2192 you",
+            4
+          ],
+          [
+            "the \u2192 a",
+            3
+          ],
+          [
+            "red \u2192 great",
+            2
+          ],
+          [
+            "chair \u2192 picture",
+            2
+          ],
+          [
+            "put \u2192 to",
+            1
+          ],
+          [
+            "can \u2192 came",
+            1
+          ],
+          [
+            "shirt \u2192 sure",
+            1
+          ],
+          [
+            "pack \u2192 passed",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "pink",
+            3
+          ],
+          [
+            "though",
+            2
+          ],
+          [
+            "red",
+            2
+          ]
+        ]
+      },
+      "fixed": {
+        "errors": 48,
+        "words": 176,
+        "exact": 0,
+        "substitutions": 42,
+        "deletions": 3,
+        "insertions": 3,
+        "position_5": 2,
+        "position_3": 11,
+        "position_2": 3,
+        "position_1": 3,
+        "position_9": 5,
+        "position_8": 8,
+        "position_4": 3,
+        "position_12": 4,
+        "position_7": 3,
+        "position_6": 2,
+        "position_11": 1,
+        "wer": 0.2727272727272727,
+        "clips": 16,
+        "frequent_substitutions": [
+          [
+            "he \u2192 you",
+            4
+          ],
+          [
+            "pack \u2192 have",
+            2
+          ],
+          [
+            "lake \u2192 glade",
+            2
+          ],
+          [
+            "though \u2192 so",
+            2
+          ],
+          [
+            "chair \u2192 picture",
+            2
+          ],
+          [
+            "the \u2192 a",
+            2
+          ],
+          [
+            "red \u2192 great",
+            1
+          ],
+          [
+            "will \u2192 angels",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "pink",
+            2
+          ],
+          [
+            "red",
+            1
+          ]
+        ]
+      },
+      "native_comma": {
+        "errors": 0,
+        "words": 176,
+        "exact": 16,
+        "substitutions": 0,
+        "deletions": 0,
+        "insertions": 0,
+        "wer": 0.0,
+        "clips": 16,
+        "frequent_substitutions": [],
+        "frequent_deletions": []
+      },
+      "native_plain": {
+        "errors": 1,
+        "words": 176,
+        "exact": 15,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0,
+        "position_3": 1,
+        "wer": 0.005681818181818182,
+        "clips": 16,
+        "frequent_substitutions": [
+          [
+            "road \u2192 row",
+            1
+          ]
+        ],
+        "frequent_deletions": []
+      },
+      "plain": {
+        "errors": 54,
+        "words": 176,
+        "exact": 1,
+        "substitutions": 43,
+        "deletions": 7,
+        "insertions": 4,
+        "position_6": 5,
+        "position_3": 11,
+        "position_5": 3,
+        "position_7": 4,
+        "position_9": 6,
+        "position_8": 9,
+        "position_4": 6,
+        "position_1": 2,
+        "position_12": 2,
+        "position_2": 1,
+        "position_11": 1,
+        "wer": 0.3068181818181818,
+        "clips": 16,
+        "frequent_substitutions": [
+          [
+            "he \u2192 you",
+            4
+          ],
+          [
+            "then \u2192 and",
+            2
+          ],
+          [
+            "shop \u2192 job",
+            2
+          ],
+          [
+            "chair \u2192 picture",
+            2
+          ],
+          [
+            "the \u2192 a",
+            2
+          ],
+          [
+            "shirt \u2192 grature",
+            1
+          ],
+          [
+            "pack \u2192 pass",
+            1
+          ],
+          [
+            "pack \u2192 have",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "red",
+            3
+          ],
+          [
+            "pink",
+            2
+          ],
+          [
+            "song",
+            1
+          ],
+          [
+            "road",
+            1
+          ]
+        ]
+      }
+    }
+  },
+  "ctc": {
+    "all": {
+      "calibrated": {
+        "errors": 108,
+        "words": 176,
+        "exact": 0,
+        "substitutions": 90,
+        "deletions": 17,
+        "insertions": 1,
+        "position_6": 11,
+        "position_5": 12,
+        "position_3": 10,
+        "position_9": 11,
+        "position_2": 9,
+        "position_1": 9,
+        "position_8": 13,
+        "position_4": 9,
+        "position_12": 6,
+        "position_11": 2,
+        "position_10": 6,
+        "position_7": 6,
+        "position_13": 2,
+        "position_15": 1,
+        "wer": 0.6136363636363636,
+        "clips": 16,
+        "frequent_substitutions": [
+          [
+            "the \u2192 e",
+            3
+          ],
+          [
+            "walk \u2192 walked",
+            1
+          ],
+          [
+            "can \u2192 then",
+            1
+          ],
+          [
+            "lake \u2192 glage",
+            1
+          ],
+          [
+            "gate \u2192 grudgy",
+            1
+          ],
+          [
+            "see \u2192 gancy",
+            1
+          ],
+          [
+            "the \u2192 good",
+            1
+          ],
+          [
+            "near \u2192 your",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "can",
+            5
+          ],
+          [
+            "red",
+            4
+          ],
+          [
+            "though",
+            2
+          ],
+          [
+            "near",
+            1
+          ],
+          [
+            "lake",
+            1
+          ],
+          [
+            "pink",
+            1
+          ],
+          [
+            "song",
+            1
+          ],
+          [
+            "you",
+            1
+          ]
+        ]
+      },
+      "contextual": {
+        "errors": 110,
+        "words": 176,
+        "exact": 0,
+        "substitutions": 93,
+        "deletions": 16,
+        "insertions": 1,
+        "position_9": 10,
+        "position_6": 11,
+        "position_2": 8,
+        "position_1": 9,
+        "position_8": 13,
+        "position_5": 11,
+        "position_3": 10,
+        "position_4": 10,
+        "position_12": 5,
+        "position_11": 5,
+        "position_10": 6,
+        "position_7": 6,
+        "position_13": 3,
+        "position_15": 1,
+        "position_14": 1,
+        "wer": 0.625,
+        "clips": 16,
+        "frequent_substitutions": [
+          [
+            "the \u2192 a",
+            3
+          ],
+          [
+            "see \u2192 dancy",
+            2
+          ],
+          [
+            "the \u2192 good",
+            2
+          ],
+          [
+            "he \u2192 you",
+            2
+          ],
+          [
+            "though \u2192 til",
+            2
+          ],
+          [
+            "the \u2192 e",
+            2
+          ],
+          [
+            "gate \u2192 grudgy",
+            1
+          ],
+          [
+            "near \u2192 youre",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "red",
+            4
+          ],
+          [
+            "can",
+            3
+          ],
+          [
+            "he",
+            2
+          ],
+          [
+            "farm",
+            1
+          ],
+          [
+            "from",
+            1
+          ],
+          [
+            "pink",
+            1
+          ],
+          [
+            "though",
+            1
+          ],
+          [
+            "you",
+            1
+          ]
+        ]
+      },
+      "fixed": {
+        "errors": 114,
+        "words": 176,
+        "exact": 0,
+        "substitutions": 91,
+        "deletions": 20,
+        "insertions": 3,
+        "position_9": 12,
+        "position_5": 13,
+        "position_2": 10,
+        "position_1": 9,
+        "position_8": 12,
+        "position_6": 12,
+        "position_3": 10,
+        "position_4": 7,
+        "position_7": 7,
+        "position_12": 6,
+        "position_11": 2,
+        "position_10": 6,
+        "position_13": 3,
+        "position_15": 1,
+        "position_14": 1,
+        "wer": 0.6477272727272727,
+        "clips": 16,
+        "frequent_substitutions": [
+          [
+            "the \u2192 a",
+            2
+          ],
+          [
+            "gate \u2192 grudgy",
+            1
+          ],
+          [
+            "can \u2192 shan",
+            1
+          ],
+          [
+            "the \u2192 good",
+            1
+          ],
+          [
+            "near \u2192 youre",
+            1
+          ],
+          [
+            "walk \u2192 walkd",
+            1
+          ],
+          [
+            "can \u2192 then",
+            1
+          ],
+          [
+            "lake \u2192 furmedly",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "can",
+            4
+          ],
+          [
+            "red",
+            2
+          ],
+          [
+            "the",
+            2
+          ],
+          [
+            "from",
+            1
+          ],
+          [
+            "see",
+            1
+          ],
+          [
+            "road",
+            1
+          ],
+          [
+            "blue",
+            1
+          ],
+          [
+            "he",
+            1
+          ]
+        ]
+      },
+      "native_comma": {
+        "errors": 7,
+        "words": 176,
+        "exact": 10,
+        "substitutions": 7,
+        "deletions": 0,
+        "insertions": 0,
+        "position_6": 2,
+        "position_5": 3,
+        "position_12": 1,
+        "position_1": 1,
+        "wer": 0.03977272727272727,
+        "clips": 16,
+        "frequent_substitutions": [
+          [
+            "see \u2192 seive",
+            1
+          ],
+          [
+            "song \u2192 thong",
+            1
+          ],
+          [
+            "cup \u2192 cob",
+            1
+          ],
+          [
+            "book \u2192 buk",
+            1
+          ],
+          [
+            "cup \u2192 cop",
+            1
+          ],
+          [
+            "coat \u2192 cote",
+            1
+          ],
+          [
+            "you \u2192 yyou",
+            1
+          ]
+        ],
+        "frequent_deletions": []
+      },
+      "native_plain": {
+        "errors": 5,
+        "words": 176,
+        "exact": 11,
+        "substitutions": 5,
+        "deletions": 0,
+        "insertions": 0,
+        "position_1": 3,
+        "position_12": 2,
+        "wer": 0.028409090909090908,
+        "clips": 16,
+        "frequent_substitutions": [
+          [
+            "from \u2192 rom",
+            2
+          ],
+          [
+            "lake \u2192 late",
+            1
+          ],
+          [
+            "book \u2192 bac",
+            1
+          ],
+          [
+            "you \u2192 ou",
+            1
+          ]
+        ],
+        "frequent_deletions": []
+      },
+      "plain": {
+        "errors": 125,
+        "words": 176,
+        "exact": 0,
+        "substitutions": 93,
+        "deletions": 31,
+        "insertions": 1,
+        "position_9": 12,
+        "position_6": 14,
+        "position_3": 13,
+        "position_2": 10,
+        "position_8": 12,
+        "position_5": 13,
+        "position_1": 12,
+        "position_7": 11,
+        "position_4": 9,
+        "position_12": 6,
+        "position_11": 3,
+        "position_10": 5,
+        "position_13": 2,
+        "position_15": 2,
+        "wer": 0.7102272727272727,
+        "clips": 16,
+        "frequent_substitutions": [
+          [
+            "from \u2192 om",
+            2
+          ],
+          [
+            "can \u2192 and",
+            2
+          ],
+          [
+            "can \u2192 an",
+            2
+          ],
+          [
+            "red \u2192 grad",
+            2
+          ],
+          [
+            "gate \u2192 grudgy",
+            1
+          ],
+          [
+            "see \u2192 fancy",
+            1
+          ],
+          [
+            "farm \u2192 goodfarm",
+            1
+          ],
+          [
+            "the \u2192 youre",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "near",
+            3
+          ],
+          [
+            "he",
+            3
+          ],
+          [
+            "the",
+            3
+          ],
+          [
+            "they",
+            3
+          ],
+          [
+            "can",
+            2
+          ],
+          [
+            "lake",
+            2
+          ],
+          [
+            "cup",
+            2
+          ],
+          [
+            "will",
+            2
+          ]
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "training_pairs": 32,
+  "coefficients": [
+    [
+      0.11797650541698157,
+      0.3128690533729874
+    ],
+    [
+      0.05684555303602925,
+      0.11464089732097685
+    ],
+    [
+      0.005880574452003036,
+      -0.052976121261206835
+    ]
+  ],
+  "voice_mean": {
+    "5": [
+      0.11736394557823128,
+      0.27921593665982286
+    ],
+    "48": [
+      0.18131519274376418,
+      0.40818694614592194
+    ]
+  },
+  "feature_order": [
+    "intercept",
+    "second voice",
+    "introductory phrase"
+  ],
+  "target_order": [
+    "signed gap change in seconds",
+    "log length ratio"
+  ],
+  "fitted_from_test": false
+}

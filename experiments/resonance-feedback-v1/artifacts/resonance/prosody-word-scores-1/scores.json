@@ -1,0 +1,656 @@
+{
+  "whisper": {
+    "all": {
+      "generated-calibrated-rise": {
+        "errors": 37,
+        "words": 124,
+        "exact": 5,
+        "substitutions": 31,
+        "deletions": 5,
+        "insertions": 1,
+        "position_5": 6,
+        "position_4": 5,
+        "position_3": 7,
+        "position_7": 1,
+        "position_6": 5,
+        "position_1": 6,
+        "position_2": 3,
+        "position_9": 1,
+        "position_8": 2,
+        "wer": 0.29838709677419356,
+        "clips": 16,
+        "frequent_substitutions": [
+          [
+            "keep \u2192 cheat",
+            2
+          ],
+          [
+            "the \u2192 a",
+            2
+          ],
+          [
+            "they \u2192 i",
+            2
+          ],
+          [
+            "he \u2192 you",
+            2
+          ],
+          [
+            "map \u2192 math",
+            1
+          ],
+          [
+            "the \u2192 with",
+            1
+          ],
+          [
+            "farm \u2192 board",
+            1
+          ],
+          [
+            "pink \u2192 paint",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "he",
+            1
+          ],
+          [
+            "red",
+            1
+          ],
+          [
+            "you",
+            1
+          ],
+          [
+            "walk",
+            1
+          ],
+          [
+            "will",
+            1
+          ]
+        ]
+      },
+      "generated-fixed-rise": {
+        "errors": 30,
+        "words": 124,
+        "exact": 4,
+        "substitutions": 24,
+        "deletions": 6,
+        "insertions": 0,
+        "position_5": 5,
+        "position_4": 4,
+        "position_3": 6,
+        "position_7": 1,
+        "position_6": 5,
+        "position_1": 4,
+        "position_2": 2,
+        "position_8": 3,
+        "wer": 0.24193548387096775,
+        "clips": 16,
+        "frequent_substitutions": [
+          [
+            "keep \u2192 cheat",
+            2
+          ],
+          [
+            "the \u2192 a",
+            2
+          ],
+          [
+            "they \u2192 i",
+            2
+          ],
+          [
+            "map \u2192 math",
+            1
+          ],
+          [
+            "the \u2192 with",
+            1
+          ],
+          [
+            "farm \u2192 bomb",
+            1
+          ],
+          [
+            "pink \u2192 paint",
+            1
+          ],
+          [
+            "get \u2192 scan",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "pink",
+            1
+          ],
+          [
+            "red",
+            1
+          ],
+          [
+            "can",
+            1
+          ],
+          [
+            "you",
+            1
+          ],
+          [
+            "walk",
+            1
+          ],
+          [
+            "will",
+            1
+          ]
+        ]
+      },
+      "generated-learned-question": {
+        "errors": 40,
+        "words": 124,
+        "exact": 3,
+        "substitutions": 34,
+        "deletions": 5,
+        "insertions": 1,
+        "position_5": 6,
+        "position_4": 6,
+        "position_3": 9,
+        "position_7": 2,
+        "position_6": 5,
+        "position_2": 4,
+        "position_1": 4,
+        "position_8": 3,
+        "wer": 0.3225806451612903,
+        "clips": 16,
+        "frequent_substitutions": [
+          [
+            "keep \u2192 cheat",
+            2
+          ],
+          [
+            "the \u2192 a",
+            2
+          ],
+          [
+            "the \u2192 good",
+            2
+          ],
+          [
+            "map \u2192 math",
+            1
+          ],
+          [
+            "the \u2192 with",
+            1
+          ],
+          [
+            "farm \u2192 bomb",
+            1
+          ],
+          [
+            "pink \u2192 paint",
+            1
+          ],
+          [
+            "get \u2192 scan",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "he",
+            1
+          ],
+          [
+            "red",
+            1
+          ],
+          [
+            "you",
+            1
+          ],
+          [
+            "walk",
+            1
+          ],
+          [
+            "will",
+            1
+          ]
+        ]
+      },
+      "generated-statement": {
+        "errors": 36,
+        "words": 124,
+        "exact": 3,
+        "substitutions": 29,
+        "deletions": 7,
+        "insertions": 0,
+        "position_5": 5,
+        "position_4": 5,
+        "position_3": 7,
+        "position_7": 1,
+        "position_6": 5,
+        "position_1": 6,
+        "position_2": 3,
+        "position_9": 1,
+        "position_8": 3,
+        "wer": 0.2903225806451613,
+        "clips": 16,
+        "frequent_substitutions": [
+          [
+            "keep \u2192 cheat",
+            2
+          ],
+          [
+            "the \u2192 a",
+            2
+          ],
+          [
+            "they \u2192 i",
+            2
+          ],
+          [
+            "map \u2192 math",
+            1
+          ],
+          [
+            "the \u2192 with",
+            1
+          ],
+          [
+            "farm \u2192 bomb",
+            1
+          ],
+          [
+            "pink \u2192 paint",
+            1
+          ],
+          [
+            "get \u2192 scan",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "they",
+            1
+          ],
+          [
+            "he",
+            1
+          ],
+          [
+            "red",
+            1
+          ],
+          [
+            "can",
+            1
+          ],
+          [
+            "you",
+            1
+          ],
+          [
+            "walk",
+            1
+          ],
+          [
+            "will",
+            1
+          ]
+        ]
+      }
+    }
+  },
+  "ctc": {
+    "all": {
+      "generated-calibrated-rise": {
+        "errors": 73,
+        "words": 124,
+        "exact": 0,
+        "substitutions": 64,
+        "deletions": 9,
+        "insertions": 0,
+        "position_6": 10,
+        "position_5": 11,
+        "position_4": 6,
+        "position_3": 11,
+        "position_2": 10,
+        "position_1": 11,
+        "position_8": 6,
+        "position_7": 4,
+        "position_9": 4,
+        "wer": 0.5887096774193549,
+        "clips": 16,
+        "frequent_substitutions": [
+          [
+            "the \u2192 te",
+            2
+          ],
+          [
+            "coat \u2192 clos",
+            1
+          ],
+          [
+            "blue \u2192 a",
+            1
+          ],
+          [
+            "the \u2192 chose",
+            1
+          ],
+          [
+            "choose \u2192 an",
+            1
+          ],
+          [
+            "can \u2192 ak",
+            1
+          ],
+          [
+            "farm \u2192 garm",
+            1
+          ],
+          [
+            "stop \u2192 som",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "they",
+            3
+          ],
+          [
+            "you",
+            2
+          ],
+          [
+            "the",
+            1
+          ],
+          [
+            "can",
+            1
+          ],
+          [
+            "she",
+            1
+          ],
+          [
+            "red",
+            1
+          ]
+        ]
+      },
+      "generated-fixed-rise": {
+        "errors": 82,
+        "words": 124,
+        "exact": 0,
+        "substitutions": 69,
+        "deletions": 13,
+        "insertions": 0,
+        "position_6": 9,
+        "position_5": 13,
+        "position_4": 8,
+        "position_3": 13,
+        "position_2": 11,
+        "position_1": 11,
+        "position_8": 8,
+        "position_7": 5,
+        "position_9": 4,
+        "wer": 0.6612903225806451,
+        "clips": 16,
+        "frequent_substitutions": [
+          [
+            "the \u2192 a",
+            3
+          ],
+          [
+            "coat \u2192 o",
+            1
+          ],
+          [
+            "blue \u2192 blu",
+            1
+          ],
+          [
+            "the \u2192 an",
+            1
+          ],
+          [
+            "choose \u2192 chewse",
+            1
+          ],
+          [
+            "can \u2192 ant",
+            1
+          ],
+          [
+            "they \u2192 ak",
+            1
+          ],
+          [
+            "the \u2192 then",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "the",
+            3
+          ],
+          [
+            "can",
+            2
+          ],
+          [
+            "you",
+            2
+          ],
+          [
+            "they",
+            1
+          ],
+          [
+            "keep",
+            1
+          ],
+          [
+            "she",
+            1
+          ],
+          [
+            "name",
+            1
+          ],
+          [
+            "he",
+            1
+          ]
+        ]
+      },
+      "generated-learned-question": {
+        "errors": 81,
+        "words": 124,
+        "exact": 0,
+        "substitutions": 70,
+        "deletions": 11,
+        "insertions": 0,
+        "position_6": 12,
+        "position_5": 12,
+        "position_4": 7,
+        "position_3": 12,
+        "position_2": 12,
+        "position_1": 11,
+        "position_8": 7,
+        "position_7": 4,
+        "position_9": 4,
+        "wer": 0.6532258064516129,
+        "clips": 16,
+        "frequent_substitutions": [
+          [
+            "the \u2192 a",
+            2
+          ],
+          [
+            "he \u2192 e",
+            2
+          ],
+          [
+            "coat \u2192 gluc",
+            1
+          ],
+          [
+            "blue \u2192 a",
+            1
+          ],
+          [
+            "the \u2192 chose",
+            1
+          ],
+          [
+            "choose \u2192 an",
+            1
+          ],
+          [
+            "can \u2192 a",
+            1
+          ],
+          [
+            "farm \u2192 garm",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "they",
+            3
+          ],
+          [
+            "you",
+            3
+          ],
+          [
+            "the",
+            1
+          ],
+          [
+            "can",
+            1
+          ],
+          [
+            "she",
+            1
+          ],
+          [
+            "name",
+            1
+          ],
+          [
+            "red",
+            1
+          ]
+        ]
+      },
+      "generated-statement": {
+        "errors": 81,
+        "words": 124,
+        "exact": 0,
+        "substitutions": 63,
+        "deletions": 18,
+        "insertions": 0,
+        "position_6": 9,
+        "position_3": 12,
+        "position_2": 12,
+        "position_1": 10,
+        "position_5": 12,
+        "position_4": 8,
+        "position_8": 9,
+        "position_7": 5,
+        "position_9": 4,
+        "wer": 0.6532258064516129,
+        "clips": 16,
+        "frequent_substitutions": [
+          [
+            "the \u2192 a",
+            2
+          ],
+          [
+            "the \u2192 e",
+            2
+          ],
+          [
+            "coat \u2192 o",
+            1
+          ],
+          [
+            "choose \u2192 chose",
+            1
+          ],
+          [
+            "can \u2192 an",
+            1
+          ],
+          [
+            "they \u2192 ak",
+            1
+          ],
+          [
+            "the \u2192 te",
+            1
+          ],
+          [
+            "near \u2192 year",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "the",
+            4
+          ],
+          [
+            "they",
+            2
+          ],
+          [
+            "can",
+            2
+          ],
+          [
+            "you",
+            2
+          ],
+          [
+            "keep",
+            1
+          ],
+          [
+            "she",
+            1
+          ],
+          [
+            "name",
+            1
+          ],
+          [
+            "pink",
+            1
+          ]
+        ]
+      }
+    }
+  }
+}

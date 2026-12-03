@@ -1,0 +1,183 @@
+{
+  "paired_edits": 160,
+  "independent_utterances": 80,
+  "measurements": {
+    "render": {
+      "spread": {
+        "peak_fraction": {
+          "strict_wins": 124,
+          "ties": 0,
+          "median_delta": 0.05531371066356369
+        },
+        "peak_over_previous_db": {
+          "strict_wins": 118,
+          "ties": 0,
+          "median_delta": 0.9806993662951036
+        }
+      },
+      "absent": {
+        "peak_fraction": {
+          "strict_wins": 91,
+          "ties": 0,
+          "median_delta": 0.006953617699427012
+        },
+        "peak_over_previous_db": {
+          "strict_wins": 106,
+          "ties": 1,
+          "median_delta": 0.5038176370659964
+        }
+      }
+    },
+    "isolated_edit": {
+      "spread": {
+        "peak_fraction": {
+          "strict_wins": 160,
+          "ties": 0,
+          "median_delta": 0.43915765043097055
+        },
+        "peak_over_previous_db": {
+          "strict_wins": 143,
+          "ties": 0,
+          "median_delta": 6.386909516003707
+        }
+      }
+    },
+    "timing_error_ms": {
+      "render": 1.6870680653247057,
+      "isolated_edit": 0.7838691489428644
+    },
+    "near_matched_isolated_energy": 160
+  },
+  "independent_recognition": {
+    "phonetic": {
+      "n": 80,
+      "timed_correct": 39,
+      "spread_correct": 40,
+      "improved_margin": 44
+    },
+    "grapheme": {
+      "n": 80,
+      "timed_correct": 49,
+      "spread_correct": 49,
+      "improved_margin": 37
+    }
+  },
+  "map_gate_focus": {
+    "say": {
+      "map": {
+        "peak_ms": 2.947845804988662,
+        "peak_fraction": 0.6409838015517004,
+        "peak_over_previous_db": -14.402498899044982,
+        "peak_band_fractions": [
+          0.9100002120003947,
+          0.03832531814214232,
+          0.05036453781722279,
+          0.0013099320402401497
+        ]
+      },
+      "gate": {
+        "peak_ms": 40.317460317460316,
+        "peak_fraction": 0.683934044505994,
+        "peak_over_previous_db": 10.684970952735567,
+        "peak_band_fractions": [
+          0.10697062756086652,
+          0.644845701221299,
+          0.023333125150890883,
+          0.22485054606694355
+        ]
+      }
+    },
+    "reference-lowpass": {
+      "map": {
+        "peak_ms": 2.947845804988662,
+        "peak_fraction": 0.6426462297249866,
+        "peak_over_previous_db": -14.412131056603846,
+        "peak_band_fractions": [
+          0.9123470286434328,
+          0.03817129674608814,
+          0.04914703141499278,
+          0.0003346431954862735
+        ]
+      },
+      "gate": {
+        "peak_ms": 39.31972789115646,
+        "peak_fraction": 0.6882717115432682,
+        "peak_over_previous_db": 17.274062738183915,
+        "peak_band_fractions": [
+          0.18360612413958047,
+          0.779162089189231,
+          0.03628403150986594,
+          0.0009477551613226564
+        ]
+      }
+    },
+    "structured-jitter": {
+      "map": {
+        "peak_ms": 3.129251700680272,
+        "peak_fraction": 0.7200959943073284,
+        "peak_over_previous_db": -4.985903100182055,
+        "peak_band_fractions": [
+          0.8759787806789534,
+          0.11087793156590235,
+          0.012669744826878037,
+          0.0004735429282664424
+        ]
+      },
+      "gate": {
+        "peak_ms": 44.21768707482993,
+        "peak_fraction": 0.5169111172274359,
+        "peak_over_previous_db": 5.293269151409817,
+        "peak_band_fractions": [
+          0.5687646029822564,
+          0.3521791593498664,
+          0.07785541776344007,
+          0.0012008199044370275
+        ]
+      }
+    },
+    "wide-measured": {
+      "map": {
+        "peak_ms": 3.129251700680272,
+        "peak_fraction": 0.7202177697125949,
+        "peak_over_previous_db": -4.9861324769107505,
+        "peak_band_fractions": [
+          0.8757041256221625,
+          0.1108800449108283,
+          0.012731323361163902,
+          0.0006845061058454115
+        ]
+      },
+      "gate": {
+        "peak_ms": 44.21768707482993,
+        "peak_fraction": 0.5170446908750582,
+        "peak_over_previous_db": 5.307754443592932,
+        "peak_band_fractions": [
+          0.5582956255875026,
+          0.34553766520748974,
+          0.07886867584090872,
+          0.01729803336409897
+        ]
+      }
+    }
+  },
+  "bands_hz": [
+    [
+      850,
+      1600
+    ],
+    [
+      1600,
+      2700
+    ],
+    [
+      2700,
+      4000
+    ],
+    [
+      4000,
+      5200
+    ]
+  ],
+  "window_ms": 5.98639455782313,
+  "protocol": "Known phone or word-end search regions. Analysis sees only the waveform and region. Peak fraction is the maximum 6 ms band energy divided by total region energy. The placement benchmark uses the procedural intervention receipt as its label. The map/gate measurements are descriptive without human release annotations."
+}

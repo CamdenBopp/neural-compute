@@ -1,0 +1,198 @@
+{
+  "thresholds": {
+    "upper_band_db": -28.022176076644655,
+    "flutter_peak_db": 0.8520670558202379
+  },
+  "calibration_uids": [
+    "new-02",
+    "new-07",
+    "new-11",
+    "new-13",
+    "new-16",
+    "new-19",
+    "new-21",
+    "new-26",
+    "new-32",
+    "new-37",
+    "new-41",
+    "new-48"
+  ],
+  "systems": {
+    "archived_stock_timeline": {
+      "recorded": {
+        "cases": 12,
+        "median_upper_band_db": -22.916173450759132,
+        "median_flutter_peak_db": -1.5178616432846765,
+        "median_stoi": null,
+        "low_upper_band": 3,
+        "recurrent_flutter": 1
+      },
+      "reference-lowpass": {
+        "cases": 12,
+        "median_upper_band_db": -25.810632239093554,
+        "median_flutter_peak_db": -1.7086332627259972,
+        "median_stoi": 0.9987362243590542,
+        "low_upper_band": 4,
+        "recurrent_flutter": 1
+      },
+      "say": {
+        "cases": 12,
+        "median_upper_band_db": -21.805080620668228,
+        "median_flutter_peak_db": -1.5049781667099589,
+        "median_stoi": 1.0,
+        "low_upper_band": 4,
+        "recurrent_flutter": 1
+      },
+      "source-specific": {
+        "cases": 12,
+        "median_upper_band_db": -25.944878796168823,
+        "median_flutter_peak_db": -1.0141579057740762,
+        "median_stoi": null,
+        "low_upper_band": 5,
+        "recurrent_flutter": 4
+      },
+      "split-measured": {
+        "cases": 12,
+        "median_upper_band_db": -26.065535943853,
+        "median_flutter_peak_db": -1.5586095533125364,
+        "median_stoi": null,
+        "low_upper_band": 5,
+        "recurrent_flutter": 2
+      },
+      "structured-jitter": {
+        "cases": 12,
+        "median_upper_band_db": -26.066234854634253,
+        "median_flutter_peak_db": -1.573006289314428,
+        "median_stoi": null,
+        "low_upper_band": 5,
+        "recurrent_flutter": 1
+      },
+      "wide-measured": {
+        "cases": 12,
+        "median_upper_band_db": -23.877125325546636,
+        "median_flutter_peak_db": -1.4428744899994363,
+        "median_stoi": null,
+        "low_upper_band": 3,
+        "recurrent_flutter": 1
+      },
+      "wide-rank16": {
+        "cases": 12,
+        "median_upper_band_db": -24.020755623675825,
+        "median_flutter_peak_db": -1.5888661228260341,
+        "median_stoi": null,
+        "low_upper_band": 4,
+        "recurrent_flutter": 2
+      }
+    },
+    "held_human": {
+      "band_limit": {
+        "cases": 24,
+        "median_upper_band_db": -44.91548796677105,
+        "median_flutter_peak_db": -1.862161875152401,
+        "median_stoi": 0.8789295511534805,
+        "low_upper_band": 24,
+        "recurrent_flutter": 0
+      },
+      "both": {
+        "cases": 24,
+        "median_upper_band_db": -44.81646903335566,
+        "median_flutter_peak_db": 9.364733219291042,
+        "median_stoi": 0.8154880358692987,
+        "low_upper_band": 24,
+        "recurrent_flutter": 24
+      },
+      "clean": {
+        "cases": 24,
+        "median_upper_band_db": -19.649934459611636,
+        "median_flutter_peak_db": -1.7316170947712755,
+        "median_stoi": 0.9999999999999997,
+        "low_upper_band": 0,
+        "recurrent_flutter": 0
+      },
+      "flutter": {
+        "cases": 24,
+        "median_upper_band_db": -19.990506129736218,
+        "median_flutter_peak_db": 9.71685620852487,
+        "median_stoi": 0.9289311240026453,
+        "low_upper_band": 0,
+        "recurrent_flutter": 24
+      },
+      "gain_polarity": {
+        "cases": 24,
+        "median_upper_band_db": -19.649934459611636,
+        "median_flutter_peak_db": -1.7316170947712755,
+        "median_stoi": 0.9999999999999998,
+        "low_upper_band": 0,
+        "recurrent_flutter": 0
+      }
+    },
+    "held_stock": {
+      "band_limit": {
+        "cases": 12,
+        "median_upper_band_db": -44.68414925487223,
+        "median_flutter_peak_db": -3.3321383331730505,
+        "median_stoi": 0.8757861841504369,
+        "low_upper_band": 12,
+        "recurrent_flutter": 1
+      },
+      "both": {
+        "cases": 12,
+        "median_upper_band_db": -44.749566177488866,
+        "median_flutter_peak_db": 10.431232499765587,
+        "median_stoi": 0.8197102083810168,
+        "low_upper_band": 12,
+        "recurrent_flutter": 12
+      },
+      "clean": {
+        "cases": 12,
+        "median_upper_band_db": -21.805080620668228,
+        "median_flutter_peak_db": -1.5049781667099589,
+        "median_stoi": 1.0,
+        "low_upper_band": 4,
+        "recurrent_flutter": 1
+      },
+      "flutter": {
+        "cases": 12,
+        "median_upper_band_db": -21.968729273121085,
+        "median_flutter_peak_db": 10.575681092561732,
+        "median_stoi": 0.9148413370585029,
+        "low_upper_band": 4,
+        "recurrent_flutter": 12
+      },
+      "gain_polarity": {
+        "cases": 12,
+        "median_upper_band_db": -21.805080620668228,
+        "median_flutter_peak_db": -1.5049781667099589,
+        "median_stoi": 1.0,
+        "low_upper_band": 4,
+        "recurrent_flutter": 1
+      }
+    }
+  },
+  "sample_rate": 11025,
+  "flutter_hz": 23.752969121140143,
+  "acoustic_bands_hz": [
+    [
+      150,
+      500
+    ],
+    [
+      500,
+      1000
+    ],
+    [
+      1000,
+      2000
+    ],
+    [
+      2000,
+      3400
+    ],
+    [
+      3400,
+      5100
+    ]
+  ],
+  "stoi_scope": "Same-duration controlled distortions. No time warp or STOI for synthesized variants.",
+  "verdict": "Per-diagnostic flags only. Quantiles fitted to 12 clean stock sentences. Thresholds receive no human or degraded calibration signals."
+}

@@ -1,0 +1,12 @@
+{
+  "held_pairs": 16,
+  "identical_lexical_content": true,
+  "identical_word_timing": true,
+  "frozen": "Only the log-pitch control of the final two words changes. All phone, duration and noise controls are held fixed.",
+  "zero_control": "Unconditioned question and statement render the same PCM.",
+  "fixed_control": "A four-semitone linear ramp over the last word.",
+  "calibrated_control": "Fit one final-word rising ramp to each voice using the same voiced training bins, without held data.",
+  "learned_control": "Ridge estimate of the reference question-minus-statement contour.",
+  "reference_waveforms_used_during_generation": false,
+  "runtime_tts_calls": 0
+}

@@ -1,0 +1,962 @@
+[
+  {
+    "uid": "00-005-statement",
+    "family": 0,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "statement",
+    "text": "You can see the pink cup near the gate.",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "00-005-question",
+    "family": 0,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "question",
+    "text": "You can see the pink cup near the gate?",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "00-048-statement",
+    "family": 0,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "statement",
+    "text": "You can see the pink cup near the gate.",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "00-048-question",
+    "family": 0,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "question",
+    "text": "You can see the pink cup near the gate?",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "01-005-statement",
+    "family": 1,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "statement",
+    "text": "She will keep the book near the chair.",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "01-005-question",
+    "family": 1,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "question",
+    "text": "She will keep the book near the chair?",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "01-048-statement",
+    "family": 1,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "statement",
+    "text": "She will keep the book near the chair.",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "01-048-question",
+    "family": 1,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "question",
+    "text": "She will keep the book near the chair?",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "02-005-statement",
+    "family": 2,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "statement",
+    "text": "He can hear that song from the yard.",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "02-005-question",
+    "family": 2,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "question",
+    "text": "He can hear that song from the yard?",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "02-048-statement",
+    "family": 2,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "statement",
+    "text": "He can hear that song from the yard.",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "02-048-question",
+    "family": 2,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "question",
+    "text": "He can hear that song from the yard?",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "03-005-statement",
+    "family": 3,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "statement",
+    "text": "We will put the key near the map.",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "03-005-question",
+    "family": 3,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "question",
+    "text": "We will put the key near the map?",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "03-048-statement",
+    "family": 3,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "statement",
+    "text": "We will put the key near the map.",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "03-048-question",
+    "family": 3,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "question",
+    "text": "We will put the key near the map?",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "04-005-statement",
+    "family": 4,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "statement",
+    "text": "They will walk with you near the tree.",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "04-005-question",
+    "family": 4,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "question",
+    "text": "They will walk with you near the tree?",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "04-048-statement",
+    "family": 4,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "statement",
+    "text": "They will walk with you near the tree.",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "04-048-question",
+    "family": 4,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "question",
+    "text": "They will walk with you near the tree?",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "05-005-statement",
+    "family": 5,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "statement",
+    "text": "You can read the name from the book.",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "05-005-question",
+    "family": 5,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "question",
+    "text": "You can read the name from the book?",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "05-048-statement",
+    "family": 5,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "statement",
+    "text": "You can read the name from the book.",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "05-048-question",
+    "family": 5,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "question",
+    "text": "You can read the name from the book?",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "06-005-statement",
+    "family": 6,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "statement",
+    "text": "She will pack the coat with the shirt.",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "06-005-question",
+    "family": 6,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "question",
+    "text": "She will pack the coat with the shirt?",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "06-048-statement",
+    "family": 6,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "statement",
+    "text": "She will pack the coat with the shirt.",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "06-048-question",
+    "family": 6,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "question",
+    "text": "She will pack the coat with the shirt?",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "07-005-statement",
+    "family": 7,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "statement",
+    "text": "We can see the road from the farm.",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "07-005-question",
+    "family": 7,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "question",
+    "text": "We can see the road from the farm?",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "07-048-statement",
+    "family": 7,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "statement",
+    "text": "We can see the road from the farm.",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "07-048-question",
+    "family": 7,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "question",
+    "text": "We can see the road from the farm?",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "08-005-statement",
+    "family": 8,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "statement",
+    "text": "He will move the cup near me.",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "08-005-question",
+    "family": 8,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "question",
+    "text": "He will move the cup near me?",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "08-048-statement",
+    "family": 8,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "statement",
+    "text": "He will move the cup near me.",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "08-048-question",
+    "family": 8,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "question",
+    "text": "He will move the cup near me?",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "09-005-statement",
+    "family": 9,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "statement",
+    "text": "They can keep the blue coat.",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "09-005-question",
+    "family": 9,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "question",
+    "text": "They can keep the blue coat?",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "09-048-statement",
+    "family": 9,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "statement",
+    "text": "They can keep the blue coat.",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "09-048-question",
+    "family": 9,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "question",
+    "text": "They can keep the blue coat?",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "10-005-statement",
+    "family": 10,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "statement",
+    "text": "She will say the name to you.",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "10-005-question",
+    "family": 10,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "question",
+    "text": "She will say the name to you?",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "10-048-statement",
+    "family": 10,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "statement",
+    "text": "She will say the name to you.",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "10-048-question",
+    "family": 10,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "question",
+    "text": "She will say the name to you?",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "11-005-statement",
+    "family": 11,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "statement",
+    "text": "You will walk from the wall to the lake.",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "11-005-question",
+    "family": 11,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "question",
+    "text": "You will walk from the wall to the lake?",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "11-048-statement",
+    "family": 11,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "statement",
+    "text": "You will walk from the wall to the lake.",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "11-048-question",
+    "family": 11,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "question",
+    "text": "You will walk from the wall to the lake?",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "12-005-statement",
+    "family": 12,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "statement",
+    "text": "We can hear the voice from the shop.",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "12-005-question",
+    "family": 12,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "question",
+    "text": "We can hear the voice from the shop?",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "12-048-statement",
+    "family": 12,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "statement",
+    "text": "We can hear the voice from the shop.",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "12-048-question",
+    "family": 12,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "question",
+    "text": "We can hear the voice from the shop?",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "13-005-statement",
+    "family": 13,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "statement",
+    "text": "He will put the red book near the gate.",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "13-005-question",
+    "family": 13,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "question",
+    "text": "He will put the red book near the gate?",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "13-048-statement",
+    "family": 13,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "statement",
+    "text": "He will put the red book near the gate.",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "13-048-question",
+    "family": 13,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "question",
+    "text": "He will put the red book near the gate?",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "14-005-statement",
+    "family": 14,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "statement",
+    "text": "They will move the pink chair.",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "14-005-question",
+    "family": 14,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "question",
+    "text": "They will move the pink chair?",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "14-048-statement",
+    "family": 14,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "statement",
+    "text": "They will move the pink chair.",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "14-048-question",
+    "family": 14,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "question",
+    "text": "They will move the pink chair?",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "15-005-statement",
+    "family": 15,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "statement",
+    "text": "She can see the tree near the road.",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "15-005-question",
+    "family": 15,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "question",
+    "text": "She can see the tree near the road?",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "15-048-statement",
+    "family": 15,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "statement",
+    "text": "She can see the tree near the road.",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "15-048-question",
+    "family": 15,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "question",
+    "text": "She can see the tree near the road?",
+    "split": "train",
+    "group": "prosody"
+  },
+  {
+    "uid": "16-005-statement",
+    "family": 16,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "statement",
+    "text": "You can keep the map with the book.",
+    "split": "test",
+    "group": "prosody"
+  },
+  {
+    "uid": "16-005-question",
+    "family": 16,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "question",
+    "text": "You can keep the map with the book?",
+    "split": "test",
+    "group": "prosody"
+  },
+  {
+    "uid": "16-048-statement",
+    "family": 16,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "statement",
+    "text": "You can keep the map with the book.",
+    "split": "test",
+    "group": "prosody"
+  },
+  {
+    "uid": "16-048-question",
+    "family": 16,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "question",
+    "text": "You can keep the map with the book?",
+    "split": "test",
+    "group": "prosody"
+  },
+  {
+    "uid": "17-005-statement",
+    "family": 17,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "statement",
+    "text": "They will stop near the farm.",
+    "split": "test",
+    "group": "prosody"
+  },
+  {
+    "uid": "17-005-question",
+    "family": 17,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "question",
+    "text": "They will stop near the farm?",
+    "split": "test",
+    "group": "prosody"
+  },
+  {
+    "uid": "17-048-statement",
+    "family": 17,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "statement",
+    "text": "They will stop near the farm.",
+    "split": "test",
+    "group": "prosody"
+  },
+  {
+    "uid": "17-048-question",
+    "family": 17,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "question",
+    "text": "They will stop near the farm?",
+    "split": "test",
+    "group": "prosody"
+  },
+  {
+    "uid": "18-005-statement",
+    "family": 18,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "statement",
+    "text": "He will get the pink cup from the chair.",
+    "split": "test",
+    "group": "prosody"
+  },
+  {
+    "uid": "18-005-question",
+    "family": 18,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "question",
+    "text": "He will get the pink cup from the chair?",
+    "split": "test",
+    "group": "prosody"
+  },
+  {
+    "uid": "18-048-statement",
+    "family": 18,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "statement",
+    "text": "He will get the pink cup from the chair.",
+    "split": "test",
+    "group": "prosody"
+  },
+  {
+    "uid": "18-048-question",
+    "family": 18,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "question",
+    "text": "He will get the pink cup from the chair?",
+    "split": "test",
+    "group": "prosody"
+  },
+  {
+    "uid": "19-005-statement",
+    "family": 19,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "statement",
+    "text": "We will put the red shirt near the wall.",
+    "split": "test",
+    "group": "prosody"
+  },
+  {
+    "uid": "19-005-question",
+    "family": 19,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "question",
+    "text": "We will put the red shirt near the wall?",
+    "split": "test",
+    "group": "prosody"
+  },
+  {
+    "uid": "19-048-statement",
+    "family": 19,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "statement",
+    "text": "We will put the red shirt near the wall.",
+    "split": "test",
+    "group": "prosody"
+  },
+  {
+    "uid": "19-048-question",
+    "family": 19,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "question",
+    "text": "We will put the red shirt near the wall?",
+    "split": "test",
+    "group": "prosody"
+  },
+  {
+    "uid": "20-005-statement",
+    "family": 20,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "statement",
+    "text": "You can hear the song near the gate.",
+    "split": "test",
+    "group": "prosody"
+  },
+  {
+    "uid": "20-005-question",
+    "family": 20,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "question",
+    "text": "You can hear the song near the gate?",
+    "split": "test",
+    "group": "prosody"
+  },
+  {
+    "uid": "20-048-statement",
+    "family": 20,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "statement",
+    "text": "You can hear the song near the gate.",
+    "split": "test",
+    "group": "prosody"
+  },
+  {
+    "uid": "20-048-question",
+    "family": 20,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "question",
+    "text": "You can hear the song near the gate?",
+    "split": "test",
+    "group": "prosody"
+  },
+  {
+    "uid": "21-005-statement",
+    "family": 21,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "statement",
+    "text": "She will walk with them to the tree.",
+    "split": "test",
+    "group": "prosody"
+  },
+  {
+    "uid": "21-005-question",
+    "family": 21,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "question",
+    "text": "She will walk with them to the tree?",
+    "split": "test",
+    "group": "prosody"
+  },
+  {
+    "uid": "21-048-statement",
+    "family": 21,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "statement",
+    "text": "She will walk with them to the tree.",
+    "split": "test",
+    "group": "prosody"
+  },
+  {
+    "uid": "21-048-question",
+    "family": 21,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "question",
+    "text": "She will walk with them to the tree?",
+    "split": "test",
+    "group": "prosody"
+  },
+  {
+    "uid": "22-005-statement",
+    "family": 22,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "statement",
+    "text": "They can choose the blue coat.",
+    "split": "test",
+    "group": "prosody"
+  },
+  {
+    "uid": "22-005-question",
+    "family": 22,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "question",
+    "text": "They can choose the blue coat?",
+    "split": "test",
+    "group": "prosody"
+  },
+  {
+    "uid": "22-048-statement",
+    "family": 22,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "statement",
+    "text": "They can choose the blue coat.",
+    "split": "test",
+    "group": "prosody"
+  },
+  {
+    "uid": "22-048-question",
+    "family": 22,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "question",
+    "text": "They can choose the blue coat?",
+    "split": "test",
+    "group": "prosody"
+  },
+  {
+    "uid": "23-005-statement",
+    "family": 23,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "statement",
+    "text": "He can see the name from the yard.",
+    "split": "test",
+    "group": "prosody"
+  },
+  {
+    "uid": "23-005-question",
+    "family": 23,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "mode": "question",
+    "text": "He can see the name from the yard?",
+    "split": "test",
+    "group": "prosody"
+  },
+  {
+    "uid": "23-048-statement",
+    "family": 23,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "statement",
+    "text": "He can see the name from the yard.",
+    "split": "test",
+    "group": "prosody"
+  },
+  {
+    "uid": "23-048-question",
+    "family": 23,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "mode": "question",
+    "text": "He can see the name from the yard?",
+    "split": "test",
+    "group": "prosody"
+  }
+]

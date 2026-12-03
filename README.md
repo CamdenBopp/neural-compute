@@ -12,6 +12,10 @@ Neural Compute investigates whether a model can acquire a computational routine 
 
 [Listen to a verified model-generated signal](examples/verified-signal/audio.wav) · [Download the MLX adapters](https://huggingface.co/cebopp1/neural-compute) · [Matched results](artifacts/executable/audio-visual-library/width-curriculum-1/paired-audio/RESULTS.md) · [Literature review](docs/LITERATURE.md)
 
+## Verified audio envelope transfer
+
+An image-derived routine library recovered 72 of 72 requested gain envelopes on two carriers per task. Matched search controls recovered 5 of 72. A listening check exposed why exact byte recovery had overstated the earlier audio claim. [Results, failed approaches and replay](experiments/acoustic-envelope-transfer-v1/README.md)
+
 ## Cross-modal repair experiments
 
 A bend learned from 128 grayscale drawings recovered 245 of 432 curved audio tracks, matching the exact mathematical bend. Follow-up experiments tested which track to edit, when to leave it alone and how to verify the result from the waveform. [Release, results and replay instructions](experiments/cross-modal-repair-v1/README.md)

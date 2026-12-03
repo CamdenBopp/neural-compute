@@ -1,0 +1,31 @@
+{
+  "source": "artifacts/invented-routines/discovery-6tasgzyb",
+  "limits": {
+    "envelope_error": 0.01,
+    "depth_error": 0.005,
+    "unexpected_energy": 0.0001
+  },
+  "sample_rate": 8192,
+  "harmonics": 8,
+  "caps": [
+    1100,
+    1300
+  ],
+  "trials_per_task": 2,
+  "carrier_bands": [
+    [
+      180,
+      450
+    ],
+    [
+      500,
+      850
+    ]
+  ],
+  "modulation_band": [
+    3,
+    8
+  ],
+  "task_input": "32 desired unsigned-byte gain keyframes at the original probe phases",
+  "score": "held-out PCM against the independently constructed acoustic specification"
+}

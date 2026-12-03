@@ -1,0 +1,21 @@
+{
+  "seeds": [
+    1729,
+    3709,
+    7919
+  ],
+  "primitives": [
+    "add37",
+    "xor91",
+    "rotate_left_1",
+    "multiply_5",
+    "swap_nibbles",
+    "gray_encode"
+  ],
+  "objective": "Induce one anonymous reusable byte routine from verified image lessons; transfer to held-out audio tasks. Withhold entire input/output functions, not just media files.",
+  "split": "One hidden random three-op motif per curriculum. 36 unique one-sided training transforms and 24 unique two-sided audio transforms per seed. 32 byte probes embedded in each medium, its full payload and all 256 possible bytes scored.",
+  "search": "Same neural predictor, exact 1100 attempted program extension cap and 1300 primitive execution cap per transfer task. All arms share acquisition, capped at 10000 of each per task. Charge failed tasks full candidate cap for capped-cost statistic.",
+  "controls": "No macro, learned macro, equal-length random macro, and an oracle supplied the planted motif. Compression may decline to add a macro. No target prompts name a skill. Program order learned from generic supervision only.",
+  "internalization": "Primitive-only one-shot decoding from same base checkpoint, then 60 epochs on verified image solutions vs 60 epochs on unrelated programs of matched lengths, exact semantic evaluation on held-out audio. No library, search, or repair at test.",
+  "limitations": "Underlying domain explicitly shared 8-bit scalar transforms, calibration coordinates, reversible primitive vocabulary, fixed search depth and one macro slot. Hidden recurrence planted by experimenter. Search uses homegrown deterministic byte interpreter."
+}

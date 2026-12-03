@@ -108,18 +108,11 @@ def canonical(phone):
     return phone.lstrip("'%,").replace(":", "")
 
 
-def run(out, lib, recording_bank="carrier"):
-    out.mkdir(exist_ok=False)
-    mx.random.seed(SEED)
-    baseline=Path("artifacts/resonance/phoneme-production-1")
-    old=speech.load(baseline/"audio.json")
-    held=set(speech.load(baseline/"protocol.json")["held_word_types"])
-    lexicon=speech.load(LEXICON)
-    vocab=[word for word in lexicon if word not in held]
+def teacher_donors(lib, lexicon, held):
     school=Teacher(lib)
     donors={}
     rejected={}
-    for word in vocab:
+    for word in (word for word in lexicon if word not in held):
         template, events=school.word(word)
         expected=[canonical(p) for p in lexicon[word]]
         observed=[canonical(p) for _,p in events]
@@ -127,6 +120,29 @@ def run(out, lib, recording_bank="carrier"):
             rejected[word]=dict(expected=expected, observed=observed)
         else:
             donors[word]=(template,ordered_edges([i for i,_ in events]+[FRAMES]))
+    return donors, rejected
+
+
+def transferred_edges(donor, measured):
+    template, cuts = donor
+    a, b = dtw(template, measured).T
+    return ordered_edges([round(np.median(b[a==cut])) for cut in cuts[:-1]]+[FRAMES])
+
+
+def prior_edges(phones, prior):
+    weights=np.array([prior.get(p,1.) for p in phones])
+    edges=np.rint(np.cumsum(2+weights/weights.sum()*(FRAMES-2*len(weights)))).astype(int)
+    return ordered_edges(np.r_[0,edges])
+
+
+def run(out, lib, recording_bank="carrier"):
+    out.mkdir(exist_ok=False)
+    mx.random.seed(SEED)
+    baseline=Path("artifacts/resonance/phoneme-production-1")
+    old=speech.load(baseline/"audio.json")
+    held=set(speech.load(baseline/"protocol.json")["held_word_types"])
+    lexicon=speech.load(LEXICON)
+    donors, rejected = teacher_donors(lib, lexicon, held)
     save(out/"donor-audit.json",dict(accepted=sorted(donors),rejected=rejected,held=sorted(held)))
     assert len(donors)>=32, f"Too many pronunciation mismatches: {rejected}"
     samples=(repair.units(BANK) if recording_bank=="isolated"
@@ -139,10 +155,7 @@ def run(out, lib, recording_bank="carrier"):
         if word not in donors:
             continue
         measured=frame_features(timing.trim_unit(pcm))
-        template, cuts=donors[word]
-        a,b=dtw(template,measured).T
-        transferred=[round(np.median(b[a==cut])) for cut in cuts[:-1]]+[FRAMES]
-        transferred=ordered_edges(transferred)
+        transferred=transferred_edges(donors[word], measured)
         for phone,width in zip(lexicon[word],np.diff(transferred)):
             priors[phone].append(float(width*len(lexicon[word])/FRAMES))
         data.append(features(lexicon,symbols,voices,voice,("#",word,"#"),False,transferred))
@@ -167,8 +180,7 @@ def run(out, lib, recording_bank="carrier"):
         rows=[]
         for word in repair.tokenise(row["text"]):
             phones=lexicon[word]
-            weights=np.array([prior.get(p,1.) for p in phones])
-            cuts=ordered_edges(np.r_[0,np.rint(np.cumsum(2+weights/weights.sum()*(FRAMES-2*len(weights)))).astype(int)])
+            cuts=prior_edges(phones, prior)
             rows.append(features(lexicon,symbols,voices,voice,("#",word,"#"),False,cuts))
         controls=iter(infer(model,np.asarray(rows))*scale+center)
         wave=sentence(renderer,row,lambda _:next(controls),i)

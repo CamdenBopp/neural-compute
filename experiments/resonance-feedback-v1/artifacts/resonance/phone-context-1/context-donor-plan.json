@@ -1,0 +1,362 @@
+{
+  "pairs": [
+    {
+      "target": "greed",
+      "target_phones": [
+        "g",
+        "r",
+        "'i:",
+        "d"
+      ],
+      "control": "dream",
+      "control_phones": [
+        "d",
+        "r",
+        "'i:",
+        "m"
+      ],
+      "added_contexts": [
+        [
+          "#",
+          "g",
+          "r"
+        ],
+        [
+          "'i:",
+          "d",
+          "#"
+        ],
+        [
+          "g",
+          "r",
+          "'i:"
+        ],
+        [
+          "r",
+          "'i:",
+          "d"
+        ]
+      ]
+    },
+    {
+      "target": "rheen",
+      "target_phones": [
+        "r",
+        "'i:",
+        "n"
+      ],
+      "control": "kneel",
+      "control_phones": [
+        "n",
+        "'i:",
+        "l"
+      ],
+      "added_contexts": [
+        [
+          "#",
+          "r",
+          "'i:"
+        ],
+        [
+          "'i:",
+          "n",
+          "#"
+        ],
+        [
+          "r",
+          "'i:",
+          "n"
+        ]
+      ]
+    },
+    {
+      "target": "trode",
+      "target_phones": [
+        "t",
+        "r",
+        "'oU",
+        "d"
+      ],
+      "control": "doest",
+      "control_phones": [
+        "d",
+        "'oU",
+        "s",
+        "t"
+      ],
+      "added_contexts": [
+        [
+          "#",
+          "t",
+          "r"
+        ],
+        [
+          "'oU",
+          "d",
+          "#"
+        ],
+        [
+          "r",
+          "'oU",
+          "d"
+        ]
+      ]
+    },
+    {
+      "target": "mac",
+      "target_phones": [
+        "m",
+        "'a",
+        "k"
+      ],
+      "control": "cam",
+      "control_phones": [
+        "k",
+        "'a",
+        "m"
+      ],
+      "added_contexts": [
+        [
+          "#",
+          "m",
+          "'a"
+        ],
+        [
+          "'a",
+          "k",
+          "#"
+        ]
+      ]
+    },
+    {
+      "target": "pap",
+      "target_phones": [
+        "p",
+        "'a",
+        "p"
+      ],
+      "control": "alp",
+      "control_phones": [
+        "'a",
+        "l",
+        "p"
+      ],
+      "added_contexts": [
+        [
+          "#",
+          "p",
+          "'a"
+        ],
+        [
+          "'a",
+          "p",
+          "#"
+        ]
+      ]
+    },
+    {
+      "target": "pax",
+      "target_phones": [
+        "p",
+        "'a",
+        "k",
+        "s"
+      ],
+      "control": "lax",
+      "control_phones": [
+        "l",
+        "'a",
+        "k",
+        "s"
+      ],
+      "added_contexts": [
+        [
+          "p",
+          "'a",
+          "k"
+        ]
+      ]
+    },
+    {
+      "target": "rhe",
+      "target_phones": [
+        "r",
+        "'i:"
+      ],
+      "control": "bae",
+      "control_phones": [
+        "b",
+        "'i:"
+      ],
+      "added_contexts": [
+        [
+          "r",
+          "'i:",
+          "#"
+        ]
+      ]
+    },
+    {
+      "target": "code",
+      "target_phones": [
+        "k",
+        "'oU",
+        "d"
+      ],
+      "control": "doke",
+      "control_phones": [
+        "d",
+        "'oU",
+        "k"
+      ],
+      "added_contexts": [
+        [
+          "#",
+          "k",
+          "'oU"
+        ]
+      ]
+    },
+    {
+      "target": "rote",
+      "target_phones": [
+        "r",
+        "'oU",
+        "t"
+      ],
+      "control": "crow",
+      "control_phones": [
+        "k",
+        "r",
+        "'oU"
+      ],
+      "added_contexts": [
+        [
+          "#",
+          "r",
+          "'oU"
+        ],
+        [
+          "'oU",
+          "t",
+          "#"
+        ]
+      ]
+    },
+    {
+      "target": "stre",
+      "target_phones": [
+        "s",
+        "t",
+        "r",
+        "'i:"
+      ],
+      "control": "rest",
+      "control_phones": [
+        "r",
+        "'E",
+        "s",
+        "t"
+      ],
+      "added_contexts": [
+        [
+          "t",
+          "r",
+          "'i:"
+        ]
+      ]
+    },
+    {
+      "target": "grame",
+      "target_phones": [
+        "g",
+        "r",
+        "'eI",
+        "m"
+      ],
+      "control": "ramed",
+      "control_phones": [
+        "r",
+        "'eI",
+        "m",
+        "d"
+      ],
+      "added_contexts": [
+        [
+          "'eI",
+          "m",
+          "#"
+        ]
+      ]
+    },
+    {
+      "target": "scote",
+      "target_phones": [
+        "s",
+        "k",
+        "'oU",
+        "t"
+      ],
+      "control": "stoke",
+      "control_phones": [
+        "s",
+        "t",
+        "'oU",
+        "k"
+      ],
+      "added_contexts": [
+        [
+          "k",
+          "'oU",
+          "t"
+        ]
+      ]
+    },
+    {
+      "target": "nay",
+      "target_phones": [
+        "n",
+        "'eI"
+      ],
+      "control": "ace",
+      "control_phones": [
+        "'eI",
+        "s"
+      ],
+      "added_contexts": [
+        [
+          "#",
+          "n",
+          "'eI"
+        ]
+      ]
+    }
+  ],
+  "required_contexts": 25,
+  "covered_contexts": 23,
+  "misses": [
+    [
+      "m",
+      "'a",
+      "p"
+    ],
+    [
+      "n",
+      "'eI",
+      "m"
+    ]
+  ],
+  "candidates_screened": 104414,
+  "pronunciations_retained": 6856,
+  "held": [
+    "coat",
+    "green",
+    "map",
+    "name",
+    "pack",
+    "read",
+    "road",
+    "tree"
+  ],
+  "exclusions": "No original vocabulary, held spellings and substrings, full held pronunciations, or new phones. Control donors add no target triples and match target phone count."
+}

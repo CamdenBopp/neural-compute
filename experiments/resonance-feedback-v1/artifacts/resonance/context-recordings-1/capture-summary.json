@@ -1,0 +1,19 @@
+{
+  "voices": [
+    2,
+    5,
+    12,
+    38,
+    41,
+    48,
+    54,
+    59
+  ],
+  "matched_pairs": 13,
+  "recorded_cells": 208,
+  "scaffold": "We can say WORD again today.",
+  "word_boundaries": "wav2vec2 grapheme forced alignment followed by energy snapping",
+  "qualification": "Forced alignment locates the word in the carrier. It does not independently verify the phones.",
+  "minimum_samples": 1137,
+  "maximum_samples": 5010
+}

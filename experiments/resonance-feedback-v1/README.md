@@ -24,6 +24,12 @@ The evenly spaced generated noise source produced a repeat every 42 ms. Jitter r
 
 [Bandwidth comparison](artifacts/resonance/highband-release-1/scores.json) · [Stationary noise example](artifacts/resonance/noise-recurrence-2/stationary-example.wav) · [Human speech feedback](artifacts/resonance/speech-feedback-2/results.json)
 
+## Withheld pronunciation follow-up
+
+Adding a phone-conditioned upper band improved aggregate recognition while leaving the withheld words unresolved. The targeted donor experiment then added 104 recordings per arm using the same voices, carrier and phone counts. Targeted narrowband training made 26 of 35 withheld-word substitutions and deletions on Whisper, versus 29 for the matched control, and 32 versus 34 on wav2vec2. Most of the gain concentrated in one word. Results include a per-word audit and the limits of the pronunciation check.
+
+[High-band outcomes](artifacts/resonance/phoneme-highband-1/scores.json) · [Matched context results](artifacts/resonance/context-training-1/scores.json) · [Held-out word audit](artifacts/resonance/context-training-1/held-word-audit.json)
+
 ## Replay and rerun
 
 Run from this package directory on Apple Silicon. The verified environment used Python 3.15.2 with MLX 0.32.4. The synthetic replay uses the included learned oscillator, resonance weights and sparse observer. No speech recordings or TTS service are needed.

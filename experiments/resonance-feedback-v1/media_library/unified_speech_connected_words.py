@@ -60,15 +60,18 @@ def carrier(word):
     return text, index
 
 
-def capture(archive):
+def capture(archive, examples=None, speakers=None):
     from .unified_say_collect import speak, trim
 
     bank = archive/"connected-word-bank"
     phrases = bank/"carriers"
     phrases.mkdir(parents=True,exist_ok=True)
     vocab, voices = repair.inventory()
-    speakers = load(archive/"voices.json")
-    examples = {word:carrier(word) for word in vocab}
+    if speakers is None:
+        speakers = load(archive/"voices.json")
+    if examples is None:
+        examples = {word:carrier(word) for word in vocab}
+    vocab = list(examples)
 
     def batch(voice, words):
         name = voices[voice]["name"]

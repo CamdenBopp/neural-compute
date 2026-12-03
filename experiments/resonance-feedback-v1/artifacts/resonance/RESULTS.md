@@ -195,3 +195,61 @@ Both generated high-band variants restored about 14 dB of 4–5.3 kHz energy in 
 Run `python -m resonance_lab.highband_release OUT` from the study root with the prior jittered-renderer outputs and carrier bank available. Run `python3.11 -m resonance_lab.word_scores OUT` to grade it. The optional playback example orders the original narrowband render, the learned high-band render, the measured high-band render and the native reference.
 
 [Full scores](highband-release-1/scores.json) · [Protocol](highband-release-1/protocol.json)
+
+## Predicting high-band energy for withheld words
+
+Two phone-conditioned models learned the three upper-band envelopes from 392 carrier recordings. They use the original eSpeak-transfer alignments, neighboring phones within each word, voice, and relative time. Both use the same training budget. The release-emphasis arm samples the upper third of high-band-energy training frames twice as often as other frames. The experiment freezes the previous whole-sentence word schedule and the previous phone-conditioned low-band WAV. No recorded support for the eight withheld word types enters the learned fits. A separate diagnostic supplies measured upper-band envelopes from carrier recordings that include those word types.
+
+| Method | Whisper edits / 230 | Wav2vec2 edits / 230 | Whisper substitutions/deletions on withheld words / 35 | Wav2vec2 substitutions/deletions on withheld words / 35 |
+|---|---:|---:|---:|---:|
+| Frozen low-band generator | 101 | 172 | 28 | 35 |
+| Added band predicted from phones | 82 | 154 | 30 | 35 |
+| Added band with extra emphasis on energetic frames | 97 | 158 | 30 | 35 |
+| Measured upper-band envelopes with access to withheld types | 190 | 153 | 30 | 33 |
+| Recorded words with access to withheld types | 33 | 91 | 6 | 15 |
+
+The basic upper-band predictor lowered whole-sentence edits for both recognizers. The reduction came from other words and fewer insertions. Pronunciation of withheld words stayed weak. On the separate measured-envelope diagnostic, Whisper inserted 101 tokens in one sentence after repeating a letter. That sentence accounts for most of the measured arm's increase. The full result retains the failure. The largest improvement in its aggregate wav2vec2 result likewise came from other words. No exact within-word phone triple in the eight held-out word types appears in the training bank, though all their individual phones are present. The context audit describes the difficulty of the split. It does not establish that the missing contexts caused all the errors.
+
+Run `python -m resonance_lab.phoneme_highband OUT --library /path/to/libespeak-ng.dylib` with the frozen independent-alignment results and then `python3.11 -m resonance_lab.word_scores OUT`. The scorer outputs separate substitution, deletion and unassigned insertion counts for the withheld-word comparison.
+
+[Word scores](phoneme-highband-1/scores.json) · [Withheld-word audit](phoneme-highband-1/held-word-audit.json) · [Phone context coverage](phoneme-highband-1/phone-context-audit.json)
+
+## Does one neighboring sound transfer to unseen words?
+
+The low-band planner was retrained on the same 392 independently aligned clips. One arm masks both neighboring phones. The other sees the left or right neighbor separately, and averages those two predictions at synthesis. The architecture, training updates, acoustic target, seed and fixed word and phone durations match the full-context baseline. Each new arm was also scored with the same frozen generated upper-band contribution. That lets the context comparison be measured with and without the preceding bandwidth intervention.
+
+| Controller | Whisper edits / 230 | Wav2vec2 edits / 230 | Whisper substitutions/deletions on withheld words / 35 | Wav2vec2 substitutions/deletions on withheld words / 35 |
+|---|---:|---:|---:|---:|
+| Full phone context | 101 | 172 | 28 | 35 |
+| Center phone only | 126 | 194 | 30 | 35 |
+| One neighbor at a time | 89 | 164 | 28 | 34 |
+| Full context with the fixed upper band | 82 | 154 | 30 | 35 |
+| Center only with the fixed upper band | 111 | 169 | 30 | 35 |
+| One neighbor at a time with the fixed upper band | 100 | 162 | 32 | 31 |
+
+The one-neighbor planner improved whole-sentence scores without the upper band. Its withheld-word improvement was one wav2vec2 error, with the Whisper count unchanged. The fixed upper band changed the two recognizers' withheld-word results in opposite directions and yielded weaker aggregate results than the full-context wideband baseline. This implies that the mean performance gains so far do not translate into robust held-out pronunciation. The existing full-context wideband output remains the better aggregate reference.
+
+The next data comparison now has an explicit donor plan. A local pronunciation scan identified 13 donor/control pairs covering 23 of 25 missing phone contexts. It excludes the original vocabulary, held spellings and substrings, full withheld pronunciations, and new individual phones. Controls match donor phone count and contain none of the target triples. All 26 candidates matched the expected phones in a separate pass using timed eSpeak events. Native recordings still need validation to establish realized coverage, particularly on rare spellings. The missing internal contexts are the full sound sequences for *map* and *name*.
+
+Run `python -m resonance_lab.phone_context OUT --library /path/to/libespeak-ng.dylib` and `python3.11 -m resonance_lab.word_scores OUT`. To reproduce the donor selection on macOS, run `python -m resonance_lab.context_donors /usr/share/dict/words OUT/protocol.json OUT/context-donor-plan.json --timed-library /path/to/libespeak-ng.dylib`.
+
+[Word scores](phone-context-1/scores.json) · [Withheld-word counts](phone-context-1/held-word-audit.json) · [Donor plan](phone-context-1/context-donor-plan.json) · [Timed phone verification](phone-context-1/context-donor-events.json)
+
+## Matched recordings of the missing phone contexts
+
+The 13 targeted donors and 13 controls were recorded in the same carrier scaffold in eight stock voices. The carrier text contains none of the withheld words. Each arm added 104 extracted word segments to the same 392 training cells, fit the same controller for 1,600 updates, and used the frozen phone-duration prior. The new words match in phone count by pair. The targeted word list is designed to cover 23 of the 25 missing phone triples. On an acoustic check, 84/104 targeted clips and 79/104 control clips were closer to their intended eSpeak pronunciation than to their respective paired alternative. That relative spectral comparison does not verify exact phones in the stock voice recordings. Both arms retain all recordings.
+
+| Training data and band | Whisper edits / 230 | Wav2vec2 edits / 230 | Whisper substitutions/deletions on withheld words / 35 | Wav2vec2 substitutions/deletions on withheld words / 35 |
+|---|---:|---:|---:|---:|
+| Original data, narrowband | 101 | 172 | 28 | 35 |
+| Matched-control recordings, narrowband | 107 | 170 | 29 | 34 |
+| Targeted-context recordings, narrowband | 95 | 161 | 26 | 32 |
+| Original data, with generated upper band | 82 | 154 | 30 | 35 |
+| Matched-control recordings, with same upper band | 96 | 156 | 27 | 35 |
+| Targeted-context recordings, with same upper band | 83 | 159 | 26 | 33 |
+
+The targeted narrowband arm did better than the matched data control on both measures. Most of the withheld-word gain came from *green*. Whisper recognized all four occurrences with targeted training and two with matched-control training. Wav2vec2 recognized three and one, respectively. With the fixed upper band, the targeted arm improved the withheld-word count over the full-context wideband baseline in both recognizers, while the baseline retained lower total edits. The targeted narrowband arm still missed all eight occurrences of *coat* in both judges despite nominal coverage of its three phone contexts. One seed, two frozen recognizers, and this small withheld set support a limited effect of context coverage.
+
+From the study root, use `python3.11 -m resonance_lab.context_recordings PLAN RECORDINGS`, `python -m resonance_lab.context_recording_audit PLAN RECORDINGS --library /path/to/libespeak-ng.dylib`, `python -m resonance_lab.context_training OUT --plan PLAN --recordings RECORDINGS --library /path/to/libespeak-ng.dylib` and `python3.11 -m resonance_lab.word_scores OUT`. The existing independent-alignment and generated high-band archives supply the frozen baselines.
+
+[Capture audit](context-recordings-1/capture-summary.json) · [Relative pronunciation evidence](context-recordings-1/relative-pronunciation-audit.json) · [Scores](context-training-1/scores.json) · [Per-word counts](context-training-1/held-word-audit.json)

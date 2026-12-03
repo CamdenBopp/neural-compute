@@ -1,0 +1,28 @@
+{
+  "held_word_types": [
+    "coat",
+    "green",
+    "map",
+    "name",
+    "pack",
+    "read",
+    "road",
+    "tree"
+  ],
+  "known_base_recordings": 392,
+  "added_recordings": {
+    "targeted-contexts": 104,
+    "matched-control": 104
+  },
+  "fit_loss": {
+    "targeted-contexts": 0.16971884667873383,
+    "matched-control": 0.1606588363647461
+  },
+  "seed": 84529,
+  "updates": 1600,
+  "matches": "Both arms use the same macOS voices, scaffold, exact per-word phone counts and reference schedules.",
+  "coverage": "eSpeak supports the planned phone strings. Native word boundaries use grapheme forced alignment. Native phone strings have not been independently verified and remain a limitation.",
+  "duration_and_upper_band": "Frozen independently estimated phone duration prior and same generated high-band residual.",
+  "no_runtime_tts": true,
+  "no_recording_lookup_at_runtime": true
+}

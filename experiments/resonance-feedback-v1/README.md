@@ -1,0 +1,40 @@
+# Learned resonance and auditory feedback
+
+This research snapshot extends the shared learned oscillator with a learned resonance curve. It compares learned and conventional feedback controllers, tests a learned inverse on purely periodic sound, and measures what is lost when we replace recorded-word playback with generated audio.
+
+| Experiment | Result |
+|---|---|
+| Control with measured harmonics | The learned inverse recovered all 192 simulated cases in the pitch and bandwidth extrapolation condition. The conventional sparse fit did likewise. A direct learned observer was much weaker. |
+| Known-word speech | From recorded words, Whisper and wav2vec2 counted 33 and 77 errors on 216 reference words. The learned trajectory renderer with its own timing counted 39 and 122. |
+| Teacher choice | The same compact neural decoder trained on connected words scored 81 and 154 errors, compared with 102 and 183 from isolated words. |
+| New word types | The phoneme controllers remain substantially behind the recorded-word ceiling. Negative results and the matched controls are retained. |
+| Human speech | Six clips test analysis and resynthesis of measured controls from human speech. This does not show text-only synthesis or new-speaker generalization. |
+
+[Full methods, results and limitations](artifacts/resonance/RESULTS.md) · [Synthetic correction audio](artifacts/resonance/resonance-before-after.wav) · [Cross-domain synthetic audio](artifacts/resonance/musical-resonator.wav)
+
+## Replay and rerun
+
+Run from this package directory on Apple Silicon. The verified environment used Python 3.15.2 with MLX 0.32.4. The synthetic replay uses the included learned oscillator, resonance weights and sparse observer. No speech recordings or TTS service are needed.
+
+```sh
+python3.15 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python replay.py
+```
+
+The same learned kernel generates the signal and serves as a differentiable inverse model. Its optimizer estimates controls from measured harmonic amplitudes. These feedback decisions use a fixed proportional controller. Independent analytic fits and open-loop controls are in the evidence.
+
+To rebuild the synthetic trials, use a **separate copy** of the package directory and remove or relocate the existing `artifacts/resonance/feedback-seed-*` result directories from that copy before rerunning. Preserve `artifacts/compute.safetensors`.
+
+```sh
+for seed in 40101 40117 40129; do
+  .venv/bin/python -m resonance_lab.experiment "artifacts/resonance/feedback-seed-$seed" --seed "$seed"
+done
+for study in stress harmonic_feedback learned_inverse transfer_waveforms; do
+  .venv/bin/python -m "resonance_lab.$study" artifacts/resonance
+done
+```
+
+The archive includes the research code and recorded scores for the later speech branches. Their historical reruns require the original locally collected word banks and voice checkpoint, which are not distributed. The previous release documents word banks, frozen verifier timings and setup with user-supplied authorized audio. This snapshot uses its bundled reader and scorer source. Train and render with the MLX environment and score with the Python 3.11 TorchAudio / Whisper environment used there. Exact input names, held-out words and training assumptions are in the protocols. [Previous verification release](https://github.com/CamdenBopp/neural-compute/tree/speech-verification-v1/experiments/speech-verification-v1)
+
+Public audio and weights in this snapshot are generated from non-speech numerical teachers. The macOS stock-voice recordings and trained speech weights stay local because the system voice license restricts public sharing. Human recording credits and the limits of the controlled resynthesis test are in the report. [Apple software license, section 2F](https://www.apple.com/legal/sla/docs/macOSTahoe.pdf#page=3)

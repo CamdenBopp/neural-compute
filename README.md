@@ -12,6 +12,10 @@ Neural Compute investigates whether a model can acquire a computational routine 
 
 [Listen to a verified model-generated signal](examples/verified-signal/audio.wav) · [Download the MLX adapters](https://huggingface.co/cebopp1/neural-compute) · [Matched results](artifacts/executable/audio-visual-library/width-curriculum-1/paired-audio/RESULTS.md) · [Literature review](docs/LITERATURE.md)
 
+## Learned resonance and auditory feedback
+
+The same learned resonance kernel generated sound and estimated its controls from measured harmonics. The inverse fit recovered 192 of 192 synthetic pitch and bandwidth extrapolation cases. The archive also compares recorded words with no-TTS synthesis from learned controls and reports the remaining error on held-out word types. [Results, negative controls and reproducible code](experiments/resonance-feedback-v1/README.md)
+
 ## Speech verification and repair
 
 A 50-sentence benchmark compared connected words, fixed mild settings and an automatic selector. They passed the word and join checks on 1, 5 and 8 clips. A blind listening check exposed within-word artifacts and final intonation that those scores missed. The release includes the reward, verifier, model source, full text and score replay, and a workflow for rerunning the study with authorized audio. [Speech methods, failures, and reproduction](experiments/speech-verification-v1/README.md)

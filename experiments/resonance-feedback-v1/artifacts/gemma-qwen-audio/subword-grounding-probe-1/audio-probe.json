@@ -1,0 +1,42 @@
+{
+  "unaltered_qwen": {
+    "test": {
+      "pairs": 12,
+      "matched_loss": 2.42674782515193,
+      "swapped_loss": 7.528923908869426,
+      "matched_preferred": 12
+    },
+    "test-stock": {
+      "pairs": 24,
+      "matched_loss": 3.1335645392537117,
+      "swapped_loss": 3.5662778268257775,
+      "matched_preferred": 16
+    },
+    "test-external": {
+      "pairs": 58,
+      "matched_loss": 2.3601215858140896,
+      "swapped_loss": 5.769286270799308,
+      "matched_preferred": 52
+    }
+  },
+  "grounded_qwen": {
+    "test": {
+      "pairs": 12,
+      "matched_loss": 0.942129984498024,
+      "swapped_loss": 5.114519496758779,
+      "matched_preferred": 12
+    },
+    "test-stock": {
+      "pairs": 24,
+      "matched_loss": 2.2831416005889573,
+      "swapped_loss": 2.8470848004023233,
+      "matched_preferred": 17
+    },
+    "test-external": {
+      "pairs": 58,
+      "matched_loss": 1.6441629444216859,
+      "swapped_loss": 3.8663412455854744,
+      "matched_preferred": 54
+    }
+  }
+}

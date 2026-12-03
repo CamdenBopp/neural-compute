@@ -1,0 +1,132 @@
+{
+  "ctc": {
+    "test": {
+      "clips": 12,
+      "words": 132,
+      "errors": 56,
+      "wer": 0.42424242424242425,
+      "exact": 0,
+      "final_word_correct": 7
+    },
+    "test-external": {
+      "clips": 58,
+      "words": 406,
+      "errors": 166,
+      "wer": 0.4088669950738916,
+      "exact": 0,
+      "final_word_correct": 0
+    },
+    "test-stock": {
+      "clips": 24,
+      "words": 96,
+      "errors": 52,
+      "wer": 0.5416666666666666,
+      "exact": 0,
+      "final_word_correct": 0
+    }
+  },
+  "nearest_qwen_token": {
+    "test": {
+      "clips": 12,
+      "words": 132,
+      "errors": 46,
+      "wer": 0.3484848484848485,
+      "exact": 0,
+      "final_word_correct": 11
+    },
+    "test-external": {
+      "clips": 58,
+      "words": 406,
+      "errors": 254,
+      "wer": 0.625615763546798,
+      "exact": 0,
+      "final_word_correct": 3
+    },
+    "test-stock": {
+      "clips": 24,
+      "words": 96,
+      "errors": 58,
+      "wer": 0.6041666666666666,
+      "exact": 0,
+      "final_word_correct": 1
+    }
+  },
+  "aligned_qwen": {
+    "test": {
+      "clips": 12,
+      "words": 132,
+      "errors": 33,
+      "wer": 0.25,
+      "exact": 1,
+      "final_word_correct": 10
+    },
+    "test-external": {
+      "clips": 58,
+      "words": 406,
+      "errors": 128,
+      "wer": 0.31527093596059114,
+      "exact": 2,
+      "final_word_correct": 17
+    },
+    "test-stock": {
+      "clips": 24,
+      "words": 96,
+      "errors": 25,
+      "wer": 0.2604166666666667,
+      "exact": 0,
+      "final_word_correct": 0
+    }
+  },
+  "wrong_audio_qwen": {
+    "test": {
+      "clips": 12,
+      "words": 132,
+      "errors": 135,
+      "wer": 1.0227272727272727,
+      "exact": 0,
+      "final_word_correct": 0
+    },
+    "test-external": {
+      "clips": 58,
+      "words": 406,
+      "errors": 133,
+      "wer": 0.3275862068965517,
+      "exact": 0,
+      "final_word_correct": 0
+    },
+    "test-stock": {
+      "clips": 24,
+      "words": 96,
+      "errors": 24,
+      "wer": 0.25,
+      "exact": 0,
+      "final_word_correct": 0
+    }
+  },
+  "qwen_copy_ctc": {
+    "test": {
+      "clips": 12,
+      "words": 132,
+      "errors": 33,
+      "wer": 0.25,
+      "exact": 3,
+      "final_word_correct": 8
+    },
+    "test-external": {
+      "clips": 58,
+      "words": 406,
+      "errors": 125,
+      "wer": 0.3078817733990148,
+      "exact": 2,
+      "final_word_correct": 3
+    },
+    "test-stock": {
+      "clips": 24,
+      "words": 96,
+      "errors": 52,
+      "wer": 0.5416666666666666,
+      "exact": 0,
+      "final_word_correct": 0
+    }
+  }
+}

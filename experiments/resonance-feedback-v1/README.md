@@ -84,6 +84,12 @@ The carrier/target swap localized the open transcription failure. At a 50 ms bou
 
 [Multi-cue contrast](artifacts/resonance/stop-cue-audit-2/scores.json) · [Independent forced choice](artifacts/resonance/stop-cue-transfer-contrast-1/scores.json) · [Factorial swaps](artifacts/resonance/word-boundary-swap-1/scores.json)
 
+## Gemma audio input for Qwen3
+
+Span-aligned continuous inputs followed by targeted LoRA tuning reduced held-out human-speech word errors from 56 to 33 on 132 LJ Speech words and from 166 to 128 on 406 external words. The external target noun was recognized in 32 of 58 cases with intact audio and in none after another clip was substituted. The experiment retained CTC and text-copy controls. It did not recover any of the 24 held stock-voice target words.
+
+[Architecture, reproducibility and limitations](docs/GEMMA_QWEN_AUDIO.md) · [Aggregate recognition results](artifacts/gemma-qwen-audio/subword-grounded-1/scores.json) · [Matched versus swapped audio](artifacts/gemma-qwen-audio/subword-grounding-probe-1/audio-probe.json)
+
 ## Replay and rerun
 
 Run from this package directory on Apple Silicon. The verified environment used Python 3.15.2 with MLX 0.32.4. The synthetic replay uses the included learned oscillator, resonance weights and sparse observer. No speech recordings or TTS service are needed.

@@ -1,0 +1,101 @@
+{
+  "initial_validation_loss": 6.390900194644928,
+  "checkpoints": [
+    {
+      "stage": "bridge",
+      "step": 1,
+      "train_loss": 6.070307731628418,
+      "validation_loss": 6.20870965719223
+    },
+    {
+      "stage": "bridge",
+      "step": 24,
+      "train_loss": 6.074875831604004,
+      "validation_loss": 5.3058178424835205
+    },
+    {
+      "stage": "bridge",
+      "step": 48,
+      "train_loss": 8.61363697052002,
+      "validation_loss": 5.51618617773056
+    },
+    {
+      "stage": "bridge",
+      "step": 72,
+      "train_loss": 6.044818878173828,
+      "validation_loss": 5.294754594564438
+    },
+    {
+      "stage": "bridge",
+      "step": 96,
+      "train_loss": 6.66590690612793,
+      "validation_loss": 5.3119378089904785
+    },
+    {
+      "stage": "bridge",
+      "step": 120,
+      "train_loss": 5.506490230560303,
+      "validation_loss": 5.1626856327056885
+    },
+    {
+      "stage": "bridge",
+      "step": 144,
+      "train_loss": 4.709290504455566,
+      "validation_loss": 5.24129718542099
+    },
+    {
+      "stage": "bridge",
+      "step": 168,
+      "train_loss": 5.695682525634766,
+      "validation_loss": 5.182231694459915
+    },
+    {
+      "stage": "bridge",
+      "step": 192,
+      "train_loss": 9.5255765914917,
+      "validation_loss": 5.1177456974983215
+    },
+    {
+      "stage": "joint",
+      "step": 1,
+      "train_loss": 5.547671794891357,
+      "validation_loss": 5.122125506401062
+    },
+    {
+      "stage": "joint",
+      "step": 24,
+      "train_loss": 3.7932071685791016,
+      "validation_loss": 4.297985255718231
+    },
+    {
+      "stage": "joint",
+      "step": 48,
+      "train_loss": 3.9771461486816406,
+      "validation_loss": 4.3129189014434814
+    },
+    {
+      "stage": "joint",
+      "step": 72,
+      "train_loss": 3.9337308406829834,
+      "validation_loss": 4.18303969502449
+    },
+    {
+      "stage": "joint",
+      "step": 96,
+      "train_loss": 3.5576460361480713,
+      "validation_loss": 4.111994385719299
+    },
+    {
+      "stage": "joint",
+      "step": 120,
+      "train_loss": 3.6410441398620605,
+      "validation_loss": 4.094078600406647
+    },
+    {
+      "stage": "joint",
+      "step": 144,
+      "train_loss": 4.412426471710205,
+      "validation_loss": 4.0303418934345245
+    }
+  ]
+}

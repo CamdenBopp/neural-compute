@@ -1,0 +1,8 @@
+{
+  "training_references": true,
+  "validation_references": true,
+  "test_reference_frames_built": false,
+  "readout_checkpoint": "artifacts/gemma-qwen-audio/diversity-warm-human-1407",
+  "features": "artifacts/gemma-qwen-audio/diversity-features-1/human",
+  "note": "Greedy test spans come from changes in CTC emissions. Test text is added to the receipt for later scoring only."
+}

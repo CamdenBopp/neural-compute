@@ -1,0 +1,103 @@
+{
+  "encoder": {
+    "encoder": "rnagabh/gemma4-audio-encoder",
+    "revision": "e3fb768d7c9e7aff20429cafa5739f58d29d985f",
+    "device": "mps",
+    "output_dims": 1536,
+    "sample_rate": 16000,
+    "manifest_sha256": "d65ba99474b5470058c1813952448f8745eddedeababafc39915b1d1ceab9a0f"
+  },
+  "feature_width": 1536,
+  "best_epoch": 21,
+  "metrics": {
+    "matching": {
+      "test": {
+        "clips": 12,
+        "words": 132,
+        "characters": 662,
+        "char_errors": 80,
+        "word_errors": 62,
+        "wer": 0.4696969696969697,
+        "cer": 0.12084592145015106,
+        "exact": 0
+      },
+      "test-stock": {
+        "clips": 24,
+        "words": 96,
+        "characters": 352,
+        "char_errors": 128,
+        "word_errors": 72,
+        "wer": 0.75,
+        "cer": 0.36363636363636365,
+        "exact": 0
+      }
+    },
+    "wrong": {
+      "test": {
+        "clips": 12,
+        "words": 132,
+        "characters": 662,
+        "char_errors": 516,
+        "word_errors": 144,
+        "wer": 1.0909090909090908,
+        "cer": 0.7794561933534743,
+        "exact": 0
+      },
+      "test-stock": {
+        "clips": 24,
+        "words": 96,
+        "characters": 352,
+        "char_errors": 132,
+        "word_errors": 72,
+        "wer": 0.75,
+        "cer": 0.375,
+        "exact": 0
+      }
+    },
+    "reversed": {
+      "test": {
+        "clips": 12,
+        "words": 132,
+        "characters": 662,
+        "char_errors": 509,
+        "word_errors": 133,
+        "wer": 1.0075757575757576,
+        "cer": 0.7688821752265861,
+        "exact": 0
+      },
+      "test-stock": {
+        "clips": 24,
+        "words": 96,
+        "characters": 352,
+        "char_errors": 267,
+        "word_errors": 98,
+        "wer": 1.0208333333333333,
+        "cer": 0.7585227272727273,
+        "exact": 0
+      }
+    },
+    "zero": {
+      "test": {
+        "clips": 12,
+        "words": 132,
+        "characters": 662,
+        "char_errors": 651,
+        "word_errors": 132,
+        "wer": 1.0,
+        "cer": 0.9833836858006042,
+        "exact": 0
+      },
+      "test-stock": {
+        "clips": 24,
+        "words": 96,
+        "characters": 352,
+        "char_errors": 352,
+        "word_errors": 96,
+        "wer": 1.0,
+        "cer": 1.0,
+        "exact": 0
+      }
+    }
+  },
+  "control": "The Qwen decoder and audio-tower weights were not trained by this probe."
+}

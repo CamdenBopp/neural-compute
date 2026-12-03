@@ -1,0 +1,82 @@
+{
+  "untrained": {
+    "test": {
+      "clips": 12,
+      "words": 132,
+      "errors": 197,
+      "wer": 1.4924242424242424,
+      "exact": 0
+    },
+    "test-stock": {
+      "clips": 12,
+      "words": 48,
+      "errors": 298,
+      "wer": 6.208333333333333,
+      "exact": 0
+    }
+  },
+  "bridge": {
+    "test": {
+      "clips": 12,
+      "words": 132,
+      "errors": 261,
+      "wer": 1.9772727272727273,
+      "exact": 0
+    },
+    "test-stock": {
+      "clips": 12,
+      "words": 48,
+      "errors": 337,
+      "wer": 7.020833333333333,
+      "exact": 0
+    }
+  },
+  "joint": {
+    "test": {
+      "clips": 12,
+      "words": 132,
+      "errors": 249,
+      "wer": 1.8863636363636365,
+      "exact": 0
+    },
+    "test-stock": {
+      "clips": 12,
+      "words": 48,
+      "errors": 142,
+      "wer": 2.9583333333333335,
+      "exact": 0
+    }
+  },
+  "joint_no_audio": {
+    "test": {
+      "clips": 12,
+      "words": 132,
+      "errors": 132,
+      "wer": 1.0,
+      "exact": 0
+    },
+    "test-stock": {
+      "clips": 12,
+      "words": 48,
+      "errors": 48,
+      "wer": 1.0,
+      "exact": 0
+    }
+  },
+  "joint_shuffled": {
+    "test": {
+      "clips": 12,
+      "words": 132,
+      "errors": 222,
+      "wer": 1.6818181818181819,
+      "exact": 0
+    },
+    "test-stock": {
+      "clips": 12,
+      "words": 48,
+      "errors": 159,
+      "wer": 3.3125,
+      "exact": 0
+    }
+  }
+}

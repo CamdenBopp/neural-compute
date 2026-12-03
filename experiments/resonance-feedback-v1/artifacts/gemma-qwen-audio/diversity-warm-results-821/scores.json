@@ -1,0 +1,231 @@
+{
+  "arms": {
+    "baseline": {
+      "test": {
+        "clips": 12,
+        "words": 132,
+        "characters": 662,
+        "char_errors": 81,
+        "word_errors": 60,
+        "wer": 0.45454545454545453,
+        "cer": 0.12235649546827794,
+        "exact": 0,
+        "focus_cases": 0,
+        "focus_correct": 0
+      },
+      "test-stock": {
+        "clips": 24,
+        "words": 96,
+        "characters": 352,
+        "char_errors": 109,
+        "word_errors": 61,
+        "wer": 0.6354166666666666,
+        "cer": 0.3096590909090909,
+        "exact": 0,
+        "focus_cases": 24,
+        "focus_correct": 0
+      },
+      "test-external": {
+        "clips": 58,
+        "words": 406,
+        "characters": 1881,
+        "char_errors": 352,
+        "word_errors": 197,
+        "wer": 0.4852216748768473,
+        "cer": 0.1871345029239766,
+        "exact": 0,
+        "focus_cases": 58,
+        "focus_correct": 34
+      }
+    },
+    "human": {
+      "test": {
+        "clips": 12,
+        "words": 132,
+        "characters": 662,
+        "char_errors": 66,
+        "word_errors": 51,
+        "wer": 0.38636363636363635,
+        "cer": 0.09969788519637462,
+        "exact": 0,
+        "focus_cases": 0,
+        "focus_correct": 0
+      },
+      "test-stock": {
+        "clips": 24,
+        "words": 96,
+        "characters": 352,
+        "char_errors": 118,
+        "word_errors": 62,
+        "wer": 0.6458333333333334,
+        "cer": 0.3352272727272727,
+        "exact": 0,
+        "focus_cases": 24,
+        "focus_correct": 0
+      },
+      "test-external": {
+        "clips": 58,
+        "words": 406,
+        "characters": 1881,
+        "char_errors": 313,
+        "word_errors": 169,
+        "wer": 0.41625615763546797,
+        "cer": 0.16640085061137694,
+        "exact": 0,
+        "focus_cases": 58,
+        "focus_correct": 37
+      }
+    },
+    "mixed": {
+      "test": {
+        "clips": 12,
+        "words": 132,
+        "characters": 662,
+        "char_errors": 76,
+        "word_errors": 63,
+        "wer": 0.4772727272727273,
+        "cer": 0.1148036253776435,
+        "exact": 0,
+        "focus_cases": 0,
+        "focus_correct": 0
+      },
+      "test-stock": {
+        "clips": 24,
+        "words": 96,
+        "characters": 352,
+        "char_errors": 124,
+        "word_errors": 60,
+        "wer": 0.625,
+        "cer": 0.3522727272727273,
+        "exact": 0,
+        "focus_cases": 24,
+        "focus_correct": 0
+      },
+      "test-external": {
+        "clips": 58,
+        "words": 406,
+        "characters": 1881,
+        "char_errors": 338,
+        "word_errors": 195,
+        "wer": 0.4802955665024631,
+        "cer": 0.1796916533758639,
+        "exact": 0,
+        "focus_cases": 58,
+        "focus_correct": 39
+      }
+    }
+  },
+  "paired": {
+    "baseline_human": {
+      "test": {
+        "cases": 12,
+        "word_error_delta": -9,
+        "improved": 6,
+        "worsened": 0,
+        "sentence_bootstrap_delta_wer_pp": [
+          -10.290592264302981,
+          -3.1746031746031744
+        ]
+      },
+      "test-external": {
+        "cases": 58,
+        "word_error_delta": -28,
+        "improved": 29,
+        "worsened": 6,
+        "sentence_bootstrap_delta_wer_pp": [
+          -10.344827586206897,
+          -3.6945812807881775
+        ]
+      },
+      "test-stock": {
+        "cases": 24,
+        "word_error_delta": 1,
+        "improved": 0,
+        "worsened": 1,
+        "sentence_bootstrap_delta_wer_pp": [
+          0.0,
+          3.125
+        ]
+      }
+    },
+    "baseline_mixed": {
+      "test": {
+        "cases": 12,
+        "word_error_delta": 3,
+        "improved": 2,
+        "worsened": 6,
+        "sentence_bootstrap_delta_wer_pp": [
+          -2.8834048146098503,
+          6.338028169014085
+        ]
+      },
+      "test-external": {
+        "cases": 58,
+        "word_error_delta": -2,
+        "improved": 14,
+        "worsened": 11,
+        "sentence_bootstrap_delta_wer_pp": [
+          -3.4482758620689653,
+          2.2167487684729066
+        ]
+      },
+      "test-stock": {
+        "cases": 24,
+        "word_error_delta": -1,
+        "improved": 1,
+        "worsened": 0,
+        "sentence_bootstrap_delta_wer_pp": [
+          -3.125,
+          0.0
+        ]
+      }
+    },
+    "human_mixed": {
+      "test": {
+        "cases": 12,
+        "word_error_delta": 12,
+        "improved": 0,
+        "worsened": 6,
+        "sentence_bootstrap_delta_wer_pp": [
+          3.7383177570093458,
+          13.986013986013987
+        ]
+      },
+      "test-external": {
+        "cases": 58,
+        "word_error_delta": 26,
+        "improved": 8,
+        "worsened": 24,
+        "sentence_bootstrap_delta_wer_pp": [
+          2.955665024630542,
+          10.098522167487685
+        ]
+      },
+      "test-stock": {
+        "cases": 24,
+        "word_error_delta": -2,
+        "improved": 2,
+        "worsened": 0,
+        "sentence_bootstrap_delta_wer_pp": [
+          -5.208333333333333,
+          0.0
+        ]
+      }
+    }
+  },
+  "training_budgets": {
+    "base": {
+      "clips": 192,
+      "seconds": 1049.3016875000003
+    },
+    "human": {
+      "clips": 384,
+      "seconds": 2171.1768750000006
+    },
+    "mixed": {
+      "clips": 384,
+      "seconds": 1977.3270624999996
+    }
+  },
+  "intervals_note": "Resamples utterances, so these intervals are descriptive and do not represent uncertainty over speakers. The arms use the same additions by transcript."
+}

@@ -1,0 +1,32 @@
+{
+  "ctc": {
+    "external_cases": 58,
+    "stock_cases": 24,
+    "before_above_correct": 28,
+    "final_stock_word_correct": 0
+  },
+  "nearest_qwen_token": {
+    "external_cases": 58,
+    "stock_cases": 24,
+    "before_above_correct": 7,
+    "final_stock_word_correct": 1
+  },
+  "aligned_qwen": {
+    "external_cases": 58,
+    "stock_cases": 24,
+    "before_above_correct": 32,
+    "final_stock_word_correct": 0
+  },
+  "wrong_audio_qwen": {
+    "external_cases": 58,
+    "stock_cases": 24,
+    "before_above_correct": 0,
+    "final_stock_word_correct": 0
+  },
+  "qwen_copy_ctc": {
+    "external_cases": 58,
+    "stock_cases": 24,
+    "before_above_correct": 39,
+    "final_stock_word_correct": 0
+  }
+}

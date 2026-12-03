@@ -1,0 +1,42 @@
+{
+  "seed": 236,
+  "steps": 96,
+  "training_cases": 384,
+  "initial": {
+    "pairs": 12,
+    "matched_loss": 2.1724407325188317,
+    "swapped_loss": 6.975002884864807,
+    "matched_preferred": 12
+  },
+  "measurements": [
+    {
+      "step": 24,
+      "pairs": 12,
+      "matched_loss": 1.3813558096687,
+      "swapped_loss": 5.705768386522929,
+      "matched_preferred": 12
+    },
+    {
+      "step": 48,
+      "pairs": 12,
+      "matched_loss": 1.3222259804606438,
+      "swapped_loss": 5.497078716754913,
+      "matched_preferred": 12
+    },
+    {
+      "step": 72,
+      "pairs": 12,
+      "matched_loss": 1.1852553635835648,
+      "swapped_loss": 5.3827837109565735,
+      "matched_preferred": 12
+    },
+    {
+      "step": 96,
+      "pairs": 12,
+      "matched_loss": 1.2022167195876439,
+      "swapped_loss": 5.568824489911397,
+      "matched_preferred": 12
+    }
+  ],
+  "selection": "Minimum validation loss on matched audio."
+}

@@ -108,12 +108,13 @@ class AcousticProduction:
     def oscillator(self,phase):
         return np.interp((phase%1)*4096,np.arange(4097),self.table)
 
-    def render(self, controls, count, phase_seed, *, resonant=True):
+    def render(self, controls, count, phase_seed, *, resonant=True, phase_override=None,
+               noise_time=None, noise_frequencies=NOISE_HZ):
         clock=np.arange(count)/max(count-1,1)
         positions=np.linspace(0,1,len(controls))
         gain,pitch,voicing=(np.interp(clock,positions,controls[:,i]) for i in (-3,-2,-1))
         pitch=np.exp(pitch).clip(80,340)
-        phase=np.cumsum(pitch/RATE)
+        phase=np.cumsum(pitch/RATE) if phase_override is None else phase_override
         hfreq=pitch[:,None]*HARMONICS
         knot_envelopes=(np.exp(controls[:,:WIDTH]) @ self.smoothing.T) if resonant else None
         last=len(controls)-1
@@ -138,11 +139,20 @@ class AcousticProduction:
         harmonic=weight(hfreq)*(hfreq<.49*RATE) / np.sqrt(HARMONICS)
         h=self.oscillator(phase[:,None]*HARMONICS)
         voiced=np.sum(h*harmonic,axis=1)/np.sqrt(np.maximum(.5*np.sum(harmonic**2,axis=1),1e-8))
-        noise=weight(np.broadcast_to(NOISE_HZ,(count,len(NOISE_HZ))))
-        phase_seed=np.random.default_rng(phase_seed).uniform(0,1,len(NOISE_HZ))
-        raw=self.oscillator(np.arange(count)[:,None]/RATE*NOISE_HZ+phase_seed)
+        noise=weight(np.broadcast_to(noise_frequencies,(count,len(noise_frequencies))))
+        phase_seed=np.random.default_rng(phase_seed).uniform(0,1,len(noise_frequencies))
+        clock_noise=np.arange(count)/RATE if noise_time is None else noise_time
+        raw=self.oscillator(clock_noise[:,None]*noise_frequencies+phase_seed)
         breath=np.sum(raw*noise,axis=1)/np.sqrt(np.maximum(.5*np.sum(noise**2,axis=1),1e-8))
         return np.exp(gain).clip(0,.30)*(voicing.clip(0,1)*voiced+(1-voicing.clip(0,1))*breath)
+
+
+def word_windows(spans):
+    half=round(.004*repair.RATE)
+    for i,(first,last) in enumerate(spans):
+        left=half if i and spans[i-1][1]==first else 0
+        right=half if i+1<len(spans) and spans[i+1][0]==last else 0
+        yield first-left,last+right,left,right
 
 
 def sentence(production,row,controls,case_index,*,resonant=True):
@@ -152,12 +162,7 @@ def sentence(production,row,controls,case_index,*,resonant=True):
     output=np.zeros(sample_count)
     words=repair.tokenise(row["text"])
     assert len(words)==len(row["intervals"])
-    spans=row["intervals"]
-    half=round(.004*repair.RATE)
-    for i,(word,(first,last)) in enumerate(zip(words,spans)):
-        left=half if i and spans[i-1][1]==first else 0
-        right=half if i+1<len(words) and spans[i+1][0]==last else 0
-        start,stop=first-left,last+right
+    for i,(word,(start,stop,left,right)) in enumerate(zip(words,word_windows(row["intervals"]))):
         params=controls(word)
         target=production.render(params,max(8,round((stop-start)*RATE/repair.RATE)),
                                  SEED+case_index*100+i,resonant=resonant)

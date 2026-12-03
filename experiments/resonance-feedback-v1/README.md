@@ -52,6 +52,14 @@ The stop-release comparison uses energy-matched generated noise. On 80 planted c
 
 [Contextual repair](artifacts/resonance/contextual-phone-scores-1/audit.json) · [Repair gate](artifacts/resonance/repair-gate-evaluation-1/held-scores.json) · [Stop-release comparison](artifacts/resonance/stop-release-audit-2/scores.json)
 
+## Continuous excitation, word joins and human supervision
+
+Carrying oscillator state through words gave no consistent gain across the reference-timed and text-only tests. A learned context-aware boundary model also produced mixed outcomes, including repetition failures retained in the raw grades.
+
+A paired data experiment compared human and stock speech with matching transcripts and word positions. Human supervision moved generated spectra closer to a held human reader in two books, while recognition results disagreed. The experiment includes protocols, raw transcripts, acoustic distance measurements and a zero-TTS synthetic replay.
+
+[Phase and noise comparison](artifacts/resonance/continuous-matched-1/scores.json) · [Learned join controls](artifacts/resonance/learned-join-matched-1/join-component-audit.json) · [Matched human supervision](artifacts/resonance/human-data-effect-1/human-acoustic-scores.json)
+
 ## Replay and rerun
 
 Run from this package directory on Apple Silicon. The verified environment used Python 3.15.2 with MLX 0.32.4. The synthetic replay uses the included learned oscillator, resonance weights and sparse observer. No speech recordings or TTS service are needed.

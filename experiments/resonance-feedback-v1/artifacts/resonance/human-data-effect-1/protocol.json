@@ -1,0 +1,29 @@
+{
+  "base_recordings": 392,
+  "pair_arms": {
+    "added-human": {
+      "added_words": 215,
+      "loss": 0.2968786954879761
+    },
+    "added-stock": {
+      "added_words": 215,
+      "loss": 0.25518035888671875
+    }
+  },
+  "seed": 84529,
+  "updates": 1600,
+  "held_word_types": [
+    "coat",
+    "green",
+    "map",
+    "name",
+    "pack",
+    "read",
+    "road",
+    "tree"
+  ],
+  "one_donor_voice_code": 5,
+  "design": "Added words match in transcript position; human and synthetic donors are each one reader. The same renderer voice code is used for both, so donor properties include speaker and recording domain.",
+  "frozen": "Predicted timing, upper-band model, waveform renderer and baseline normalization.",
+  "runtime_tts_calls": 0
+}

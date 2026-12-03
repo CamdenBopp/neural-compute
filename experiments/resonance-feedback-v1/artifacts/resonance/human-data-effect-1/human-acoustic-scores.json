@@ -1,0 +1,30 @@
+{
+  "lj-test": {
+    "phone-base": {
+      "segments": 30,
+      "median_log_spectral_distance_db": 7.421755904428988
+    },
+    "added-human": {
+      "segments": 30,
+      "median_log_spectral_distance_db": 6.278705393142456
+    },
+    "added-stock": {
+      "segments": 30,
+      "median_log_spectral_distance_db": 7.140957440995205
+    }
+  },
+  "lodore-test": {
+    "phone-base": {
+      "segments": 28,
+      "median_log_spectral_distance_db": 7.288747514317774
+    },
+    "added-human": {
+      "segments": 28,
+      "median_log_spectral_distance_db": 6.928798586156775
+    },
+    "added-stock": {
+      "segments": 28,
+      "median_log_spectral_distance_db": 7.1661493870465645
+    }
+  }
+}

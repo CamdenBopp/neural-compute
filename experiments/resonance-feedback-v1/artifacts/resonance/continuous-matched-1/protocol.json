@@ -1,0 +1,21 @@
+{
+  "cohort": "matched",
+  "cases": 20,
+  "held_word_types": [
+    "coat",
+    "green",
+    "map",
+    "name",
+    "pack",
+    "read",
+    "road",
+    "tree"
+  ],
+  "fixed": "Same predicted phone controls and word boundaries until the explicit control-smoothing arm. The high-band residual is exactly the same across interventions before export quantization.",
+  "phase": "Integrate one voiced phase over absolute phrase time and sample it in each overlapping word.",
+  "noise": "Add a shared absolute noise clock and common seed, with a separate jittered frequency arm.",
+  "controls": "Smooth only the low-band control traces at joins where both model endpoints are voiced.",
+  "new_training": false,
+  "smoothed_joins": 24,
+  "total_joins": 210
+}

@@ -1,0 +1,29 @@
+{
+  "utterances": 180,
+  "joined_boundaries": 1382,
+  "frame_rows": 16584,
+  "training_voices": [
+    5,
+    12,
+    38
+  ],
+  "losses": {
+    "local-join": 0.4959551692008972,
+    "context-join": 0.20030175149440765
+  },
+  "seed": 38129,
+  "updates": 1800,
+  "excluded_words": [
+    "coat",
+    "green",
+    "map",
+    "name",
+    "pack",
+    "read",
+    "road",
+    "tree"
+  ],
+  "boundary_frames": 6,
+  "normalization": "Original corpus normalizer for acoustic targets and shared type-specific input scaling.",
+  "native_targets": "Frames extracted on the original connected waveform, allowing analysis windows to span a real join."
+}

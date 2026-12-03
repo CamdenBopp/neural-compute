@@ -1,0 +1,660 @@
+{
+  "summary": {
+    "phone-highband": {
+      "quiet": {
+        "cases": 20,
+        "median": 0.0
+      },
+      "energy_reset_db": {
+        "cases": 20,
+        "median": 6.888030366029839
+      },
+      "pitch_reset_st": {
+        "cases": 20,
+        "median": 3.1593928444874244
+      },
+      "voiced_break": {
+        "cases": 20,
+        "median": 0.04166666666666663
+      }
+    },
+    "local-join": {
+      "quiet": {
+        "cases": 20,
+        "median": 0.0
+      },
+      "energy_reset_db": {
+        "cases": 20,
+        "median": 6.68181008645693
+      },
+      "pitch_reset_st": {
+        "cases": 20,
+        "median": 3.201610825465287
+      },
+      "voiced_break": {
+        "cases": 20,
+        "median": 0.039814814814814754
+      }
+    },
+    "context-join": {
+      "quiet": {
+        "cases": 20,
+        "median": 0.0
+      },
+      "energy_reset_db": {
+        "cases": 20,
+        "median": 6.667305966930784
+      },
+      "pitch_reset_st": {
+        "cases": 20,
+        "median": 3.115937214232932
+      },
+      "voiced_break": {
+        "cases": 20,
+        "median": 0.04444444444444442
+      }
+    }
+  },
+  "per_sentence": [
+    {
+      "uid": "new-01",
+      "arm": "phone-highband",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 5.179531577679383,
+        "pitch_reset_st": 3.387474032678199,
+        "voiced_break": 0.04444444444444442
+      }
+    },
+    {
+      "uid": "new-01",
+      "arm": "local-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 5.06548354459603,
+        "pitch_reset_st": 3.27391391229974,
+        "voiced_break": 0.04444444444444442
+      }
+    },
+    {
+      "uid": "new-01",
+      "arm": "context-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 5.098842948695869,
+        "pitch_reset_st": 3.1590059978176157,
+        "voiced_break": 0.04444444444444442
+      }
+    },
+    {
+      "uid": "new-02",
+      "arm": "phone-highband",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 4.208382945770284,
+        "pitch_reset_st": 3.3862413899610573,
+        "voiced_break": 0.03148148148148148
+      }
+    },
+    {
+      "uid": "new-02",
+      "arm": "local-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 4.110525731335061,
+        "pitch_reset_st": 3.3862413899610573,
+        "voiced_break": 0.03148148148148148
+      }
+    },
+    {
+      "uid": "new-02",
+      "arm": "context-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 4.150381032028416,
+        "pitch_reset_st": 3.3862413899610573,
+        "voiced_break": 0.03148148148148148
+      }
+    },
+    {
+      "uid": "new-03",
+      "arm": "phone-highband",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 8.594593836059818,
+        "pitch_reset_st": 4.286119771121074,
+        "voiced_break": 0.2999999999999998
+      }
+    },
+    {
+      "uid": "new-03",
+      "arm": "local-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 8.664226862710137,
+        "pitch_reset_st": 4.286119771121074,
+        "voiced_break": 0.29629629629629617
+      }
+    },
+    {
+      "uid": "new-03",
+      "arm": "context-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 8.942357013089493,
+        "pitch_reset_st": 4.045998960333881,
+        "voiced_break": 0.2666666666666665
+      }
+    },
+    {
+      "uid": "new-04",
+      "arm": "phone-highband",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 6.5605192753085655,
+        "pitch_reset_st": 2.554490809422115,
+        "voiced_break": 0.0
+      }
+    },
+    {
+      "uid": "new-04",
+      "arm": "local-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 6.529974763758181,
+        "pitch_reset_st": 2.554490809422115,
+        "voiced_break": 0.0
+      }
+    },
+    {
+      "uid": "new-04",
+      "arm": "context-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 6.634346815261213,
+        "pitch_reset_st": 2.6111216093826783,
+        "voiced_break": 0.0
+      }
+    },
+    {
+      "uid": "new-06",
+      "arm": "phone-highband",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 11.121337631210917,
+        "pitch_reset_st": 3.078974917616647,
+        "voiced_break": 0.10357142857142859
+      }
+    },
+    {
+      "uid": "new-06",
+      "arm": "local-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 12.266152221305411,
+        "pitch_reset_st": 3.078974917616647,
+        "voiced_break": 0.1666666666666667
+      }
+    },
+    {
+      "uid": "new-06",
+      "arm": "context-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 12.042153155566186,
+        "pitch_reset_st": 3.078974917616647,
+        "voiced_break": 0.1404761904761905
+      }
+    },
+    {
+      "uid": "new-07",
+      "arm": "phone-highband",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 5.821756353604374,
+        "pitch_reset_st": 4.733318492957408,
+        "voiced_break": 0.03888888888888885
+      }
+    },
+    {
+      "uid": "new-07",
+      "arm": "local-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 5.821696151102031,
+        "pitch_reset_st": 4.733318492957408,
+        "voiced_break": 0.03875661375661372
+      }
+    },
+    {
+      "uid": "new-07",
+      "arm": "context-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 5.340802721943412,
+        "pitch_reset_st": 4.733318492957408,
+        "voiced_break": 0.07407407407407407
+      }
+    },
+    {
+      "uid": "new-08",
+      "arm": "phone-highband",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 16.087857520863086,
+        "pitch_reset_st": 2.5932727986628796,
+        "voiced_break": 0.0037037037037036245
+      }
+    },
+    {
+      "uid": "new-08",
+      "arm": "local-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 16.09213617634371,
+        "pitch_reset_st": 2.5932727986628796,
+        "voiced_break": 0.03888888888888885
+      }
+    },
+    {
+      "uid": "new-08",
+      "arm": "context-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 16.40681127783721,
+        "pitch_reset_st": 2.892276866703523,
+        "voiced_break": 0.005555555555555437
+      }
+    },
+    {
+      "uid": "new-10",
+      "arm": "phone-highband",
+      "features": {
+        "quiet": 0.06977351916376304,
+        "energy_reset_db": 3.69073674390866,
+        "pitch_reset_st": 1.7564663725789806,
+        "voiced_break": 0.07321428571428568
+      }
+    },
+    {
+      "uid": "new-10",
+      "arm": "local-join",
+      "features": {
+        "quiet": 0.032317073170731674,
+        "energy_reset_db": 3.8782867122494964,
+        "pitch_reset_st": 1.8477161946213585,
+        "voiced_break": 0.061574074074074045
+      }
+    },
+    {
+      "uid": "new-10",
+      "arm": "context-join",
+      "features": {
+        "quiet": 0.11498257839721253,
+        "energy_reset_db": 3.2801970805519325,
+        "pitch_reset_st": 1.7564663725789806,
+        "voiced_break": 0.061574074074074045
+      }
+    },
+    {
+      "uid": "new-11",
+      "arm": "phone-highband",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 9.194004648817412,
+        "pitch_reset_st": 4.227569072321364,
+        "voiced_break": 0.1111111111111111
+      }
+    },
+    {
+      "uid": "new-11",
+      "arm": "local-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 8.869861582707383,
+        "pitch_reset_st": 4.3788253595350195,
+        "voiced_break": 0.137037037037037
+      }
+    },
+    {
+      "uid": "new-11",
+      "arm": "context-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 9.409754643319024,
+        "pitch_reset_st": 4.304777323981849,
+        "voiced_break": 0.09999999999999996
+      }
+    },
+    {
+      "uid": "new-14",
+      "arm": "phone-highband",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 7.374051039793517,
+        "pitch_reset_st": 6.210210240720343,
+        "voiced_break": 0.0
+      }
+    },
+    {
+      "uid": "new-14",
+      "arm": "local-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 6.833645409155679,
+        "pitch_reset_st": 6.094054433243295,
+        "voiced_break": 0.0
+      }
+    },
+    {
+      "uid": "new-14",
+      "arm": "context-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 6.700265118600355,
+        "pitch_reset_st": 6.222577039538296,
+        "voiced_break": 0.0
+      }
+    },
+    {
+      "uid": "new-16",
+      "arm": "phone-highband",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 2.0603898633053097,
+        "pitch_reset_st": 0.7599235380034429,
+        "voiced_break": 0.0
+      }
+    },
+    {
+      "uid": "new-16",
+      "arm": "local-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 2.759425933250165,
+        "pitch_reset_st": 0.6216999059084565,
+        "voiced_break": 0.0
+      }
+    },
+    {
+      "uid": "new-16",
+      "arm": "context-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 2.0643727907740472,
+        "pitch_reset_st": 0.6216999059084565,
+        "voiced_break": 0.0
+      }
+    },
+    {
+      "uid": "new-17",
+      "arm": "phone-highband",
+      "features": {
+        "quiet": 0.06951219512195124,
+        "energy_reset_db": 3.6915134512260805,
+        "pitch_reset_st": 1.6532750287232996,
+        "voiced_break": 0.1443121693121693
+      }
+    },
+    {
+      "uid": "new-17",
+      "arm": "local-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 3.2994980232891677,
+        "pitch_reset_st": 1.6367865868700344,
+        "voiced_break": 0.11091269841269841
+      }
+    },
+    {
+      "uid": "new-17",
+      "arm": "context-join",
+      "features": {
+        "quiet": 0.18536585365853664,
+        "energy_reset_db": 3.636979643933942,
+        "pitch_reset_st": 1.6367865868700344,
+        "voiced_break": 0.07394179894179893
+      }
+    },
+    {
+      "uid": "new-18",
+      "arm": "phone-highband",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 4.641862016550993,
+        "pitch_reset_st": 3.767733375791519,
+        "voiced_break": 0.037037037037037035
+      }
+    },
+    {
+      "uid": "new-18",
+      "arm": "local-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 4.720797343757187,
+        "pitch_reset_st": 3.8380379004206446,
+        "voiced_break": 0.037037037037037035
+      }
+    },
+    {
+      "uid": "new-18",
+      "arm": "context-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 4.682997805096604,
+        "pitch_reset_st": 3.85662634026456,
+        "voiced_break": 0.037037037037037035
+      }
+    },
+    {
+      "uid": "new-19",
+      "arm": "phone-highband",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 6.146118162810235,
+        "pitch_reset_st": 3.165886178125632,
+        "voiced_break": 0.07592592592592588
+      }
+    },
+    {
+      "uid": "new-19",
+      "arm": "local-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 6.466543911658647,
+        "pitch_reset_st": 3.129307738630834,
+        "voiced_break": 0.04074074074074066
+      }
+    },
+    {
+      "uid": "new-19",
+      "arm": "context-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 6.129111713115955,
+        "pitch_reset_st": 2.872320776246735,
+        "voiced_break": 0.04074074074074066
+      }
+    },
+    {
+      "uid": "new-21",
+      "arm": "phone-highband",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 6.248069060358038,
+        "pitch_reset_st": 3.152899510849217,
+        "voiced_break": 0.12962962962962962
+      }
+    },
+    {
+      "uid": "new-21",
+      "arm": "local-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 6.1467193358835175,
+        "pitch_reset_st": 3.3151550099336085,
+        "voiced_break": 0.1388888888888889
+      }
+    },
+    {
+      "uid": "new-21",
+      "arm": "context-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 6.164577939809827,
+        "pitch_reset_st": 3.152899510849217,
+        "voiced_break": 0.1388888888888889
+      }
+    },
+    {
+      "uid": "new-22",
+      "arm": "phone-highband",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 7.447289881876572,
+        "pitch_reset_st": 3.6300893809401145,
+        "voiced_break": 0.0
+      }
+    },
+    {
+      "uid": "new-22",
+      "arm": "local-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 7.404510746176484,
+        "pitch_reset_st": 3.5984917848771603,
+        "voiced_break": 0.0
+      }
+    },
+    {
+      "uid": "new-22",
+      "arm": "context-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 7.257163879846984,
+        "pitch_reset_st": 3.6300893809401145,
+        "voiced_break": 0.0
+      }
+    },
+    {
+      "uid": "new-23",
+      "arm": "phone-highband",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 9.287346458194033,
+        "pitch_reset_st": 0.39806858537792844,
+        "voiced_break": 0.09259259259259264
+      }
+    },
+    {
+      "uid": "new-23",
+      "arm": "local-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 8.95424891684719,
+        "pitch_reset_st": 0.39806858537792844,
+        "voiced_break": 0.08333333333333337
+      }
+    },
+    {
+      "uid": "new-23",
+      "arm": "context-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 9.007326928166746,
+        "pitch_reset_st": 0.5401487239771334,
+        "voiced_break": 0.05555555555555555
+      }
+    },
+    {
+      "uid": "new-24",
+      "arm": "phone-highband",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 9.212464938364608,
+        "pitch_reset_st": 0.9590817571516808,
+        "voiced_break": 0.037037037037037035
+      }
+    },
+    {
+      "uid": "new-24",
+      "arm": "local-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 9.408188205448832,
+        "pitch_reset_st": 1.144002183262443,
+        "voiced_break": 0.037037037037037035
+      }
+    },
+    {
+      "uid": "new-24",
+      "arm": "context-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 9.124215442640573,
+        "pitch_reset_st": 1.0682616329900496,
+        "voiced_break": 0.037037037037037035
+      }
+    },
+    {
+      "uid": "new-27",
+      "arm": "phone-highband",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 7.2155414567511125,
+        "pitch_reset_st": 5.325707607197145,
+        "voiced_break": 0.047619047619047575
+      }
+    },
+    {
+      "uid": "new-27",
+      "arm": "local-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 7.263921659668197,
+        "pitch_reset_st": 5.886712162716194,
+        "voiced_break": 0.07738095238095237
+      }
+    },
+    {
+      "uid": "new-27",
+      "arm": "context-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 7.50349601652443,
+        "pitch_reset_st": 5.832327350111439,
+        "voiced_break": 0.07738095238095237
+      }
+    },
+    {
+      "uid": "new-28",
+      "arm": "phone-highband",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 9.186554047068766,
+        "pitch_reset_st": 2.0993045041088436,
+        "voiced_break": 0.014814814814814762
+      }
+    },
+    {
+      "uid": "new-28",
+      "arm": "local-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 9.208314591728929,
+        "pitch_reset_st": 2.0993045041088436,
+        "voiced_break": 0.014814814814814762
+      }
+    },
+    {
+      "uid": "new-28",
+      "arm": "context-join",
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 9.418461801152963,
+        "pitch_reset_st": 2.0993045041088436,
+        "voiced_break": 0.04444444444444442
+      }
+    }
+  ]
+}

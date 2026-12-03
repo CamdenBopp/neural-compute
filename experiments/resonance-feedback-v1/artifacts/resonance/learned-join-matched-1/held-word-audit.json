@@ -1,0 +1,532 @@
+{
+  "withheld_types": [
+    "coat",
+    "green",
+    "map",
+    "name",
+    "pack",
+    "read",
+    "road",
+    "tree"
+  ],
+  "by_word": {
+    "whisper": {
+      "local-join": {
+        "coat": {
+          "occurrences": 8,
+          "substitutions": 8,
+          "deletions": 0
+        },
+        "green": {
+          "occurrences": 4,
+          "substitutions": 4,
+          "deletions": 0
+        },
+        "map": {
+          "occurrences": 6,
+          "substitutions": 5,
+          "deletions": 0
+        },
+        "name": {
+          "occurrences": 3,
+          "substitutions": 3,
+          "deletions": 0
+        },
+        "pack": {
+          "occurrences": 5,
+          "substitutions": 4,
+          "deletions": 1
+        },
+        "read": {
+          "occurrences": 5,
+          "substitutions": 3,
+          "deletions": 0
+        },
+        "road": {
+          "occurrences": 2,
+          "substitutions": 2,
+          "deletions": 0
+        },
+        "tree": {
+          "occurrences": 2,
+          "substitutions": 1,
+          "deletions": 0
+        }
+      },
+      "context-join": {
+        "coat": {
+          "occurrences": 8,
+          "substitutions": 7,
+          "deletions": 0
+        },
+        "green": {
+          "occurrences": 4,
+          "substitutions": 4,
+          "deletions": 0
+        },
+        "map": {
+          "occurrences": 6,
+          "substitutions": 5,
+          "deletions": 0
+        },
+        "name": {
+          "occurrences": 3,
+          "substitutions": 3,
+          "deletions": 0
+        },
+        "pack": {
+          "occurrences": 5,
+          "substitutions": 4,
+          "deletions": 1
+        },
+        "read": {
+          "occurrences": 5,
+          "substitutions": 2,
+          "deletions": 1
+        },
+        "road": {
+          "occurrences": 2,
+          "substitutions": 2,
+          "deletions": 0
+        },
+        "tree": {
+          "occurrences": 2,
+          "substitutions": 1,
+          "deletions": 0
+        }
+      },
+      "phone-highband": {
+        "coat": {
+          "occurrences": 8,
+          "substitutions": 8,
+          "deletions": 0
+        },
+        "green": {
+          "occurrences": 4,
+          "substitutions": 4,
+          "deletions": 0
+        },
+        "map": {
+          "occurrences": 6,
+          "substitutions": 5,
+          "deletions": 0
+        },
+        "name": {
+          "occurrences": 3,
+          "substitutions": 3,
+          "deletions": 0
+        },
+        "pack": {
+          "occurrences": 5,
+          "substitutions": 5,
+          "deletions": 0
+        },
+        "read": {
+          "occurrences": 5,
+          "substitutions": 2,
+          "deletions": 0
+        },
+        "road": {
+          "occurrences": 2,
+          "substitutions": 1,
+          "deletions": 0
+        },
+        "tree": {
+          "occurrences": 2,
+          "substitutions": 1,
+          "deletions": 1
+        }
+      },
+      "recorded": {
+        "coat": {
+          "occurrences": 8,
+          "substitutions": 1,
+          "deletions": 0
+        },
+        "green": {
+          "occurrences": 4,
+          "substitutions": 0,
+          "deletions": 0
+        },
+        "map": {
+          "occurrences": 6,
+          "substitutions": 1,
+          "deletions": 0
+        },
+        "name": {
+          "occurrences": 3,
+          "substitutions": 1,
+          "deletions": 0
+        },
+        "pack": {
+          "occurrences": 5,
+          "substitutions": 3,
+          "deletions": 0
+        },
+        "read": {
+          "occurrences": 5,
+          "substitutions": 0,
+          "deletions": 0
+        },
+        "road": {
+          "occurrences": 2,
+          "substitutions": 0,
+          "deletions": 0
+        },
+        "tree": {
+          "occurrences": 2,
+          "substitutions": 0,
+          "deletions": 0
+        }
+      },
+      "say": {
+        "coat": {
+          "occurrences": 8,
+          "substitutions": 0,
+          "deletions": 0
+        },
+        "green": {
+          "occurrences": 4,
+          "substitutions": 0,
+          "deletions": 0
+        },
+        "map": {
+          "occurrences": 6,
+          "substitutions": 0,
+          "deletions": 0
+        },
+        "name": {
+          "occurrences": 3,
+          "substitutions": 0,
+          "deletions": 0
+        },
+        "pack": {
+          "occurrences": 5,
+          "substitutions": 0,
+          "deletions": 0
+        },
+        "read": {
+          "occurrences": 5,
+          "substitutions": 0,
+          "deletions": 0
+        },
+        "road": {
+          "occurrences": 2,
+          "substitutions": 0,
+          "deletions": 0
+        },
+        "tree": {
+          "occurrences": 2,
+          "substitutions": 0,
+          "deletions": 0
+        }
+      }
+    },
+    "ctc": {
+      "recorded": {
+        "coat": {
+          "occurrences": 8,
+          "substitutions": 2,
+          "deletions": 0
+        },
+        "green": {
+          "occurrences": 4,
+          "substitutions": 0,
+          "deletions": 0
+        },
+        "map": {
+          "occurrences": 6,
+          "substitutions": 2,
+          "deletions": 1
+        },
+        "name": {
+          "occurrences": 3,
+          "substitutions": 0,
+          "deletions": 0
+        },
+        "pack": {
+          "occurrences": 5,
+          "substitutions": 4,
+          "deletions": 1
+        },
+        "read": {
+          "occurrences": 5,
+          "substitutions": 1,
+          "deletions": 0
+        },
+        "road": {
+          "occurrences": 2,
+          "substitutions": 2,
+          "deletions": 0
+        },
+        "tree": {
+          "occurrences": 2,
+          "substitutions": 2,
+          "deletions": 0
+        }
+      },
+      "say": {
+        "coat": {
+          "occurrences": 8,
+          "substitutions": 3,
+          "deletions": 0
+        },
+        "green": {
+          "occurrences": 4,
+          "substitutions": 0,
+          "deletions": 0
+        },
+        "map": {
+          "occurrences": 6,
+          "substitutions": 1,
+          "deletions": 0
+        },
+        "name": {
+          "occurrences": 3,
+          "substitutions": 0,
+          "deletions": 0
+        },
+        "pack": {
+          "occurrences": 5,
+          "substitutions": 1,
+          "deletions": 0
+        },
+        "read": {
+          "occurrences": 5,
+          "substitutions": 0,
+          "deletions": 0
+        },
+        "road": {
+          "occurrences": 2,
+          "substitutions": 0,
+          "deletions": 0
+        },
+        "tree": {
+          "occurrences": 2,
+          "substitutions": 0,
+          "deletions": 0
+        }
+      },
+      "phone-highband": {
+        "coat": {
+          "occurrences": 8,
+          "substitutions": 8,
+          "deletions": 0
+        },
+        "green": {
+          "occurrences": 4,
+          "substitutions": 3,
+          "deletions": 1
+        },
+        "map": {
+          "occurrences": 6,
+          "substitutions": 6,
+          "deletions": 0
+        },
+        "name": {
+          "occurrences": 3,
+          "substitutions": 3,
+          "deletions": 0
+        },
+        "pack": {
+          "occurrences": 5,
+          "substitutions": 4,
+          "deletions": 1
+        },
+        "read": {
+          "occurrences": 5,
+          "substitutions": 3,
+          "deletions": 2
+        },
+        "road": {
+          "occurrences": 2,
+          "substitutions": 1,
+          "deletions": 1
+        },
+        "tree": {
+          "occurrences": 2,
+          "substitutions": 1,
+          "deletions": 1
+        }
+      },
+      "local-join": {
+        "coat": {
+          "occurrences": 8,
+          "substitutions": 8,
+          "deletions": 0
+        },
+        "green": {
+          "occurrences": 4,
+          "substitutions": 2,
+          "deletions": 0
+        },
+        "map": {
+          "occurrences": 6,
+          "substitutions": 5,
+          "deletions": 1
+        },
+        "name": {
+          "occurrences": 3,
+          "substitutions": 3,
+          "deletions": 0
+        },
+        "pack": {
+          "occurrences": 5,
+          "substitutions": 3,
+          "deletions": 2
+        },
+        "read": {
+          "occurrences": 5,
+          "substitutions": 4,
+          "deletions": 1
+        },
+        "road": {
+          "occurrences": 2,
+          "substitutions": 1,
+          "deletions": 1
+        },
+        "tree": {
+          "occurrences": 2,
+          "substitutions": 1,
+          "deletions": 1
+        }
+      },
+      "context-join": {
+        "coat": {
+          "occurrences": 8,
+          "substitutions": 8,
+          "deletions": 0
+        },
+        "green": {
+          "occurrences": 4,
+          "substitutions": 2,
+          "deletions": 1
+        },
+        "map": {
+          "occurrences": 6,
+          "substitutions": 5,
+          "deletions": 1
+        },
+        "name": {
+          "occurrences": 3,
+          "substitutions": 3,
+          "deletions": 0
+        },
+        "pack": {
+          "occurrences": 5,
+          "substitutions": 3,
+          "deletions": 2
+        },
+        "read": {
+          "occurrences": 5,
+          "substitutions": 4,
+          "deletions": 1
+        },
+        "road": {
+          "occurrences": 2,
+          "substitutions": 1,
+          "deletions": 1
+        },
+        "tree": {
+          "occurrences": 2,
+          "substitutions": 1,
+          "deletions": 1
+        }
+      }
+    }
+  },
+  "whisper": {
+    "local-join": {
+      "held_occurrences": 35,
+      "held_substitutions": 30,
+      "held_deletions": 1,
+      "other_occurrences": 195,
+      "other_substitutions": 52,
+      "other_deletions": 2,
+      "unattributed_insertions": 106
+    },
+    "context-join": {
+      "held_occurrences": 35,
+      "held_substitutions": 28,
+      "held_deletions": 2,
+      "other_occurrences": 195,
+      "other_substitutions": 52,
+      "other_deletions": 4,
+      "unattributed_insertions": 232
+    },
+    "phone-highband": {
+      "held_occurrences": 35,
+      "held_substitutions": 29,
+      "held_deletions": 1,
+      "other_occurrences": 195,
+      "other_substitutions": 43,
+      "other_deletions": 6,
+      "unattributed_insertions": 3
+    },
+    "recorded": {
+      "held_occurrences": 35,
+      "held_substitutions": 6,
+      "held_deletions": 0,
+      "other_occurrences": 195,
+      "other_substitutions": 21,
+      "other_deletions": 3,
+      "unattributed_insertions": 3
+    },
+    "say": {
+      "held_occurrences": 35,
+      "held_substitutions": 0,
+      "held_deletions": 0,
+      "other_occurrences": 195,
+      "other_substitutions": 1,
+      "other_deletions": 0,
+      "unattributed_insertions": 0
+    }
+  },
+  "ctc": {
+    "recorded": {
+      "held_occurrences": 35,
+      "held_substitutions": 13,
+      "held_deletions": 2,
+      "other_occurrences": 195,
+      "other_substitutions": 56,
+      "other_deletions": 12,
+      "unattributed_insertions": 8
+    },
+    "say": {
+      "held_occurrences": 35,
+      "held_substitutions": 5,
+      "held_deletions": 0,
+      "other_occurrences": 195,
+      "other_substitutions": 15,
+      "other_deletions": 3,
+      "unattributed_insertions": 0
+    },
+    "phone-highband": {
+      "held_occurrences": 35,
+      "held_substitutions": 29,
+      "held_deletions": 6,
+      "other_occurrences": 195,
+      "other_substitutions": 99,
+      "other_deletions": 19,
+      "unattributed_insertions": 1
+    },
+    "local-join": {
+      "held_occurrences": 35,
+      "held_substitutions": 27,
+      "held_deletions": 6,
+      "other_occurrences": 195,
+      "other_substitutions": 98,
+      "other_deletions": 19,
+      "unattributed_insertions": 2
+    },
+    "context-join": {
+      "held_occurrences": 35,
+      "held_substitutions": 27,
+      "held_deletions": 7,
+      "other_occurrences": 195,
+      "other_substitutions": 102,
+      "other_deletions": 21,
+      "unattributed_insertions": 1
+    }
+  }
+}

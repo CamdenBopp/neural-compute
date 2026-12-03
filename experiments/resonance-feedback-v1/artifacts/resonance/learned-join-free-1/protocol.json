@@ -1,0 +1,16 @@
+{
+  "cohort": "prospective",
+  "cases": 16,
+  "held_word_types": [
+    "coat",
+    "green",
+    "map",
+    "name",
+    "pack",
+    "read",
+    "road",
+    "tree"
+  ],
+  "comparison": "Both train on real adjacent words and use the same baseline acoustic features. The local arm masks the neighboring phone and its predicted endpoint controls.",
+  "fixed": "Only low-band controls in the six edge frames change. Pauses, timing, excitation algorithm and generated high-band residual are held fixed. No native waveform content enters either trained arm at inference."
+}

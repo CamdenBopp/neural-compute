@@ -400,3 +400,53 @@ The energy-spread arm recovered two planted cases under both recognizers and los
 Run `python -m resonance_lab.stop_release PLAN OUT --library /path/to/libespeak-ng.dylib` to produce all interventions. Use `--reuse-releases PREVIOUS_RENDER` to keep already generated, path-matched timed and spread audio. Grade with `python -m resonance_lab.phone_contrast_score PLAN OUT PHONETIC --match-arm planted-closure-release`, then `python3.11 -m resonance_lab.stop_release_audit PLAN OUT PHONETIC AUDIT` for the two-recognizer comparison.
 
 [Two-recognizer results](stop-release-audit-2/scores.json) · [Per-case grades](stop-release-audit-2/grades.json)
+
+## Carrying phase and control state through word joins
+
+The original renderer starts a new voiced phase integration at each word and reseeds each word's unvoiced source. This ablation holds the stored phone-control weights and same-length word schedules fixed. A new numerical clock integrates pitch in phrase time and samples the same phase at any overlapping word position. The next arm also reuses one seeded noise source over the phrase. The third replaces that source's regular frequency grid with jittered frequencies. The final arm additionally interpolates six low-band control frames around joins where both predicted endpoints are voiced. This applies to 24 of 210 joins in the reference-timed set and 20 of 123 joins in the free-timing set. The generated high-band residual is shared within each utterance. An exact PCM check matched each unmodified archived baseline before evaluating the changed renderer. The persistent phase clock and join smoothing are conventional code, while the acoustic controls still come from learned weights.
+
+| Excitation and state | Reference-timed Whisper edits / 230 | Reference-timed wav2vec2 edits / 230 | Text-only Whisper edits / 139 | Text-only wav2vec2 edits / 139 |
+|---|---:|---:|---:|---:|
+| Original word resets | 82 | 154 | 79 | 111 |
+| Carried voiced phase | 85 | 161 | 76 | 116 |
+| Carried voiced phase and noise | 80 | 150 | 85 | 113 |
+| Carried phase with jittered continuous noise | 96 | 156 | 152 | 116 |
+| Jittered noise plus smoothed voiced joins | 88 | 157 | 79 | 114 |
+
+Carrying phase and noise reduced both total edit counts under supplied word timing. The gain did not carry over to the prospective text-only set. All five variants passed the numerical join gate on the same total of three of 20 reference-timed utterances. The jittered continuous-noise arm generated 69 Whisper insertions on one prospective utterance, which remain in its aggregate. These data give no consistent gain from carrying oscillator state or this fixed local interpolation rule. They do not test a stateful planner learning coarticulation across words.
+
+Run `python -m resonance_lab.continuous_excitation OUT --cohort matched` with `python3.11 -m resonance_lab.word_scores OUT`. Use `--cohort prospective` with `python3.11 -m resonance_lab.speech_feedback_scores OUT` and `python3.11 -m resonance_lab.continuous_excitation_audit OUT PLAN`. The commands consume the previously frozen phone and prospective recordings listed in their manifests.
+
+[Reference-timed scores](continuous-matched-1/scores.json) · [Text-only results](continuous-free-1/scores.json) · [Word-group audit](continuous-free-1/excitation-audit.json)
+
+## Learning controls across word boundaries
+
+Both join networks trained on 1,382 adjacent word boundaries from 180 connected utterances in the existing teacher archive. The held-out words and exact evaluation sentence texts were excluded from the training archive selection. Target acoustic windows come from the original connected waveforms, so they can span the end of one word and the start of the next. Both networks see the current predicted controls, its own phone, relative boundary position and word duration. The context arm also sees the opposing word's boundary phone and predicted endpoint controls. The local arm masks those same features. The two arms use the same architecture, recording examples, optimizer, seed and update budget. At synthesis, only low-band controls at the boundary may change, with a taper toward the word interior. The original excitation algorithm, word schedule and generated high-band residual are fixed.
+
+| Boundary model | Reference-timed Whisper edits / 230 | Reference-timed wav2vec2 edits / 230 | Text-only Whisper edits / 139 | Text-only wav2vec2 edits / 139 | Passed join checks / 20 |
+|---|---:|---:|---:|---:|---:|
+| Frozen renderer | 82 | 154 | 79 | 111 | 3 |
+| Local learned corrections | 191 | 152 | 187 | 113 | 3 |
+| Corrections with neighboring context | 318 | 158 | 72 | 114 | 1 |
+
+In the text-only set, Whisper improved on six of 16 sentences with the context arm, stayed tied on ten and worsened on none. Wav2vec2 worsened slightly overall. In the reference-timed set, the contextual arm triggered 104 and 126 extra insertions in two Whisper transcripts, accounting for nearly all of its large aggregate increase. The local arm triggered a similarly large insertion spike in one sentence on each set. These events remain in the raw edit totals. Measuring near the word joins, the median measured energy reset moved from 6.89 to 6.67 dB and the pitch reset moved from 3.16 to 3.12 semitones with context. Those small changes did not improve the combined join pass rate. The trained boundary residual does not yet generalize across timing conditions or recognizers.
+
+Run `python3.11 -m resonance_lab.boundary_training_plan SELECTED_UTTERANCES TRAINING_PLAN` and `python -m resonance_lab.learned_joins WEIGHTS --training-timelines TRAINING_PLAN/training-timelines.json`. Render with `python -m resonance_lab.learned_joins OUT --weights WEIGHTS --cohort matched` or `--cohort prospective`. Use `word_scores` and `join_feature_audit` in Python 3.11 for the matched case. Use `speech_feedback_scores` and `continuous_excitation_audit` in Python 3.11 for the prospective case.
+
+[Reference-timed scores](learned-join-matched-1/scores.json) · [Text-only scores](learned-join-free-1/scores.json) · [Join measurements](learned-join-matched-1/join-component-audit.json)
+
+## Matched human and stock-voice training audio
+
+The two low-band planners receive the same original 392 training clips and 215 added word segments from 72 matching transcripts. Each added pair has the same text position. The human side uses Linda Johnson's LJ Speech recordings and the synthetic side uses Ava. Both use the same rendering voice code. The source and narrator change together in this comparison. Held words and newly registered spellings were excluded from added transcripts. The synthesis planner, update count, seed, timing, high-band model, normalization and waveform renderer remain matched. [LJ Speech dataset and recording credits](https://keithito.com/LJ-Speech-Dataset/)
+
+| Added training audio | Whisper edits / 139 prospective words | Wav2vec2 edits / 139 prospective words | Median acoustic distance to 30 LJ test words | Median acoustic distance to 28 *Lodore* test words |
+|---|---:|---:|---:|---:|
+| None | 79 | 111 | 7.42 dB | 7.29 dB |
+| Stock voice | 84 | 111 | 7.14 dB | 7.17 dB |
+| Human recordings | 73 | 116 | 6.28 dB | 6.93 dB |
+
+The acoustic test compares time-normalized spectral shape after removing average level per frame. Its native clips are separate from the training set. The two evaluation sources have the same reader. The human-trained arm beat the stock-trained arm on 21 of 30 LJ Speech words and 18 of 28 *Lodore* words under that measure. These results show a movement toward the reference reader's spectra. They do not measure listener preference, general voice quality, or generalization to other human speakers. Whisper word errors fell with human supervision, while wav2vec2 errors rose. The prospective text-only comparison provides mixed evidence for pronunciation improvement.
+
+Run `python3.11 -m resonance_lab.paired_human_data PAIRS` with the local LJ Speech subset. Then run `python -m resonance_lab.human_data_effect OUT --paired PAIRS --library /path/to/libespeak-ng.dylib` and `python3.11 -m resonance_lab.speech_feedback_scores OUT`. The shared upper-band model and clock are from the prior prospective experiment. A held human waveform is read only for acoustic scoring after synthesis.
+
+[Paired training protocol](paired-human-data-1/protocol.json) · [Prospective recognizer scores](human-data-effect-1/scores.json) · [Native acoustic distance](human-data-effect-1/human-acoustic-scores.json)

@@ -1,0 +1,2469 @@
+[
+  {
+    "uid": "prospective-01",
+    "arm": "reference",
+    "voice": "Alex",
+    "group": "prospective",
+    "text": "Did she put the green coat near the shop?",
+    "transcript": "Did she put the green code near the shop?",
+    "errors": 1,
+    "words": 9,
+    "substitutions": [
+      [
+        5,
+        "coat",
+        "code"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-01",
+    "arm": "phone-base-text",
+    "voice": "Alex",
+    "group": "prospective",
+    "text": "Did she put the green coat near the shop?",
+    "transcript": "attention could be too near the job.",
+    "errors": 7,
+    "words": 9,
+    "substitutions": [
+      [
+        8,
+        "shop",
+        "job"
+      ],
+      [
+        5,
+        "coat",
+        "too"
+      ],
+      [
+        4,
+        "green",
+        "be"
+      ],
+      [
+        3,
+        "the",
+        "could"
+      ],
+      [
+        2,
+        "put",
+        "attention"
+      ]
+    ],
+    "deletions": [
+      [
+        1,
+        "she"
+      ],
+      [
+        0,
+        "did"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-01",
+    "arm": "local-join",
+    "voice": "Alex",
+    "group": "prospective",
+    "text": "Did she put the green coat near the shop?",
+    "transcript": "She couldn't reach up near the shop.",
+    "errors": 5,
+    "words": 9,
+    "substitutions": [
+      [
+        5,
+        "coat",
+        "up"
+      ],
+      [
+        4,
+        "green",
+        "reach"
+      ],
+      [
+        3,
+        "the",
+        "t"
+      ],
+      [
+        2,
+        "put",
+        "couldn"
+      ]
+    ],
+    "deletions": [
+      [
+        0,
+        "did"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-01",
+    "arm": "context-join",
+    "voice": "Alex",
+    "group": "prospective",
+    "text": "Did she put the green coat near the shop?",
+    "transcript": "she couldn't reach up near the shop.",
+    "errors": 5,
+    "words": 9,
+    "substitutions": [
+      [
+        5,
+        "coat",
+        "up"
+      ],
+      [
+        4,
+        "green",
+        "reach"
+      ],
+      [
+        3,
+        "the",
+        "t"
+      ],
+      [
+        2,
+        "put",
+        "couldn"
+      ]
+    ],
+    "deletions": [
+      [
+        0,
+        "did"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-02",
+    "arm": "reference",
+    "voice": "Ava (Premium)",
+    "group": "prospective",
+    "text": "Can he read the name from the red book?",
+    "transcript": "Can he read the name from the red book?",
+    "errors": 0,
+    "words": 9,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-02",
+    "arm": "phone-base-text",
+    "voice": "Ava (Premium)",
+    "group": "prospective",
+    "text": "Can he read the name from the red book?",
+    "transcript": "Can you read the book from the rebel?",
+    "errors": 4,
+    "words": 9,
+    "substitutions": [
+      [
+        8,
+        "book",
+        "rebel"
+      ],
+      [
+        4,
+        "name",
+        "book"
+      ],
+      [
+        1,
+        "he",
+        "you"
+      ]
+    ],
+    "deletions": [
+      [
+        7,
+        "red"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-02",
+    "arm": "local-join",
+    "voice": "Ava (Premium)",
+    "group": "prospective",
+    "text": "Can he read the name from the red book?",
+    "transcript": "Can you read the written from the rebel?",
+    "errors": 4,
+    "words": 9,
+    "substitutions": [
+      [
+        8,
+        "book",
+        "rebel"
+      ],
+      [
+        4,
+        "name",
+        "written"
+      ],
+      [
+        1,
+        "he",
+        "you"
+      ]
+    ],
+    "deletions": [
+      [
+        7,
+        "red"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-02",
+    "arm": "context-join",
+    "voice": "Ava (Premium)",
+    "group": "prospective",
+    "text": "Can he read the name from the red book?",
+    "transcript": "Can you read the written from the label?",
+    "errors": 4,
+    "words": 9,
+    "substitutions": [
+      [
+        8,
+        "book",
+        "label"
+      ],
+      [
+        4,
+        "name",
+        "written"
+      ],
+      [
+        1,
+        "he",
+        "you"
+      ]
+    ],
+    "deletions": [
+      [
+        7,
+        "red"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-03",
+    "arm": "reference",
+    "voice": "Daniel (English (UK))",
+    "group": "prospective",
+    "text": "We will pack the map and walk to the road.",
+    "transcript": "We will pack the map and walk to the road.",
+    "errors": 0,
+    "words": 10,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-03",
+    "arm": "phone-base-text",
+    "voice": "Daniel (English (UK))",
+    "group": "prospective",
+    "text": "We will pack the map and walk to the road.",
+    "transcript": "We will serve the gun and walk to the moon.",
+    "errors": 3,
+    "words": 10,
+    "substitutions": [
+      [
+        9,
+        "road",
+        "moon"
+      ],
+      [
+        4,
+        "map",
+        "gun"
+      ],
+      [
+        2,
+        "pack",
+        "serve"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-03",
+    "arm": "local-join",
+    "voice": "Daniel (English (UK))",
+    "group": "prospective",
+    "text": "We will pack the map and walk to the road.",
+    "transcript": "We will step the ground and walk to the ground.",
+    "errors": 3,
+    "words": 10,
+    "substitutions": [
+      [
+        9,
+        "road",
+        "ground"
+      ],
+      [
+        4,
+        "map",
+        "ground"
+      ],
+      [
+        2,
+        "pack",
+        "step"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-03",
+    "arm": "context-join",
+    "voice": "Daniel (English (UK))",
+    "group": "prospective",
+    "text": "We will pack the map and walk to the road.",
+    "transcript": "We will stop the gun and walk to the gno-",
+    "errors": 3,
+    "words": 10,
+    "substitutions": [
+      [
+        9,
+        "road",
+        "gno"
+      ],
+      [
+        4,
+        "map",
+        "gun"
+      ],
+      [
+        2,
+        "pack",
+        "stop"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-04",
+    "arm": "reference",
+    "voice": "Nathan (Enhanced)",
+    "group": "prospective",
+    "text": "Will you put the pink shirt near the tree?",
+    "transcript": "Will you put the pink shirt near the tree?",
+    "errors": 0,
+    "words": 9,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-04",
+    "arm": "phone-base-text",
+    "voice": "Nathan (Enhanced)",
+    "group": "prospective",
+    "text": "Will you put the pink shirt near the tree?",
+    "transcript": "We'll see you in the picture near the-",
+    "errors": 7,
+    "words": 9,
+    "substitutions": [
+      [
+        5,
+        "shirt",
+        "picture"
+      ],
+      [
+        2,
+        "put",
+        "in"
+      ],
+      [
+        0,
+        "will",
+        "see"
+      ]
+    ],
+    "deletions": [
+      [
+        8,
+        "tree"
+      ],
+      [
+        4,
+        "pink"
+      ]
+    ],
+    "insertions": [
+      [
+        0,
+        "ll"
+      ],
+      [
+        0,
+        "we"
+      ]
+    ]
+  },
+  {
+    "uid": "prospective-04",
+    "arm": "local-join",
+    "voice": "Nathan (Enhanced)",
+    "group": "prospective",
+    "text": "Will you put the pink shirt near the tree?",
+    "transcript": "We'll see you with the picture near the d-",
+    "errors": 7,
+    "words": 9,
+    "substitutions": [
+      [
+        8,
+        "tree",
+        "d"
+      ],
+      [
+        5,
+        "shirt",
+        "picture"
+      ],
+      [
+        2,
+        "put",
+        "with"
+      ],
+      [
+        0,
+        "will",
+        "see"
+      ]
+    ],
+    "deletions": [
+      [
+        4,
+        "pink"
+      ]
+    ],
+    "insertions": [
+      [
+        0,
+        "ll"
+      ],
+      [
+        0,
+        "we"
+      ]
+    ]
+  },
+  {
+    "uid": "prospective-04",
+    "arm": "context-join",
+    "voice": "Nathan (Enhanced)",
+    "group": "prospective",
+    "text": "Will you put the pink shirt near the tree?",
+    "transcript": "We'll see you with the picture near the d-",
+    "errors": 7,
+    "words": 9,
+    "substitutions": [
+      [
+        8,
+        "tree",
+        "d"
+      ],
+      [
+        5,
+        "shirt",
+        "picture"
+      ],
+      [
+        2,
+        "put",
+        "with"
+      ],
+      [
+        0,
+        "will",
+        "see"
+      ]
+    ],
+    "deletions": [
+      [
+        4,
+        "pink"
+      ]
+    ],
+    "insertions": [
+      [
+        0,
+        "ll"
+      ],
+      [
+        0,
+        "we"
+      ]
+    ]
+  },
+  {
+    "uid": "prospective-05",
+    "arm": "reference",
+    "voice": "Rachel",
+    "group": "prospective",
+    "text": "Can you see the dog near the wall?",
+    "transcript": "Can you see the dog near the wall?",
+    "errors": 0,
+    "words": 8,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-05",
+    "arm": "phone-base-text",
+    "voice": "Rachel",
+    "group": "prospective",
+    "text": "Can you see the dog near the wall?",
+    "transcript": "You see the girl, you see the girl.",
+    "errors": 5,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "wall",
+        "girl"
+      ],
+      [
+        5,
+        "near",
+        "see"
+      ],
+      [
+        4,
+        "dog",
+        "you"
+      ]
+    ],
+    "deletions": [
+      [
+        0,
+        "can"
+      ]
+    ],
+    "insertions": [
+      [
+        4,
+        "girl"
+      ]
+    ]
+  },
+  {
+    "uid": "prospective-05",
+    "arm": "local-join",
+    "voice": "Rachel",
+    "group": "prospective",
+    "text": "Can you see the dog near the wall?",
+    "transcript": "You see the girl, you see the girl.",
+    "errors": 5,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "wall",
+        "girl"
+      ],
+      [
+        5,
+        "near",
+        "see"
+      ],
+      [
+        4,
+        "dog",
+        "you"
+      ]
+    ],
+    "deletions": [
+      [
+        0,
+        "can"
+      ]
+    ],
+    "insertions": [
+      [
+        4,
+        "girl"
+      ]
+    ]
+  },
+  {
+    "uid": "prospective-05",
+    "arm": "context-join",
+    "voice": "Rachel",
+    "group": "prospective",
+    "text": "Can you see the dog near the wall?",
+    "transcript": "Can you see the girl nearly walked?",
+    "errors": 4,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "wall",
+        "walked"
+      ],
+      [
+        6,
+        "the",
+        "nearly"
+      ],
+      [
+        5,
+        "near",
+        "girl"
+      ]
+    ],
+    "deletions": [
+      [
+        4,
+        "dog"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-06",
+    "arm": "reference",
+    "voice": "Samantha (English (US))",
+    "group": "prospective",
+    "text": "Put the rose near the blue cup.",
+    "transcript": "Put the rose near the blue cup.",
+    "errors": 0,
+    "words": 7,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-06",
+    "arm": "phone-base-text",
+    "voice": "Samantha (English (US))",
+    "group": "prospective",
+    "text": "Put the rose near the blue cup.",
+    "transcript": "Look at you near the blue cup.",
+    "errors": 3,
+    "words": 7,
+    "substitutions": [
+      [
+        2,
+        "rose",
+        "you"
+      ],
+      [
+        1,
+        "the",
+        "at"
+      ],
+      [
+        0,
+        "put",
+        "look"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-06",
+    "arm": "local-join",
+    "voice": "Samantha (English (US))",
+    "group": "prospective",
+    "text": "Put the rose near the blue cup.",
+    "transcript": "The blue-green-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-blue-",
+    "errors": 111,
+    "words": 7,
+    "substitutions": [
+      [
+        6,
+        "cup",
+        "blue"
+      ],
+      [
+        4,
+        "the",
+        "blue"
+      ],
+      [
+        3,
+        "near",
+        "blue"
+      ],
+      [
+        2,
+        "rose",
+        "blue"
+      ],
+      [
+        1,
+        "the",
+        "blue"
+      ],
+      [
+        0,
+        "put",
+        "blue"
+      ]
+    ],
+    "deletions": [],
+    "insertions": [
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "green"
+      ],
+      [
+        0,
+        "blue"
+      ],
+      [
+        0,
+        "the"
+      ]
+    ]
+  },
+  {
+    "uid": "prospective-06",
+    "arm": "context-join",
+    "voice": "Samantha (English (US))",
+    "group": "prospective",
+    "text": "Put the rose near the blue cup.",
+    "transcript": "The blue is near the blue cup.",
+    "errors": 3,
+    "words": 7,
+    "substitutions": [
+      [
+        2,
+        "rose",
+        "is"
+      ],
+      [
+        1,
+        "the",
+        "blue"
+      ],
+      [
+        0,
+        "put",
+        "the"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-07",
+    "arm": "reference",
+    "voice": "Tessa",
+    "group": "prospective",
+    "text": "Did he see the smoke from the farm?",
+    "transcript": "Did he see the smoke from the farm?",
+    "errors": 0,
+    "words": 8,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-07",
+    "arm": "phone-base-text",
+    "voice": "Tessa",
+    "group": "prospective",
+    "text": "Did he see the smoke from the farm?",
+    "transcript": "Did you see the dog from the phone?",
+    "errors": 3,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "farm",
+        "phone"
+      ],
+      [
+        4,
+        "smoke",
+        "dog"
+      ],
+      [
+        1,
+        "he",
+        "you"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-07",
+    "arm": "local-join",
+    "voice": "Tessa",
+    "group": "prospective",
+    "text": "Did he see the smoke from the farm?",
+    "transcript": "Did you see the girl from the phone?",
+    "errors": 3,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "farm",
+        "phone"
+      ],
+      [
+        4,
+        "smoke",
+        "girl"
+      ],
+      [
+        1,
+        "he",
+        "you"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-07",
+    "arm": "context-join",
+    "voice": "Tessa",
+    "group": "prospective",
+    "text": "Did he see the smoke from the farm?",
+    "transcript": "Did you see the dog from the farm?",
+    "errors": 2,
+    "words": 8,
+    "substitutions": [
+      [
+        4,
+        "smoke",
+        "dog"
+      ],
+      [
+        1,
+        "he",
+        "you"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-08",
+    "arm": "reference",
+    "voice": "Zoe (Premium)",
+    "group": "prospective",
+    "text": "They will move the stone near the lake.",
+    "transcript": "They will move the stone near the lake.",
+    "errors": 0,
+    "words": 8,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-08",
+    "arm": "phone-base-text",
+    "voice": "Zoe (Premium)",
+    "group": "prospective",
+    "text": "They will move the stone near the lake.",
+    "transcript": "The tables moving so nearly like...",
+    "errors": 8,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "lake",
+        "like"
+      ],
+      [
+        6,
+        "the",
+        "nearly"
+      ],
+      [
+        5,
+        "near",
+        "so"
+      ],
+      [
+        4,
+        "stone",
+        "moving"
+      ],
+      [
+        3,
+        "the",
+        "tables"
+      ],
+      [
+        2,
+        "move",
+        "the"
+      ]
+    ],
+    "deletions": [
+      [
+        1,
+        "will"
+      ],
+      [
+        0,
+        "they"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-08",
+    "arm": "local-join",
+    "voice": "Zoe (Premium)",
+    "group": "prospective",
+    "text": "They will move the stone near the lake.",
+    "transcript": "The table's moving so nearly like...",
+    "errors": 8,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "lake",
+        "like"
+      ],
+      [
+        6,
+        "the",
+        "nearly"
+      ],
+      [
+        5,
+        "near",
+        "so"
+      ],
+      [
+        4,
+        "stone",
+        "moving"
+      ],
+      [
+        3,
+        "the",
+        "s"
+      ],
+      [
+        2,
+        "move",
+        "table"
+      ],
+      [
+        1,
+        "will",
+        "the"
+      ]
+    ],
+    "deletions": [
+      [
+        0,
+        "they"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-08",
+    "arm": "context-join",
+    "voice": "Zoe (Premium)",
+    "group": "prospective",
+    "text": "They will move the stone near the lake.",
+    "transcript": "The tables moving so nearly like...",
+    "errors": 8,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "lake",
+        "like"
+      ],
+      [
+        6,
+        "the",
+        "nearly"
+      ],
+      [
+        5,
+        "near",
+        "so"
+      ],
+      [
+        4,
+        "stone",
+        "moving"
+      ],
+      [
+        3,
+        "the",
+        "tables"
+      ],
+      [
+        2,
+        "move",
+        "the"
+      ]
+    ],
+    "deletions": [
+      [
+        1,
+        "will"
+      ],
+      [
+        0,
+        "they"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-09",
+    "arm": "reference",
+    "voice": "Alex",
+    "group": "prospective",
+    "text": "Can she see the fish near the gate?",
+    "transcript": "Can she see the fish near the gate?",
+    "errors": 0,
+    "words": 8,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-09",
+    "arm": "phone-base-text",
+    "voice": "Alex",
+    "group": "prospective",
+    "text": "Can she see the fish near the gate?",
+    "transcript": "and she's even near the gate.",
+    "errors": 4,
+    "words": 8,
+    "substitutions": [
+      [
+        4,
+        "fish",
+        "even"
+      ],
+      [
+        3,
+        "the",
+        "s"
+      ],
+      [
+        0,
+        "can",
+        "and"
+      ]
+    ],
+    "deletions": [
+      [
+        2,
+        "see"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-09",
+    "arm": "local-join",
+    "voice": "Alex",
+    "group": "prospective",
+    "text": "Can she see the fish near the gate?",
+    "transcript": "and she's even near the gate.",
+    "errors": 4,
+    "words": 8,
+    "substitutions": [
+      [
+        4,
+        "fish",
+        "even"
+      ],
+      [
+        3,
+        "the",
+        "s"
+      ],
+      [
+        0,
+        "can",
+        "and"
+      ]
+    ],
+    "deletions": [
+      [
+        2,
+        "see"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-09",
+    "arm": "context-join",
+    "voice": "Alex",
+    "group": "prospective",
+    "text": "Can she see the fish near the gate?",
+    "transcript": "and she's even near the gate.",
+    "errors": 4,
+    "words": 8,
+    "substitutions": [
+      [
+        4,
+        "fish",
+        "even"
+      ],
+      [
+        3,
+        "the",
+        "s"
+      ],
+      [
+        0,
+        "can",
+        "and"
+      ]
+    ],
+    "deletions": [
+      [
+        2,
+        "see"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-10",
+    "arm": "reference",
+    "voice": "Ava (Premium)",
+    "group": "prospective",
+    "text": "Put the red flag near the chair.",
+    "transcript": "Click the red flag near the chair.",
+    "errors": 1,
+    "words": 7,
+    "substitutions": [
+      [
+        0,
+        "put",
+        "click"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-10",
+    "arm": "phone-base-text",
+    "voice": "Ava (Premium)",
+    "group": "prospective",
+    "text": "Put the red flag near the chair.",
+    "transcript": "with a great heart near the chair.",
+    "errors": 4,
+    "words": 7,
+    "substitutions": [
+      [
+        3,
+        "flag",
+        "heart"
+      ],
+      [
+        2,
+        "red",
+        "great"
+      ],
+      [
+        1,
+        "the",
+        "a"
+      ],
+      [
+        0,
+        "put",
+        "with"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-10",
+    "arm": "local-join",
+    "voice": "Ava (Premium)",
+    "group": "prospective",
+    "text": "Put the red flag near the chair.",
+    "transcript": "with a great heart near the chair.",
+    "errors": 4,
+    "words": 7,
+    "substitutions": [
+      [
+        3,
+        "flag",
+        "heart"
+      ],
+      [
+        2,
+        "red",
+        "great"
+      ],
+      [
+        1,
+        "the",
+        "a"
+      ],
+      [
+        0,
+        "put",
+        "with"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-10",
+    "arm": "context-join",
+    "voice": "Ava (Premium)",
+    "group": "prospective",
+    "text": "Put the red flag near the chair.",
+    "transcript": "with a great heart near the chair.",
+    "errors": 4,
+    "words": 7,
+    "substitutions": [
+      [
+        3,
+        "flag",
+        "heart"
+      ],
+      [
+        2,
+        "red",
+        "great"
+      ],
+      [
+        1,
+        "the",
+        "a"
+      ],
+      [
+        0,
+        "put",
+        "with"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-11",
+    "arm": "reference",
+    "voice": "Daniel (English (UK))",
+    "group": "prospective",
+    "text": "Did you hear the train from the yard?",
+    "transcript": "Did you hear the train from the yard?",
+    "errors": 0,
+    "words": 8,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-11",
+    "arm": "phone-base-text",
+    "voice": "Daniel (English (UK))",
+    "group": "prospective",
+    "text": "Did you hear the train from the yard?",
+    "transcript": "The views here that's made from the beyond.",
+    "errors": 7,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "yard",
+        "beyond"
+      ],
+      [
+        4,
+        "train",
+        "made"
+      ],
+      [
+        3,
+        "the",
+        "s"
+      ],
+      [
+        2,
+        "hear",
+        "that"
+      ],
+      [
+        1,
+        "you",
+        "here"
+      ],
+      [
+        0,
+        "did",
+        "views"
+      ]
+    ],
+    "deletions": [],
+    "insertions": [
+      [
+        0,
+        "the"
+      ]
+    ]
+  },
+  {
+    "uid": "prospective-11",
+    "arm": "local-join",
+    "voice": "Daniel (English (UK))",
+    "group": "prospective",
+    "text": "Did you hear the train from the yard?",
+    "transcript": "The video's here, the game from the beyond.",
+    "errors": 6,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "yard",
+        "beyond"
+      ],
+      [
+        4,
+        "train",
+        "game"
+      ],
+      [
+        2,
+        "hear",
+        "here"
+      ],
+      [
+        1,
+        "you",
+        "s"
+      ],
+      [
+        0,
+        "did",
+        "video"
+      ]
+    ],
+    "deletions": [],
+    "insertions": [
+      [
+        0,
+        "the"
+      ]
+    ]
+  },
+  {
+    "uid": "prospective-11",
+    "arm": "context-join",
+    "voice": "Daniel (English (UK))",
+    "group": "prospective",
+    "text": "Did you hear the train from the yard?",
+    "transcript": "The video's here, the game from the beyond.",
+    "errors": 6,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "yard",
+        "beyond"
+      ],
+      [
+        4,
+        "train",
+        "game"
+      ],
+      [
+        2,
+        "hear",
+        "here"
+      ],
+      [
+        1,
+        "you",
+        "s"
+      ],
+      [
+        0,
+        "did",
+        "video"
+      ]
+    ],
+    "deletions": [],
+    "insertions": [
+      [
+        0,
+        "the"
+      ]
+    ]
+  },
+  {
+    "uid": "prospective-12",
+    "arm": "reference",
+    "voice": "Nathan (Enhanced)",
+    "group": "prospective",
+    "text": "Get the tape from the shop near the road.",
+    "transcript": "Get the tape from the shop near the road.",
+    "errors": 0,
+    "words": 9,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-12",
+    "arm": "phone-base-text",
+    "voice": "Nathan (Enhanced)",
+    "group": "prospective",
+    "text": "Get the tape from the shop near the road.",
+    "transcript": "get the tip from the job near the mouth.",
+    "errors": 3,
+    "words": 9,
+    "substitutions": [
+      [
+        8,
+        "road",
+        "mouth"
+      ],
+      [
+        5,
+        "shop",
+        "job"
+      ],
+      [
+        2,
+        "tape",
+        "tip"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-12",
+    "arm": "local-join",
+    "voice": "Nathan (Enhanced)",
+    "group": "prospective",
+    "text": "Get the tape from the shop near the road.",
+    "transcript": "get the tip from the chopper near the bone.",
+    "errors": 3,
+    "words": 9,
+    "substitutions": [
+      [
+        8,
+        "road",
+        "bone"
+      ],
+      [
+        5,
+        "shop",
+        "chopper"
+      ],
+      [
+        2,
+        "tape",
+        "tip"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-12",
+    "arm": "context-join",
+    "voice": "Nathan (Enhanced)",
+    "group": "prospective",
+    "text": "Get the tape from the shop near the road.",
+    "transcript": "get the tip from the job near the boat.",
+    "errors": 3,
+    "words": 9,
+    "substitutions": [
+      [
+        8,
+        "road",
+        "boat"
+      ],
+      [
+        5,
+        "shop",
+        "job"
+      ],
+      [
+        2,
+        "tape",
+        "tip"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-13",
+    "arm": "reference",
+    "voice": "Rachel",
+    "group": "prospective",
+    "text": "They will walk near the green tree and see the dog.",
+    "transcript": "They will walk near the green tree and see the dog.",
+    "errors": 0,
+    "words": 11,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-13",
+    "arm": "phone-base-text",
+    "voice": "Rachel",
+    "group": "prospective",
+    "text": "They will walk near the green tree and see the dog.",
+    "transcript": "The needles walk near the deep, deep, and see the new.",
+    "errors": 5,
+    "words": 11,
+    "substitutions": [
+      [
+        10,
+        "dog",
+        "new"
+      ],
+      [
+        6,
+        "tree",
+        "deep"
+      ],
+      [
+        5,
+        "green",
+        "deep"
+      ],
+      [
+        1,
+        "will",
+        "needles"
+      ],
+      [
+        0,
+        "they",
+        "the"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-13",
+    "arm": "local-join",
+    "voice": "Rachel",
+    "group": "prospective",
+    "text": "They will walk near the green tree and see the dog.",
+    "transcript": "The news was locked near the tweet meeting. See you tomorrow.",
+    "errors": 9,
+    "words": 11,
+    "substitutions": [
+      [
+        10,
+        "dog",
+        "tomorrow"
+      ],
+      [
+        9,
+        "the",
+        "you"
+      ],
+      [
+        7,
+        "and",
+        "meeting"
+      ],
+      [
+        6,
+        "tree",
+        "tweet"
+      ],
+      [
+        2,
+        "walk",
+        "locked"
+      ],
+      [
+        1,
+        "will",
+        "was"
+      ],
+      [
+        0,
+        "they",
+        "news"
+      ]
+    ],
+    "deletions": [
+      [
+        5,
+        "green"
+      ]
+    ],
+    "insertions": [
+      [
+        0,
+        "the"
+      ]
+    ]
+  },
+  {
+    "uid": "prospective-13",
+    "arm": "context-join",
+    "voice": "Rachel",
+    "group": "prospective",
+    "text": "They will walk near the green tree and see the dog.",
+    "transcript": "The needles walk near the deep, deep, and see the guilt.",
+    "errors": 5,
+    "words": 11,
+    "substitutions": [
+      [
+        10,
+        "dog",
+        "guilt"
+      ],
+      [
+        6,
+        "tree",
+        "deep"
+      ],
+      [
+        5,
+        "green",
+        "deep"
+      ],
+      [
+        1,
+        "will",
+        "needles"
+      ],
+      [
+        0,
+        "they",
+        "the"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-14",
+    "arm": "reference",
+    "voice": "Samantha (English (US))",
+    "group": "prospective",
+    "text": "Can you read the name near the flag?",
+    "transcript": "Can you read the name near the flag?",
+    "errors": 0,
+    "words": 8,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-14",
+    "arm": "phone-base-text",
+    "voice": "Samantha (English (US))",
+    "group": "prospective",
+    "text": "Can you read the name near the flag?",
+    "transcript": "Can you leave me to be near the g-",
+    "errors": 5,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "flag",
+        "g"
+      ],
+      [
+        4,
+        "name",
+        "be"
+      ],
+      [
+        3,
+        "the",
+        "to"
+      ],
+      [
+        2,
+        "read",
+        "me"
+      ]
+    ],
+    "deletions": [],
+    "insertions": [
+      [
+        2,
+        "leave"
+      ]
+    ]
+  },
+  {
+    "uid": "prospective-14",
+    "arm": "local-join",
+    "voice": "Samantha (English (US))",
+    "group": "prospective",
+    "text": "Can you read the name near the flag?",
+    "transcript": "Can you see the game here?",
+    "errors": 5,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "flag",
+        "here"
+      ],
+      [
+        6,
+        "the",
+        "game"
+      ],
+      [
+        2,
+        "read",
+        "see"
+      ]
+    ],
+    "deletions": [
+      [
+        5,
+        "near"
+      ],
+      [
+        4,
+        "name"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-14",
+    "arm": "context-join",
+    "voice": "Samantha (English (US))",
+    "group": "prospective",
+    "text": "Can you read the name near the flag?",
+    "transcript": "Can you read the game here to cut?",
+    "errors": 4,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "flag",
+        "cut"
+      ],
+      [
+        6,
+        "the",
+        "to"
+      ],
+      [
+        5,
+        "near",
+        "here"
+      ],
+      [
+        4,
+        "name",
+        "game"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-15",
+    "arm": "reference",
+    "voice": "Tessa",
+    "group": "prospective",
+    "text": "Get the map and put the stone near the coat.",
+    "transcript": "Get the map and put the stone near the coat.",
+    "errors": 0,
+    "words": 10,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-15",
+    "arm": "phone-base-text",
+    "voice": "Tessa",
+    "group": "prospective",
+    "text": "Get the map and put the stone near the coat.",
+    "transcript": "Get the block and move the drum near the drum.",
+    "errors": 4,
+    "words": 10,
+    "substitutions": [
+      [
+        9,
+        "coat",
+        "drum"
+      ],
+      [
+        6,
+        "stone",
+        "drum"
+      ],
+      [
+        4,
+        "put",
+        "move"
+      ],
+      [
+        2,
+        "map",
+        "block"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-15",
+    "arm": "local-join",
+    "voice": "Tessa",
+    "group": "prospective",
+    "text": "Get the map and put the stone near the coat.",
+    "transcript": "Get the black and blue, the dumb, and the dumb.",
+    "errors": 5,
+    "words": 10,
+    "substitutions": [
+      [
+        9,
+        "coat",
+        "dumb"
+      ],
+      [
+        7,
+        "near",
+        "and"
+      ],
+      [
+        6,
+        "stone",
+        "dumb"
+      ],
+      [
+        4,
+        "put",
+        "blue"
+      ],
+      [
+        2,
+        "map",
+        "black"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-15",
+    "arm": "context-join",
+    "voice": "Tessa",
+    "group": "prospective",
+    "text": "Get the map and put the stone near the coat.",
+    "transcript": "Get the block and put the drum near the drum.",
+    "errors": 3,
+    "words": 10,
+    "substitutions": [
+      [
+        9,
+        "coat",
+        "drum"
+      ],
+      [
+        6,
+        "stone",
+        "drum"
+      ],
+      [
+        2,
+        "map",
+        "block"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-16",
+    "arm": "reference",
+    "voice": "Zoe (Premium)",
+    "group": "prospective",
+    "text": "We will pack the tape, then walk near the train.",
+    "transcript": "We will pack the tape, then walk near the train.",
+    "errors": 0,
+    "words": 10,
+    "substitutions": [],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-16",
+    "arm": "phone-base-text",
+    "voice": "Zoe (Premium)",
+    "group": "prospective",
+    "text": "We will pack the tape, then walk near the train.",
+    "transcript": "Please, please, can't again walk near the d-",
+    "errors": 7,
+    "words": 10,
+    "substitutions": [
+      [
+        9,
+        "train",
+        "d"
+      ],
+      [
+        5,
+        "then",
+        "again"
+      ],
+      [
+        4,
+        "tape",
+        "t"
+      ],
+      [
+        3,
+        "the",
+        "can"
+      ],
+      [
+        2,
+        "pack",
+        "please"
+      ],
+      [
+        1,
+        "will",
+        "please"
+      ]
+    ],
+    "deletions": [
+      [
+        0,
+        "we"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-16",
+    "arm": "local-join",
+    "voice": "Zoe (Premium)",
+    "group": "prospective",
+    "text": "We will pack the tape, then walk near the train.",
+    "transcript": "We will stand together and walk near the...",
+    "errors": 5,
+    "words": 10,
+    "substitutions": [
+      [
+        5,
+        "then",
+        "and"
+      ],
+      [
+        4,
+        "tape",
+        "together"
+      ],
+      [
+        3,
+        "the",
+        "stand"
+      ]
+    ],
+    "deletions": [
+      [
+        9,
+        "train"
+      ],
+      [
+        2,
+        "pack"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "prospective-16",
+    "arm": "context-join",
+    "voice": "Zoe (Premium)",
+    "group": "prospective",
+    "text": "We will pack the tape, then walk near the train.",
+    "transcript": "People stand together and walk near the...",
+    "errors": 7,
+    "words": 10,
+    "substitutions": [
+      [
+        5,
+        "then",
+        "and"
+      ],
+      [
+        4,
+        "tape",
+        "together"
+      ],
+      [
+        3,
+        "the",
+        "stand"
+      ],
+      [
+        2,
+        "pack",
+        "people"
+      ]
+    ],
+    "deletions": [
+      [
+        9,
+        "train"
+      ],
+      [
+        1,
+        "will"
+      ],
+      [
+        0,
+        "we"
+      ]
+    ],
+    "insertions": []
+  }
+]

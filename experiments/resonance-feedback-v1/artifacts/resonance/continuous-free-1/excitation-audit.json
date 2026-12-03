@@ -1,0 +1,138 @@
+{
+  "whisper": {
+    "reference": {
+      "edits": 2,
+      "words": 139,
+      "withheld": 16,
+      "withheld_errors": 1,
+      "registered": 16,
+      "registered_errors": 0,
+      "better": 16,
+      "same": 0,
+      "worse": 0
+    },
+    "phone-base-text": {
+      "edits": 79,
+      "words": 139,
+      "withheld": 16,
+      "withheld_errors": 15,
+      "registered": 16,
+      "registered_errors": 13,
+      "better": 0,
+      "same": 16,
+      "worse": 0
+    },
+    "carried-phase": {
+      "edits": 76,
+      "words": 139,
+      "withheld": 16,
+      "withheld_errors": 13,
+      "registered": 16,
+      "registered_errors": 14,
+      "better": 4,
+      "same": 10,
+      "worse": 2
+    },
+    "carried-phase-and-noise": {
+      "edits": 85,
+      "words": 139,
+      "withheld": 16,
+      "withheld_errors": 13,
+      "registered": 16,
+      "registered_errors": 15,
+      "better": 6,
+      "same": 6,
+      "worse": 4
+    },
+    "carried-phase-and-jittered-noise": {
+      "edits": 152,
+      "words": 139,
+      "withheld": 16,
+      "withheld_errors": 15,
+      "registered": 16,
+      "registered_errors": 14,
+      "better": 4,
+      "same": 7,
+      "worse": 5
+    },
+    "continuous-controls": {
+      "edits": 79,
+      "words": 139,
+      "withheld": 16,
+      "withheld_errors": 15,
+      "registered": 16,
+      "registered_errors": 14,
+      "better": 2,
+      "same": 10,
+      "worse": 4
+    }
+  },
+  "ctc": {
+    "phone-base-text": {
+      "edits": 111,
+      "words": 139,
+      "withheld": 16,
+      "withheld_errors": 16,
+      "registered": 16,
+      "registered_errors": 15,
+      "better": 0,
+      "same": 16,
+      "worse": 0
+    },
+    "carried-phase": {
+      "edits": 116,
+      "words": 139,
+      "withheld": 16,
+      "withheld_errors": 16,
+      "registered": 16,
+      "registered_errors": 15,
+      "better": 3,
+      "same": 6,
+      "worse": 7
+    },
+    "carried-phase-and-noise": {
+      "edits": 113,
+      "words": 139,
+      "withheld": 16,
+      "withheld_errors": 16,
+      "registered": 16,
+      "registered_errors": 14,
+      "better": 5,
+      "same": 5,
+      "worse": 6
+    },
+    "carried-phase-and-jittered-noise": {
+      "edits": 116,
+      "words": 139,
+      "withheld": 16,
+      "withheld_errors": 16,
+      "registered": 16,
+      "registered_errors": 15,
+      "better": 4,
+      "same": 4,
+      "worse": 8
+    },
+    "continuous-controls": {
+      "edits": 114,
+      "words": 139,
+      "withheld": 16,
+      "withheld_errors": 16,
+      "registered": 16,
+      "registered_errors": 15,
+      "better": 4,
+      "same": 6,
+      "worse": 6
+    },
+    "reference": {
+      "edits": 10,
+      "words": 139,
+      "withheld": 16,
+      "withheld_errors": 0,
+      "registered": 16,
+      "registered_errors": 2,
+      "better": 16,
+      "same": 0,
+      "worse": 0
+    }
+  }
+}

@@ -1,0 +1,618 @@
+{
+  "whisper": {
+    "all": {
+      "context-join": {
+        "errors": 72,
+        "words": 139,
+        "exact": 0,
+        "substitutions": 59,
+        "deletions": 10,
+        "insertions": 3,
+        "position_6": 8,
+        "position_5": 11,
+        "position_4": 5,
+        "position_3": 11,
+        "position_1": 9,
+        "position_9": 3,
+        "position_2": 8,
+        "position_8": 5,
+        "position_10": 3,
+        "position_7": 5,
+        "position_11": 1,
+        "wer": 0.5179856115107914,
+        "clips": 16,
+        "frequent_substitutions": [
+          [
+            "he \u2192 you",
+            2
+          ],
+          [
+            "put \u2192 with",
+            2
+          ],
+          [
+            "the \u2192 nearly",
+            2
+          ],
+          [
+            "coat \u2192 up",
+            1
+          ],
+          [
+            "green \u2192 reach",
+            1
+          ],
+          [
+            "the \u2192 t",
+            1
+          ],
+          [
+            "put \u2192 couldn",
+            1
+          ],
+          [
+            "book \u2192 label",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "will",
+            2
+          ],
+          [
+            "did",
+            1
+          ],
+          [
+            "red",
+            1
+          ],
+          [
+            "pink",
+            1
+          ],
+          [
+            "dog",
+            1
+          ],
+          [
+            "they",
+            1
+          ],
+          [
+            "see",
+            1
+          ],
+          [
+            "train",
+            1
+          ]
+        ]
+      },
+      "local-join": {
+        "errors": 187,
+        "words": 139,
+        "exact": 0,
+        "substitutions": 66,
+        "deletions": 11,
+        "insertions": 110,
+        "position_6": 8,
+        "position_5": 13,
+        "position_4": 6,
+        "position_3": 13,
+        "position_1": 9,
+        "position_9": 3,
+        "position_2": 7,
+        "position_8": 8,
+        "position_10": 4,
+        "position_7": 5,
+        "position_11": 1,
+        "wer": 1.3453237410071943,
+        "clips": 16,
+        "frequent_substitutions": [
+          [
+            "he \u2192 you",
+            2
+          ],
+          [
+            "put \u2192 with",
+            2
+          ],
+          [
+            "the \u2192 blue",
+            2
+          ],
+          [
+            "put \u2192 blue",
+            2
+          ],
+          [
+            "the \u2192 s",
+            2
+          ],
+          [
+            "coat \u2192 up",
+            1
+          ],
+          [
+            "green \u2192 reach",
+            1
+          ],
+          [
+            "the \u2192 t",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "did",
+            1
+          ],
+          [
+            "red",
+            1
+          ],
+          [
+            "pink",
+            1
+          ],
+          [
+            "can",
+            1
+          ],
+          [
+            "they",
+            1
+          ],
+          [
+            "see",
+            1
+          ],
+          [
+            "green",
+            1
+          ],
+          [
+            "near",
+            1
+          ]
+        ]
+      },
+      "phone-base-text": {
+        "errors": 79,
+        "words": 139,
+        "exact": 0,
+        "substitutions": 64,
+        "deletions": 10,
+        "insertions": 5,
+        "position_9": 4,
+        "position_6": 7,
+        "position_5": 12,
+        "position_4": 7,
+        "position_3": 12,
+        "position_2": 9,
+        "position_1": 10,
+        "position_8": 6,
+        "position_10": 3,
+        "position_7": 3,
+        "position_11": 1,
+        "wer": 0.5683453237410072,
+        "clips": 16,
+        "frequent_substitutions": [
+          [
+            "shop \u2192 job",
+            2
+          ],
+          [
+            "he \u2192 you",
+            2
+          ],
+          [
+            "the \u2192 s",
+            2
+          ],
+          [
+            "coat \u2192 too",
+            1
+          ],
+          [
+            "green \u2192 be",
+            1
+          ],
+          [
+            "the \u2192 could",
+            1
+          ],
+          [
+            "put \u2192 attention",
+            1
+          ],
+          [
+            "book \u2192 rebel",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "she",
+            1
+          ],
+          [
+            "did",
+            1
+          ],
+          [
+            "red",
+            1
+          ],
+          [
+            "tree",
+            1
+          ],
+          [
+            "pink",
+            1
+          ],
+          [
+            "can",
+            1
+          ],
+          [
+            "will",
+            1
+          ],
+          [
+            "they",
+            1
+          ]
+        ]
+      },
+      "reference": {
+        "errors": 2,
+        "words": 139,
+        "exact": 14,
+        "substitutions": 2,
+        "deletions": 0,
+        "insertions": 0,
+        "position_6": 1,
+        "position_1": 1,
+        "wer": 0.014388489208633094,
+        "clips": 16,
+        "frequent_substitutions": [
+          [
+            "coat \u2192 code",
+            1
+          ],
+          [
+            "put \u2192 click",
+            1
+          ]
+        ],
+        "frequent_deletions": []
+      }
+    }
+  },
+  "ctc": {
+    "all": {
+      "context-join": {
+        "errors": 114,
+        "words": 139,
+        "exact": 0,
+        "substitutions": 94,
+        "deletions": 20,
+        "insertions": 0,
+        "position_8": 10,
+        "position_7": 10,
+        "position_6": 12,
+        "position_5": 13,
+        "position_4": 14,
+        "position_3": 16,
+        "position_2": 12,
+        "position_1": 16,
+        "position_9": 7,
+        "position_11": 1,
+        "position_10": 3,
+        "wer": 0.8201438848920863,
+        "clips": 16,
+        "frequent_substitutions": [
+          [
+            "the \u2192 an",
+            2
+          ],
+          [
+            "wall \u2192 w",
+            1
+          ],
+          [
+            "the \u2192 nearty",
+            1
+          ],
+          [
+            "near \u2192 tg",
+            1
+          ],
+          [
+            "dog \u2192 whosee",
+            1
+          ],
+          [
+            "the \u2192 n",
+            1
+          ],
+          [
+            "cup \u2192 gota",
+            1
+          ],
+          [
+            "near \u2192 there",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "will",
+            4
+          ],
+          [
+            "you",
+            2
+          ],
+          [
+            "they",
+            2
+          ],
+          [
+            "we",
+            2
+          ],
+          [
+            "see",
+            1
+          ],
+          [
+            "can",
+            1
+          ],
+          [
+            "blue",
+            1
+          ],
+          [
+            "move",
+            1
+          ]
+        ]
+      },
+      "local-join": {
+        "errors": 113,
+        "words": 139,
+        "exact": 0,
+        "substitutions": 86,
+        "deletions": 26,
+        "insertions": 1,
+        "position_8": 10,
+        "position_7": 9,
+        "position_6": 13,
+        "position_5": 12,
+        "position_4": 12,
+        "position_3": 15,
+        "position_2": 13,
+        "position_1": 16,
+        "position_9": 8,
+        "position_11": 1,
+        "position_10": 3,
+        "wer": 0.8129496402877698,
+        "clips": 16,
+        "frequent_substitutions": [
+          [
+            "the \u2192 than",
+            2
+          ],
+          [
+            "the \u2192 e",
+            2
+          ],
+          [
+            "wall \u2192 w",
+            1
+          ],
+          [
+            "the \u2192 nearte",
+            1
+          ],
+          [
+            "near \u2192 b",
+            1
+          ],
+          [
+            "dog \u2192 sethe",
+            1
+          ],
+          [
+            "the \u2192 who",
+            1
+          ],
+          [
+            "see \u2192 an",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "can",
+            4
+          ],
+          [
+            "the",
+            3
+          ],
+          [
+            "you",
+            2
+          ],
+          [
+            "they",
+            2
+          ],
+          [
+            "pack",
+            2
+          ],
+          [
+            "will",
+            2
+          ],
+          [
+            "we",
+            2
+          ],
+          [
+            "put",
+            1
+          ]
+        ]
+      },
+      "phone-base-text": {
+        "errors": 111,
+        "words": 139,
+        "exact": 0,
+        "substitutions": 87,
+        "deletions": 24,
+        "insertions": 0,
+        "position_8": 10,
+        "position_7": 9,
+        "position_6": 13,
+        "position_5": 13,
+        "position_4": 12,
+        "position_3": 15,
+        "position_2": 13,
+        "position_1": 16,
+        "position_9": 6,
+        "position_11": 1,
+        "position_10": 3,
+        "wer": 0.7985611510791367,
+        "clips": 16,
+        "frequent_substitutions": [
+          [
+            "the \u2192 and",
+            2
+          ],
+          [
+            "wall \u2192 w",
+            1
+          ],
+          [
+            "the \u2192 beard",
+            1
+          ],
+          [
+            "near \u2192 whost",
+            1
+          ],
+          [
+            "dog \u2192 an",
+            1
+          ],
+          [
+            "cup \u2192 a",
+            1
+          ],
+          [
+            "blue \u2192 glu",
+            1
+          ],
+          [
+            "near \u2192 ner",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "will",
+            3
+          ],
+          [
+            "the",
+            2
+          ],
+          [
+            "you",
+            2
+          ],
+          [
+            "can",
+            2
+          ],
+          [
+            "put",
+            2
+          ],
+          [
+            "they",
+            2
+          ],
+          [
+            "we",
+            2
+          ],
+          [
+            "see",
+            1
+          ]
+        ]
+      },
+      "reference": {
+        "errors": 10,
+        "words": 139,
+        "exact": 10,
+        "substitutions": 10,
+        "deletions": 0,
+        "insertions": 0,
+        "position_7": 1,
+        "position_1": 4,
+        "position_5": 1,
+        "position_8": 2,
+        "position_4": 1,
+        "position_3": 1,
+        "wer": 0.07194244604316546,
+        "clips": 16,
+        "frequent_substitutions": [
+          [
+            "can \u2192 an",
+            2
+          ],
+          [
+            "cup \u2192 caw",
+            1
+          ],
+          [
+            "put \u2192 ut",
+            1
+          ],
+          [
+            "stone \u2192 stun",
+            1
+          ],
+          [
+            "flag \u2192 flak",
+            1
+          ],
+          [
+            "red \u2192 read",
+            1
+          ],
+          [
+            "from \u2192 rom",
+            1
+          ],
+          [
+            "get \u2192 ett",
+            1
+          ]
+        ],
+        "frequent_deletions": []
+      }
+    }
+  }
+}

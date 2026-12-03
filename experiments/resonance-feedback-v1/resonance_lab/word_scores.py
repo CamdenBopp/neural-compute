@@ -22,6 +22,12 @@ def run(folder):
         cases={r["uid"]:r["files"] for r in load(frozen/"audio.json")}
         cached={(r["uid"],r["arm"],cases[r["uid"]][r["arm"]]):r
                 for r in load(frozen/"whisper-all.json") if r["arm"] not in ("recorded","say")}
+    selection=BANK/"fresh-50/selected-audio.json"
+    if selection.is_file():
+        for row in load(selection):
+            uid=row["uid"]
+            cached[uid,"recorded-automatic",row["files"]["automatic"]]=dict(
+                old[uid,"automatic"],arm="recorded-automatic")
     replay=[]
     for row in rows:
         new={}

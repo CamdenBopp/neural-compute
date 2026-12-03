@@ -1,0 +1,9 @@
+{
+  "cases": 24,
+  "reference": "Same frozen word intervals, voices, text, and sample count",
+  "recorded_isolated": "Original saved isolated clips with full-sentence timing and short joins",
+  "recorded_automatic": "Frozen selected carrier-word waveform joins from the previous two-ASR guard. Held-back Whisper small scores were not used for selection.",
+  "tied_measured": "Same split renderer, measured pitch, lane RMS, frame density and phase seeds. Each envelope is replaced by a common normalized energy-combined envelope.",
+  "no_manual_repairs": true,
+  "online_tts_calls": 0
+}

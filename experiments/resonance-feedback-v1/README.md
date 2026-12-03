@@ -12,6 +12,12 @@ This research snapshot extends the shared learned oscillator with a learned reso
 
 [Full methods, results and limitations](artifacts/resonance/RESULTS.md) · [Synthetic correction audio](artifacts/resonance/resonance-before-after.wav) · [Cross-domain synthetic audio](artifacts/resonance/musical-resonator.wav)
 
+## Controlled speech follow-up
+
+On the same 216 reference words, playing individual recordings yielded 23 held-back Whisper edits and failed all 24 join checks. Automatically repaired carrier recordings cleared seven joins with 33 Whisper edits. The split-excitation learned renderer made 56 Whisper edits. Source-specific compression improved it to 51 with a comparable storage budget. A matched new-word training run favored carrier recordings over isolated recordings with both recognizers. These comparisons retain earlier failures and all per-utterance grades.
+
+[Recording comparison](artifacts/resonance/recording-comparison-1/scores.json) · [Capacity ablation](artifacts/resonance/control-capacity-1/scores.json) · [Isolated phoneme training](artifacts/resonance/teacher-isolated-1/scores.json)
+
 ## Replay and rerun
 
 Run from this package directory on Apple Silicon. The verified environment used Python 3.15.2 with MLX 0.32.4. The synthetic replay uses the included learned oscillator, resonance weights and sparse observer. No speech recordings or TTS service are needed.

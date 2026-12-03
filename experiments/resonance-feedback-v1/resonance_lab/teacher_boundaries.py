@@ -108,7 +108,7 @@ def canonical(phone):
     return phone.lstrip("'%,").replace(":", "")
 
 
-def run(out, lib):
+def run(out, lib, recording_bank="carrier"):
     out.mkdir(exist_ok=False)
     mx.random.seed(SEED)
     baseline=Path("artifacts/resonance/phoneme-production-1")
@@ -129,7 +129,8 @@ def run(out, lib):
             donors[word]=(template,ordered_edges([i for i,_ in events]+[FRAMES]))
     save(out/"donor-audit.json",dict(accepted=sorted(donors),rejected=rejected,held=sorted(held)))
     assert len(donors)>=32, f"Too many pronunciation mismatches: {rejected}"
-    samples=connected.samples(BANK/"connected-word-bank")
+    samples=(repair.units(BANK) if recording_bank=="isolated"
+             else connected.samples(BANK/"connected-word-bank"))
     voices=sorted(speech.load(BANK/"voices.json"))
     symbols=sorted({"#",*(p for units in lexicon.values() for p in units)})
     data, target = [], []
@@ -175,7 +176,8 @@ def run(out, lib):
         repair.emit(file,wave)
         manifest.append(dict(r,files={"say":r["files"]["say"],"recorded":r["files"]["recorded"],"teacher-aligned":str(file)}))
     save(out/"audio.json",manifest)
-    save(out/"protocol.json",dict(held=sorted(held),training_recordings=len(data),source="eSpeak phone event supervision with constrained spectral DTW; teacher generated non-held vocabulary only.",
+    save(out/"protocol.json",dict(held=sorted(held),training_recordings=len(data),recording_bank=recording_bank,
+               source="eSpeak phone event supervision with constrained spectral DTW; teacher generated non-held vocabulary only.",
                inference_tts_calls=0, waveform_lookups_at_inference=0, unobserved_phones=sorted(set(symbols)-set(prior)-{"#"})))
 
 
@@ -183,5 +185,6 @@ if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("out",type=Path)
     p.add_argument("--library",type=Path,required=True)
+    p.add_argument("--recording-bank",choices=("carrier","isolated"),default="carrier")
     a=p.parse_args()
-    run(a.out,a.library)
+    run(a.out,a.library,a.recording_bank)

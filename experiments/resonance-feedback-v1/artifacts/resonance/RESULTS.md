@@ -39,7 +39,7 @@ All methods below use the same 24 held-out sentences, the same familiar voices, 
 
 The larger basis retained 96.2% of variation in the training control trajectories. It stored roughly 708 kB of fitted control coefficients and directions. The model uses a whole-word key to retrieve its learned coefficients. The synthesis process runs on those controls with generated phase. The descriptor oracle lagged recorded clips on wav2vec2. Thus the waveform synthesis path also loses pronunciation cues, above the losses from predicting descriptors. One of 24 rank-96 clips and one of 24 recorded clips passed the current join threshold. The rank-96 result supports retaining the detailed acoustic information in the individual recordings rather than relying on the smaller decoder to smooth it.
 
-[Original matched comparison](matched-word-1/scores.json) · [Trajectory comparison](trajectory-1/scores.json) · Recorded words followed by the generated version (local recording)
+[Original matched comparison](matched-word-1/scores.json) · [Trajectory comparison](trajectory-1/scores.json) · [Recorded words followed by the generated version](recorded-then-generated.wav)
 
 ## New word types and human speech
 
@@ -66,7 +66,7 @@ The study has not established robust phoneme recognition independent of sentence
 
 The final comparison reused the existing named-voice checkpoint's duration predictions and kept the rank-96 acoustic production weights. It recomputed the 24 sentences from text and voice ID. The renderer read no reference waveform, timed word boundaries, or recordings. It called no external TTS service. Whisper made **39/216** errors with learned timing compared with **41/216** for the same generator on supplied timings. Wav2vec2 counted **122/216** in both arms. The two-error Whisper difference is descriptive. With this model and sample, removing the teacher clock did not increase the aggregate error. The recorded comparator on teacher timing remains stronger on wav2vec2.
 
-[Free synthesis scores](free-speech-1/scores.json) · [Free synthesis protocol](free-speech-1/protocol.json) · Listen to a fully generated familiar-word sentence (local recording)
+[Free synthesis scores](free-speech-1/scores.json) · [Free synthesis protocol](free-speech-1/protocol.json) · [Listen to a fully generated familiar-word sentence](free-speech-1/new-23-free.wav)
 
 ## Acoustic boundary refinement
 
@@ -79,3 +79,56 @@ The previous alignment refinement derived its boundaries from the same controlle
 On the same 20 sentences and 230 words, this version made 101 Whisper edits and 172 wav2vec2 edits. The equal-time within-word baseline made 103 and 173. The earlier self-alignment version made 332 and 167. On the 35 occurrences of withheld words, Whisper substitutions and deletions fell from 33 to 28. This small targeted gain did not materially change the sentence-wide counts. The independent teacher also avoided the Whisper insertion spike. The recorded comparator scored 33 and 91. This leaves pronunciation and waveform detail as unresolved even with a stronger alignment teacher.
 
 [Donor audit](teacher-boundaries-1/donor-audit.json) · [Independent alignment results](teacher-boundaries-1/scores.json) · [Training and inference protocol](teacher-boundaries-1/protocol.json)
+
+## Individual recordings versus the resonance renderer
+
+This comparison runs on the same 24 new sentences and 216 words used in the earlier recorded-word test. Every arm uses the same saved full-sentence timing and familiar stock voices. The isolated arm stretches individual recordings to those timings. The carrier arms use words from other sentences. The automatic carrier arm reuses the frozen repair decisions, which were allowed to consult Whisper base.en and wav2vec2. Whisper small remained held back. The two hand-repaired clips from the earlier listening follow-up were excluded as methods because they have no across-sentence repair procedure.
+
+| Method | Held-back Whisper word edits | Wav2vec2 word edits | Passed join check |
+|---|---:|---:|---:|
+| Individual recordings | 23 | 75 | 0/24 |
+| Carrier recordings, fixed joins | 33 | 77 | 1/24 |
+| Carrier recordings, automatic repair | 33 | 66 | 7/24 |
+| Original learned rank-96 controls | 41 | 122 | 1/24 |
+| Separate harmonic and residual, learned rank-96 controls | 56 | 134 | 0/24 |
+| Original measured acoustic controls | 34 | 113 | 1/24 |
+| Separate harmonic and residual, measured controls | 32 | 94 | 1/24 |
+| Same new renderer, tied spectral envelopes, measured controls | 29 | 97 | 1/24 |
+| Full-sentence teacher reference | 3 | 12 | 24/24 |
+
+Individual recordings had the fewest held-back Whisper edits among the non-reference arms. All 24 failed the numerical join check. Automatic repair cleared seven joins with unchanged aggregate held-back word errors versus fixed carrier joins. Its wav2vec2 score is descriptive because the router already used that recognizer. These are scores on a subset of the previously frozen 50-sentence benchmark. The join metric detects acoustic resets relative to the teacher and has no listener calibration for this comparison.
+
+The new resonance renderer estimates a harmonic component and a residual from each training segment using a windowed, regularized sinusoidal fit. In synthesis, both sources use generated phase and the existing learned oscillator and resonance kernel. An oracle supplies measured controls. In the matched ablation, only the lane spectral envelopes are tied together. Each lane keeps its own measured gain. Frame density, pitch, phase seeds, timelines and the renderer are identical. The two recognizers disagree on the small separate-envelope effect. Several differences from the original renderer contribute to the larger oracle gain. The rank-96 fit retained 85.7% of control variance on the new targets, down from 96.2% for the original targets. The additional controls increased synthesis error when driven by the learned fit. This is a matched-rank comparison, and the new two-envelope representation has more parameters at the same rank.
+
+Recorded audio remains the practical reference for preserving articulation. Whole-word lookup, known speakers and supplied timings limit all of these arms. The earlier separate held-out-word benchmark remains the test of phonetic composition. The measured controls do not establish text-only synthesis. The neural arms use the recordings to extract training targets or, for the oracle, acoustic descriptors. They replay no recorded waveform during synthesis.
+
+The rendering entry points are `python -m resonance_lab.split_excitation OUT` and `python -m resonance_lab.recording_comparison OUT`. Run `python3.11 -m resonance_lab.word_scores OUT` on both output directories. A local five-part listening reel uses the same timing for each clip of “Put the green cup with the blue coat.” The stock-voice recordings stay local.
+
+[Recorded comparison scores](recording-comparison-1/scores.json) · [Resonance comparison scores](split-excitation-1/scores.json)
+
+## What gets lost when compressing the acoustic controls
+
+All branches use the same 456 voice-word training cells, 65 acoustic frames per word, split-excitation renderer, phase seeds, and 24 held-out sentences with fixed timings. The structured model fits the harmonic and noise spectra separately with 73 components each. It allocates part of the parameter budget to storing the two measured gain contours and pitch exactly. The exact-contour intervention instead keeps the original joint rank-96 spectral predictions and replaces only the gain and pitch. No branch gets the evaluation utterance waveform.
+
+| Split-excitation controls | Stored floats | Normalized fit MSE | Whisper edits / 216 | Wav2vec2 edits / 216 | Passes / 24 |
+|---|---:|---:|---:|---:|---:|
+| Original joint rank 96 | 466,278 | 0.129 | 56 | 134 | 0 |
+| Rank 96 with exact contours | 555,198 | 0.124 | 53 | 121 | 1 |
+| Source-specific fit with exact contours | 463,400 | 0.120 | 51 | 120 | 1 |
+| Joint rank 192 | 928,134 | 0.061 | 52 | 114 | 0 |
+| Measured controls | — | — | 32 | 94 | 1 |
+
+Restoring the contours alone recovered 13 wav2vec2 edits and three held-back Whisper edits. The source-specific fit improved both recognizers on the original parameter budget. Doubling the joint rank cut training reconstruction error roughly in half but left 20 extra word edits in each recognizer relative to measured controls. Even the structured fit trails the older single-envelope model on Whisper (51 versus 41 errors), and all fits still depend on whole-word keys. These interventions improve known-word acoustic storage. They leave open which contours and excitation details matter for human perception and for novel word production. [Capacity results](control-capacity-1/scores.json) · [Fit protocol and reconstruction errors](control-capacity-1/protocol.json)
+
+## Can individual recordings teach new words?
+
+The independent-alignment experiment was repeated with the 392 isolated recordings in place of the same 392 voice-word cells cut from carrier sentences. The eSpeak donor set, eight withheld word types, MLP, seed, training update count, original renderer and 20 evaluation sentences were the same. DTW estimates the training phone boundaries separately in each source bank. The phone prior follows those boundaries, so the comparison measures changing the bank through the complete training pipeline. No recordings for the withheld words enter either fit.
+
+| Training word source | Whisper edits / 230 | Wav2vec2 edits / 230 | Whisper substitutions or deletions on withheld occurrences / 35 |
+|---|---:|---:|---:|
+| Carrier recordings | 101 | 172 | 28 |
+| Individual recordings | 118 | 204 | 32 |
+
+The original clips work well when replaying familiar words. In this controlled test, carrier recordings gave the better phoneme teacher for generating new words. Both phoneme planners still fail too often on the withheld vocabulary. [Isolated training protocol](teacher-isolated-1/protocol.json) · [Isolated training scores](teacher-isolated-1/scores.json) · [Carrier training scores](teacher-boundaries-1/scores.json)
+
+Rebuild the capacity models with `python -m resonance_lab.control_capacity OUT` after producing the frozen split-excitation baseline. Rebuild the isolated phoneme run with `python -m resonance_lab.teacher_boundaries OUT --library /path/to/libespeak-ng.dylib --recording-bank isolated`. Use `python3.11 -m resonance_lab.word_scores OUT` for both result directories.

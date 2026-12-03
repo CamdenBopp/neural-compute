@@ -1,0 +1,118 @@
+{
+  "seed": 960417,
+  "total": 50,
+  "group_counts": {
+    "short": 10,
+    "medium": 15,
+    "long": 25
+  },
+  "word_count_definition": "3\u20136, 7\u201310, and 11\u201322 known words respectively",
+  "normalized_exact_overlap_rejections": [
+    "Did we hear the joke near the lake?"
+  ],
+  "mild": {
+    "half_crossfade_ms": 5,
+    "pitch_strength": 0.0,
+    "energy_strength": 0.65
+  },
+  "search": [
+    {
+      "half_crossfade_ms": 5,
+      "pitch_strength": 0.0,
+      "energy_strength": 0.0
+    },
+    {
+      "half_crossfade_ms": 5,
+      "pitch_strength": 0.0,
+      "energy_strength": 0.65
+    },
+    {
+      "half_crossfade_ms": 5,
+      "pitch_strength": 0.65,
+      "energy_strength": 0.0
+    },
+    {
+      "half_crossfade_ms": 5,
+      "pitch_strength": 0.65,
+      "energy_strength": 0.65
+    },
+    {
+      "half_crossfade_ms": 5,
+      "pitch_strength": 1.0,
+      "energy_strength": 0.0
+    },
+    {
+      "half_crossfade_ms": 5,
+      "pitch_strength": 1.0,
+      "energy_strength": 0.65
+    },
+    {
+      "half_crossfade_ms": 10,
+      "pitch_strength": 0.0,
+      "energy_strength": 0.0
+    },
+    {
+      "half_crossfade_ms": 10,
+      "pitch_strength": 0.0,
+      "energy_strength": 0.65
+    },
+    {
+      "half_crossfade_ms": 10,
+      "pitch_strength": 0.65,
+      "energy_strength": 0.0
+    },
+    {
+      "half_crossfade_ms": 10,
+      "pitch_strength": 0.65,
+      "energy_strength": 0.65
+    },
+    {
+      "half_crossfade_ms": 10,
+      "pitch_strength": 1.0,
+      "energy_strength": 0.0
+    },
+    {
+      "half_crossfade_ms": 10,
+      "pitch_strength": 1.0,
+      "energy_strength": 0.65
+    },
+    {
+      "half_crossfade_ms": 15,
+      "pitch_strength": 0.0,
+      "energy_strength": 0.0
+    },
+    {
+      "half_crossfade_ms": 15,
+      "pitch_strength": 0.0,
+      "energy_strength": 0.65
+    },
+    {
+      "half_crossfade_ms": 15,
+      "pitch_strength": 0.65,
+      "energy_strength": 0.0
+    },
+    {
+      "half_crossfade_ms": 15,
+      "pitch_strength": 0.65,
+      "energy_strength": 0.65
+    },
+    {
+      "half_crossfade_ms": 15,
+      "pitch_strength": 1.0,
+      "energy_strength": 0.0
+    },
+    {
+      "half_crossfade_ms": 15,
+      "pitch_strength": 1.0,
+      "energy_strength": 0.65
+    }
+  ],
+  "separator": "The guarded selector sees base.en and Wav2vec2. A held-back Whisper small checkpoint scores word accuracy.",
+  "success": "Exact held-back transcription and word-join severity at or below 1.0.",
+  "tolerance": {
+    "quiet": 0.1,
+    "energy_reset_db": 4.320846176068007,
+    "pitch_reset_st": 2.0,
+    "voiced_break": 0.2
+  }
+}

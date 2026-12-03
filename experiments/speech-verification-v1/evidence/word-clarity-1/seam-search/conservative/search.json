@@ -1,0 +1,343 @@
+{
+  "clips": 16,
+  "passed": 3,
+  "median_score": 1.7277183771475042,
+  "results": [
+    {
+      "uid": "fresh-01-002",
+      "plan": "10/0.0/0.65",
+      "score": 2.054823716697366,
+      "limited_by": "pitch_reset_st",
+      "passes": false,
+      "distance": 0.07981773754455188,
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 2.6944806706224176,
+        "pitch_reset_st": 4.109647433394732,
+        "voiced_break": 0.03518518518518519
+      },
+      "settings": {
+        "half_crossfade_ms": 10,
+        "pitch_strength": 0.0,
+        "energy_strength": 0.65
+      },
+      "feasible": true,
+      "rank": 2.4539124044201257
+    },
+    {
+      "uid": "fresh-01-038",
+      "plan": "10/0.0/0.65",
+      "score": 2.5835714223122577,
+      "limited_by": "pitch_reset_st",
+      "passes": false,
+      "distance": 0.11631607568159628,
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 7.14560399978312,
+        "pitch_reset_st": 5.167142844624515,
+        "voiced_break": 0.05714285714285713
+      },
+      "settings": {
+        "half_crossfade_ms": 10,
+        "pitch_strength": 0.0,
+        "energy_strength": 0.65
+      },
+      "feasible": true,
+      "rank": 3.1651518007202393
+    },
+    {
+      "uid": "fresh-04-038",
+      "plan": "10/0.0/0.65",
+      "score": 3.402935985749039,
+      "limited_by": "pitch_reset_st",
+      "passes": false,
+      "distance": 0.11738151371614672,
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 4.028321922082907,
+        "pitch_reset_st": 6.805871971498078,
+        "voiced_break": 0.0
+      },
+      "settings": {
+        "half_crossfade_ms": 10,
+        "pitch_strength": 0.0,
+        "energy_strength": 0.65
+      },
+      "feasible": true,
+      "rank": 3.989843554329773
+    },
+    {
+      "uid": "fresh-04-054",
+      "plan": "5/0.0/0.65",
+      "score": 1.1604704021686185,
+      "limited_by": "pitch_reset_st",
+      "passes": false,
+      "distance": 0.04607095206830725,
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 4.554012772798315,
+        "pitch_reset_st": 2.320940804337237,
+        "voiced_break": 0.02962962962962962
+      },
+      "settings": {
+        "half_crossfade_ms": 5,
+        "pitch_strength": 0.0,
+        "energy_strength": 0.65
+      },
+      "feasible": true,
+      "rank": 1.3908251625101546
+    },
+    {
+      "uid": "fresh-05-041",
+      "plan": "5/0.0/0.65",
+      "score": 1.573883866417222,
+      "limited_by": "pitch_reset_st",
+      "passes": false,
+      "distance": 0.1480757355128897,
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 5.737505626032455,
+        "pitch_reset_st": 3.147767732834444,
+        "voiced_break": 0.0
+      },
+      "settings": {
+        "half_crossfade_ms": 5,
+        "pitch_strength": 0.0,
+        "energy_strength": 0.65
+      },
+      "feasible": true,
+      "rank": 2.3142625439816706
+    },
+    {
+      "uid": "fresh-05-059",
+      "plan": "10/0.0/0.65",
+      "score": 1.8815528878777863,
+      "limited_by": "energy_reset_db",
+      "passes": false,
+      "distance": 0.15965838245199482,
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 8.129900600656448,
+        "pitch_reset_st": 2.556132084547608,
+        "voiced_break": 0.0
+      },
+      "settings": {
+        "half_crossfade_ms": 10,
+        "pitch_strength": 0.0,
+        "energy_strength": 0.65
+      },
+      "feasible": true,
+      "rank": 2.6798448001377606
+    },
+    {
+      "uid": "fresh-06-048",
+      "plan": "5/0.0/0.65",
+      "score": 0.8778998445384771,
+      "limited_by": "pitch_reset_st",
+      "passes": true,
+      "distance": 0.07828056971815964,
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 2.246660785685178,
+        "pitch_reset_st": 1.7557996890769543,
+        "voiced_break": 0.0
+      },
+      "settings": {
+        "half_crossfade_ms": 5,
+        "pitch_strength": 0.0,
+        "energy_strength": 0.65
+      },
+      "feasible": true,
+      "rank": 1.2693026931292755
+    },
+    {
+      "uid": "fresh-06-002",
+      "plan": "10/0.0/0.65",
+      "score": 1.348214285714285,
+      "limited_by": "voiced_break",
+      "passes": false,
+      "distance": 0.08808089030198622,
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 2.6161813753449987,
+        "pitch_reset_st": 2.553503304784133,
+        "voiced_break": 0.269642857142857
+      },
+      "settings": {
+        "half_crossfade_ms": 10,
+        "pitch_strength": 0.0,
+        "energy_strength": 0.65
+      },
+      "feasible": true,
+      "rank": 1.788618737224216
+    },
+    {
+      "uid": "fresh-07-054",
+      "plan": "10/0.0/0.65",
+      "score": 0.8545908910629648,
+      "limited_by": "pitch_reset_st",
+      "passes": true,
+      "distance": 0.0647414187784326,
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 2.6912127108372035,
+        "pitch_reset_st": 1.7091817821259296,
+        "voiced_break": 0.0
+      },
+      "settings": {
+        "half_crossfade_ms": 10,
+        "pitch_strength": 0.0,
+        "energy_strength": 0.65
+      },
+      "feasible": true,
+      "rank": 1.1782979849551278
+    },
+    {
+      "uid": "fresh-07-005",
+      "plan": "5/0.0/0.65",
+      "score": 3.182550014307104,
+      "limited_by": "pitch_reset_st",
+      "passes": false,
+      "distance": 0.11018305155260712,
+      "features": {
+        "quiet": 0.11777003484320553,
+        "energy_reset_db": 8.821722230561429,
+        "pitch_reset_st": 6.365100028614208,
+        "voiced_break": 0.04285714285714283
+      },
+      "settings": {
+        "half_crossfade_ms": 5,
+        "pitch_strength": 0.0,
+        "energy_strength": 0.65
+      },
+      "feasible": true,
+      "rank": 3.7334652720701396
+    },
+    {
+      "uid": "fresh-09-002",
+      "plan": "5/0.0/0.65",
+      "score": 1.5038381408527373,
+      "limited_by": "pitch_reset_st",
+      "passes": false,
+      "distance": 0.07368678103281327,
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 2.1004119875491454,
+        "pitch_reset_st": 3.0076762817054745,
+        "voiced_break": 0.17777777777777767
+      },
+      "settings": {
+        "half_crossfade_ms": 5,
+        "pitch_strength": 0.0,
+        "energy_strength": 0.65
+      },
+      "feasible": true,
+      "rank": 1.8722720460168036
+    },
+    {
+      "uid": "fresh-09-038",
+      "plan": "10/0.0/0.65",
+      "score": 2.1312477309293385,
+      "limited_by": "pitch_reset_st",
+      "passes": false,
+      "distance": 0.11522722269157,
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 2.49570113851777,
+        "pitch_reset_st": 4.262495461858677,
+        "voiced_break": 0.36666666666666653
+      },
+      "settings": {
+        "half_crossfade_ms": 10,
+        "pitch_strength": 0.0,
+        "energy_strength": 0.65
+      },
+      "feasible": true,
+      "rank": 2.7073838443871887
+    },
+    {
+      "uid": "fresh-10-005",
+      "plan": "5/0.0/0.65",
+      "score": 3.1413034099871964,
+      "limited_by": "pitch_reset_st",
+      "passes": false,
+      "distance": 0.12036161307813281,
+      "features": {
+        "quiet": 0.017770034843205513,
+        "energy_reset_db": 10.944800531449776,
+        "pitch_reset_st": 6.282606819974393,
+        "voiced_break": 0.08068783068783067
+      },
+      "settings": {
+        "half_crossfade_ms": 5,
+        "pitch_strength": 0.0,
+        "energy_strength": 0.65
+      },
+      "feasible": true,
+      "rank": 3.7431114753778605
+    },
+    {
+      "uid": "fresh-10-041",
+      "plan": "10/0.0/0.65",
+      "score": 2.209932784792752,
+      "limited_by": "pitch_reset_st",
+      "passes": false,
+      "distance": 0.11199049305726284,
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 4.9732170404996525,
+        "pitch_reset_st": 4.419865569585504,
+        "voiced_break": 0.012962962962962949
+      },
+      "settings": {
+        "half_crossfade_ms": 10,
+        "pitch_strength": 0.0,
+        "energy_strength": 0.65
+      },
+      "feasible": true,
+      "rank": 2.7698852500790663
+    },
+    {
+      "uid": "fresh-12-038",
+      "plan": "10/0.0/0.65",
+      "score": 1.4978984683655099,
+      "limited_by": "pitch_reset_st",
+      "passes": false,
+      "distance": 0.09026549525292715,
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 2.7385668832959964,
+        "pitch_reset_st": 2.9957969367310198,
+        "voiced_break": 0.0
+      },
+      "settings": {
+        "half_crossfade_ms": 10,
+        "pitch_strength": 0.0,
+        "energy_strength": 0.65
+      },
+      "feasible": true,
+      "rank": 1.9492259446301456
+    },
+    {
+      "uid": "fresh-12-054",
+      "plan": "5/0.0/0.65",
+      "score": 0.622259216117397,
+      "limited_by": "energy_reset_db",
+      "passes": true,
+      "distance": 0.05439041613867209,
+      "features": {
+        "quiet": 0.0,
+        "energy_reset_db": 2.6886863544839303,
+        "pitch_reset_st": 0.961196407819105,
+        "voiced_break": 0.0
+      },
+      "settings": {
+        "half_crossfade_ms": 5,
+        "pitch_strength": 0.0,
+        "energy_strength": 0.65
+      },
+      "feasible": true,
+      "rank": 0.8942112968107574
+    }
+  ]
+}

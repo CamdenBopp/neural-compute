@@ -1,0 +1,419 @@
+{
+  "groups": {
+    "all": {
+      "connected": {
+        "sentences": 50,
+        "errors": 74,
+        "words": 533,
+        "exact": 14,
+        "joins": 2,
+        "both": 1,
+        "median_join_score": 1.7108796073570771,
+        "mean_reference_distance": 0.11676270316574096
+      },
+      "mild": {
+        "sentences": 50,
+        "errors": 73,
+        "words": 533,
+        "exact": 16,
+        "joins": 7,
+        "both": 5,
+        "median_join_score": 1.522020028234629,
+        "mean_reference_distance": 0.09946368533300239
+      },
+      "automatic": {
+        "sentences": 50,
+        "errors": 73,
+        "words": 533,
+        "exact": 19,
+        "joins": 12,
+        "both": 8,
+        "median_join_score": 1.588827900870961,
+        "mean_reference_distance": 0.09985572182481402
+      },
+      "say": {
+        "sentences": 50,
+        "errors": 5,
+        "words": 533,
+        "exact": 45
+      }
+    },
+    "short": {
+      "connected": {
+        "sentences": 10,
+        "errors": 12,
+        "words": 41,
+        "exact": 4,
+        "joins": 0,
+        "both": 0,
+        "median_join_score": 1.6457307104473045,
+        "mean_reference_distance": 0.13607295290029317
+      },
+      "mild": {
+        "sentences": 10,
+        "errors": 11,
+        "words": 41,
+        "exact": 5,
+        "joins": 1,
+        "both": 1,
+        "median_join_score": 1.5608661763729326,
+        "mean_reference_distance": 0.11798447512259014
+      },
+      "automatic": {
+        "sentences": 10,
+        "errors": 13,
+        "words": 41,
+        "exact": 6,
+        "joins": 3,
+        "both": 3,
+        "median_join_score": 1.3108703593603233,
+        "mean_reference_distance": 0.10802873207960532
+      },
+      "say": {
+        "sentences": 10,
+        "errors": 1,
+        "words": 41,
+        "exact": 9
+      }
+    },
+    "medium": {
+      "connected": {
+        "sentences": 15,
+        "errors": 20,
+        "words": 121,
+        "exact": 3,
+        "joins": 1,
+        "both": 0,
+        "median_join_score": 1.66285262209677,
+        "mean_reference_distance": 0.1116033229739437
+      },
+      "mild": {
+        "sentences": 15,
+        "errors": 20,
+        "words": 121,
+        "exact": 4,
+        "joins": 3,
+        "both": 2,
+        "median_join_score": 1.4026169699874746,
+        "mean_reference_distance": 0.09250441001300712
+      },
+      "automatic": {
+        "sentences": 15,
+        "errors": 20,
+        "words": 121,
+        "exact": 5,
+        "joins": 6,
+        "both": 4,
+        "median_join_score": 1.466487946866364,
+        "mean_reference_distance": 0.09154136173810999
+      },
+      "say": {
+        "sentences": 15,
+        "errors": 3,
+        "words": 121,
+        "exact": 12
+      }
+    },
+    "long": {
+      "connected": {
+        "sentences": 25,
+        "errors": 42,
+        "words": 371,
+        "exact": 7,
+        "joins": 1,
+        "both": 1,
+        "median_join_score": 2.021232356588528,
+        "mean_reference_distance": 0.11213423138699845
+      },
+      "mild": {
+        "sentences": 25,
+        "errors": 42,
+        "words": 371,
+        "exact": 7,
+        "joins": 3,
+        "both": 2,
+        "median_join_score": 1.694596483764738,
+        "mean_reference_distance": 0.09623093460916447
+      },
+      "automatic": {
+        "sentences": 25,
+        "errors": 40,
+        "words": 371,
+        "exact": 8,
+        "joins": 3,
+        "both": 1,
+        "median_join_score": 1.7299601583688575,
+        "mean_reference_distance": 0.10157513377491988
+      },
+      "say": {
+        "sentences": 25,
+        "errors": 1,
+        "words": 371,
+        "exact": 24
+      }
+    }
+  },
+  "fallback": 14,
+  "per_clip_pass": {
+    "new-01": {
+      "connected": false,
+      "mild": false,
+      "automatic": true
+    },
+    "new-02": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-03": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-04": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-05": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-06": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-07": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-08": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-09": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-10": {
+      "connected": true,
+      "mild": true,
+      "automatic": true
+    },
+    "new-11": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-12": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-13": {
+      "connected": false,
+      "mild": false,
+      "automatic": true
+    },
+    "new-14": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-15": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-16": {
+      "connected": false,
+      "mild": true,
+      "automatic": true
+    },
+    "new-17": {
+      "connected": false,
+      "mild": true,
+      "automatic": true
+    },
+    "new-18": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-19": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-20": {
+      "connected": false,
+      "mild": false,
+      "automatic": true
+    },
+    "new-21": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-22": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-23": {
+      "connected": false,
+      "mild": true,
+      "automatic": true
+    },
+    "new-24": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-25": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-26": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-27": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-28": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-29": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-30": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-31": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-32": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-33": {
+      "connected": false,
+      "mild": true,
+      "automatic": false
+    },
+    "new-34": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-35": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-36": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-37": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-38": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-39": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-40": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-41": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-42": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-43": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-44": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-45": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-46": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-47": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-48": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    },
+    "new-49": {
+      "connected": false,
+      "mild": false,
+      "automatic": true
+    },
+    "new-50": {
+      "connected": false,
+      "mild": false,
+      "automatic": false
+    }
+  },
+  "paired_against_connected": {
+    "mild": {
+      "wins": 4,
+      "losses": 0
+    },
+    "automatic": {
+      "wins": 7,
+      "losses": 0
+    }
+  }
+}

@@ -1,0 +1,395 @@
+{
+  "all": {
+    "paced-units": {
+      "errors": 41,
+      "words": 336,
+      "exact": 12,
+      "substitutions": 39,
+      "deletions": 2,
+      "insertions": 0,
+      "position_6": 4,
+      "position_11": 4,
+      "position_5": 3,
+      "position_3": 4,
+      "position_10": 4,
+      "position_7": 2,
+      "position_4": 6,
+      "position_1": 4,
+      "position_2": 4,
+      "position_14": 2,
+      "position_12": 1,
+      "position_13": 2,
+      "position_8": 1,
+      "wer": 0.12202380952380952,
+      "clips": 32,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          14
+        ],
+        [
+          "the \u2192 pup",
+          2
+        ],
+        [
+          "read \u2192 red",
+          2
+        ],
+        [
+          "coat \u2192 code",
+          1
+        ],
+        [
+          "lake \u2192 leg",
+          1
+        ],
+        [
+          "green \u2192 grain",
+          1
+        ],
+        [
+          "pack \u2192 tack",
+          1
+        ],
+        [
+          "them \u2192 and",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "did",
+          1
+        ],
+        [
+          "blue",
+          1
+        ]
+      ],
+      "reference_distance": 0.25475790857323544
+    },
+    "say": {
+      "errors": 6,
+      "words": 336,
+      "exact": 27,
+      "substitutions": 6,
+      "deletions": 0,
+      "insertions": 0,
+      "position_8": 1,
+      "position_9": 1,
+      "position_10": 1,
+      "position_6": 1,
+      "position_14": 1,
+      "position_4": 1,
+      "wer": 0.017857142857142856,
+      "clips": 32,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          2
+        ],
+        [
+          "shop \u2192 shot",
+          1
+        ],
+        [
+          "read \u2192 red",
+          1
+        ],
+        [
+          "map \u2192 mask",
+          1
+        ],
+        [
+          "cup \u2192 cut",
+          1
+        ]
+      ],
+      "frequent_deletions": [],
+      "reference_distance": 0.0
+    }
+  },
+  "short": {
+    "paced-units": {
+      "errors": 8,
+      "words": 36,
+      "exact": 3,
+      "substitutions": 7,
+      "deletions": 1,
+      "insertions": 0,
+      "position_4": 2,
+      "position_3": 2,
+      "position_2": 2,
+      "position_1": 2,
+      "wer": 0.2222222222222222,
+      "clips": 8,
+      "frequent_substitutions": [
+        [
+          "the \u2192 best",
+          1
+        ],
+        [
+          "hear \u2192 your",
+          1
+        ],
+        [
+          "they \u2192 make",
+          1
+        ],
+        [
+          "can \u2192 and",
+          1
+        ],
+        [
+          "they \u2192 you",
+          1
+        ],
+        [
+          "cup \u2192 cut",
+          1
+        ],
+        [
+          "read \u2192 red",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "blue",
+          1
+        ]
+      ],
+      "reference_distance": 0.20537706212938212
+    },
+    "say": {
+      "errors": 1,
+      "words": 36,
+      "exact": 7,
+      "substitutions": 1,
+      "deletions": 0,
+      "insertions": 0,
+      "position_4": 1,
+      "wer": 0.027777777777777776,
+      "clips": 8,
+      "frequent_substitutions": [
+        [
+          "cup \u2192 cut",
+          1
+        ]
+      ],
+      "frequent_deletions": [],
+      "reference_distance": 0.0
+    }
+  },
+  "long": {
+    "paced-units": {
+      "errors": 33,
+      "words": 300,
+      "exact": 9,
+      "substitutions": 32,
+      "deletions": 1,
+      "insertions": 0,
+      "position_6": 4,
+      "position_11": 4,
+      "position_5": 3,
+      "position_3": 2,
+      "position_10": 4,
+      "position_7": 2,
+      "position_4": 4,
+      "position_1": 2,
+      "position_2": 2,
+      "position_14": 2,
+      "position_12": 1,
+      "position_13": 2,
+      "position_8": 1,
+      "wer": 0.11,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          14
+        ],
+        [
+          "the \u2192 pup",
+          2
+        ],
+        [
+          "coat \u2192 code",
+          1
+        ],
+        [
+          "lake \u2192 leg",
+          1
+        ],
+        [
+          "green \u2192 grain",
+          1
+        ],
+        [
+          "pack \u2192 tack",
+          1
+        ],
+        [
+          "them \u2192 and",
+          1
+        ],
+        [
+          "hear \u2192 here",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "did",
+          1
+        ]
+      ],
+      "reference_distance": 0.2712181907211865
+    },
+    "say": {
+      "errors": 5,
+      "words": 300,
+      "exact": 20,
+      "substitutions": 5,
+      "deletions": 0,
+      "insertions": 0,
+      "position_8": 1,
+      "position_9": 1,
+      "position_10": 1,
+      "position_6": 1,
+      "position_14": 1,
+      "wer": 0.016666666666666666,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          2
+        ],
+        [
+          "shop \u2192 shot",
+          1
+        ],
+        [
+          "read \u2192 red",
+          1
+        ],
+        [
+          "map \u2192 mask",
+          1
+        ]
+      ],
+      "frequent_deletions": [],
+      "reference_distance": 0.0
+    }
+  },
+  "heldout-without-requested-phrase": {
+    "paced-units": {
+      "errors": 37,
+      "words": 314,
+      "exact": 12,
+      "substitutions": 35,
+      "deletions": 2,
+      "insertions": 0,
+      "position_10": 4,
+      "position_7": 2,
+      "position_4": 6,
+      "position_3": 3,
+      "position_1": 4,
+      "position_11": 3,
+      "position_6": 3,
+      "position_2": 4,
+      "position_5": 2,
+      "position_14": 2,
+      "position_12": 1,
+      "position_13": 2,
+      "position_8": 1,
+      "wer": 0.1178343949044586,
+      "clips": 30,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          14
+        ],
+        [
+          "the \u2192 pup",
+          2
+        ],
+        [
+          "read \u2192 red",
+          2
+        ],
+        [
+          "them \u2192 and",
+          1
+        ],
+        [
+          "hear \u2192 here",
+          1
+        ],
+        [
+          "pink \u2192 think",
+          1
+        ],
+        [
+          "cup \u2192 cop",
+          1
+        ],
+        [
+          "coat \u2192 cold",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "did",
+          1
+        ],
+        [
+          "blue",
+          1
+        ]
+      ],
+      "reference_distance": 0.2550219872529781
+    },
+    "say": {
+      "errors": 6,
+      "words": 314,
+      "exact": 25,
+      "substitutions": 6,
+      "deletions": 0,
+      "insertions": 0,
+      "position_8": 1,
+      "position_9": 1,
+      "position_10": 1,
+      "position_6": 1,
+      "position_14": 1,
+      "position_4": 1,
+      "wer": 0.01910828025477707,
+      "clips": 30,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          2
+        ],
+        [
+          "shop \u2192 shot",
+          1
+        ],
+        [
+          "read \u2192 red",
+          1
+        ],
+        [
+          "map \u2192 mask",
+          1
+        ],
+        [
+          "cup \u2192 cut",
+          1
+        ]
+      ],
+      "frequent_deletions": [],
+      "reference_distance": 0.0
+    }
+  }
+}

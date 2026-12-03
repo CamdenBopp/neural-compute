@@ -1,0 +1,29 @@
+{
+  "tries": 3,
+  "planner": "mistral:instruct",
+  "cases": {
+    "new-10": "Neither clip was clear. Pronounced artifacts on both. Could hear \u2018Can he read the name \u2026 though they walk \u2026 the tree?\u2019 The intended ending is a question.",
+    "new-17": "Clearer and little artifacting. Heard \u2018mat\u2019 instead of \u2018map\u2019. It sounded like a question. Keep the declarative falling ending of the reference."
+  },
+  "baseline": {
+    "new-10": {
+      "join_score": 0.8835565121974246,
+      "join_limit": "pitch_reset_st",
+      "terminal_change_st": -1.7620966599512542,
+      "reference_terminal_change_st": null,
+      "terminal_error_st": null,
+      "interior_spectral_flux": 0.09097016306566062,
+      "reference_distance": 0.08387655455186313
+    },
+    "new-17": {
+      "join_score": 0.6713749396134701,
+      "join_limit": "pitch_reset_st",
+      "terminal_change_st": -0.8446719346967768,
+      "reference_terminal_change_st": -7.483964427444434,
+      "terminal_error_st": 6.639292492747657,
+      "interior_spectral_flux": 0.056174432985913875,
+      "reference_distance": 0.059659542396413225
+    }
+  },
+  "requirement": "Exact on both speech recognizers, join severity <=1, terminal pitch motion <=2.5 semitones from reference, and interior flux no worse than the prior mild rendering."
+}

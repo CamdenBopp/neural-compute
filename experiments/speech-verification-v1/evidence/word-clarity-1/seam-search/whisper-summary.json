@@ -1,0 +1,835 @@
+{
+  "all": {
+    "calibrated-fixed": {
+      "errors": 58,
+      "words": 204,
+      "exact": 2,
+      "substitutions": 49,
+      "deletions": 7,
+      "insertions": 2,
+      "position_11": 5,
+      "position_7": 8,
+      "position_3": 9,
+      "position_2": 6,
+      "position_1": 5,
+      "position_4": 3,
+      "position_8": 4,
+      "position_6": 6,
+      "position_5": 4,
+      "position_9": 1,
+      "position_10": 1,
+      "position_13": 2,
+      "position_14": 1,
+      "position_12": 1,
+      "wer": 0.28431372549019607,
+      "clips": 16,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          6
+        ],
+        [
+          "then \u2192 and",
+          4
+        ],
+        [
+          "pack \u2192 hack",
+          2
+        ],
+        [
+          "will \u2192 wheels",
+          2
+        ],
+        [
+          "can \u2192 and",
+          2
+        ],
+        [
+          "lake \u2192 glig",
+          1
+        ],
+        [
+          "lake \u2192 leg",
+          1
+        ],
+        [
+          "though \u2192 so",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          2
+        ],
+        [
+          "can",
+          1
+        ],
+        [
+          "with",
+          1
+        ],
+        [
+          "you",
+          1
+        ],
+        [
+          "though",
+          1
+        ],
+        [
+          "will",
+          1
+        ]
+      ],
+      "reference_distance": 0.09277810364878161
+    },
+    "connected-words": {
+      "errors": 31,
+      "words": 204,
+      "exact": 5,
+      "substitutions": 22,
+      "deletions": 4,
+      "insertions": 5,
+      "position_11": 1,
+      "position_4": 3,
+      "position_3": 5,
+      "position_2": 2,
+      "position_10": 1,
+      "position_9": 1,
+      "position_7": 4,
+      "position_6": 1,
+      "position_1": 4,
+      "position_8": 1,
+      "position_13": 2,
+      "position_5": 1,
+      "wer": 0.15196078431372548,
+      "clips": 16,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          5
+        ],
+        [
+          "lake \u2192 glade",
+          1
+        ],
+        [
+          "pack \u2192 set",
+          1
+        ],
+        [
+          "will \u2192 ll",
+          1
+        ],
+        [
+          "keep \u2192 in",
+          1
+        ],
+        [
+          "will \u2192 steep",
+          1
+        ],
+        [
+          "though \u2192 so",
+          1
+        ],
+        [
+          "turn \u2192 concerned",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "will",
+          2
+        ],
+        [
+          "red",
+          1
+        ],
+        [
+          "they",
+          1
+        ]
+      ],
+      "reference_distance": 0.11222623936953052
+    },
+    "say": {
+      "errors": 3,
+      "words": 204,
+      "exact": 14,
+      "substitutions": 3,
+      "deletions": 0,
+      "insertions": 0,
+      "position_10": 1,
+      "position_6": 1,
+      "position_14": 1,
+      "wer": 0.014705882352941176,
+      "clips": 16,
+      "frequent_substitutions": [
+        [
+          "read \u2192 red",
+          1
+        ],
+        [
+          "the \u2192 a",
+          1
+        ],
+        [
+          "map \u2192 mask",
+          1
+        ]
+      ],
+      "frequent_deletions": [],
+      "reference_distance": 0.0
+    },
+    "self-tuned": {
+      "errors": 67,
+      "words": 204,
+      "exact": 1,
+      "substitutions": 53,
+      "deletions": 10,
+      "insertions": 4,
+      "position_11": 6,
+      "position_7": 10,
+      "position_3": 10,
+      "position_2": 6,
+      "position_1": 5,
+      "position_6": 5,
+      "position_5": 5,
+      "position_4": 5,
+      "position_8": 5,
+      "position_9": 2,
+      "position_13": 2,
+      "position_14": 1,
+      "position_12": 1,
+      "wer": 0.3284313725490196,
+      "clips": 16,
+      "frequent_substitutions": [
+        [
+          "then \u2192 and",
+          4
+        ],
+        [
+          "the \u2192 a",
+          4
+        ],
+        [
+          "pack \u2192 hack",
+          2
+        ],
+        [
+          "will \u2192 wheels",
+          2
+        ],
+        [
+          "shirt \u2192 picture",
+          2
+        ],
+        [
+          "you \u2192 he",
+          2
+        ],
+        [
+          "lake \u2192 glig",
+          1
+        ],
+        [
+          "lake \u2192 leg",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          2
+        ],
+        [
+          "turn",
+          1
+        ],
+        [
+          "can",
+          1
+        ],
+        [
+          "pink",
+          1
+        ],
+        [
+          "red",
+          1
+        ],
+        [
+          "put",
+          1
+        ],
+        [
+          "you",
+          1
+        ],
+        [
+          "they",
+          1
+        ]
+      ],
+      "reference_distance": 0.0911560507263848
+    }
+  },
+  "short": {},
+  "long": {
+    "calibrated-fixed": {
+      "errors": 58,
+      "words": 204,
+      "exact": 2,
+      "substitutions": 49,
+      "deletions": 7,
+      "insertions": 2,
+      "position_11": 5,
+      "position_7": 8,
+      "position_3": 9,
+      "position_2": 6,
+      "position_1": 5,
+      "position_4": 3,
+      "position_8": 4,
+      "position_6": 6,
+      "position_5": 4,
+      "position_9": 1,
+      "position_10": 1,
+      "position_13": 2,
+      "position_14": 1,
+      "position_12": 1,
+      "wer": 0.28431372549019607,
+      "clips": 16,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          6
+        ],
+        [
+          "then \u2192 and",
+          4
+        ],
+        [
+          "pack \u2192 hack",
+          2
+        ],
+        [
+          "will \u2192 wheels",
+          2
+        ],
+        [
+          "can \u2192 and",
+          2
+        ],
+        [
+          "lake \u2192 glig",
+          1
+        ],
+        [
+          "lake \u2192 leg",
+          1
+        ],
+        [
+          "though \u2192 so",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          2
+        ],
+        [
+          "can",
+          1
+        ],
+        [
+          "with",
+          1
+        ],
+        [
+          "you",
+          1
+        ],
+        [
+          "though",
+          1
+        ],
+        [
+          "will",
+          1
+        ]
+      ],
+      "reference_distance": 0.09277810364878161
+    },
+    "connected-words": {
+      "errors": 31,
+      "words": 204,
+      "exact": 5,
+      "substitutions": 22,
+      "deletions": 4,
+      "insertions": 5,
+      "position_11": 1,
+      "position_4": 3,
+      "position_3": 5,
+      "position_2": 2,
+      "position_10": 1,
+      "position_9": 1,
+      "position_7": 4,
+      "position_6": 1,
+      "position_1": 4,
+      "position_8": 1,
+      "position_13": 2,
+      "position_5": 1,
+      "wer": 0.15196078431372548,
+      "clips": 16,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          5
+        ],
+        [
+          "lake \u2192 glade",
+          1
+        ],
+        [
+          "pack \u2192 set",
+          1
+        ],
+        [
+          "will \u2192 ll",
+          1
+        ],
+        [
+          "keep \u2192 in",
+          1
+        ],
+        [
+          "will \u2192 steep",
+          1
+        ],
+        [
+          "though \u2192 so",
+          1
+        ],
+        [
+          "turn \u2192 concerned",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "will",
+          2
+        ],
+        [
+          "red",
+          1
+        ],
+        [
+          "they",
+          1
+        ]
+      ],
+      "reference_distance": 0.11222623936953052
+    },
+    "say": {
+      "errors": 3,
+      "words": 204,
+      "exact": 14,
+      "substitutions": 3,
+      "deletions": 0,
+      "insertions": 0,
+      "position_10": 1,
+      "position_6": 1,
+      "position_14": 1,
+      "wer": 0.014705882352941176,
+      "clips": 16,
+      "frequent_substitutions": [
+        [
+          "read \u2192 red",
+          1
+        ],
+        [
+          "the \u2192 a",
+          1
+        ],
+        [
+          "map \u2192 mask",
+          1
+        ]
+      ],
+      "frequent_deletions": [],
+      "reference_distance": 0.0
+    },
+    "self-tuned": {
+      "errors": 67,
+      "words": 204,
+      "exact": 1,
+      "substitutions": 53,
+      "deletions": 10,
+      "insertions": 4,
+      "position_11": 6,
+      "position_7": 10,
+      "position_3": 10,
+      "position_2": 6,
+      "position_1": 5,
+      "position_6": 5,
+      "position_5": 5,
+      "position_4": 5,
+      "position_8": 5,
+      "position_9": 2,
+      "position_13": 2,
+      "position_14": 1,
+      "position_12": 1,
+      "wer": 0.3284313725490196,
+      "clips": 16,
+      "frequent_substitutions": [
+        [
+          "then \u2192 and",
+          4
+        ],
+        [
+          "the \u2192 a",
+          4
+        ],
+        [
+          "pack \u2192 hack",
+          2
+        ],
+        [
+          "will \u2192 wheels",
+          2
+        ],
+        [
+          "shirt \u2192 picture",
+          2
+        ],
+        [
+          "you \u2192 he",
+          2
+        ],
+        [
+          "lake \u2192 glig",
+          1
+        ],
+        [
+          "lake \u2192 leg",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          2
+        ],
+        [
+          "turn",
+          1
+        ],
+        [
+          "can",
+          1
+        ],
+        [
+          "pink",
+          1
+        ],
+        [
+          "red",
+          1
+        ],
+        [
+          "put",
+          1
+        ],
+        [
+          "you",
+          1
+        ],
+        [
+          "they",
+          1
+        ]
+      ],
+      "reference_distance": 0.0911560507263848
+    }
+  },
+  "heldout-without-requested-phrase": {
+    "calibrated-fixed": {
+      "errors": 49,
+      "words": 182,
+      "exact": 2,
+      "substitutions": 42,
+      "deletions": 5,
+      "insertions": 2,
+      "position_7": 7,
+      "position_4": 3,
+      "position_3": 7,
+      "position_2": 4,
+      "position_8": 4,
+      "position_6": 6,
+      "position_5": 4,
+      "position_9": 1,
+      "position_1": 3,
+      "position_11": 3,
+      "position_10": 1,
+      "position_13": 2,
+      "position_14": 1,
+      "position_12": 1,
+      "wer": 0.2692307692307692,
+      "clips": 14,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          6
+        ],
+        [
+          "then \u2192 and",
+          3
+        ],
+        [
+          "can \u2192 and",
+          2
+        ],
+        [
+          "though \u2192 so",
+          1
+        ],
+        [
+          "near \u2192 concerning",
+          1
+        ],
+        [
+          "turn \u2192 s",
+          1
+        ],
+        [
+          "shirt \u2192 picture",
+          1
+        ],
+        [
+          "pink \u2192 to",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "can",
+          1
+        ],
+        [
+          "with",
+          1
+        ],
+        [
+          "you",
+          1
+        ],
+        [
+          "though",
+          1
+        ],
+        [
+          "will",
+          1
+        ]
+      ],
+      "reference_distance": 0.09150498751569268
+    },
+    "connected-words": {
+      "errors": 27,
+      "words": 182,
+      "exact": 5,
+      "substitutions": 18,
+      "deletions": 4,
+      "insertions": 5,
+      "position_10": 1,
+      "position_9": 1,
+      "position_7": 4,
+      "position_3": 4,
+      "position_2": 1,
+      "position_4": 2,
+      "position_6": 1,
+      "position_1": 4,
+      "position_8": 1,
+      "position_13": 2,
+      "position_5": 1,
+      "wer": 0.14835164835164835,
+      "clips": 14,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          4
+        ],
+        [
+          "keep \u2192 in",
+          1
+        ],
+        [
+          "will \u2192 steep",
+          1
+        ],
+        [
+          "though \u2192 so",
+          1
+        ],
+        [
+          "turn \u2192 concerned",
+          1
+        ],
+        [
+          "can \u2192 s",
+          1
+        ],
+        [
+          "book \u2192 gridbook",
+          1
+        ],
+        [
+          "put \u2192 of",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "will",
+          2
+        ],
+        [
+          "red",
+          1
+        ],
+        [
+          "they",
+          1
+        ]
+      ],
+      "reference_distance": 0.11167060865962102
+    },
+    "say": {
+      "errors": 3,
+      "words": 182,
+      "exact": 12,
+      "substitutions": 3,
+      "deletions": 0,
+      "insertions": 0,
+      "position_10": 1,
+      "position_6": 1,
+      "position_14": 1,
+      "wer": 0.016483516483516484,
+      "clips": 14,
+      "frequent_substitutions": [
+        [
+          "read \u2192 red",
+          1
+        ],
+        [
+          "the \u2192 a",
+          1
+        ],
+        [
+          "map \u2192 mask",
+          1
+        ]
+      ],
+      "frequent_deletions": [],
+      "reference_distance": 0.0
+    },
+    "self-tuned": {
+      "errors": 58,
+      "words": 182,
+      "exact": 1,
+      "substitutions": 46,
+      "deletions": 8,
+      "insertions": 4,
+      "position_7": 9,
+      "position_6": 5,
+      "position_5": 5,
+      "position_4": 5,
+      "position_3": 8,
+      "position_2": 4,
+      "position_8": 5,
+      "position_9": 2,
+      "position_1": 3,
+      "position_11": 4,
+      "position_13": 2,
+      "position_14": 1,
+      "position_12": 1,
+      "wer": 0.31868131868131866,
+      "clips": 14,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          4
+        ],
+        [
+          "then \u2192 and",
+          3
+        ],
+        [
+          "shirt \u2192 picture",
+          2
+        ],
+        [
+          "you \u2192 he",
+          2
+        ],
+        [
+          "though \u2192 so",
+          1
+        ],
+        [
+          "gate \u2192 it",
+          1
+        ],
+        [
+          "the \u2192 concerning",
+          1
+        ],
+        [
+          "near \u2192 s",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "turn",
+          1
+        ],
+        [
+          "can",
+          1
+        ],
+        [
+          "pink",
+          1
+        ],
+        [
+          "red",
+          1
+        ],
+        [
+          "put",
+          1
+        ],
+        [
+          "you",
+          1
+        ],
+        [
+          "they",
+          1
+        ],
+        [
+          "will",
+          1
+        ]
+      ],
+      "reference_distance": 0.08965121274723917
+    }
+  }
+}

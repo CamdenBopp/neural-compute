@@ -1,0 +1,1346 @@
+{
+  "all": {
+    "baseline": {
+      "errors": 118,
+      "words": 336,
+      "exact": 3,
+      "substitutions": 102,
+      "deletions": 12,
+      "insertions": 4,
+      "position_11": 9,
+      "position_9": 9,
+      "position_8": 9,
+      "position_7": 12,
+      "position_6": 11,
+      "position_5": 12,
+      "position_10": 6,
+      "position_4": 10,
+      "position_3": 10,
+      "position_2": 8,
+      "position_1": 12,
+      "position_13": 4,
+      "position_14": 1,
+      "position_12": 1,
+      "wer": 0.35119047619047616,
+      "clips": 32,
+      "frequent_substitutions": [
+        [
+          "then \u2192 and",
+          6
+        ],
+        [
+          "walk \u2192 lock",
+          2
+        ],
+        [
+          "blue \u2192 big",
+          2
+        ],
+        [
+          "though \u2192 and",
+          2
+        ],
+        [
+          "with \u2192 through",
+          2
+        ],
+        [
+          "the \u2192 a",
+          2
+        ],
+        [
+          "will \u2192 t",
+          2
+        ],
+        [
+          "red \u2192 right",
+          2
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "the",
+          2
+        ],
+        [
+          "pink",
+          2
+        ],
+        [
+          "red",
+          2
+        ],
+        [
+          "blue",
+          2
+        ],
+        [
+          "what",
+          1
+        ],
+        [
+          "then",
+          1
+        ],
+        [
+          "she",
+          1
+        ],
+        [
+          "move",
+          1
+        ]
+      ],
+      "reference_distance": 0.1798096443896568
+    },
+    "fixed-anchor": {
+      "errors": 43,
+      "words": 336,
+      "exact": 7,
+      "substitutions": 37,
+      "deletions": 6,
+      "insertions": 0,
+      "position_7": 2,
+      "position_6": 3,
+      "position_10": 5,
+      "position_8": 3,
+      "position_11": 4,
+      "position_9": 3,
+      "position_2": 3,
+      "position_5": 2,
+      "position_14": 2,
+      "position_4": 5,
+      "position_1": 6,
+      "position_12": 1,
+      "position_13": 2,
+      "position_3": 2,
+      "wer": 0.12797619047619047,
+      "clips": 32,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          10
+        ],
+        [
+          "the \u2192 that",
+          3
+        ],
+        [
+          "then \u2192 and",
+          2
+        ],
+        [
+          "read \u2192 red",
+          2
+        ],
+        [
+          "coat \u2192 code",
+          1
+        ],
+        [
+          "shop \u2192 shock",
+          1
+        ],
+        [
+          "the \u2192 reaper",
+          1
+        ],
+        [
+          "read \u2192 and",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "then",
+          1
+        ],
+        [
+          "to",
+          1
+        ],
+        [
+          "near",
+          1
+        ],
+        [
+          "can",
+          1
+        ],
+        [
+          "she",
+          1
+        ],
+        [
+          "blue",
+          1
+        ]
+      ],
+      "reference_distance": 0.21287501040667411
+    },
+    "learned-anchor": {
+      "errors": 118,
+      "words": 336,
+      "exact": 3,
+      "substitutions": 102,
+      "deletions": 12,
+      "insertions": 4,
+      "position_11": 9,
+      "position_9": 9,
+      "position_8": 9,
+      "position_7": 12,
+      "position_6": 11,
+      "position_5": 12,
+      "position_10": 6,
+      "position_4": 10,
+      "position_3": 10,
+      "position_2": 8,
+      "position_1": 12,
+      "position_13": 4,
+      "position_14": 1,
+      "position_12": 1,
+      "wer": 0.35119047619047616,
+      "clips": 32,
+      "frequent_substitutions": [
+        [
+          "then \u2192 and",
+          6
+        ],
+        [
+          "walk \u2192 lock",
+          2
+        ],
+        [
+          "blue \u2192 big",
+          2
+        ],
+        [
+          "though \u2192 and",
+          2
+        ],
+        [
+          "with \u2192 through",
+          2
+        ],
+        [
+          "the \u2192 a",
+          2
+        ],
+        [
+          "will \u2192 t",
+          2
+        ],
+        [
+          "red \u2192 right",
+          2
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "the",
+          2
+        ],
+        [
+          "pink",
+          2
+        ],
+        [
+          "red",
+          2
+        ],
+        [
+          "blue",
+          2
+        ],
+        [
+          "what",
+          1
+        ],
+        [
+          "then",
+          1
+        ],
+        [
+          "she",
+          1
+        ],
+        [
+          "move",
+          1
+        ]
+      ],
+      "reference_distance": 0.17980768185133422
+    },
+    "recorded-units": {
+      "errors": 23,
+      "words": 336,
+      "exact": 19,
+      "substitutions": 19,
+      "deletions": 4,
+      "insertions": 0,
+      "position_5": 2,
+      "position_8": 1,
+      "position_1": 5,
+      "position_11": 1,
+      "position_7": 1,
+      "position_6": 2,
+      "position_2": 2,
+      "position_10": 2,
+      "position_13": 2,
+      "position_12": 1,
+      "position_14": 1,
+      "position_4": 2,
+      "position_3": 1,
+      "wer": 0.06845238095238096,
+      "clips": 32,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          3
+        ],
+        [
+          "read \u2192 red",
+          2
+        ],
+        [
+          "the \u2192 that",
+          2
+        ],
+        [
+          "green \u2192 grain",
+          1
+        ],
+        [
+          "shop \u2192 shot",
+          1
+        ],
+        [
+          "the \u2192 with",
+          1
+        ],
+        [
+          "pink \u2192 think",
+          1
+        ],
+        [
+          "coat \u2192 cold",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "did",
+          3
+        ],
+        [
+          "can",
+          1
+        ]
+      ],
+      "reference_distance": 0.36495026464211405
+    },
+    "say": {
+      "errors": 6,
+      "words": 336,
+      "exact": 27,
+      "substitutions": 6,
+      "deletions": 0,
+      "insertions": 0,
+      "position_8": 1,
+      "position_9": 1,
+      "position_10": 1,
+      "position_6": 1,
+      "position_14": 1,
+      "position_4": 1,
+      "wer": 0.017857142857142856,
+      "clips": 32,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          2
+        ],
+        [
+          "shop \u2192 shot",
+          1
+        ],
+        [
+          "read \u2192 red",
+          1
+        ],
+        [
+          "map \u2192 mask",
+          1
+        ],
+        [
+          "cup \u2192 cut",
+          1
+        ]
+      ],
+      "frequent_deletions": [],
+      "reference_distance": 0.0
+    }
+  },
+  "short": {
+    "baseline": {
+      "errors": 17,
+      "words": 36,
+      "exact": 1,
+      "substitutions": 12,
+      "deletions": 4,
+      "insertions": 1,
+      "position_2": 3,
+      "position_1": 5,
+      "position_3": 4,
+      "position_4": 4,
+      "wer": 0.4722222222222222,
+      "clips": 8,
+      "frequent_substitutions": [
+        [
+          "they \u2192 then",
+          1
+        ],
+        [
+          "can \u2192 and",
+          1
+        ],
+        [
+          "pack \u2192 unpack",
+          1
+        ],
+        [
+          "will \u2192 to",
+          1
+        ],
+        [
+          "will \u2192 t",
+          1
+        ],
+        [
+          "cup \u2192 out",
+          1
+        ],
+        [
+          "pink \u2192 jig",
+          1
+        ],
+        [
+          "cup \u2192 color",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "blue",
+          2
+        ],
+        [
+          "she",
+          1
+        ],
+        [
+          "move",
+          1
+        ]
+      ],
+      "reference_distance": 0.13187858179461492
+    },
+    "fixed-anchor": {
+      "errors": 10,
+      "words": 36,
+      "exact": 1,
+      "substitutions": 7,
+      "deletions": 3,
+      "insertions": 0,
+      "position_2": 2,
+      "position_1": 4,
+      "position_3": 2,
+      "position_4": 2,
+      "wer": 0.2777777777777778,
+      "clips": 8,
+      "frequent_substitutions": [
+        [
+          "they \u2192 i",
+          1
+        ],
+        [
+          "can \u2192 and",
+          1
+        ],
+        [
+          "hear \u2192 figure",
+          1
+        ],
+        [
+          "they \u2192 and",
+          1
+        ],
+        [
+          "the \u2192 a",
+          1
+        ],
+        [
+          "cup \u2192 cut",
+          1
+        ],
+        [
+          "read \u2192 red",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "can",
+          1
+        ],
+        [
+          "she",
+          1
+        ],
+        [
+          "blue",
+          1
+        ]
+      ],
+      "reference_distance": 0.16386708251258897
+    },
+    "learned-anchor": {
+      "errors": 17,
+      "words": 36,
+      "exact": 1,
+      "substitutions": 12,
+      "deletions": 4,
+      "insertions": 1,
+      "position_2": 3,
+      "position_1": 5,
+      "position_3": 4,
+      "position_4": 4,
+      "wer": 0.4722222222222222,
+      "clips": 8,
+      "frequent_substitutions": [
+        [
+          "they \u2192 then",
+          1
+        ],
+        [
+          "can \u2192 and",
+          1
+        ],
+        [
+          "pack \u2192 unpack",
+          1
+        ],
+        [
+          "will \u2192 to",
+          1
+        ],
+        [
+          "will \u2192 t",
+          1
+        ],
+        [
+          "cup \u2192 out",
+          1
+        ],
+        [
+          "pink \u2192 jig",
+          1
+        ],
+        [
+          "cup \u2192 color",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "blue",
+          2
+        ],
+        [
+          "she",
+          1
+        ],
+        [
+          "move",
+          1
+        ]
+      ],
+      "reference_distance": 0.1318784355210758
+    },
+    "recorded-units": {
+      "errors": 6,
+      "words": 36,
+      "exact": 5,
+      "substitutions": 5,
+      "deletions": 1,
+      "insertions": 0,
+      "position_4": 2,
+      "position_3": 1,
+      "position_2": 1,
+      "position_1": 2,
+      "wer": 0.16666666666666666,
+      "clips": 8,
+      "frequent_substitutions": [
+        [
+          "the \u2192 but",
+          1
+        ],
+        [
+          "hear \u2192 here",
+          1
+        ],
+        [
+          "they \u2192 handbag",
+          1
+        ],
+        [
+          "cup \u2192 cut",
+          1
+        ],
+        [
+          "read \u2192 red",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "can",
+          1
+        ]
+      ],
+      "reference_distance": 0.33122033049503663
+    },
+    "say": {
+      "errors": 1,
+      "words": 36,
+      "exact": 7,
+      "substitutions": 1,
+      "deletions": 0,
+      "insertions": 0,
+      "position_4": 1,
+      "wer": 0.027777777777777776,
+      "clips": 8,
+      "frequent_substitutions": [
+        [
+          "cup \u2192 cut",
+          1
+        ]
+      ],
+      "frequent_deletions": [],
+      "reference_distance": 0.0
+    }
+  },
+  "long": {
+    "baseline": {
+      "errors": 101,
+      "words": 300,
+      "exact": 2,
+      "substitutions": 90,
+      "deletions": 8,
+      "insertions": 3,
+      "position_11": 9,
+      "position_9": 9,
+      "position_8": 9,
+      "position_7": 12,
+      "position_6": 11,
+      "position_5": 12,
+      "position_10": 6,
+      "position_4": 6,
+      "position_3": 6,
+      "position_2": 5,
+      "position_1": 7,
+      "position_13": 4,
+      "position_14": 1,
+      "position_12": 1,
+      "wer": 0.33666666666666667,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "then \u2192 and",
+          6
+        ],
+        [
+          "walk \u2192 lock",
+          2
+        ],
+        [
+          "blue \u2192 big",
+          2
+        ],
+        [
+          "though \u2192 and",
+          2
+        ],
+        [
+          "with \u2192 through",
+          2
+        ],
+        [
+          "the \u2192 a",
+          2
+        ],
+        [
+          "red \u2192 right",
+          2
+        ],
+        [
+          "will \u2192 ll",
+          2
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "the",
+          2
+        ],
+        [
+          "pink",
+          2
+        ],
+        [
+          "red",
+          2
+        ],
+        [
+          "what",
+          1
+        ],
+        [
+          "then",
+          1
+        ]
+      ],
+      "reference_distance": 0.19578666525467073
+    },
+    "fixed-anchor": {
+      "errors": 33,
+      "words": 300,
+      "exact": 6,
+      "substitutions": 30,
+      "deletions": 3,
+      "insertions": 0,
+      "position_7": 2,
+      "position_6": 3,
+      "position_10": 5,
+      "position_8": 3,
+      "position_11": 4,
+      "position_9": 3,
+      "position_2": 1,
+      "position_5": 2,
+      "position_14": 2,
+      "position_4": 3,
+      "position_1": 2,
+      "position_12": 1,
+      "position_13": 2,
+      "wer": 0.11,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          9
+        ],
+        [
+          "the \u2192 that",
+          3
+        ],
+        [
+          "then \u2192 and",
+          2
+        ],
+        [
+          "coat \u2192 code",
+          1
+        ],
+        [
+          "shop \u2192 shock",
+          1
+        ],
+        [
+          "the \u2192 reaper",
+          1
+        ],
+        [
+          "read \u2192 and",
+          1
+        ],
+        [
+          "read \u2192 red",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "then",
+          1
+        ],
+        [
+          "to",
+          1
+        ],
+        [
+          "near",
+          1
+        ]
+      ],
+      "reference_distance": 0.2292109863713692
+    },
+    "learned-anchor": {
+      "errors": 101,
+      "words": 300,
+      "exact": 2,
+      "substitutions": 90,
+      "deletions": 8,
+      "insertions": 3,
+      "position_11": 9,
+      "position_9": 9,
+      "position_8": 9,
+      "position_7": 12,
+      "position_6": 11,
+      "position_5": 12,
+      "position_10": 6,
+      "position_4": 6,
+      "position_3": 6,
+      "position_2": 5,
+      "position_1": 7,
+      "position_13": 4,
+      "position_14": 1,
+      "position_12": 1,
+      "wer": 0.33666666666666667,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "then \u2192 and",
+          6
+        ],
+        [
+          "walk \u2192 lock",
+          2
+        ],
+        [
+          "blue \u2192 big",
+          2
+        ],
+        [
+          "though \u2192 and",
+          2
+        ],
+        [
+          "with \u2192 through",
+          2
+        ],
+        [
+          "the \u2192 a",
+          2
+        ],
+        [
+          "red \u2192 right",
+          2
+        ],
+        [
+          "will \u2192 ll",
+          2
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "the",
+          2
+        ],
+        [
+          "pink",
+          2
+        ],
+        [
+          "red",
+          2
+        ],
+        [
+          "what",
+          1
+        ],
+        [
+          "then",
+          1
+        ]
+      ],
+      "reference_distance": 0.19578409729475368
+    },
+    "recorded-units": {
+      "errors": 17,
+      "words": 300,
+      "exact": 14,
+      "substitutions": 14,
+      "deletions": 3,
+      "insertions": 0,
+      "position_5": 2,
+      "position_8": 1,
+      "position_1": 3,
+      "position_11": 1,
+      "position_7": 1,
+      "position_6": 2,
+      "position_2": 1,
+      "position_10": 2,
+      "position_13": 2,
+      "position_12": 1,
+      "position_14": 1,
+      "wer": 0.056666666666666664,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          3
+        ],
+        [
+          "the \u2192 that",
+          2
+        ],
+        [
+          "green \u2192 grain",
+          1
+        ],
+        [
+          "shop \u2192 shot",
+          1
+        ],
+        [
+          "the \u2192 with",
+          1
+        ],
+        [
+          "pink \u2192 think",
+          1
+        ],
+        [
+          "read \u2192 red",
+          1
+        ],
+        [
+          "coat \u2192 cold",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "did",
+          3
+        ]
+      ],
+      "reference_distance": 0.37619357602447323
+    },
+    "say": {
+      "errors": 5,
+      "words": 300,
+      "exact": 20,
+      "substitutions": 5,
+      "deletions": 0,
+      "insertions": 0,
+      "position_8": 1,
+      "position_9": 1,
+      "position_10": 1,
+      "position_6": 1,
+      "position_14": 1,
+      "wer": 0.016666666666666666,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          2
+        ],
+        [
+          "shop \u2192 shot",
+          1
+        ],
+        [
+          "read \u2192 red",
+          1
+        ],
+        [
+          "map \u2192 mask",
+          1
+        ]
+      ],
+      "frequent_deletions": [],
+      "reference_distance": 0.0
+    }
+  },
+  "heldout-without-requested-phrase": {
+    "baseline": {
+      "errors": 110,
+      "words": 314,
+      "exact": 3,
+      "substitutions": 94,
+      "deletions": 12,
+      "insertions": 4,
+      "position_8": 7,
+      "position_5": 12,
+      "position_11": 8,
+      "position_10": 6,
+      "position_4": 10,
+      "position_3": 10,
+      "position_2": 8,
+      "position_9": 8,
+      "position_1": 12,
+      "position_7": 10,
+      "position_6": 9,
+      "position_13": 4,
+      "position_14": 1,
+      "position_12": 1,
+      "wer": 0.3503184713375796,
+      "clips": 30,
+      "frequent_substitutions": [
+        [
+          "then \u2192 and",
+          5
+        ],
+        [
+          "blue \u2192 big",
+          2
+        ],
+        [
+          "though \u2192 and",
+          2
+        ],
+        [
+          "with \u2192 through",
+          2
+        ],
+        [
+          "the \u2192 a",
+          2
+        ],
+        [
+          "will \u2192 t",
+          2
+        ],
+        [
+          "red \u2192 right",
+          2
+        ],
+        [
+          "will \u2192 ll",
+          2
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "the",
+          2
+        ],
+        [
+          "pink",
+          2
+        ],
+        [
+          "red",
+          2
+        ],
+        [
+          "blue",
+          2
+        ],
+        [
+          "what",
+          1
+        ],
+        [
+          "then",
+          1
+        ],
+        [
+          "she",
+          1
+        ],
+        [
+          "move",
+          1
+        ]
+      ],
+      "reference_distance": 0.17870691759087884
+    },
+    "fixed-anchor": {
+      "errors": 41,
+      "words": 314,
+      "exact": 6,
+      "substitutions": 35,
+      "deletions": 6,
+      "insertions": 0,
+      "position_10": 5,
+      "position_7": 1,
+      "position_8": 3,
+      "position_11": 4,
+      "position_9": 3,
+      "position_6": 2,
+      "position_2": 3,
+      "position_5": 2,
+      "position_14": 2,
+      "position_4": 5,
+      "position_1": 6,
+      "position_12": 1,
+      "position_13": 2,
+      "position_3": 2,
+      "wer": 0.1305732484076433,
+      "clips": 30,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          10
+        ],
+        [
+          "the \u2192 that",
+          3
+        ],
+        [
+          "read \u2192 red",
+          2
+        ],
+        [
+          "shop \u2192 shock",
+          1
+        ],
+        [
+          "the \u2192 reaper",
+          1
+        ],
+        [
+          "read \u2192 and",
+          1
+        ],
+        [
+          "cup \u2192 cop",
+          1
+        ],
+        [
+          "coat \u2192 cold",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "then",
+          1
+        ],
+        [
+          "to",
+          1
+        ],
+        [
+          "near",
+          1
+        ],
+        [
+          "can",
+          1
+        ],
+        [
+          "she",
+          1
+        ],
+        [
+          "blue",
+          1
+        ]
+      ],
+      "reference_distance": 0.2135209867893326
+    },
+    "learned-anchor": {
+      "errors": 110,
+      "words": 314,
+      "exact": 3,
+      "substitutions": 94,
+      "deletions": 12,
+      "insertions": 4,
+      "position_8": 7,
+      "position_5": 12,
+      "position_11": 8,
+      "position_10": 6,
+      "position_4": 10,
+      "position_3": 10,
+      "position_2": 8,
+      "position_9": 8,
+      "position_1": 12,
+      "position_7": 10,
+      "position_6": 9,
+      "position_13": 4,
+      "position_14": 1,
+      "position_12": 1,
+      "wer": 0.3503184713375796,
+      "clips": 30,
+      "frequent_substitutions": [
+        [
+          "then \u2192 and",
+          5
+        ],
+        [
+          "blue \u2192 big",
+          2
+        ],
+        [
+          "though \u2192 and",
+          2
+        ],
+        [
+          "with \u2192 through",
+          2
+        ],
+        [
+          "the \u2192 a",
+          2
+        ],
+        [
+          "will \u2192 t",
+          2
+        ],
+        [
+          "red \u2192 right",
+          2
+        ],
+        [
+          "will \u2192 ll",
+          2
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "the",
+          2
+        ],
+        [
+          "pink",
+          2
+        ],
+        [
+          "red",
+          2
+        ],
+        [
+          "blue",
+          2
+        ],
+        [
+          "what",
+          1
+        ],
+        [
+          "then",
+          1
+        ],
+        [
+          "she",
+          1
+        ],
+        [
+          "move",
+          1
+        ]
+      ],
+      "reference_distance": 0.17870529749157923
+    },
+    "recorded-units": {
+      "errors": 22,
+      "words": 314,
+      "exact": 18,
+      "substitutions": 18,
+      "deletions": 4,
+      "insertions": 0,
+      "position_8": 1,
+      "position_1": 5,
+      "position_11": 1,
+      "position_7": 1,
+      "position_6": 2,
+      "position_2": 2,
+      "position_10": 2,
+      "position_5": 1,
+      "position_13": 2,
+      "position_12": 1,
+      "position_14": 1,
+      "position_4": 2,
+      "position_3": 1,
+      "wer": 0.07006369426751592,
+      "clips": 30,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          3
+        ],
+        [
+          "read \u2192 red",
+          2
+        ],
+        [
+          "the \u2192 that",
+          2
+        ],
+        [
+          "shop \u2192 shot",
+          1
+        ],
+        [
+          "the \u2192 with",
+          1
+        ],
+        [
+          "pink \u2192 think",
+          1
+        ],
+        [
+          "coat \u2192 cold",
+          1
+        ],
+        [
+          "key \u2192 e",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "did",
+          3
+        ],
+        [
+          "can",
+          1
+        ]
+      ],
+      "reference_distance": 0.3669205973375813
+    },
+    "say": {
+      "errors": 6,
+      "words": 314,
+      "exact": 25,
+      "substitutions": 6,
+      "deletions": 0,
+      "insertions": 0,
+      "position_8": 1,
+      "position_9": 1,
+      "position_10": 1,
+      "position_6": 1,
+      "position_14": 1,
+      "position_4": 1,
+      "wer": 0.01910828025477707,
+      "clips": 30,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          2
+        ],
+        [
+          "shop \u2192 shot",
+          1
+        ],
+        [
+          "read \u2192 red",
+          1
+        ],
+        [
+          "map \u2192 mask",
+          1
+        ],
+        [
+          "cup \u2192 cut",
+          1
+        ]
+      ],
+      "frequent_deletions": [],
+      "reference_distance": 0.0
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "hardware": "Apple M2 Pro",
+  "installed_ram_bytes": 17179869184,
+  "macos": {
+    "ProductName": "macOS",
+    "ProductVersion": "27.2",
+    "BuildVersion": "26B118"
+  },
+  "asr_python": "3.11.18",
+  "asr_dependencies": {
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "torch": "2.3.1",
+    "torchaudio": "2.3.1",
+    "openai-whisper": "20231117",
+    "numba": "0.58.1"
+  },
+  "training_python": "Python 3.15.2",
+  "training_dependencies": {
+    "mlx": "0.32.4",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "Pillow": "13.0.0",
+    "trimesh": "5.2.2",
+    "shapely": "2.2.0",
+    "pyarrow": "26.0.1"
+  },
+  "external_model_fingerprints": {
+    "openai_whisper_base_en": {
+      "file": "base.en.pt",
+      "sha256": "25a8566e1d0c1e2231d1c762132cd20e0f96a85d16145c3a00adf5d1ac670ead",
+      "size_bytes": 145261783
+    },
+    "openai_whisper_small": {
+      "file": "small.pt",
+      "sha256": "9ecf779972d90ba49c06d968637d720dd632c55bbf19d441fb42bf17a411e794",
+      "size_bytes": 483617219
+    },
+    "wav2vec2_asr_base_960h": {
+      "file": "wav2vec2_fairseq_base_ls960_asr_ls960.pth",
+      "sha256": "488fd4f16de84438ffc945334278c1b9fb9b7159a806c1080b16111a958c945d",
+      "size_bytes": 377664473
+    },
+    "ollama_mistral_instruct_manifest": {
+      "file": "instruct",
+      "sha256": "1ab49bc0b6a8ba2e5c2f9834cf5d1310f236e9ee1ffa8e059fa4ff3ebc46fa73",
+      "size_bytes": 865
+    }
+  }
+}

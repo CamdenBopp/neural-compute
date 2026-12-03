@@ -1,0 +1,75 @@
+{
+  "selected": "manual",
+  "scores": {
+    "manual": {
+      "whisper_errors": 0,
+      "whisper": "Can he read the name near the farm though they walk from the tree?",
+      "wav2vec2_errors": 1,
+      "wav2vec2": "and he read the name near the farm though they walk from the tree",
+      "join_score": 0.31539917329169603,
+      "join_limit": "pitch_reset_st",
+      "terminal_change_st": null,
+      "reference_terminal_change_st": null,
+      "terminal_error_st": null,
+      "interior_spectral_flux": 0.04585395926848037,
+      "reference_distance": 0.007583419683233751,
+      "file": "artifacts/unified-model/word-clarity-1/fresh-50/listener-repair/new-10-manual.wav"
+    },
+    "native-reference": {
+      "whisper_errors": 0,
+      "whisper": "Can he read the name near the farm though they walk from the tree?",
+      "wav2vec2_errors": 2,
+      "wav2vec2": "and he read the name near the farm though they walked from the tree",
+      "join_score": 0.0,
+      "join_limit": "quiet",
+      "terminal_change_st": null,
+      "reference_terminal_change_st": null,
+      "terminal_error_st": null,
+      "interior_spectral_flux": 0.0,
+      "reference_distance": 0.0,
+      "file": "artifacts/unified-model/word-clarity-1/fresh-50/references/new-10.wav"
+    },
+    "opening-boost-1": {
+      "whisper_errors": 0,
+      "whisper": "Can he read the name near the farm though they walk from the tree?",
+      "wav2vec2_errors": 1,
+      "wav2vec2": "and he read the name near the farm though they walk from the tree",
+      "join_score": 0.31539917329169603,
+      "join_limit": "pitch_reset_st",
+      "terminal_change_st": null,
+      "reference_terminal_change_st": null,
+      "terminal_error_st": null,
+      "interior_spectral_flux": 0.04582165385937492,
+      "reference_distance": 0.009232738695464914,
+      "file": "artifacts/unified-model/word-clarity-1/fresh-50/listener-repair/new-10-opening-boost-1.wav"
+    },
+    "opening-boost-2": {
+      "whisper_errors": 0,
+      "whisper": "Can he read the name near the farm though they walk from the tree?",
+      "wav2vec2_errors": 1,
+      "wav2vec2": "an he read the name near the farm though they walk from the tree",
+      "join_score": 0.31539917329169603,
+      "join_limit": "pitch_reset_st",
+      "terminal_change_st": null,
+      "reference_terminal_change_st": null,
+      "terminal_error_st": null,
+      "interior_spectral_flux": 0.0459088234854558,
+      "reference_distance": 0.011612725858974889,
+      "file": "artifacts/unified-model/word-clarity-1/fresh-50/listener-repair/new-10-opening-boost-2.wav"
+    },
+    "opening-carrier": {
+      "whisper_errors": 0,
+      "whisper": "Can he read the name near the farm though they walk from the tree?",
+      "wav2vec2_errors": 1,
+      "wav2vec2": "an he read the name near the farm though they walk from the tree",
+      "join_score": 0.31539917329169603,
+      "join_limit": "pitch_reset_st",
+      "terminal_change_st": null,
+      "reference_terminal_change_st": null,
+      "terminal_error_st": null,
+      "interior_spectral_flux": 0.04644588203262591,
+      "reference_distance": 0.026353558906761054,
+      "file": "artifacts/unified-model/word-clarity-1/fresh-50/listener-repair/new-10-opening-carrier-edited.wav"
+    }
+  }
+}

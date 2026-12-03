@@ -1,0 +1,482 @@
+{
+  "all": {
+    "Whisper": {
+      "griffin-12 vs griffin-49": {
+        "errors": [
+          118,
+          116
+        ],
+        "words": 336,
+        "better_tied_worse_prompts": [
+          2,
+          9,
+          5
+        ],
+        "wer_difference_points": 0.5952380952380952,
+        "bootstrap_95_points": [
+          -2.6883330113965616,
+          3.5033243937870133
+        ],
+        "reference_distance_difference": 0.0006035599891792429,
+        "reference_distance_bootstrap_95": [
+          0.00024013007666817132,
+          0.0009289804819683782
+        ]
+      },
+      "mixed-policy vs prior-short-policy": {
+        "errors": [
+          116,
+          123
+        ],
+        "words": 336,
+        "better_tied_worse_prompts": [
+          5,
+          6,
+          5
+        ],
+        "wer_difference_points": -2.0833333333333335,
+        "bootstrap_95_points": [
+          -6.83064351898992,
+          2.348993288590604
+        ],
+        "reference_distance_difference": -0.003168798730157481,
+        "reference_distance_bootstrap_95": [
+          -0.0063604976991995035,
+          -0.00023722683471942533
+        ]
+      },
+      "guarded-policy vs prior-short-policy": {
+        "errors": [
+          120,
+          123
+        ],
+        "words": 336,
+        "better_tied_worse_prompts": [
+          5,
+          7,
+          4
+        ],
+        "wer_difference_points": -0.8928571428571429,
+        "bootstrap_95_points": [
+          -5.83772826158613,
+          4.3752741228070136
+        ],
+        "reference_distance_difference": -0.003205561079430674,
+        "reference_distance_bootstrap_95": [
+          -0.006523236470020544,
+          -0.00023784442963675247
+        ]
+      },
+      "mixed-policy vs griffin-12": {
+        "errors": [
+          116,
+          118
+        ],
+        "words": 336,
+        "better_tied_worse_prompts": [
+          4,
+          8,
+          4
+        ],
+        "wer_difference_points": -0.5952380952380952,
+        "bootstrap_95_points": [
+          -2.9411764705882355,
+          1.5434495054060235
+        ],
+        "reference_distance_difference": 0.0007594659230372308,
+        "reference_distance_bootstrap_95": [
+          -8.338348376594089e-05,
+          0.0015693702936593762
+        ]
+      },
+      "guarded-policy vs griffin-12": {
+        "errors": [
+          120,
+          118
+        ],
+        "words": 336,
+        "better_tied_worse_prompts": [
+          2,
+          9,
+          5
+        ],
+        "wer_difference_points": 0.5952380952380952,
+        "bootstrap_95_points": [
+          -1.9665698597092616,
+          2.857142857142857
+        ],
+        "reference_distance_difference": 0.0007227035737640379,
+        "reference_distance_bootstrap_95": [
+          6.884928667640498e-05,
+          0.0013904065257507776
+        ]
+      },
+      "guarded-policy vs train-best-fixed": {
+        "errors": [
+          120,
+          127
+        ],
+        "words": 336,
+        "better_tied_worse_prompts": [
+          7,
+          7,
+          2
+        ],
+        "wer_difference_points": -2.0833333333333335,
+        "bootstrap_95_points": [
+          -5.1915332133042735,
+          1.644736842105263
+        ],
+        "reference_distance_difference": 0.0002273928845188452,
+        "reference_distance_bootstrap_95": [
+          -0.0009033220414398376,
+          0.0012619311976074248
+        ]
+      }
+    },
+    "Wav2vec2": {
+      "griffin-12 vs griffin-49": {
+        "errors": [
+          176,
+          172
+        ],
+        "words": 336,
+        "better_tied_worse_prompts": [
+          5,
+          3,
+          8
+        ],
+        "wer_difference_points": 1.1904761904761905,
+        "bootstrap_95_points": [
+          -2.4242424242424243,
+          4.491102065531856
+        ]
+      },
+      "mixed-policy vs prior-short-policy": {
+        "errors": [
+          180,
+          187
+        ],
+        "words": 336,
+        "better_tied_worse_prompts": [
+          8,
+          3,
+          5
+        ],
+        "wer_difference_points": -2.0833333333333335,
+        "bootstrap_95_points": [
+          -5.706715838509316,
+          1.8184589800443418
+        ]
+      },
+      "guarded-policy vs prior-short-policy": {
+        "errors": [
+          179,
+          187
+        ],
+        "words": 336,
+        "better_tied_worse_prompts": [
+          7,
+          5,
+          4
+        ],
+        "wer_difference_points": -2.380952380952381,
+        "bootstrap_95_points": [
+          -5.474577542245775,
+          0.7467445933597251
+        ]
+      },
+      "mixed-policy vs griffin-12": {
+        "errors": [
+          180,
+          176
+        ],
+        "words": 336,
+        "better_tied_worse_prompts": [
+          4,
+          7,
+          5
+        ],
+        "wer_difference_points": 1.1904761904761905,
+        "bootstrap_95_points": [
+          -2.5425078268379573,
+          5.0314993035329865
+        ]
+      },
+      "guarded-policy vs griffin-12": {
+        "errors": [
+          179,
+          176
+        ],
+        "words": 336,
+        "better_tied_worse_prompts": [
+          6,
+          6,
+          4
+        ],
+        "wer_difference_points": 0.8928571428571429,
+        "bootstrap_95_points": [
+          -2.809385513870374,
+          4.839170506912436
+        ]
+      },
+      "guarded-policy vs train-best-fixed": {
+        "errors": [
+          179,
+          183
+        ],
+        "words": 336,
+        "better_tied_worse_prompts": [
+          7,
+          4,
+          5
+        ],
+        "wer_difference_points": -1.1904761904761905,
+        "bootstrap_95_points": [
+          -5.333333333333333,
+          2.229299363057325
+        ]
+      }
+    }
+  },
+  "long": {
+    "Whisper": {
+      "griffin-12 vs griffin-49": {
+        "errors": [
+          101,
+          99
+        ],
+        "words": 300,
+        "better_tied_worse_prompts": [
+          2,
+          5,
+          5
+        ],
+        "wer_difference_points": 0.6666666666666666,
+        "bootstrap_95_points": [
+          -3.311810154525386,
+          3.9215686274509802
+        ],
+        "reference_distance_difference": 0.0006230709340642506,
+        "reference_distance_bootstrap_95": [
+          0.00017127538291304307,
+          0.0010262119437666744
+        ]
+      },
+      "mixed-policy vs prior-short-policy": {
+        "errors": [
+          99,
+          106
+        ],
+        "words": 300,
+        "better_tied_worse_prompts": [
+          5,
+          2,
+          5
+        ],
+        "wer_difference_points": -2.3333333333333335,
+        "bootstrap_95_points": [
+          -7.813265931372548,
+          2.73972602739726
+        ],
+        "reference_distance_difference": -0.0038965501978400416,
+        "reference_distance_bootstrap_95": [
+          -0.008042912833450792,
+          -9.03569146363746e-05
+        ]
+      },
+      "guarded-policy vs prior-short-policy": {
+        "errors": [
+          103,
+          106
+        ],
+        "words": 300,
+        "better_tied_worse_prompts": [
+          5,
+          3,
+          4
+        ],
+        "wer_difference_points": -1.0,
+        "bootstrap_95_points": [
+          -6.774591796097172,
+          5.172413793103448
+        ],
+        "reference_distance_difference": -0.00404844572392529,
+        "reference_distance_bootstrap_95": [
+          -0.008264935559875316,
+          -0.0001620914543557792
+        ]
+      },
+      "mixed-policy vs griffin-12": {
+        "errors": [
+          99,
+          101
+        ],
+        "words": 300,
+        "better_tied_worse_prompts": [
+          4,
+          4,
+          4
+        ],
+        "wer_difference_points": -0.6666666666666666,
+        "bootstrap_95_points": [
+          -3.2051282051282053,
+          1.7485595390524924
+        ],
+        "reference_distance_difference": 0.0011847351974308695,
+        "reference_distance_bootstrap_95": [
+          0.00042355911629165095,
+          0.001962296544656817
+        ]
+      },
+      "guarded-policy vs griffin-12": {
+        "errors": [
+          103,
+          101
+        ],
+        "words": 300,
+        "better_tied_worse_prompts": [
+          2,
+          5,
+          5
+        ],
+        "wer_difference_points": 0.6666666666666666,
+        "bootstrap_95_points": [
+          -2.2435897435897436,
+          3.311810154525378
+        ],
+        "reference_distance_difference": 0.001032839671345621,
+        "reference_distance_bootstrap_95": [
+          0.00031289311189614677,
+          0.0017753552937852847
+        ]
+      },
+      "guarded-policy vs train-best-fixed": {
+        "errors": [
+          103,
+          112
+        ],
+        "words": 300,
+        "better_tied_worse_prompts": [
+          7,
+          4,
+          1
+        ],
+        "wer_difference_points": -3.0,
+        "bootstrap_95_points": [
+          -6.2509827044025155,
+          0.6667785234899313
+        ],
+        "reference_distance_difference": 0.0005709481024328555,
+        "reference_distance_bootstrap_95": [
+          -0.00070679443596005,
+          0.0018187256351874508
+        ]
+      }
+    },
+    "Wav2vec2": {
+      "griffin-12 vs griffin-49": {
+        "errors": [
+          149,
+          145
+        ],
+        "words": 300,
+        "better_tied_worse_prompts": [
+          4,
+          2,
+          6
+        ],
+        "wer_difference_points": 1.3333333333333333,
+        "bootstrap_95_points": [
+          -2.112676056338028,
+          4.777070063694268
+        ]
+      },
+      "mixed-policy vs prior-short-policy": {
+        "errors": [
+          152,
+          162
+        ],
+        "words": 300,
+        "better_tied_worse_prompts": [
+          7,
+          2,
+          3
+        ],
+        "wer_difference_points": -3.3333333333333335,
+        "bootstrap_95_points": [
+          -6.849650819231802,
+          0.0
+        ]
+      },
+      "guarded-policy vs prior-short-policy": {
+        "errors": [
+          154,
+          162
+        ],
+        "words": 300,
+        "better_tied_worse_prompts": [
+          6,
+          4,
+          2
+        ],
+        "wer_difference_points": -2.6666666666666665,
+        "bootstrap_95_points": [
+          -5.782312925170068,
+          0.35893485915483025
+        ]
+      },
+      "mixed-policy vs griffin-12": {
+        "errors": [
+          152,
+          149
+        ],
+        "words": 300,
+        "better_tied_worse_prompts": [
+          4,
+          4,
+          4
+        ],
+        "wer_difference_points": 1.0,
+        "bootstrap_95_points": [
+          -3.0,
+          5.34675782182946
+        ]
+      },
+      "guarded-policy vs griffin-12": {
+        "errors": [
+          154,
+          149
+        ],
+        "words": 300,
+        "better_tied_worse_prompts": [
+          4,
+          4,
+          4
+        ],
+        "wer_difference_points": 1.6666666666666667,
+        "bootstrap_95_points": [
+          -2.0833333333333335,
+          5.901131905851578
+        ]
+      },
+      "guarded-policy vs train-best-fixed": {
+        "errors": [
+          154,
+          154
+        ],
+        "words": 300,
+        "better_tied_worse_prompts": [
+          5,
+          3,
+          4
+        ],
+        "wer_difference_points": 0.0,
+        "bootstrap_95_points": [
+          -3.125,
+          3.1847133757961785
+        ]
+      }
+    }
+  }
+}

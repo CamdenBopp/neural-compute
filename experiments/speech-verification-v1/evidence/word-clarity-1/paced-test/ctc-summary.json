@@ -1,0 +1,418 @@
+{
+  "all": {
+    "paced-units": {
+      "errors": 121,
+      "words": 336,
+      "exact": 2,
+      "substitutions": 105,
+      "deletions": 14,
+      "insertions": 2,
+      "position_2": 9,
+      "position_1": 12,
+      "position_4": 16,
+      "position_3": 9,
+      "position_5": 12,
+      "position_10": 11,
+      "position_8": 6,
+      "position_7": 10,
+      "position_11": 10,
+      "position_6": 8,
+      "position_12": 5,
+      "position_9": 4,
+      "position_14": 4,
+      "position_13": 3,
+      "wer": 0.3601190476190476,
+      "clips": 32,
+      "frequent_substitutions": [
+        [
+          "the \u2192 tha",
+          8
+        ],
+        [
+          "the \u2192 that",
+          8
+        ],
+        [
+          "read \u2192 red",
+          2
+        ],
+        [
+          "the \u2192 thee",
+          2
+        ],
+        [
+          "she \u2192 e",
+          2
+        ],
+        [
+          "pack \u2192 hack",
+          2
+        ],
+        [
+          "the \u2192 te",
+          2
+        ],
+        [
+          "shop \u2192 sharp",
+          2
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "the",
+          5
+        ],
+        [
+          "put",
+          2
+        ],
+        [
+          "can",
+          1
+        ],
+        [
+          "move",
+          1
+        ],
+        [
+          "red",
+          1
+        ],
+        [
+          "did",
+          1
+        ],
+        [
+          "stop",
+          1
+        ],
+        [
+          "choose",
+          1
+        ]
+      ]
+    },
+    "say": {
+      "errors": 23,
+      "words": 336,
+      "exact": 17,
+      "substitutions": 19,
+      "deletions": 4,
+      "insertions": 0,
+      "position_1": 4,
+      "position_4": 3,
+      "position_3": 4,
+      "position_14": 2,
+      "position_9": 1,
+      "position_8": 3,
+      "position_7": 1,
+      "position_6": 1,
+      "position_5": 1,
+      "position_10": 2,
+      "position_2": 1,
+      "wer": 0.06845238095238096,
+      "clips": 32,
+      "frequent_substitutions": [
+        [
+          "red \u2192 read",
+          2
+        ],
+        [
+          "she \u2192 he",
+          1
+        ],
+        [
+          "cup \u2192 pinkcar",
+          1
+        ],
+        [
+          "cup \u2192 pinkap",
+          1
+        ],
+        [
+          "move \u2192 mootes",
+          1
+        ],
+        [
+          "the \u2192 a",
+          1
+        ],
+        [
+          "map \u2192 mas",
+          1
+        ],
+        [
+          "to \u2192 thenwalkto",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "pink",
+          2
+        ],
+        [
+          "then",
+          1
+        ],
+        [
+          "farm",
+          1
+        ]
+      ]
+    }
+  },
+  "long": {
+    "paced-units": {
+      "errors": 96,
+      "words": 300,
+      "exact": 2,
+      "substitutions": 82,
+      "deletions": 12,
+      "insertions": 2,
+      "position_10": 11,
+      "position_8": 6,
+      "position_7": 10,
+      "position_11": 10,
+      "position_6": 8,
+      "position_5": 11,
+      "position_4": 10,
+      "position_3": 4,
+      "position_2": 3,
+      "position_1": 5,
+      "position_12": 5,
+      "position_9": 4,
+      "position_14": 4,
+      "position_13": 3,
+      "wer": 0.32,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "the \u2192 that",
+          8
+        ],
+        [
+          "the \u2192 tha",
+          6
+        ],
+        [
+          "the \u2192 te",
+          2
+        ],
+        [
+          "shop \u2192 sharp",
+          2
+        ],
+        [
+          "the \u2192 a",
+          2
+        ],
+        [
+          "the \u2192 with",
+          2
+        ],
+        [
+          "shop \u2192 basop",
+          1
+        ],
+        [
+          "the \u2192 ba",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "the",
+          5
+        ],
+        [
+          "put",
+          2
+        ],
+        [
+          "red",
+          1
+        ],
+        [
+          "did",
+          1
+        ],
+        [
+          "stop",
+          1
+        ],
+        [
+          "choose",
+          1
+        ],
+        [
+          "near",
+          1
+        ]
+      ]
+    },
+    "say": {
+      "errors": 17,
+      "words": 300,
+      "exact": 12,
+      "substitutions": 15,
+      "deletions": 2,
+      "insertions": 0,
+      "position_4": 1,
+      "position_14": 2,
+      "position_9": 1,
+      "position_8": 3,
+      "position_7": 1,
+      "position_6": 1,
+      "position_3": 2,
+      "position_1": 2,
+      "position_5": 1,
+      "position_10": 2,
+      "position_2": 1,
+      "wer": 0.056666666666666664,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "red \u2192 read",
+          2
+        ],
+        [
+          "the \u2192 a",
+          1
+        ],
+        [
+          "map \u2192 mas",
+          1
+        ],
+        [
+          "to \u2192 thenwalkto",
+          1
+        ],
+        [
+          "walk \u2192 farms",
+          1
+        ],
+        [
+          "put \u2192 with",
+          1
+        ],
+        [
+          "cup \u2192 cut",
+          1
+        ],
+        [
+          "turn \u2192 turned",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "then",
+          1
+        ],
+        [
+          "farm",
+          1
+        ]
+      ]
+    }
+  },
+  "short": {
+    "paced-units": {
+      "errors": 25,
+      "words": 36,
+      "exact": 0,
+      "substitutions": 23,
+      "deletions": 2,
+      "insertions": 0,
+      "position_2": 6,
+      "position_1": 7,
+      "position_4": 6,
+      "position_3": 5,
+      "position_5": 1,
+      "wer": 0.6944444444444444,
+      "clips": 8,
+      "frequent_substitutions": [
+        [
+          "the \u2192 tha",
+          2
+        ],
+        [
+          "she \u2192 e",
+          2
+        ],
+        [
+          "the \u2192 by",
+          1
+        ],
+        [
+          "read \u2192 red",
+          1
+        ],
+        [
+          "the \u2192 wit",
+          1
+        ],
+        [
+          "hear \u2192 her",
+          1
+        ],
+        [
+          "they \u2192 take",
+          1
+        ],
+        [
+          "hear \u2192 theyhear",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "can",
+          1
+        ],
+        [
+          "move",
+          1
+        ]
+      ]
+    },
+    "say": {
+      "errors": 6,
+      "words": 36,
+      "exact": 5,
+      "substitutions": 4,
+      "deletions": 2,
+      "insertions": 0,
+      "position_1": 2,
+      "position_4": 2,
+      "position_3": 2,
+      "wer": 0.16666666666666666,
+      "clips": 8,
+      "frequent_substitutions": [
+        [
+          "she \u2192 he",
+          1
+        ],
+        [
+          "cup \u2192 pinkcar",
+          1
+        ],
+        [
+          "cup \u2192 pinkap",
+          1
+        ],
+        [
+          "move \u2192 mootes",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "pink",
+          2
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "fixed": "15/0.65/0.65",
+  "grid": [
+    {
+      "half_crossfade_ms": 5,
+      "pitch_strength": 0.0,
+      "energy_strength": 0.0
+    },
+    {
+      "half_crossfade_ms": 5,
+      "pitch_strength": 0.0,
+      "energy_strength": 0.65
+    },
+    {
+      "half_crossfade_ms": 5,
+      "pitch_strength": 0.65,
+      "energy_strength": 0.0
+    },
+    {
+      "half_crossfade_ms": 5,
+      "pitch_strength": 0.65,
+      "energy_strength": 0.65
+    },
+    {
+      "half_crossfade_ms": 5,
+      "pitch_strength": 1.0,
+      "energy_strength": 0.0
+    },
+    {
+      "half_crossfade_ms": 5,
+      "pitch_strength": 1.0,
+      "energy_strength": 0.65
+    },
+    {
+      "half_crossfade_ms": 10,
+      "pitch_strength": 0.0,
+      "energy_strength": 0.0
+    },
+    {
+      "half_crossfade_ms": 10,
+      "pitch_strength": 0.0,
+      "energy_strength": 0.65
+    },
+    {
+      "half_crossfade_ms": 10,
+      "pitch_strength": 0.65,
+      "energy_strength": 0.0
+    },
+    {
+      "half_crossfade_ms": 10,
+      "pitch_strength": 0.65,
+      "energy_strength": 0.65
+    },
+    {
+      "half_crossfade_ms": 10,
+      "pitch_strength": 1.0,
+      "energy_strength": 0.0
+    },
+    {
+      "half_crossfade_ms": 10,
+      "pitch_strength": 1.0,
+      "energy_strength": 0.65
+    },
+    {
+      "half_crossfade_ms": 15,
+      "pitch_strength": 0.0,
+      "energy_strength": 0.0
+    },
+    {
+      "half_crossfade_ms": 15,
+      "pitch_strength": 0.0,
+      "energy_strength": 0.65
+    },
+    {
+      "half_crossfade_ms": 15,
+      "pitch_strength": 0.65,
+      "energy_strength": 0.0
+    },
+    {
+      "half_crossfade_ms": 15,
+      "pitch_strength": 0.65,
+      "energy_strength": 0.65
+    },
+    {
+      "half_crossfade_ms": 15,
+      "pitch_strength": 1.0,
+      "energy_strength": 0.0
+    },
+    {
+      "half_crossfade_ms": 15,
+      "pitch_strength": 1.0,
+      "energy_strength": 0.65
+    }
+  ],
+  "heldout": {
+    "connected-words": {
+      "cases": 16,
+      "passes": 1,
+      "median_seam_score": 1.8836406834650419,
+      "mean_reference_distance": 0.11222623936953052
+    },
+    "calibrated-fixed": {
+      "cases": 16,
+      "passes": 7,
+      "median_seam_score": 1.1919443675437096,
+      "mean_reference_distance": 0.09277810364878161
+    },
+    "self-tuned": {
+      "cases": 16,
+      "passes": 9,
+      "median_seam_score": 0.9547234543883905,
+      "mean_reference_distance": 0.0911560507263848
+    }
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "paired": {
+    "knots-16": {
+      "errors": 1,
+      "words": 90,
+      "exact": 17,
+      "substitutions": 1,
+      "deletions": 0,
+      "insertions": 0,
+      "position_2": 1,
+      "wer": 0.011111111111111112,
+      "clips": 18,
+      "frequent_substitutions": [
+        [
+          "she \u2192 you",
+          1
+        ]
+      ],
+      "frequent_deletions": []
+    },
+    "knots-24": {
+      "errors": 2,
+      "words": 90,
+      "exact": 16,
+      "substitutions": 2,
+      "deletions": 0,
+      "insertions": 0,
+      "position_2": 1,
+      "position_1": 1,
+      "wer": 0.022222222222222223,
+      "clips": 18,
+      "frequent_substitutions": [
+        [
+          "she \u2192 you",
+          1
+        ],
+        [
+          "did \u2192 should",
+          1
+        ]
+      ],
+      "frequent_deletions": []
+    },
+    "knots-8": {
+      "errors": 1,
+      "words": 90,
+      "exact": 17,
+      "substitutions": 1,
+      "deletions": 0,
+      "insertions": 0,
+      "position_2": 1,
+      "wer": 0.011111111111111112,
+      "clips": 18,
+      "frequent_substitutions": [
+        [
+          "she \u2192 you",
+          1
+        ]
+      ],
+      "frequent_deletions": []
+    },
+    "oracle-word": {
+      "errors": 2,
+      "words": 90,
+      "exact": 16,
+      "substitutions": 2,
+      "deletions": 0,
+      "insertions": 0,
+      "position_2": 1,
+      "position_1": 1,
+      "wer": 0.022222222222222223,
+      "clips": 18,
+      "frequent_substitutions": [
+        [
+          "she \u2192 you",
+          1
+        ],
+        [
+          "did \u2192 should",
+          1
+        ]
+      ],
+      "frequent_deletions": []
+    },
+    "say-direct": {
+      "errors": 1,
+      "words": 90,
+      "exact": 17,
+      "substitutions": 1,
+      "deletions": 0,
+      "insertions": 0,
+      "position_2": 1,
+      "wer": 0.011111111111111112,
+      "clips": 18,
+      "frequent_substitutions": [
+        [
+          "she \u2192 you",
+          1
+        ]
+      ],
+      "frequent_deletions": []
+    },
+    "teacher-timing": {
+      "errors": 9,
+      "words": 90,
+      "exact": 12,
+      "substitutions": 9,
+      "deletions": 0,
+      "insertions": 0,
+      "position_3": 4,
+      "position_1": 1,
+      "position_5": 2,
+      "position_4": 1,
+      "position_2": 1,
+      "wer": 0.1,
+      "clips": 18,
+      "frequent_substitutions": [
+        [
+          "pack \u2192 have",
+          2
+        ],
+        [
+          "pack \u2192 pass",
+          1
+        ],
+        [
+          "did \u2192 can",
+          1
+        ],
+        [
+          "chair \u2192 share",
+          1
+        ],
+        [
+          "the \u2192 with",
+          1
+        ],
+        [
+          "she \u2192 you",
+          1
+        ],
+        [
+          "name \u2192 mains",
+          1
+        ],
+        [
+          "pack \u2192 cut",
+          1
+        ]
+      ],
+      "frequent_deletions": []
+    }
+  }
+}

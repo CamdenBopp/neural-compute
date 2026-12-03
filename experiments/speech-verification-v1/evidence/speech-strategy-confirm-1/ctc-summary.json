@@ -1,0 +1,1743 @@
+{
+  "all": {
+    "griffin-12": {
+      "errors": 176,
+      "words": 336,
+      "exact": 0,
+      "substitutions": 140,
+      "deletions": 33,
+      "insertions": 3,
+      "position_4": 11,
+      "position_3": 18,
+      "position_2": 18,
+      "position_1": 21,
+      "position_5": 17,
+      "position_11": 13,
+      "position_10": 11,
+      "position_6": 11,
+      "position_9": 11,
+      "position_8": 16,
+      "position_13": 4,
+      "position_12": 6,
+      "position_7": 14,
+      "position_14": 2,
+      "wer": 0.5238095238095238,
+      "clips": 32,
+      "frequent_substitutions": [
+        [
+          "name \u2192 man",
+          2
+        ],
+        [
+          "pack \u2192 pat",
+          2
+        ],
+        [
+          "map \u2192 ma",
+          2
+        ],
+        [
+          "the \u2192 them",
+          2
+        ],
+        [
+          "book \u2192 blabof",
+          1
+        ],
+        [
+          "blue \u2192 madhe",
+          1
+        ],
+        [
+          "hear \u2192 behear",
+          1
+        ],
+        [
+          "they \u2192 an",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "the",
+          5
+        ],
+        [
+          "can",
+          4
+        ],
+        [
+          "blue",
+          3
+        ],
+        [
+          "read",
+          2
+        ],
+        [
+          "move",
+          2
+        ],
+        [
+          "put",
+          2
+        ],
+        [
+          "red",
+          2
+        ],
+        [
+          "tree",
+          2
+        ]
+      ]
+    },
+    "griffin-49": {
+      "errors": 172,
+      "words": 336,
+      "exact": 0,
+      "substitutions": 136,
+      "deletions": 36,
+      "insertions": 0,
+      "position_4": 12,
+      "position_1": 21,
+      "position_3": 18,
+      "position_5": 17,
+      "position_2": 16,
+      "position_11": 14,
+      "position_10": 12,
+      "position_9": 11,
+      "position_6": 11,
+      "position_8": 16,
+      "position_13": 3,
+      "position_12": 4,
+      "position_7": 15,
+      "position_14": 2,
+      "wer": 0.5119047619047619,
+      "clips": 32,
+      "frequent_substitutions": [
+        [
+          "he \u2192 you",
+          3
+        ],
+        [
+          "then \u2192 and",
+          2
+        ],
+        [
+          "though \u2192 and",
+          2
+        ],
+        [
+          "the \u2192 them",
+          2
+        ],
+        [
+          "red \u2192 right",
+          2
+        ],
+        [
+          "book \u2192 blabor",
+          1
+        ],
+        [
+          "read \u2192 ade",
+          1
+        ],
+        [
+          "name \u2192 man",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "blue",
+          5
+        ],
+        [
+          "can",
+          4
+        ],
+        [
+          "the",
+          3
+        ],
+        [
+          "they",
+          2
+        ],
+        [
+          "will",
+          2
+        ],
+        [
+          "put",
+          2
+        ],
+        [
+          "what",
+          2
+        ],
+        [
+          "read",
+          1
+        ]
+      ]
+    },
+    "guarded-policy": {
+      "errors": 179,
+      "words": 336,
+      "exact": 0,
+      "substitutions": 136,
+      "deletions": 41,
+      "insertions": 2,
+      "position_4": 12,
+      "position_3": 17,
+      "position_2": 16,
+      "position_1": 21,
+      "position_11": 11,
+      "position_10": 11,
+      "position_6": 15,
+      "position_5": 17,
+      "position_9": 14,
+      "position_8": 17,
+      "position_13": 2,
+      "position_12": 8,
+      "position_7": 14,
+      "position_14": 2,
+      "wer": 0.5327380952380952,
+      "clips": 32,
+      "frequent_substitutions": [
+        [
+          "book \u2192 brivo",
+          2
+        ],
+        [
+          "will \u2192 wil",
+          2
+        ],
+        [
+          "then \u2192 an",
+          2
+        ],
+        [
+          "then \u2192 and",
+          2
+        ],
+        [
+          "map \u2192 mat",
+          2
+        ],
+        [
+          "though \u2192 an",
+          2
+        ],
+        [
+          "book \u2192 blabof",
+          1
+        ],
+        [
+          "blue \u2192 madhe",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "the",
+          5
+        ],
+        [
+          "can",
+          5
+        ],
+        [
+          "blue",
+          5
+        ],
+        [
+          "red",
+          3
+        ],
+        [
+          "read",
+          2
+        ],
+        [
+          "move",
+          2
+        ],
+        [
+          "book",
+          2
+        ],
+        [
+          "put",
+          2
+        ]
+      ]
+    },
+    "mixed-policy": {
+      "errors": 180,
+      "words": 336,
+      "exact": 0,
+      "substitutions": 135,
+      "deletions": 43,
+      "insertions": 2,
+      "position_4": 14,
+      "position_3": 17,
+      "position_2": 15,
+      "position_1": 21,
+      "position_5": 19,
+      "position_11": 11,
+      "position_10": 11,
+      "position_6": 15,
+      "position_9": 14,
+      "position_8": 16,
+      "position_13": 2,
+      "position_12": 8,
+      "position_7": 14,
+      "position_14": 1,
+      "wer": 0.5357142857142857,
+      "clips": 32,
+      "frequent_substitutions": [
+        [
+          "then \u2192 and",
+          3
+        ],
+        [
+          "name \u2192 man",
+          2
+        ],
+        [
+          "will \u2192 wil",
+          2
+        ],
+        [
+          "then \u2192 an",
+          2
+        ],
+        [
+          "map \u2192 mat",
+          2
+        ],
+        [
+          "though \u2192 an",
+          2
+        ],
+        [
+          "book \u2192 blabof",
+          1
+        ],
+        [
+          "blue \u2192 madhe",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "the",
+          5
+        ],
+        [
+          "can",
+          5
+        ],
+        [
+          "blue",
+          5
+        ],
+        [
+          "read",
+          2
+        ],
+        [
+          "move",
+          2
+        ],
+        [
+          "will",
+          2
+        ],
+        [
+          "book",
+          2
+        ],
+        [
+          "red",
+          2
+        ]
+      ]
+    },
+    "prior-short-policy": {
+      "errors": 187,
+      "words": 336,
+      "exact": 0,
+      "substitutions": 150,
+      "deletions": 37,
+      "insertions": 0,
+      "position_4": 14,
+      "position_1": 21,
+      "position_3": 23,
+      "position_2": 18,
+      "position_11": 15,
+      "position_10": 12,
+      "position_6": 14,
+      "position_5": 15,
+      "position_9": 11,
+      "position_8": 18,
+      "position_12": 8,
+      "position_13": 3,
+      "position_7": 14,
+      "position_14": 1,
+      "wer": 0.5565476190476191,
+      "clips": 32,
+      "frequent_substitutions": [
+        [
+          "then \u2192 and",
+          3
+        ],
+        [
+          "hear \u2192 dear",
+          2
+        ],
+        [
+          "pack \u2192 pat",
+          2
+        ],
+        [
+          "will \u2192 wil",
+          2
+        ],
+        [
+          "name \u2192 man",
+          2
+        ],
+        [
+          "the \u2192 them",
+          2
+        ],
+        [
+          "book \u2192 blabof",
+          1
+        ],
+        [
+          "read \u2192 ade",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "can",
+          5
+        ],
+        [
+          "blue",
+          4
+        ],
+        [
+          "with",
+          3
+        ],
+        [
+          "red",
+          3
+        ],
+        [
+          "the",
+          2
+        ],
+        [
+          "move",
+          2
+        ],
+        [
+          "book",
+          2
+        ],
+        [
+          "put",
+          2
+        ]
+      ]
+    },
+    "say": {
+      "errors": 23,
+      "words": 336,
+      "exact": 17,
+      "substitutions": 19,
+      "deletions": 4,
+      "insertions": 0,
+      "position_1": 4,
+      "position_4": 3,
+      "position_3": 4,
+      "position_14": 2,
+      "position_9": 1,
+      "position_8": 3,
+      "position_7": 1,
+      "position_6": 1,
+      "position_5": 1,
+      "position_10": 2,
+      "position_2": 1,
+      "wer": 0.06845238095238096,
+      "clips": 32,
+      "frequent_substitutions": [
+        [
+          "red \u2192 read",
+          2
+        ],
+        [
+          "she \u2192 he",
+          1
+        ],
+        [
+          "cup \u2192 pinkcar",
+          1
+        ],
+        [
+          "cup \u2192 pinkap",
+          1
+        ],
+        [
+          "move \u2192 mootes",
+          1
+        ],
+        [
+          "the \u2192 a",
+          1
+        ],
+        [
+          "map \u2192 mas",
+          1
+        ],
+        [
+          "to \u2192 thenwalkto",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "pink",
+          2
+        ],
+        [
+          "then",
+          1
+        ],
+        [
+          "farm",
+          1
+        ]
+      ]
+    },
+    "train-best-fixed": {
+      "errors": 183,
+      "words": 336,
+      "exact": 0,
+      "substitutions": 143,
+      "deletions": 38,
+      "insertions": 2,
+      "position_4": 14,
+      "position_3": 20,
+      "position_1": 22,
+      "position_5": 19,
+      "position_2": 18,
+      "position_11": 12,
+      "position_10": 10,
+      "position_9": 11,
+      "position_6": 14,
+      "position_8": 17,
+      "position_13": 3,
+      "position_12": 6,
+      "position_7": 14,
+      "position_14": 1,
+      "wer": 0.5446428571428571,
+      "clips": 32,
+      "frequent_substitutions": [
+        [
+          "then \u2192 and",
+          3
+        ],
+        [
+          "lake \u2192 leg",
+          2
+        ],
+        [
+          "map \u2192 mat",
+          2
+        ],
+        [
+          "he \u2192 ye",
+          2
+        ],
+        [
+          "though \u2192 wen",
+          2
+        ],
+        [
+          "he \u2192 you",
+          2
+        ],
+        [
+          "pack \u2192 at",
+          2
+        ],
+        [
+          "the \u2192 them",
+          2
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "blue",
+          5
+        ],
+        [
+          "the",
+          5
+        ],
+        [
+          "can",
+          4
+        ],
+        [
+          "will",
+          3
+        ],
+        [
+          "red",
+          3
+        ],
+        [
+          "read",
+          2
+        ],
+        [
+          "put",
+          2
+        ],
+        [
+          "what",
+          2
+        ]
+      ]
+    }
+  },
+  "long": {
+    "griffin-12": {
+      "errors": 149,
+      "words": 300,
+      "exact": 0,
+      "substitutions": 122,
+      "deletions": 24,
+      "insertions": 3,
+      "position_11": 13,
+      "position_10": 11,
+      "position_6": 11,
+      "position_5": 15,
+      "position_9": 11,
+      "position_8": 16,
+      "position_3": 11,
+      "position_1": 13,
+      "position_2": 12,
+      "position_13": 4,
+      "position_12": 6,
+      "position_7": 14,
+      "position_4": 7,
+      "position_14": 2,
+      "wer": 0.49666666666666665,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "map \u2192 ma",
+          2
+        ],
+        [
+          "the \u2192 them",
+          2
+        ],
+        [
+          "farm \u2192 ifan",
+          1
+        ],
+        [
+          "the \u2192 shaut",
+          1
+        ],
+        [
+          "from \u2192 of",
+          1
+        ],
+        [
+          "run \u2192 pant",
+          1
+        ],
+        [
+          "pink \u2192 third",
+          1
+        ],
+        [
+          "chair \u2192 chat",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "the",
+          3
+        ],
+        [
+          "blue",
+          3
+        ],
+        [
+          "can",
+          2
+        ],
+        [
+          "put",
+          2
+        ],
+        [
+          "red",
+          2
+        ],
+        [
+          "tree",
+          2
+        ],
+        [
+          "to",
+          1
+        ],
+        [
+          "shop",
+          1
+        ]
+      ]
+    },
+    "griffin-49": {
+      "errors": 145,
+      "words": 300,
+      "exact": 0,
+      "substitutions": 119,
+      "deletions": 26,
+      "insertions": 0,
+      "position_11": 14,
+      "position_10": 12,
+      "position_9": 11,
+      "position_6": 11,
+      "position_5": 15,
+      "position_8": 16,
+      "position_4": 8,
+      "position_3": 10,
+      "position_1": 14,
+      "position_2": 10,
+      "position_13": 3,
+      "position_12": 4,
+      "position_7": 15,
+      "position_14": 2,
+      "wer": 0.48333333333333334,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "he \u2192 you",
+          3
+        ],
+        [
+          "then \u2192 and",
+          2
+        ],
+        [
+          "though \u2192 and",
+          2
+        ],
+        [
+          "the \u2192 them",
+          2
+        ],
+        [
+          "red \u2192 right",
+          2
+        ],
+        [
+          "farm \u2192 fan",
+          1
+        ],
+        [
+          "the \u2192 de",
+          1
+        ],
+        [
+          "to \u2192 shaut",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "blue",
+          4
+        ],
+        [
+          "can",
+          2
+        ],
+        [
+          "put",
+          2
+        ],
+        [
+          "what",
+          2
+        ],
+        [
+          "shop",
+          1
+        ],
+        [
+          "near",
+          1
+        ],
+        [
+          "chair",
+          1
+        ],
+        [
+          "then",
+          1
+        ]
+      ]
+    },
+    "guarded-policy": {
+      "errors": 154,
+      "words": 300,
+      "exact": 0,
+      "substitutions": 121,
+      "deletions": 31,
+      "insertions": 2,
+      "position_11": 11,
+      "position_10": 11,
+      "position_6": 15,
+      "position_5": 17,
+      "position_9": 14,
+      "position_8": 17,
+      "position_3": 10,
+      "position_1": 13,
+      "position_2": 10,
+      "position_13": 2,
+      "position_12": 8,
+      "position_7": 14,
+      "position_4": 8,
+      "position_14": 2,
+      "wer": 0.5133333333333333,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "then \u2192 an",
+          2
+        ],
+        [
+          "then \u2192 and",
+          2
+        ],
+        [
+          "map \u2192 mat",
+          2
+        ],
+        [
+          "though \u2192 an",
+          2
+        ],
+        [
+          "farm \u2192 defan",
+          1
+        ],
+        [
+          "the \u2192 shaf",
+          1
+        ],
+        [
+          "from \u2192 on",
+          1
+        ],
+        [
+          "run \u2192 pas",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "blue",
+          5
+        ],
+        [
+          "can",
+          3
+        ],
+        [
+          "red",
+          3
+        ],
+        [
+          "book",
+          2
+        ],
+        [
+          "put",
+          2
+        ],
+        [
+          "with",
+          2
+        ],
+        [
+          "the",
+          2
+        ],
+        [
+          "to",
+          1
+        ]
+      ]
+    },
+    "mixed-policy": {
+      "errors": 152,
+      "words": 300,
+      "exact": 0,
+      "substitutions": 119,
+      "deletions": 31,
+      "insertions": 2,
+      "position_11": 11,
+      "position_10": 11,
+      "position_6": 15,
+      "position_5": 17,
+      "position_9": 14,
+      "position_8": 16,
+      "position_3": 10,
+      "position_1": 13,
+      "position_2": 9,
+      "position_13": 2,
+      "position_12": 8,
+      "position_7": 14,
+      "position_4": 9,
+      "position_14": 1,
+      "wer": 0.5066666666666667,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "then \u2192 and",
+          3
+        ],
+        [
+          "then \u2192 an",
+          2
+        ],
+        [
+          "map \u2192 mat",
+          2
+        ],
+        [
+          "though \u2192 an",
+          2
+        ],
+        [
+          "farm \u2192 defan",
+          1
+        ],
+        [
+          "the \u2192 shaf",
+          1
+        ],
+        [
+          "from \u2192 on",
+          1
+        ],
+        [
+          "run \u2192 pas",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "blue",
+          5
+        ],
+        [
+          "can",
+          3
+        ],
+        [
+          "book",
+          2
+        ],
+        [
+          "red",
+          2
+        ],
+        [
+          "put",
+          2
+        ],
+        [
+          "the",
+          2
+        ],
+        [
+          "with",
+          2
+        ],
+        [
+          "to",
+          1
+        ]
+      ]
+    },
+    "prior-short-policy": {
+      "errors": 162,
+      "words": 300,
+      "exact": 0,
+      "substitutions": 133,
+      "deletions": 29,
+      "insertions": 0,
+      "position_11": 15,
+      "position_10": 12,
+      "position_6": 14,
+      "position_5": 15,
+      "position_9": 11,
+      "position_8": 18,
+      "position_3": 15,
+      "position_1": 14,
+      "position_12": 8,
+      "position_2": 12,
+      "position_13": 3,
+      "position_4": 10,
+      "position_7": 14,
+      "position_14": 1,
+      "wer": 0.54,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "then \u2192 and",
+          3
+        ],
+        [
+          "name \u2192 man",
+          2
+        ],
+        [
+          "the \u2192 them",
+          2
+        ],
+        [
+          "farm \u2192 ifan",
+          1
+        ],
+        [
+          "the \u2192 shaut",
+          1
+        ],
+        [
+          "from \u2192 of",
+          1
+        ],
+        [
+          "run \u2192 pant",
+          1
+        ],
+        [
+          "pink \u2192 third",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "can",
+          3
+        ],
+        [
+          "with",
+          3
+        ],
+        [
+          "red",
+          3
+        ],
+        [
+          "blue",
+          3
+        ],
+        [
+          "book",
+          2
+        ],
+        [
+          "put",
+          2
+        ],
+        [
+          "what",
+          2
+        ],
+        [
+          "to",
+          1
+        ]
+      ]
+    },
+    "say": {
+      "errors": 17,
+      "words": 300,
+      "exact": 12,
+      "substitutions": 15,
+      "deletions": 2,
+      "insertions": 0,
+      "position_4": 1,
+      "position_14": 2,
+      "position_9": 1,
+      "position_8": 3,
+      "position_7": 1,
+      "position_6": 1,
+      "position_3": 2,
+      "position_1": 2,
+      "position_5": 1,
+      "position_10": 2,
+      "position_2": 1,
+      "wer": 0.056666666666666664,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "red \u2192 read",
+          2
+        ],
+        [
+          "the \u2192 a",
+          1
+        ],
+        [
+          "map \u2192 mas",
+          1
+        ],
+        [
+          "to \u2192 thenwalkto",
+          1
+        ],
+        [
+          "walk \u2192 farms",
+          1
+        ],
+        [
+          "put \u2192 with",
+          1
+        ],
+        [
+          "cup \u2192 cut",
+          1
+        ],
+        [
+          "turn \u2192 turned",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "then",
+          1
+        ],
+        [
+          "farm",
+          1
+        ]
+      ]
+    },
+    "train-best-fixed": {
+      "errors": 154,
+      "words": 300,
+      "exact": 0,
+      "substitutions": 126,
+      "deletions": 26,
+      "insertions": 2,
+      "position_11": 12,
+      "position_10": 10,
+      "position_9": 11,
+      "position_6": 14,
+      "position_5": 17,
+      "position_3": 12,
+      "position_8": 17,
+      "position_1": 14,
+      "position_2": 12,
+      "position_13": 3,
+      "position_4": 9,
+      "position_12": 6,
+      "position_7": 14,
+      "position_14": 1,
+      "wer": 0.5133333333333333,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "then \u2192 and",
+          3
+        ],
+        [
+          "lake \u2192 leg",
+          2
+        ],
+        [
+          "map \u2192 mat",
+          2
+        ],
+        [
+          "he \u2192 ye",
+          2
+        ],
+        [
+          "though \u2192 wen",
+          2
+        ],
+        [
+          "he \u2192 you",
+          2
+        ],
+        [
+          "pack \u2192 at",
+          2
+        ],
+        [
+          "the \u2192 them",
+          2
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "blue",
+          4
+        ],
+        [
+          "can",
+          3
+        ],
+        [
+          "red",
+          3
+        ],
+        [
+          "the",
+          2
+        ],
+        [
+          "put",
+          2
+        ],
+        [
+          "will",
+          2
+        ],
+        [
+          "what",
+          2
+        ],
+        [
+          "shop",
+          1
+        ]
+      ]
+    }
+  },
+  "short": {
+    "griffin-12": {
+      "errors": 27,
+      "words": 36,
+      "exact": 0,
+      "substitutions": 18,
+      "deletions": 9,
+      "insertions": 0,
+      "position_4": 4,
+      "position_3": 7,
+      "position_2": 6,
+      "position_1": 8,
+      "position_5": 2,
+      "wer": 0.75,
+      "clips": 8,
+      "frequent_substitutions": [
+        [
+          "book \u2192 blabof",
+          1
+        ],
+        [
+          "blue \u2192 madhe",
+          1
+        ],
+        [
+          "name \u2192 man",
+          1
+        ],
+        [
+          "hear \u2192 behear",
+          1
+        ],
+        [
+          "they \u2192 an",
+          1
+        ],
+        [
+          "book \u2192 grivo",
+          1
+        ],
+        [
+          "blue \u2192 de",
+          1
+        ],
+        [
+          "the \u2192 ui",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "the",
+          2
+        ],
+        [
+          "read",
+          2
+        ],
+        [
+          "can",
+          2
+        ],
+        [
+          "move",
+          2
+        ],
+        [
+          "she",
+          1
+        ]
+      ]
+    },
+    "griffin-49": {
+      "errors": 27,
+      "words": 36,
+      "exact": 0,
+      "substitutions": 17,
+      "deletions": 10,
+      "insertions": 0,
+      "position_4": 4,
+      "position_1": 7,
+      "position_3": 8,
+      "position_5": 2,
+      "position_2": 6,
+      "wer": 0.75,
+      "clips": 8,
+      "frequent_substitutions": [
+        [
+          "book \u2192 blabor",
+          1
+        ],
+        [
+          "read \u2192 ade",
+          1
+        ],
+        [
+          "name \u2192 man",
+          1
+        ],
+        [
+          "hear \u2192 behear",
+          1
+        ],
+        [
+          "hear \u2192 dear",
+          1
+        ],
+        [
+          "they \u2192 we",
+          1
+        ],
+        [
+          "book \u2192 grdo",
+          1
+        ],
+        [
+          "blue \u2192 gide",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "can",
+          2
+        ],
+        [
+          "the",
+          2
+        ],
+        [
+          "blue",
+          1
+        ],
+        [
+          "they",
+          1
+        ],
+        [
+          "read",
+          1
+        ],
+        [
+          "she",
+          1
+        ],
+        [
+          "move",
+          1
+        ],
+        [
+          "will",
+          1
+        ]
+      ]
+    },
+    "guarded-policy": {
+      "errors": 25,
+      "words": 36,
+      "exact": 0,
+      "substitutions": 15,
+      "deletions": 10,
+      "insertions": 0,
+      "position_4": 4,
+      "position_3": 7,
+      "position_2": 6,
+      "position_1": 8,
+      "wer": 0.6944444444444444,
+      "clips": 8,
+      "frequent_substitutions": [
+        [
+          "book \u2192 blabof",
+          1
+        ],
+        [
+          "blue \u2192 madhe",
+          1
+        ],
+        [
+          "hear \u2192 dear",
+          1
+        ],
+        [
+          "they \u2192 ma",
+          1
+        ],
+        [
+          "book \u2192 brivo",
+          1
+        ],
+        [
+          "blue \u2192 ride",
+          1
+        ],
+        [
+          "pack \u2192 pat",
+          1
+        ],
+        [
+          "will \u2192 wil",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "the",
+          3
+        ],
+        [
+          "read",
+          2
+        ],
+        [
+          "can",
+          2
+        ],
+        [
+          "move",
+          2
+        ],
+        [
+          "she",
+          1
+        ]
+      ]
+    },
+    "mixed-policy": {
+      "errors": 28,
+      "words": 36,
+      "exact": 0,
+      "substitutions": 16,
+      "deletions": 12,
+      "insertions": 0,
+      "position_4": 5,
+      "position_3": 7,
+      "position_2": 6,
+      "position_1": 8,
+      "position_5": 2,
+      "wer": 0.7777777777777778,
+      "clips": 8,
+      "frequent_substitutions": [
+        [
+          "book \u2192 blabof",
+          1
+        ],
+        [
+          "blue \u2192 madhe",
+          1
+        ],
+        [
+          "name \u2192 man",
+          1
+        ],
+        [
+          "hear \u2192 of",
+          1
+        ],
+        [
+          "they \u2192 mader",
+          1
+        ],
+        [
+          "book \u2192 grivo",
+          1
+        ],
+        [
+          "blue \u2192 de",
+          1
+        ],
+        [
+          "the \u2192 ui",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "the",
+          3
+        ],
+        [
+          "read",
+          2
+        ],
+        [
+          "can",
+          2
+        ],
+        [
+          "move",
+          2
+        ],
+        [
+          "pack",
+          1
+        ],
+        [
+          "will",
+          1
+        ],
+        [
+          "she",
+          1
+        ]
+      ]
+    },
+    "prior-short-policy": {
+      "errors": 25,
+      "words": 36,
+      "exact": 0,
+      "substitutions": 17,
+      "deletions": 8,
+      "insertions": 0,
+      "position_4": 4,
+      "position_1": 7,
+      "position_3": 8,
+      "position_2": 6,
+      "wer": 0.6944444444444444,
+      "clips": 8,
+      "frequent_substitutions": [
+        [
+          "hear \u2192 dear",
+          2
+        ],
+        [
+          "book \u2192 blabof",
+          1
+        ],
+        [
+          "read \u2192 ade",
+          1
+        ],
+        [
+          "they \u2192 ma",
+          1
+        ],
+        [
+          "they \u2192 anwe",
+          1
+        ],
+        [
+          "book \u2192 brivo",
+          1
+        ],
+        [
+          "blue \u2192 de",
+          1
+        ],
+        [
+          "the \u2192 wi",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "can",
+          2
+        ],
+        [
+          "move",
+          2
+        ],
+        [
+          "blue",
+          1
+        ],
+        [
+          "read",
+          1
+        ],
+        [
+          "the",
+          1
+        ],
+        [
+          "will",
+          1
+        ]
+      ]
+    },
+    "say": {
+      "errors": 6,
+      "words": 36,
+      "exact": 5,
+      "substitutions": 4,
+      "deletions": 2,
+      "insertions": 0,
+      "position_1": 2,
+      "position_4": 2,
+      "position_3": 2,
+      "wer": 0.16666666666666666,
+      "clips": 8,
+      "frequent_substitutions": [
+        [
+          "she \u2192 he",
+          1
+        ],
+        [
+          "cup \u2192 pinkcar",
+          1
+        ],
+        [
+          "cup \u2192 pinkap",
+          1
+        ],
+        [
+          "move \u2192 mootes",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "pink",
+          2
+        ]
+      ]
+    },
+    "train-best-fixed": {
+      "errors": 29,
+      "words": 36,
+      "exact": 0,
+      "substitutions": 17,
+      "deletions": 12,
+      "insertions": 0,
+      "position_4": 5,
+      "position_3": 8,
+      "position_1": 8,
+      "position_5": 2,
+      "position_2": 6,
+      "wer": 0.8055555555555556,
+      "clips": 8,
+      "frequent_substitutions": [
+        [
+          "book \u2192 blabof",
+          1
+        ],
+        [
+          "name \u2192 man",
+          1
+        ],
+        [
+          "hear \u2192 of",
+          1
+        ],
+        [
+          "they \u2192 mader",
+          1
+        ],
+        [
+          "hear \u2192 gear",
+          1
+        ],
+        [
+          "they \u2192 me",
+          1
+        ],
+        [
+          "can \u2192 an",
+          1
+        ],
+        [
+          "book \u2192 brivo",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "the",
+          3
+        ],
+        [
+          "read",
+          2
+        ],
+        [
+          "blue",
+          1
+        ],
+        [
+          "can",
+          1
+        ],
+        [
+          "move",
+          1
+        ],
+        [
+          "pink",
+          1
+        ],
+        [
+          "pack",
+          1
+        ],
+        [
+          "will",
+          1
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,3170 @@
+{
+  "all": {
+    "initial-v2": {
+      "errors": 224,
+      "words": 420,
+      "exact": 0,
+      "substitutions": 182,
+      "deletions": 42,
+      "insertions": 0,
+      "position_5": 56,
+      "position_3": 42,
+      "position_2": 28,
+      "position_1": 84,
+      "position_4": 14,
+      "wer": 0.5333333333333333,
+      "clips": 84,
+      "frequent_substitutions": [
+        [
+          "shirt \u2192 sure",
+          14
+        ],
+        [
+          "put \u2192 but",
+          14
+        ],
+        [
+          "can \u2192 wak",
+          14
+        ],
+        [
+          "name \u2192 man",
+          14
+        ],
+        [
+          "pack \u2192 accept",
+          14
+        ],
+        [
+          "shirt \u2192 thesure",
+          14
+        ],
+        [
+          "we \u2192 w",
+          14
+        ],
+        [
+          "they \u2192 thk",
+          14
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          14
+        ],
+        [
+          "did",
+          14
+        ],
+        [
+          "the",
+          14
+        ]
+      ]
+    },
+    "model": {
+      "errors": 219,
+      "words": 420,
+      "exact": 13,
+      "substitutions": 130,
+      "deletions": 87,
+      "insertions": 2,
+      "position_3": 50,
+      "position_2": 39,
+      "position_1": 50,
+      "position_5": 49,
+      "position_4": 29,
+      "wer": 0.5214285714285715,
+      "clips": 84,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          5
+        ],
+        [
+          "did \u2192 id",
+          4
+        ],
+        [
+          "shirt \u2192 shire",
+          3
+        ],
+        [
+          "shirt \u2192 sherf",
+          3
+        ],
+        [
+          "shirt \u2192 shirf",
+          3
+        ],
+        [
+          "the \u2192 e",
+          3
+        ],
+        [
+          "name \u2192 mane",
+          2
+        ],
+        [
+          "shirt \u2192 shires",
+          2
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          21
+        ],
+        [
+          "did",
+          19
+        ],
+        [
+          "can",
+          12
+        ],
+        [
+          "the",
+          11
+        ],
+        [
+          "pack",
+          6
+        ],
+        [
+          "they",
+          5
+        ],
+        [
+          "get",
+          3
+        ],
+        [
+          "keep",
+          3
+        ]
+      ]
+    },
+    "model-with-lead-in": {
+      "errors": 209,
+      "words": 420,
+      "exact": 15,
+      "substitutions": 140,
+      "deletions": 67,
+      "insertions": 2,
+      "position_3": 49,
+      "position_2": 40,
+      "position_1": 42,
+      "position_5": 49,
+      "position_4": 27,
+      "wer": 0.4976190476190476,
+      "clips": 84,
+      "frequent_substitutions": [
+        [
+          "shirt \u2192 shirf",
+          5
+        ],
+        [
+          "shirt \u2192 sherf",
+          5
+        ],
+        [
+          "the \u2192 a",
+          5
+        ],
+        [
+          "name \u2192 man",
+          4
+        ],
+        [
+          "the \u2192 to",
+          3
+        ],
+        [
+          "did \u2192 and",
+          3
+        ],
+        [
+          "the \u2192 e",
+          2
+        ],
+        [
+          "get \u2192 de",
+          2
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          18
+        ],
+        [
+          "did",
+          16
+        ],
+        [
+          "can",
+          14
+        ],
+        [
+          "the",
+          6
+        ],
+        [
+          "they",
+          3
+        ],
+        [
+          "pack",
+          3
+        ],
+        [
+          "keep",
+          3
+        ],
+        [
+          "put",
+          2
+        ]
+      ]
+    },
+    "oracle-full": {
+      "errors": 137,
+      "words": 420,
+      "exact": 35,
+      "substitutions": 77,
+      "deletions": 58,
+      "insertions": 2,
+      "position_1": 33,
+      "position_2": 30,
+      "position_5": 25,
+      "position_4": 22,
+      "position_3": 25,
+      "wer": 0.3261904761904762,
+      "clips": 84,
+      "frequent_substitutions": [
+        [
+          "we \u2192 wwe",
+          2
+        ],
+        [
+          "the \u2192 a",
+          2
+        ],
+        [
+          "did \u2192 id",
+          2
+        ],
+        [
+          "the \u2192 ta",
+          2
+        ],
+        [
+          "did \u2192 tit",
+          1
+        ],
+        [
+          "she \u2192 you",
+          1
+        ],
+        [
+          "name \u2192 i",
+          1
+        ],
+        [
+          "the \u2192 pgle",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          15
+        ],
+        [
+          "did",
+          12
+        ],
+        [
+          "can",
+          9
+        ],
+        [
+          "the",
+          6
+        ],
+        [
+          "they",
+          4
+        ],
+        [
+          "pack",
+          3
+        ],
+        [
+          "get",
+          2
+        ],
+        [
+          "move",
+          2
+        ]
+      ]
+    },
+    "oracle-word": {
+      "errors": 145,
+      "words": 420,
+      "exact": 37,
+      "substitutions": 87,
+      "deletions": 57,
+      "insertions": 1,
+      "position_1": 30,
+      "position_2": 31,
+      "position_5": 31,
+      "position_4": 21,
+      "position_3": 31,
+      "wer": 0.34523809523809523,
+      "clips": 84,
+      "frequent_substitutions": [
+        [
+          "name \u2192 paglename",
+          2
+        ],
+        [
+          "the \u2192 a",
+          2
+        ],
+        [
+          "did \u2192 dif",
+          1
+        ],
+        [
+          "she \u2192 ye",
+          1
+        ],
+        [
+          "name \u2192 m",
+          1
+        ],
+        [
+          "the \u2192 of",
+          1
+        ],
+        [
+          "pack \u2192 ight",
+          1
+        ],
+        [
+          "pack \u2192 repack",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          17
+        ],
+        [
+          "did",
+          10
+        ],
+        [
+          "can",
+          10
+        ],
+        [
+          "the",
+          6
+        ],
+        [
+          "pack",
+          3
+        ],
+        [
+          "they",
+          2
+        ],
+        [
+          "chair",
+          2
+        ],
+        [
+          "move",
+          2
+        ]
+      ]
+    },
+    "prefix-oracle": {
+      "errors": 214,
+      "words": 420,
+      "exact": 13,
+      "substitutions": 142,
+      "deletions": 70,
+      "insertions": 2,
+      "position_1": 45,
+      "position_5": 51,
+      "position_4": 28,
+      "position_3": 52,
+      "position_2": 36,
+      "wer": 0.5095238095238095,
+      "clips": 84,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          5
+        ],
+        [
+          "can \u2192 and",
+          3
+        ],
+        [
+          "name \u2192 main",
+          3
+        ],
+        [
+          "pack \u2192 pass",
+          3
+        ],
+        [
+          "shirt \u2192 sherf",
+          3
+        ],
+        [
+          "get \u2192 gat",
+          2
+        ],
+        [
+          "see \u2192 in",
+          2
+        ],
+        [
+          "shirt \u2192 s",
+          2
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          18
+        ],
+        [
+          "did",
+          16
+        ],
+        [
+          "can",
+          12
+        ],
+        [
+          "the",
+          8
+        ],
+        [
+          "put",
+          3
+        ],
+        [
+          "keep",
+          3
+        ],
+        [
+          "pack",
+          2
+        ],
+        [
+          "they",
+          2
+        ]
+      ]
+    },
+    "say-batch": {
+      "errors": 143,
+      "words": 420,
+      "exact": 37,
+      "substitutions": 72,
+      "deletions": 69,
+      "insertions": 2,
+      "position_1": 28,
+      "position_2": 27,
+      "position_3": 34,
+      "position_5": 25,
+      "position_4": 27,
+      "wer": 0.3404761904761905,
+      "clips": 84,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          5
+        ],
+        [
+          "we \u2192 e",
+          2
+        ],
+        [
+          "did \u2192 di",
+          1
+        ],
+        [
+          "did \u2192 if",
+          1
+        ],
+        [
+          "she \u2192 you",
+          1
+        ],
+        [
+          "pack \u2192 repact",
+          1
+        ],
+        [
+          "pack \u2192 repack",
+          1
+        ],
+        [
+          "get \u2192 theyget",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          15
+        ],
+        [
+          "did",
+          14
+        ],
+        [
+          "can",
+          11
+        ],
+        [
+          "the",
+          8
+        ],
+        [
+          "pack",
+          4
+        ],
+        [
+          "put",
+          3
+        ],
+        [
+          "move",
+          3
+        ],
+        [
+          "keep",
+          3
+        ]
+      ]
+    },
+    "say-direct": {
+      "errors": 132,
+      "words": 420,
+      "exact": 38,
+      "substitutions": 67,
+      "deletions": 62,
+      "insertions": 3,
+      "position_1": 29,
+      "position_5": 23,
+      "position_4": 25,
+      "position_3": 25,
+      "position_2": 27,
+      "wer": 0.3142857142857143,
+      "clips": 84,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          6
+        ],
+        [
+          "we \u2192 e",
+          2
+        ],
+        [
+          "can \u2192 kan",
+          2
+        ],
+        [
+          "shirt \u2192 shirts",
+          2
+        ],
+        [
+          "did \u2192 if",
+          1
+        ],
+        [
+          "we \u2192 edy",
+          1
+        ],
+        [
+          "the \u2192 backe",
+          1
+        ],
+        [
+          "she \u2192 yo",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          14
+        ],
+        [
+          "did",
+          11
+        ],
+        [
+          "can",
+          9
+        ],
+        [
+          "the",
+          8
+        ],
+        [
+          "pack",
+          3
+        ],
+        [
+          "get",
+          3
+        ],
+        [
+          "they",
+          3
+        ],
+        [
+          "put",
+          3
+        ]
+      ]
+    },
+    "suffix-oracle": {
+      "errors": 214,
+      "words": 420,
+      "exact": 18,
+      "substitutions": 129,
+      "deletions": 81,
+      "insertions": 4,
+      "position_5": 32,
+      "position_3": 49,
+      "position_2": 43,
+      "position_1": 53,
+      "position_4": 33,
+      "wer": 0.5095238095238095,
+      "clips": 84,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          9
+        ],
+        [
+          "she \u2192 you",
+          4
+        ],
+        [
+          "chair \u2192 char",
+          2
+        ],
+        [
+          "did \u2192 t",
+          2
+        ],
+        [
+          "the \u2192 e",
+          2
+        ],
+        [
+          "did \u2192 id",
+          2
+        ],
+        [
+          "we \u2192 e",
+          2
+        ],
+        [
+          "the \u2192 an",
+          2
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          25
+        ],
+        [
+          "did",
+          19
+        ],
+        [
+          "can",
+          13
+        ],
+        [
+          "the",
+          7
+        ],
+        [
+          "they",
+          4
+        ],
+        [
+          "keep",
+          4
+        ],
+        [
+          "pack",
+          3
+        ],
+        [
+          "get",
+          2
+        ]
+      ]
+    },
+    "teacher-spectrum": {
+      "errors": 154,
+      "words": 420,
+      "exact": 33,
+      "substitutions": 89,
+      "deletions": 65,
+      "insertions": 0,
+      "position_1": 35,
+      "position_3": 38,
+      "position_2": 33,
+      "position_5": 27,
+      "position_4": 21,
+      "wer": 0.36666666666666664,
+      "clips": 84,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          3
+        ],
+        [
+          "the \u2192 o",
+          2
+        ],
+        [
+          "did \u2192 dif",
+          1
+        ],
+        [
+          "pack \u2192 repet",
+          1
+        ],
+        [
+          "name \u2192 day",
+          1
+        ],
+        [
+          "pack \u2192 by",
+          1
+        ],
+        [
+          "the \u2192 mova",
+          1
+        ],
+        [
+          "move \u2192 an",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          17
+        ],
+        [
+          "can",
+          13
+        ],
+        [
+          "did",
+          12
+        ],
+        [
+          "the",
+          5
+        ],
+        [
+          "pack",
+          3
+        ],
+        [
+          "they",
+          3
+        ],
+        [
+          "keep",
+          3
+        ],
+        [
+          "put",
+          2
+        ]
+      ]
+    },
+    "teacher-timing": {
+      "errors": 234,
+      "words": 420,
+      "exact": 10,
+      "substitutions": 140,
+      "deletions": 90,
+      "insertions": 4,
+      "position_3": 50,
+      "position_2": 40,
+      "position_1": 60,
+      "position_5": 53,
+      "position_4": 27,
+      "wer": 0.5571428571428572,
+      "clips": 84,
+      "frequent_substitutions": [
+        [
+          "we \u2192 e",
+          6
+        ],
+        [
+          "shirt \u2192 shire",
+          3
+        ],
+        [
+          "name \u2192 main",
+          3
+        ],
+        [
+          "did \u2192 i",
+          3
+        ],
+        [
+          "shirt \u2192 shirts",
+          3
+        ],
+        [
+          "the \u2192 a",
+          3
+        ],
+        [
+          "the \u2192 to",
+          2
+        ],
+        [
+          "did \u2192 id",
+          2
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          26
+        ],
+        [
+          "did",
+          20
+        ],
+        [
+          "can",
+          12
+        ],
+        [
+          "the",
+          10
+        ],
+        [
+          "pack",
+          5
+        ],
+        [
+          "get",
+          3
+        ],
+        [
+          "they",
+          3
+        ],
+        [
+          "keep",
+          3
+        ]
+      ]
+    }
+  },
+  "conversational": {
+    "initial-v2": {
+      "errors": 128,
+      "words": 240,
+      "exact": 0,
+      "substitutions": 104,
+      "deletions": 24,
+      "insertions": 0,
+      "position_5": 32,
+      "position_3": 24,
+      "position_2": 16,
+      "position_1": 48,
+      "position_4": 8,
+      "wer": 0.5333333333333333,
+      "clips": 48,
+      "frequent_substitutions": [
+        [
+          "shirt \u2192 sure",
+          8
+        ],
+        [
+          "put \u2192 but",
+          8
+        ],
+        [
+          "can \u2192 wak",
+          8
+        ],
+        [
+          "name \u2192 man",
+          8
+        ],
+        [
+          "pack \u2192 accept",
+          8
+        ],
+        [
+          "shirt \u2192 thesure",
+          8
+        ],
+        [
+          "we \u2192 w",
+          8
+        ],
+        [
+          "they \u2192 thk",
+          8
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          8
+        ],
+        [
+          "did",
+          8
+        ],
+        [
+          "the",
+          8
+        ]
+      ]
+    },
+    "model": {
+      "errors": 77,
+      "words": 240,
+      "exact": 13,
+      "substitutions": 64,
+      "deletions": 12,
+      "insertions": 1,
+      "position_3": 18,
+      "position_2": 11,
+      "position_1": 19,
+      "position_5": 23,
+      "position_4": 5,
+      "wer": 0.32083333333333336,
+      "clips": 48,
+      "frequent_substitutions": [
+        [
+          "shirt \u2192 shire",
+          3
+        ],
+        [
+          "shirt \u2192 shirf",
+          3
+        ],
+        [
+          "did \u2192 id",
+          3
+        ],
+        [
+          "name \u2192 mane",
+          2
+        ],
+        [
+          "shirt \u2192 shires",
+          2
+        ],
+        [
+          "shirt \u2192 sherf",
+          2
+        ],
+        [
+          "we \u2192 e",
+          2
+        ],
+        [
+          "name \u2192 man",
+          2
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "did",
+          5
+        ],
+        [
+          "we",
+          3
+        ],
+        [
+          "they",
+          1
+        ],
+        [
+          "she",
+          1
+        ],
+        [
+          "keep",
+          1
+        ],
+        [
+          "can",
+          1
+        ]
+      ]
+    },
+    "model-with-lead-in": {
+      "errors": 72,
+      "words": 240,
+      "exact": 15,
+      "substitutions": 59,
+      "deletions": 12,
+      "insertions": 1,
+      "position_3": 18,
+      "position_2": 11,
+      "position_1": 12,
+      "position_5": 24,
+      "position_4": 6,
+      "wer": 0.3,
+      "clips": 48,
+      "frequent_substitutions": [
+        [
+          "shirt \u2192 shirf",
+          5
+        ],
+        [
+          "shirt \u2192 sherf",
+          5
+        ],
+        [
+          "name \u2192 man",
+          3
+        ],
+        [
+          "shirt \u2192 shires",
+          2
+        ],
+        [
+          "the \u2192 to",
+          2
+        ],
+        [
+          "the \u2192 a",
+          2
+        ],
+        [
+          "pack \u2192 cat",
+          2
+        ],
+        [
+          "name \u2192 main",
+          2
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "did",
+          5
+        ],
+        [
+          "we",
+          2
+        ],
+        [
+          "can",
+          2
+        ],
+        [
+          "they",
+          1
+        ],
+        [
+          "the",
+          1
+        ],
+        [
+          "keep",
+          1
+        ]
+      ]
+    },
+    "oracle-full": {
+      "errors": 29,
+      "words": 240,
+      "exact": 30,
+      "substitutions": 23,
+      "deletions": 4,
+      "insertions": 2,
+      "position_1": 8,
+      "position_2": 7,
+      "position_3": 3,
+      "position_4": 5,
+      "position_5": 4,
+      "wer": 0.12083333333333333,
+      "clips": 48,
+      "frequent_substitutions": [
+        [
+          "we \u2192 wwe",
+          2
+        ],
+        [
+          "the \u2192 a",
+          2
+        ],
+        [
+          "did \u2192 tit",
+          1
+        ],
+        [
+          "she \u2192 you",
+          1
+        ],
+        [
+          "pack \u2192 repack",
+          1
+        ],
+        [
+          "pack \u2192 repat",
+          1
+        ],
+        [
+          "we \u2192 gid",
+          1
+        ],
+        [
+          "pack \u2192 ack",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          2
+        ],
+        [
+          "did",
+          1
+        ],
+        [
+          "the",
+          1
+        ]
+      ]
+    },
+    "oracle-word": {
+      "errors": 28,
+      "words": 240,
+      "exact": 31,
+      "substitutions": 23,
+      "deletions": 4,
+      "insertions": 1,
+      "position_1": 4,
+      "position_2": 9,
+      "position_3": 5,
+      "position_4": 4,
+      "position_5": 5,
+      "wer": 0.11666666666666667,
+      "clips": 48,
+      "frequent_substitutions": [
+        [
+          "did \u2192 dif",
+          1
+        ],
+        [
+          "she \u2192 ye",
+          1
+        ],
+        [
+          "pack \u2192 repack",
+          1
+        ],
+        [
+          "pack \u2192 repat",
+          1
+        ],
+        [
+          "we \u2192 he",
+          1
+        ],
+        [
+          "did \u2192 t",
+          1
+        ],
+        [
+          "the \u2192 e",
+          1
+        ],
+        [
+          "shirt \u2192 shir",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          3
+        ],
+        [
+          "can",
+          1
+        ]
+      ]
+    },
+    "prefix-oracle": {
+      "errors": 72,
+      "words": 240,
+      "exact": 13,
+      "substitutions": 61,
+      "deletions": 10,
+      "insertions": 1,
+      "position_1": 15,
+      "position_5": 25,
+      "position_4": 5,
+      "position_3": 19,
+      "position_2": 7,
+      "wer": 0.3,
+      "clips": 48,
+      "frequent_substitutions": [
+        [
+          "name \u2192 main",
+          3
+        ],
+        [
+          "pack \u2192 pass",
+          3
+        ],
+        [
+          "can \u2192 and",
+          2
+        ],
+        [
+          "pack \u2192 pat",
+          2
+        ],
+        [
+          "shirt \u2192 shirf",
+          2
+        ],
+        [
+          "shirt \u2192 sherf",
+          2
+        ],
+        [
+          "shirt \u2192 sure",
+          2
+        ],
+        [
+          "shirt \u2192 shirts",
+          2
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          4
+        ],
+        [
+          "did",
+          3
+        ],
+        [
+          "can",
+          2
+        ],
+        [
+          "put",
+          1
+        ]
+      ]
+    },
+    "say-batch": {
+      "errors": 25,
+      "words": 240,
+      "exact": 31,
+      "substitutions": 21,
+      "deletions": 4,
+      "insertions": 0,
+      "position_1": 5,
+      "position_2": 4,
+      "position_3": 6,
+      "position_4": 6,
+      "position_5": 4,
+      "wer": 0.10416666666666667,
+      "clips": 48,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          4
+        ],
+        [
+          "we \u2192 e",
+          2
+        ],
+        [
+          "did \u2192 di",
+          1
+        ],
+        [
+          "did \u2192 if",
+          1
+        ],
+        [
+          "she \u2192 you",
+          1
+        ],
+        [
+          "pack \u2192 repact",
+          1
+        ],
+        [
+          "pack \u2192 repack",
+          1
+        ],
+        [
+          "get \u2192 theyget",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          2
+        ],
+        [
+          "did",
+          1
+        ],
+        [
+          "the",
+          1
+        ]
+      ]
+    },
+    "say-direct": {
+      "errors": 22,
+      "words": 240,
+      "exact": 32,
+      "substitutions": 18,
+      "deletions": 3,
+      "insertions": 1,
+      "position_1": 3,
+      "position_2": 5,
+      "position_3": 5,
+      "position_4": 4,
+      "position_5": 4,
+      "wer": 0.09166666666666666,
+      "clips": 48,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          2
+        ],
+        [
+          "can \u2192 kan",
+          2
+        ],
+        [
+          "shirt \u2192 shirts",
+          2
+        ],
+        [
+          "did \u2192 if",
+          1
+        ],
+        [
+          "she \u2192 yo",
+          1
+        ],
+        [
+          "pack \u2192 repact",
+          1
+        ],
+        [
+          "pack \u2192 repack",
+          1
+        ],
+        [
+          "pack \u2192 ack",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          2
+        ],
+        [
+          "the",
+          1
+        ]
+      ]
+    },
+    "suffix-oracle": {
+      "errors": 73,
+      "words": 240,
+      "exact": 18,
+      "substitutions": 58,
+      "deletions": 12,
+      "insertions": 3,
+      "position_5": 8,
+      "position_3": 19,
+      "position_2": 14,
+      "position_1": 19,
+      "position_4": 10,
+      "wer": 0.30416666666666664,
+      "clips": 48,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          3
+        ],
+        [
+          "chair \u2192 char",
+          2
+        ],
+        [
+          "the \u2192 e",
+          2
+        ],
+        [
+          "did \u2192 id",
+          2
+        ],
+        [
+          "get \u2192 a",
+          1
+        ],
+        [
+          "they \u2192 en",
+          1
+        ],
+        [
+          "did \u2192 en",
+          1
+        ],
+        [
+          "they \u2192 ge",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          6
+        ],
+        [
+          "did",
+          4
+        ],
+        [
+          "keep",
+          1
+        ],
+        [
+          "can",
+          1
+        ]
+      ]
+    },
+    "teacher-spectrum": {
+      "errors": 29,
+      "words": 240,
+      "exact": 31,
+      "substitutions": 26,
+      "deletions": 3,
+      "insertions": 0,
+      "position_1": 5,
+      "position_3": 9,
+      "position_2": 6,
+      "position_4": 5,
+      "position_5": 4,
+      "wer": 0.12083333333333333,
+      "clips": 48,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          3
+        ],
+        [
+          "did \u2192 dif",
+          1
+        ],
+        [
+          "pack \u2192 repet",
+          1
+        ],
+        [
+          "the \u2192 mova",
+          1
+        ],
+        [
+          "move \u2192 an",
+          1
+        ],
+        [
+          "pack \u2192 pcked",
+          1
+        ],
+        [
+          "did \u2192 in",
+          1
+        ],
+        [
+          "she \u2192 ye",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          2
+        ],
+        [
+          "can",
+          1
+        ]
+      ]
+    },
+    "teacher-timing": {
+      "errors": 87,
+      "words": 240,
+      "exact": 10,
+      "substitutions": 70,
+      "deletions": 14,
+      "insertions": 3,
+      "position_3": 17,
+      "position_2": 11,
+      "position_1": 26,
+      "position_5": 24,
+      "position_4": 6,
+      "wer": 0.3625,
+      "clips": 48,
+      "frequent_substitutions": [
+        [
+          "we \u2192 e",
+          5
+        ],
+        [
+          "shirt \u2192 shire",
+          3
+        ],
+        [
+          "name \u2192 main",
+          3
+        ],
+        [
+          "shirt \u2192 shirts",
+          3
+        ],
+        [
+          "did \u2192 id",
+          2
+        ],
+        [
+          "shirt \u2192 shirf",
+          2
+        ],
+        [
+          "pack \u2192 cat",
+          2
+        ],
+        [
+          "did \u2192 in",
+          2
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "did",
+          6
+        ],
+        [
+          "we",
+          5
+        ],
+        [
+          "she",
+          1
+        ],
+        [
+          "pack",
+          1
+        ],
+        [
+          "can",
+          1
+        ]
+      ]
+    }
+  },
+  "dectalk": {
+    "initial-v2": {
+      "errors": 32,
+      "words": 60,
+      "exact": 0,
+      "substitutions": 26,
+      "deletions": 6,
+      "insertions": 0,
+      "position_5": 8,
+      "position_3": 6,
+      "position_2": 4,
+      "position_1": 12,
+      "position_4": 2,
+      "wer": 0.5333333333333333,
+      "clips": 12,
+      "frequent_substitutions": [
+        [
+          "shirt \u2192 sure",
+          2
+        ],
+        [
+          "put \u2192 but",
+          2
+        ],
+        [
+          "can \u2192 wak",
+          2
+        ],
+        [
+          "name \u2192 man",
+          2
+        ],
+        [
+          "pack \u2192 accept",
+          2
+        ],
+        [
+          "shirt \u2192 thesure",
+          2
+        ],
+        [
+          "we \u2192 w",
+          2
+        ],
+        [
+          "they \u2192 thk",
+          2
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          2
+        ],
+        [
+          "did",
+          2
+        ],
+        [
+          "the",
+          2
+        ]
+      ]
+    },
+    "model": {
+      "errors": 37,
+      "words": 60,
+      "exact": 0,
+      "substitutions": 27,
+      "deletions": 9,
+      "insertions": 1,
+      "position_4": 7,
+      "position_2": 6,
+      "position_1": 7,
+      "position_5": 7,
+      "position_3": 9,
+      "wer": 0.6166666666666667,
+      "clips": 12,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          4
+        ],
+        [
+          "they \u2192 ime",
+          1
+        ],
+        [
+          "name \u2192 imepately",
+          1
+        ],
+        [
+          "name \u2192 teman",
+          1
+        ],
+        [
+          "the \u2192 passed",
+          1
+        ],
+        [
+          "did \u2192 as",
+          1
+        ],
+        [
+          "voice \u2192 boys",
+          1
+        ],
+        [
+          "she \u2192 you",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "did",
+          3
+        ],
+        [
+          "pack",
+          2
+        ],
+        [
+          "we",
+          2
+        ],
+        [
+          "the",
+          1
+        ],
+        [
+          "can",
+          1
+        ]
+      ]
+    },
+    "model-with-lead-in": {
+      "errors": 32,
+      "words": 60,
+      "exact": 0,
+      "substitutions": 25,
+      "deletions": 7,
+      "insertions": 0,
+      "position_2": 5,
+      "position_1": 8,
+      "position_5": 7,
+      "position_4": 4,
+      "position_3": 8,
+      "wer": 0.5333333333333333,
+      "clips": 12,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          3
+        ],
+        [
+          "did \u2192 and",
+          2
+        ],
+        [
+          "they \u2192 binin",
+          1
+        ],
+        [
+          "name \u2192 packily",
+          1
+        ],
+        [
+          "the \u2192 me",
+          1
+        ],
+        [
+          "pack \u2192 giv",
+          1
+        ],
+        [
+          "did \u2192 ti",
+          1
+        ],
+        [
+          "name \u2192 man",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          3
+        ],
+        [
+          "did",
+          2
+        ],
+        [
+          "can",
+          2
+        ]
+      ]
+    },
+    "oracle-full": {
+      "errors": 9,
+      "words": 60,
+      "exact": 5,
+      "substitutions": 9,
+      "deletions": 0,
+      "insertions": 0,
+      "position_1": 4,
+      "position_3": 3,
+      "position_5": 2,
+      "wer": 0.15,
+      "clips": 12,
+      "frequent_substitutions": [
+        [
+          "did \u2192 if",
+          1
+        ],
+        [
+          "put \u2192 pot",
+          1
+        ],
+        [
+          "voice \u2192 lawis",
+          1
+        ],
+        [
+          "pack \u2192 pag",
+          1
+        ],
+        [
+          "did \u2192 it",
+          1
+        ],
+        [
+          "did \u2192 id",
+          1
+        ],
+        [
+          "name \u2192 mad",
+          1
+        ],
+        [
+          "did \u2192 et",
+          1
+        ]
+      ],
+      "frequent_deletions": []
+    },
+    "oracle-word": {
+      "errors": 12,
+      "words": 60,
+      "exact": 6,
+      "substitutions": 12,
+      "deletions": 0,
+      "insertions": 0,
+      "position_3": 5,
+      "position_1": 3,
+      "position_5": 3,
+      "position_2": 1,
+      "wer": 0.2,
+      "clips": 12,
+      "frequent_substitutions": [
+        [
+          "put \u2192 fot",
+          1
+        ],
+        [
+          "we \u2192 wee",
+          1
+        ],
+        [
+          "voice \u2192 lawes",
+          1
+        ],
+        [
+          "see \u2192 s",
+          1
+        ],
+        [
+          "she \u2192 s",
+          1
+        ],
+        [
+          "shirt \u2192 shirts",
+          1
+        ],
+        [
+          "pack \u2192 pag",
+          1
+        ],
+        [
+          "did \u2192 it",
+          1
+        ]
+      ],
+      "frequent_deletions": []
+    },
+    "prefix-oracle": {
+      "errors": 38,
+      "words": 60,
+      "exact": 0,
+      "substitutions": 33,
+      "deletions": 4,
+      "insertions": 1,
+      "position_5": 8,
+      "position_4": 6,
+      "position_1": 7,
+      "position_3": 9,
+      "position_2": 7,
+      "wer": 0.6333333333333333,
+      "clips": 12,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          3
+        ],
+        [
+          "can \u2192 cant",
+          2
+        ],
+        [
+          "chair \u2192 tare",
+          1
+        ],
+        [
+          "the \u2192 gather",
+          1
+        ],
+        [
+          "did \u2192 that",
+          1
+        ],
+        [
+          "get \u2192 kept",
+          1
+        ],
+        [
+          "they \u2192 deadly",
+          1
+        ],
+        [
+          "shirt \u2192 surace",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "did",
+          2
+        ],
+        [
+          "get",
+          1
+        ],
+        [
+          "can",
+          1
+        ]
+      ]
+    },
+    "say-batch": {
+      "errors": 11,
+      "words": 60,
+      "exact": 6,
+      "substitutions": 8,
+      "deletions": 1,
+      "insertions": 2,
+      "position_4": 2,
+      "position_3": 4,
+      "position_2": 1,
+      "position_1": 2,
+      "wer": 0.18333333333333332,
+      "clips": 12,
+      "frequent_substitutions": [
+        [
+          "the \u2192 te",
+          1
+        ],
+        [
+          "put \u2192 it",
+          1
+        ],
+        [
+          "pack \u2192 tack",
+          1
+        ],
+        [
+          "we \u2192 deadly",
+          1
+        ],
+        [
+          "the \u2192 ta",
+          1
+        ],
+        [
+          "pack \u2192 c",
+          1
+        ],
+        [
+          "did \u2192 tat",
+          1
+        ],
+        [
+          "keep \u2192 peepe",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "did",
+          1
+        ]
+      ]
+    },
+    "say-direct": {
+      "errors": 11,
+      "words": 60,
+      "exact": 6,
+      "substitutions": 8,
+      "deletions": 2,
+      "insertions": 1,
+      "position_4": 2,
+      "position_1": 4,
+      "position_2": 2,
+      "position_3": 2,
+      "wer": 0.18333333333333332,
+      "clips": 12,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          2
+        ],
+        [
+          "did \u2192 tiy",
+          1
+        ],
+        [
+          "they \u2192 didthey",
+          1
+        ],
+        [
+          "put \u2192 it",
+          1
+        ],
+        [
+          "did \u2192 at",
+          1
+        ],
+        [
+          "we \u2192 etly",
+          1
+        ],
+        [
+          "keep \u2192 pape",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "did",
+          2
+        ]
+      ]
+    },
+    "suffix-oracle": {
+      "errors": 34,
+      "words": 60,
+      "exact": 0,
+      "substitutions": 22,
+      "deletions": 11,
+      "insertions": 1,
+      "position_4": 5,
+      "position_1": 10,
+      "position_3": 8,
+      "position_2": 8,
+      "position_5": 2,
+      "wer": 0.5666666666666667,
+      "clips": 12,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          5
+        ],
+        [
+          "she \u2192 you",
+          2
+        ],
+        [
+          "get \u2192 hat",
+          1
+        ],
+        [
+          "they \u2192 ii",
+          1
+        ],
+        [
+          "put \u2192 antp",
+          1
+        ],
+        [
+          "voice \u2192 lars",
+          1
+        ],
+        [
+          "shirt \u2192 surts",
+          1
+        ],
+        [
+          "put \u2192 cause",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "did",
+          5
+        ],
+        [
+          "we",
+          4
+        ],
+        [
+          "can",
+          2
+        ]
+      ]
+    },
+    "teacher-spectrum": {
+      "errors": 21,
+      "words": 60,
+      "exact": 2,
+      "substitutions": 18,
+      "deletions": 3,
+      "insertions": 0,
+      "position_2": 5,
+      "position_1": 7,
+      "position_5": 2,
+      "position_3": 7,
+      "wer": 0.35,
+      "clips": 12,
+      "frequent_substitutions": [
+        [
+          "they \u2192 didthey",
+          1
+        ],
+        [
+          "name \u2192 mad",
+          1
+        ],
+        [
+          "did \u2192 it",
+          1
+        ],
+        [
+          "did \u2192 if",
+          1
+        ],
+        [
+          "pack \u2192 pag",
+          1
+        ],
+        [
+          "did \u2192 said",
+          1
+        ],
+        [
+          "put \u2192 float",
+          1
+        ],
+        [
+          "voice \u2192 lawis",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "did",
+          1
+        ],
+        [
+          "we",
+          1
+        ],
+        [
+          "can",
+          1
+        ]
+      ]
+    },
+    "teacher-timing": {
+      "errors": 41,
+      "words": 60,
+      "exact": 0,
+      "substitutions": 30,
+      "deletions": 10,
+      "insertions": 1,
+      "position_5": 8,
+      "position_4": 5,
+      "position_1": 10,
+      "position_3": 9,
+      "position_2": 8,
+      "wer": 0.6833333333333333,
+      "clips": 12,
+      "frequent_substitutions": [
+        [
+          "did \u2192 i",
+          2
+        ],
+        [
+          "chair \u2192 tare",
+          1
+        ],
+        [
+          "the \u2192 te",
+          1
+        ],
+        [
+          "get \u2192 at",
+          1
+        ],
+        [
+          "they \u2192 te",
+          1
+        ],
+        [
+          "shirt \u2192 sur",
+          1
+        ],
+        [
+          "put \u2192 tout",
+          1
+        ],
+        [
+          "can \u2192 an",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          5
+        ],
+        [
+          "did",
+          3
+        ],
+        [
+          "pack",
+          1
+        ],
+        [
+          "can",
+          1
+        ]
+      ]
+    }
+  },
+  "effects": {
+    "initial-v2": {
+      "errors": 64,
+      "words": 120,
+      "exact": 0,
+      "substitutions": 52,
+      "deletions": 12,
+      "insertions": 0,
+      "position_5": 16,
+      "position_3": 12,
+      "position_2": 8,
+      "position_1": 24,
+      "position_4": 4,
+      "wer": 0.5333333333333333,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "shirt \u2192 sure",
+          4
+        ],
+        [
+          "put \u2192 but",
+          4
+        ],
+        [
+          "can \u2192 wak",
+          4
+        ],
+        [
+          "name \u2192 man",
+          4
+        ],
+        [
+          "pack \u2192 accept",
+          4
+        ],
+        [
+          "shirt \u2192 thesure",
+          4
+        ],
+        [
+          "we \u2192 w",
+          4
+        ],
+        [
+          "they \u2192 thk",
+          4
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          4
+        ],
+        [
+          "did",
+          4
+        ],
+        [
+          "the",
+          4
+        ]
+      ]
+    },
+    "model": {
+      "errors": 105,
+      "words": 120,
+      "exact": 0,
+      "substitutions": 39,
+      "deletions": 66,
+      "insertions": 0,
+      "position_5": 19,
+      "position_4": 17,
+      "position_3": 23,
+      "position_2": 22,
+      "position_1": 24,
+      "wer": 0.875,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "shirt \u2192 ser",
+          2
+        ],
+        [
+          "can \u2192 e",
+          2
+        ],
+        [
+          "name \u2192 nam",
+          1
+        ],
+        [
+          "the \u2192 pao",
+          1
+        ],
+        [
+          "name \u2192 tee",
+          1
+        ],
+        [
+          "see \u2192 in",
+          1
+        ],
+        [
+          "she \u2192 uches",
+          1
+        ],
+        [
+          "get \u2192 taat",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          16
+        ],
+        [
+          "did",
+          11
+        ],
+        [
+          "the",
+          10
+        ],
+        [
+          "can",
+          10
+        ],
+        [
+          "pack",
+          4
+        ],
+        [
+          "they",
+          4
+        ],
+        [
+          "get",
+          3
+        ],
+        [
+          "name",
+          2
+        ]
+      ]
+    },
+    "model-with-lead-in": {
+      "errors": 105,
+      "words": 120,
+      "exact": 0,
+      "substitutions": 56,
+      "deletions": 48,
+      "insertions": 1,
+      "position_5": 18,
+      "position_4": 17,
+      "position_3": 23,
+      "position_2": 24,
+      "position_1": 22,
+      "wer": 0.875,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "get \u2192 de",
+          2
+        ],
+        [
+          "name \u2192 adnan",
+          1
+        ],
+        [
+          "the \u2192 e",
+          1
+        ],
+        [
+          "name \u2192 now",
+          1
+        ],
+        [
+          "the \u2192 to",
+          1
+        ],
+        [
+          "pack \u2192 tite",
+          1
+        ],
+        [
+          "we \u2192 t",
+          1
+        ],
+        [
+          "did \u2192 didn",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          13
+        ],
+        [
+          "can",
+          10
+        ],
+        [
+          "did",
+          9
+        ],
+        [
+          "the",
+          5
+        ],
+        [
+          "pack",
+          3
+        ],
+        [
+          "put",
+          2
+        ],
+        [
+          "they",
+          2
+        ],
+        [
+          "keep",
+          2
+        ]
+      ]
+    },
+    "oracle-full": {
+      "errors": 99,
+      "words": 120,
+      "exact": 0,
+      "substitutions": 45,
+      "deletions": 54,
+      "insertions": 0,
+      "position_5": 19,
+      "position_4": 17,
+      "position_3": 19,
+      "position_2": 23,
+      "position_1": 21,
+      "wer": 0.825,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "the \u2192 ta",
+          2
+        ],
+        [
+          "name \u2192 i",
+          1
+        ],
+        [
+          "the \u2192 pgle",
+          1
+        ],
+        [
+          "chair \u2192 cer",
+          1
+        ],
+        [
+          "chair \u2192 thetair",
+          1
+        ],
+        [
+          "the \u2192 got",
+          1
+        ],
+        [
+          "get \u2192 th",
+          1
+        ],
+        [
+          "voice \u2192 w",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          13
+        ],
+        [
+          "did",
+          11
+        ],
+        [
+          "can",
+          9
+        ],
+        [
+          "the",
+          5
+        ],
+        [
+          "they",
+          4
+        ],
+        [
+          "pack",
+          3
+        ],
+        [
+          "get",
+          2
+        ],
+        [
+          "move",
+          2
+        ]
+      ]
+    },
+    "oracle-word": {
+      "errors": 105,
+      "words": 120,
+      "exact": 0,
+      "substitutions": 52,
+      "deletions": 53,
+      "insertions": 0,
+      "position_5": 23,
+      "position_4": 17,
+      "position_3": 21,
+      "position_2": 21,
+      "position_1": 23,
+      "wer": 0.875,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "name \u2192 paglename",
+          2
+        ],
+        [
+          "name \u2192 m",
+          1
+        ],
+        [
+          "the \u2192 of",
+          1
+        ],
+        [
+          "pack \u2192 ight",
+          1
+        ],
+        [
+          "chair \u2192 gener",
+          1
+        ],
+        [
+          "get \u2192 of",
+          1
+        ],
+        [
+          "chair \u2192 terr",
+          1
+        ],
+        [
+          "get \u2192 got",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          14
+        ],
+        [
+          "did",
+          10
+        ],
+        [
+          "can",
+          9
+        ],
+        [
+          "the",
+          6
+        ],
+        [
+          "pack",
+          3
+        ],
+        [
+          "they",
+          2
+        ],
+        [
+          "chair",
+          2
+        ],
+        [
+          "move",
+          2
+        ]
+      ]
+    },
+    "prefix-oracle": {
+      "errors": 104,
+      "words": 120,
+      "exact": 0,
+      "substitutions": 48,
+      "deletions": 56,
+      "insertions": 0,
+      "position_5": 18,
+      "position_4": 17,
+      "position_3": 24,
+      "position_2": 22,
+      "position_1": 23,
+      "wer": 0.8666666666666667,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "see \u2192 in",
+          2
+        ],
+        [
+          "shirt \u2192 s",
+          2
+        ],
+        [
+          "the \u2192 a",
+          2
+        ],
+        [
+          "name \u2192 atinn",
+          1
+        ],
+        [
+          "the \u2192 te",
+          1
+        ],
+        [
+          "pack \u2192 paed",
+          1
+        ],
+        [
+          "get \u2192 at",
+          1
+        ],
+        [
+          "chair \u2192 tu",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          14
+        ],
+        [
+          "did",
+          11
+        ],
+        [
+          "can",
+          9
+        ],
+        [
+          "the",
+          8
+        ],
+        [
+          "keep",
+          3
+        ],
+        [
+          "pack",
+          2
+        ],
+        [
+          "they",
+          2
+        ],
+        [
+          "she",
+          2
+        ]
+      ]
+    },
+    "say-batch": {
+      "errors": 107,
+      "words": 120,
+      "exact": 0,
+      "substitutions": 43,
+      "deletions": 64,
+      "insertions": 0,
+      "position_5": 21,
+      "position_4": 19,
+      "position_3": 24,
+      "position_2": 22,
+      "position_1": 21,
+      "wer": 0.8916666666666667,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "name \u2192 btelame",
+          1
+        ],
+        [
+          "voice \u2192 momis",
+          1
+        ],
+        [
+          "the \u2192 and",
+          1
+        ],
+        [
+          "see \u2192 duchings",
+          1
+        ],
+        [
+          "chair \u2192 camr",
+          1
+        ],
+        [
+          "see \u2192 sil",
+          1
+        ],
+        [
+          "shirt \u2192 jurt",
+          1
+        ],
+        [
+          "chair \u2192 tail",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          13
+        ],
+        [
+          "did",
+          12
+        ],
+        [
+          "can",
+          11
+        ],
+        [
+          "the",
+          7
+        ],
+        [
+          "pack",
+          4
+        ],
+        [
+          "put",
+          3
+        ],
+        [
+          "move",
+          3
+        ],
+        [
+          "keep",
+          3
+        ]
+      ]
+    },
+    "say-direct": {
+      "errors": 99,
+      "words": 120,
+      "exact": 0,
+      "substitutions": 41,
+      "deletions": 57,
+      "insertions": 1,
+      "position_5": 19,
+      "position_4": 19,
+      "position_3": 18,
+      "position_2": 20,
+      "position_1": 22,
+      "wer": 0.825,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          2
+        ],
+        [
+          "we \u2192 edy",
+          1
+        ],
+        [
+          "the \u2192 backe",
+          1
+        ],
+        [
+          "chair \u2192 cer",
+          1
+        ],
+        [
+          "chair \u2192 o",
+          1
+        ],
+        [
+          "chair \u2192 thtarr",
+          1
+        ],
+        [
+          "the \u2192 got",
+          1
+        ],
+        [
+          "did \u2192 ta",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          12
+        ],
+        [
+          "did",
+          9
+        ],
+        [
+          "can",
+          9
+        ],
+        [
+          "the",
+          7
+        ],
+        [
+          "pack",
+          3
+        ],
+        [
+          "get",
+          3
+        ],
+        [
+          "they",
+          3
+        ],
+        [
+          "put",
+          3
+        ]
+      ]
+    },
+    "suffix-oracle": {
+      "errors": 107,
+      "words": 120,
+      "exact": 0,
+      "substitutions": 49,
+      "deletions": 58,
+      "insertions": 0,
+      "position_5": 22,
+      "position_4": 18,
+      "position_3": 22,
+      "position_2": 21,
+      "position_1": 24,
+      "wer": 0.8916666666666667,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "the \u2192 an",
+          2
+        ],
+        [
+          "name \u2192 at",
+          1
+        ],
+        [
+          "name \u2192 tenam",
+          1
+        ],
+        [
+          "the \u2192 pate",
+          1
+        ],
+        [
+          "chair \u2192 genr",
+          1
+        ],
+        [
+          "get \u2192 aat",
+          1
+        ],
+        [
+          "chair \u2192 e",
+          1
+        ],
+        [
+          "the \u2192 nat",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          15
+        ],
+        [
+          "did",
+          10
+        ],
+        [
+          "can",
+          10
+        ],
+        [
+          "the",
+          7
+        ],
+        [
+          "they",
+          4
+        ],
+        [
+          "pack",
+          3
+        ],
+        [
+          "keep",
+          3
+        ],
+        [
+          "get",
+          2
+        ]
+      ]
+    },
+    "teacher-spectrum": {
+      "errors": 104,
+      "words": 120,
+      "exact": 0,
+      "substitutions": 45,
+      "deletions": 59,
+      "insertions": 0,
+      "position_5": 21,
+      "position_4": 16,
+      "position_3": 22,
+      "position_2": 22,
+      "position_1": 23,
+      "wer": 0.8666666666666667,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "the \u2192 o",
+          2
+        ],
+        [
+          "name \u2192 day",
+          1
+        ],
+        [
+          "pack \u2192 by",
+          1
+        ],
+        [
+          "see \u2192 in",
+          1
+        ],
+        [
+          "chair \u2192 tarr",
+          1
+        ],
+        [
+          "get \u2192 got",
+          1
+        ],
+        [
+          "shirt \u2192 an",
+          1
+        ],
+        [
+          "the \u2192 publisher",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          14
+        ],
+        [
+          "did",
+          11
+        ],
+        [
+          "can",
+          11
+        ],
+        [
+          "the",
+          5
+        ],
+        [
+          "pack",
+          3
+        ],
+        [
+          "they",
+          3
+        ],
+        [
+          "keep",
+          3
+        ],
+        [
+          "put",
+          2
+        ]
+      ]
+    },
+    "teacher-timing": {
+      "errors": 106,
+      "words": 120,
+      "exact": 0,
+      "substitutions": 40,
+      "deletions": 66,
+      "insertions": 0,
+      "position_5": 21,
+      "position_4": 16,
+      "position_3": 24,
+      "position_2": 21,
+      "position_1": 24,
+      "wer": 0.8833333333333333,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "name \u2192 at",
+          1
+        ],
+        [
+          "name \u2192 tso",
+          1
+        ],
+        [
+          "name \u2192 nam",
+          1
+        ],
+        [
+          "the \u2192 to",
+          1
+        ],
+        [
+          "pack \u2192 repied",
+          1
+        ],
+        [
+          "chair \u2192 t",
+          1
+        ],
+        [
+          "chair \u2192 chur",
+          1
+        ],
+        [
+          "get \u2192 ned",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "we",
+          16
+        ],
+        [
+          "did",
+          11
+        ],
+        [
+          "the",
+          10
+        ],
+        [
+          "can",
+          10
+        ],
+        [
+          "pack",
+          3
+        ],
+        [
+          "get",
+          3
+        ],
+        [
+          "they",
+          3
+        ],
+        [
+          "keep",
+          3
+        ]
+      ]
+    }
+  }
+}

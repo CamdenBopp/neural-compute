@@ -1,0 +1,461 @@
+{
+  "all": {
+    "connected-words": {
+      "errors": 59,
+      "words": 336,
+      "exact": 6,
+      "substitutions": 43,
+      "deletions": 10,
+      "insertions": 6,
+      "position_11": 2,
+      "position_4": 5,
+      "position_3": 10,
+      "position_2": 7,
+      "position_8": 4,
+      "position_1": 8,
+      "position_10": 2,
+      "position_9": 2,
+      "position_7": 5,
+      "position_6": 1,
+      "position_13": 4,
+      "position_5": 3,
+      "wer": 0.17559523809523808,
+      "clips": 32,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          6
+        ],
+        [
+          "blue \u2192 glue",
+          3
+        ],
+        [
+          "lake \u2192 glaze",
+          2
+        ],
+        [
+          "lake \u2192 glade",
+          1
+        ],
+        [
+          "pack \u2192 set",
+          1
+        ],
+        [
+          "will \u2192 ll",
+          1
+        ],
+        [
+          "shop \u2192 chop",
+          1
+        ],
+        [
+          "shop \u2192 job",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "they",
+          3
+        ],
+        [
+          "will",
+          2
+        ],
+        [
+          "you",
+          1
+        ],
+        [
+          "did",
+          1
+        ],
+        [
+          "red",
+          1
+        ],
+        [
+          "move",
+          1
+        ],
+        [
+          "read",
+          1
+        ]
+      ],
+      "reference_distance": 0.11338911050428462
+    },
+    "say": {
+      "errors": 6,
+      "words": 336,
+      "exact": 27,
+      "substitutions": 6,
+      "deletions": 0,
+      "insertions": 0,
+      "position_8": 1,
+      "position_9": 1,
+      "position_10": 1,
+      "position_6": 1,
+      "position_14": 1,
+      "position_4": 1,
+      "wer": 0.017857142857142856,
+      "clips": 32,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          2
+        ],
+        [
+          "shop \u2192 shot",
+          1
+        ],
+        [
+          "read \u2192 red",
+          1
+        ],
+        [
+          "map \u2192 mask",
+          1
+        ],
+        [
+          "cup \u2192 cut",
+          1
+        ]
+      ],
+      "frequent_deletions": [],
+      "reference_distance": 0.0
+    }
+  },
+  "short": {
+    "connected-words": {
+      "errors": 14,
+      "words": 36,
+      "exact": 0,
+      "substitutions": 10,
+      "deletions": 4,
+      "insertions": 0,
+      "position_5": 2,
+      "position_2": 4,
+      "position_3": 4,
+      "position_4": 1,
+      "position_1": 3,
+      "wer": 0.3888888888888889,
+      "clips": 8,
+      "frequent_substitutions": [
+        [
+          "name \u2192 game",
+          1
+        ],
+        [
+          "key \u2192 keen",
+          1
+        ],
+        [
+          "pack \u2192 back",
+          1
+        ],
+        [
+          "will \u2192 holds",
+          1
+        ],
+        [
+          "cup \u2192 cut",
+          1
+        ],
+        [
+          "pink \u2192 bean",
+          1
+        ],
+        [
+          "move \u2192 remove",
+          1
+        ],
+        [
+          "blue \u2192 believe",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "they",
+          2
+        ],
+        [
+          "move",
+          1
+        ],
+        [
+          "read",
+          1
+        ]
+      ],
+      "reference_distance": 0.11697819786934044
+    },
+    "say": {
+      "errors": 1,
+      "words": 36,
+      "exact": 7,
+      "substitutions": 1,
+      "deletions": 0,
+      "insertions": 0,
+      "position_4": 1,
+      "wer": 0.027777777777777776,
+      "clips": 8,
+      "frequent_substitutions": [
+        [
+          "cup \u2192 cut",
+          1
+        ]
+      ],
+      "frequent_deletions": [],
+      "reference_distance": 0.0
+    }
+  },
+  "long": {
+    "connected-words": {
+      "errors": 45,
+      "words": 300,
+      "exact": 6,
+      "substitutions": 33,
+      "deletions": 6,
+      "insertions": 6,
+      "position_11": 2,
+      "position_4": 4,
+      "position_3": 6,
+      "position_2": 3,
+      "position_8": 4,
+      "position_1": 5,
+      "position_10": 2,
+      "position_9": 2,
+      "position_7": 5,
+      "position_6": 1,
+      "position_13": 4,
+      "position_5": 1,
+      "wer": 0.15,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          6
+        ],
+        [
+          "blue \u2192 glue",
+          2
+        ],
+        [
+          "lake \u2192 glaze",
+          2
+        ],
+        [
+          "lake \u2192 glade",
+          1
+        ],
+        [
+          "pack \u2192 set",
+          1
+        ],
+        [
+          "will \u2192 ll",
+          1
+        ],
+        [
+          "shop \u2192 chop",
+          1
+        ],
+        [
+          "shop \u2192 job",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "will",
+          2
+        ],
+        [
+          "you",
+          1
+        ],
+        [
+          "did",
+          1
+        ],
+        [
+          "red",
+          1
+        ],
+        [
+          "they",
+          1
+        ]
+      ],
+      "reference_distance": 0.11219274804926599
+    },
+    "say": {
+      "errors": 5,
+      "words": 300,
+      "exact": 20,
+      "substitutions": 5,
+      "deletions": 0,
+      "insertions": 0,
+      "position_8": 1,
+      "position_9": 1,
+      "position_10": 1,
+      "position_6": 1,
+      "position_14": 1,
+      "wer": 0.016666666666666666,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          2
+        ],
+        [
+          "shop \u2192 shot",
+          1
+        ],
+        [
+          "read \u2192 red",
+          1
+        ],
+        [
+          "map \u2192 mask",
+          1
+        ]
+      ],
+      "frequent_deletions": [],
+      "reference_distance": 0.0
+    }
+  },
+  "heldout-without-requested-phrase": {
+    "connected-words": {
+      "errors": 55,
+      "words": 314,
+      "exact": 6,
+      "substitutions": 39,
+      "deletions": 10,
+      "insertions": 6,
+      "position_8": 4,
+      "position_4": 4,
+      "position_3": 9,
+      "position_2": 6,
+      "position_1": 8,
+      "position_10": 2,
+      "position_9": 2,
+      "position_11": 1,
+      "position_7": 5,
+      "position_6": 1,
+      "position_13": 4,
+      "position_5": 3,
+      "wer": 0.1751592356687898,
+      "clips": 30,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          5
+        ],
+        [
+          "blue \u2192 glue",
+          3
+        ],
+        [
+          "lake \u2192 glaze",
+          2
+        ],
+        [
+          "shop \u2192 chop",
+          1
+        ],
+        [
+          "shop \u2192 job",
+          1
+        ],
+        [
+          "them \u2192 than",
+          1
+        ],
+        [
+          "hear \u2192 easier",
+          1
+        ],
+        [
+          "book \u2192 hook",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "they",
+          3
+        ],
+        [
+          "will",
+          2
+        ],
+        [
+          "you",
+          1
+        ],
+        [
+          "did",
+          1
+        ],
+        [
+          "red",
+          1
+        ],
+        [
+          "move",
+          1
+        ],
+        [
+          "read",
+          1
+        ]
+      ],
+      "reference_distance": 0.11320734091531044
+    },
+    "say": {
+      "errors": 6,
+      "words": 314,
+      "exact": 25,
+      "substitutions": 6,
+      "deletions": 0,
+      "insertions": 0,
+      "position_8": 1,
+      "position_9": 1,
+      "position_10": 1,
+      "position_6": 1,
+      "position_14": 1,
+      "position_4": 1,
+      "wer": 0.01910828025477707,
+      "clips": 30,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          2
+        ],
+        [
+          "shop \u2192 shot",
+          1
+        ],
+        [
+          "read \u2192 red",
+          1
+        ],
+        [
+          "map \u2192 mask",
+          1
+        ],
+        [
+          "cup \u2192 cut",
+          1
+        ]
+      ],
+      "frequent_deletions": [],
+      "reference_distance": 0.0
+    }
+  }
+}

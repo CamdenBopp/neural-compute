@@ -1,0 +1,49 @@
+{
+  "trials": {
+    "map-slot": {
+      "file": "artifacts/unified-model/word-clarity-1/fresh-50/listener-repair/pronunciation/new-17-map-slot-native-context.wav",
+      "start_sample": 11058,
+      "stop_sample": 13517,
+      "whisper_errors": 0,
+      "whisper": "We will stop near the map near the gate.",
+      "wav2vec2_errors": 2,
+      "wav2vec2": "we will stop near the maphnear the gate"
+    },
+    "map-tail-70": {
+      "file": "artifacts/unified-model/word-clarity-1/fresh-50/listener-repair/pronunciation/new-17-map-tail-70-native-context.wav",
+      "start_sample": 12745,
+      "stop_sample": 13517,
+      "whisper_errors": 0,
+      "whisper": "We will stop near the map near the gate.",
+      "wav2vec2_errors": 2,
+      "wav2vec2": "we will stop near the maphneer the gate"
+    },
+    "map-tail-40": {
+      "file": "artifacts/unified-model/word-clarity-1/fresh-50/listener-repair/pronunciation/new-17-map-tail-40-native-context.wav",
+      "start_sample": 13076,
+      "stop_sample": 13517,
+      "whisper_errors": 0,
+      "whisper": "We will stop near the map near the gate.",
+      "wav2vec2_errors": 0,
+      "wav2vec2": "we will stop near the map near the gate"
+    },
+    "map-tail-24": {
+      "file": "artifacts/unified-model/word-clarity-1/fresh-50/listener-repair/pronunciation/new-17-map-tail-24-native-context.wav",
+      "start_sample": 13252,
+      "stop_sample": 13517,
+      "whisper_errors": 0,
+      "whisper": "We will stop near the map near the gate.",
+      "wav2vec2_errors": 0,
+      "wav2vec2": "we will stop near the map near the gate"
+    }
+  },
+  "selected": {
+    "file": "artifacts/unified-model/word-clarity-1/fresh-50/listener-repair/pronunciation/new-17-map-tail-24-native-context.wav",
+    "start_sample": 13252,
+    "stop_sample": 13517,
+    "whisper_errors": 0,
+    "whisper": "We will stop near the map near the gate.",
+    "wav2vec2_errors": 0,
+    "wav2vec2": "we will stop near the map near the gate"
+  }
+}

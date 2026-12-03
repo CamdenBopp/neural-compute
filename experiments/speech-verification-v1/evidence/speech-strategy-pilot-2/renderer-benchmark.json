@@ -1,0 +1,23 @@
+{
+  "repeats": 5,
+  "cases": 48,
+  "scope": "Warm CPU rendering from cached acoustic predictions, including policy features and forward pass",
+  "results": {
+    "baseline": {
+      "median_ms": 49.95514592155814,
+      "total_seconds": 2.605499417986721
+    },
+    "fixed": {
+      "median_ms": 13.586228946223855,
+      "total_seconds": 0.6870143748819828
+    },
+    "fast_griffin": {
+      "median_ms": 13.212959049269557,
+      "total_seconds": 0.6883395006880164
+    },
+    "policy": {
+      "median_ms": 13.948437524959445,
+      "total_seconds": 0.6500832512974739
+    }
+  }
+}

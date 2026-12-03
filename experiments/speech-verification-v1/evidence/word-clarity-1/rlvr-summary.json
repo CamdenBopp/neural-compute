@@ -1,0 +1,311 @@
+{
+  "train_cases": 24,
+  "train_mean_reward": {
+    "baseline": 0.7607502809572927,
+    "fixed-anchor": 0.7202161336111382
+  },
+  "choices": {
+    "fresh-01-002": "fixed-anchor",
+    "fresh-01-038": "fixed-anchor",
+    "fresh-02-005": "baseline",
+    "fresh-02-041": "fixed-anchor",
+    "fresh-03-012": "baseline",
+    "fresh-03-048": "fixed-anchor",
+    "fresh-04-038": "baseline",
+    "fresh-04-054": "fixed-anchor",
+    "fresh-05-041": "fixed-anchor",
+    "fresh-05-059": "fixed-anchor",
+    "fresh-06-048": "fixed-anchor",
+    "fresh-06-002": "fixed-anchor",
+    "fresh-07-054": "fixed-anchor",
+    "fresh-07-005": "baseline",
+    "fresh-08-059": "fixed-anchor",
+    "fresh-08-012": "fixed-anchor",
+    "fresh-09-002": "fixed-anchor",
+    "fresh-09-038": "fixed-anchor",
+    "fresh-10-005": "baseline",
+    "fresh-10-041": "fixed-anchor",
+    "fresh-11-012": "fixed-anchor",
+    "fresh-11-048": "fixed-anchor",
+    "fresh-12-038": "baseline",
+    "fresh-12-054": "fixed-anchor",
+    "fresh-13-041": "baseline",
+    "fresh-13-059": "baseline",
+    "fresh-14-048": "baseline",
+    "fresh-14-002": "baseline",
+    "fresh-15-054": "fixed-anchor",
+    "fresh-15-005": "baseline",
+    "fresh-16-059": "fixed-anchor",
+    "fresh-16-012": "baseline"
+  },
+  "whisper": {
+    "all": {
+      "whisper-trained-selector": {
+        "errors": 54,
+        "words": 336,
+        "exact": 7,
+        "substitutions": 46,
+        "deletions": 6,
+        "insertions": 2,
+        "position_7": 3,
+        "position_6": 4,
+        "position_8": 3,
+        "position_5": 3,
+        "position_11": 6,
+        "position_10": 4,
+        "position_4": 5,
+        "position_3": 3,
+        "position_2": 6,
+        "position_9": 3,
+        "position_1": 9,
+        "position_12": 1,
+        "position_14": 1,
+        "position_13": 1,
+        "wer": 0.16071428571428573,
+        "clips": 32,
+        "frequent_substitutions": [
+          [
+            "then \u2192 and",
+            3
+          ],
+          [
+            "the \u2192 that",
+            3
+          ],
+          [
+            "the \u2192 a",
+            3
+          ],
+          [
+            "read \u2192 red",
+            2
+          ],
+          [
+            "coat \u2192 code",
+            1
+          ],
+          [
+            "shop \u2192 shell",
+            1
+          ],
+          [
+            "run \u2192 flying",
+            1
+          ],
+          [
+            "shop \u2192 shock",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "the",
+            1
+          ],
+          [
+            "what",
+            1
+          ],
+          [
+            "then",
+            1
+          ],
+          [
+            "to",
+            1
+          ],
+          [
+            "she",
+            1
+          ],
+          [
+            "blue",
+            1
+          ]
+        ]
+      }
+    },
+    "other-sentences": {
+      "whisper-trained-selector": {
+        "errors": 52,
+        "words": 314,
+        "exact": 6,
+        "substitutions": 44,
+        "deletions": 6,
+        "insertions": 2,
+        "position_8": 3,
+        "position_5": 3,
+        "position_11": 6,
+        "position_10": 4,
+        "position_4": 5,
+        "position_3": 3,
+        "position_2": 6,
+        "position_9": 3,
+        "position_1": 9,
+        "position_6": 3,
+        "position_7": 2,
+        "position_12": 1,
+        "position_14": 1,
+        "position_13": 1,
+        "wer": 0.16560509554140126,
+        "clips": 30,
+        "frequent_substitutions": [
+          [
+            "the \u2192 that",
+            3
+          ],
+          [
+            "the \u2192 a",
+            3
+          ],
+          [
+            "read \u2192 red",
+            2
+          ],
+          [
+            "then \u2192 and",
+            2
+          ],
+          [
+            "shop \u2192 shell",
+            1
+          ],
+          [
+            "run \u2192 flying",
+            1
+          ],
+          [
+            "shop \u2192 shock",
+            1
+          ],
+          [
+            "book \u2192 river",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "the",
+            1
+          ],
+          [
+            "what",
+            1
+          ],
+          [
+            "then",
+            1
+          ],
+          [
+            "to",
+            1
+          ],
+          [
+            "she",
+            1
+          ],
+          [
+            "blue",
+            1
+          ]
+        ]
+      }
+    }
+  },
+  "wav2vec2": {
+    "all": {
+      "whisper-trained-selector": {
+        "errors": 141,
+        "words": 336,
+        "exact": 0,
+        "substitutions": 125,
+        "deletions": 14,
+        "insertions": 2,
+        "position_4": 14,
+        "position_2": 13,
+        "position_1": 20,
+        "position_5": 14,
+        "position_3": 12,
+        "position_10": 14,
+        "position_8": 12,
+        "position_7": 10,
+        "position_11": 10,
+        "position_6": 4,
+        "position_14": 3,
+        "position_13": 2,
+        "position_9": 5,
+        "position_12": 6,
+        "wer": 0.41964285714285715,
+        "clips": 32,
+        "frequent_substitutions": [
+          [
+            "the \u2192 that",
+            6
+          ],
+          [
+            "the \u2192 be",
+            5
+          ],
+          [
+            "the \u2192 a",
+            3
+          ],
+          [
+            "turn \u2192 turned",
+            3
+          ],
+          [
+            "the \u2192 e",
+            3
+          ],
+          [
+            "the \u2192 te",
+            2
+          ],
+          [
+            "read \u2192 red",
+            2
+          ],
+          [
+            "then \u2192 and",
+            2
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "can",
+            4
+          ],
+          [
+            "the",
+            4
+          ],
+          [
+            "read",
+            1
+          ],
+          [
+            "move",
+            1
+          ],
+          [
+            "she",
+            1
+          ],
+          [
+            "pink",
+            1
+          ],
+          [
+            "blue",
+            1
+          ],
+          [
+            "with",
+            1
+          ]
+        ]
+      }
+    }
+  }
+}

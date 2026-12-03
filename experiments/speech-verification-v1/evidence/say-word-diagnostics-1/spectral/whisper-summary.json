@@ -1,0 +1,178 @@
+{
+  "all": {
+    "restore-high-band": {
+      "errors": 14,
+      "words": 90,
+      "exact": 13,
+      "substitutions": 11,
+      "deletions": 0,
+      "insertions": 3,
+      "position_2": 4,
+      "position_1": 3,
+      "position_5": 1,
+      "position_4": 1,
+      "position_3": 2,
+      "wer": 0.15555555555555556,
+      "clips": 18,
+      "frequent_substitutions": [
+        [
+          "she \u2192 you",
+          1
+        ],
+        [
+          "we \u2192 he",
+          1
+        ],
+        [
+          "did \u2192 t",
+          1
+        ],
+        [
+          "did \u2192 then",
+          1
+        ],
+        [
+          "chair \u2192 share",
+          1
+        ],
+        [
+          "the \u2192 a",
+          1
+        ],
+        [
+          "keep \u2192 with",
+          1
+        ],
+        [
+          "can \u2192 deep",
+          1
+        ]
+      ],
+      "frequent_deletions": []
+    },
+    "restore-low-band": {
+      "errors": 8,
+      "words": 90,
+      "exact": 10,
+      "substitutions": 8,
+      "deletions": 0,
+      "insertions": 0,
+      "position_2": 1,
+      "position_3": 6,
+      "position_1": 1,
+      "wer": 0.08888888888888889,
+      "clips": 18,
+      "frequent_substitutions": [
+        [
+          "pack \u2192 pass",
+          4
+        ],
+        [
+          "she \u2192 you",
+          1
+        ],
+        [
+          "did \u2192 good",
+          1
+        ],
+        [
+          "see \u2192 feel",
+          1
+        ],
+        [
+          "pack \u2192 have",
+          1
+        ]
+      ],
+      "frequent_deletions": []
+    }
+  },
+  "conversational": {
+    "restore-high-band": {
+      "errors": 14,
+      "words": 90,
+      "exact": 13,
+      "substitutions": 11,
+      "deletions": 0,
+      "insertions": 3,
+      "position_2": 4,
+      "position_1": 3,
+      "position_5": 1,
+      "position_4": 1,
+      "position_3": 2,
+      "wer": 0.15555555555555556,
+      "clips": 18,
+      "frequent_substitutions": [
+        [
+          "she \u2192 you",
+          1
+        ],
+        [
+          "we \u2192 he",
+          1
+        ],
+        [
+          "did \u2192 t",
+          1
+        ],
+        [
+          "did \u2192 then",
+          1
+        ],
+        [
+          "chair \u2192 share",
+          1
+        ],
+        [
+          "the \u2192 a",
+          1
+        ],
+        [
+          "keep \u2192 with",
+          1
+        ],
+        [
+          "can \u2192 deep",
+          1
+        ]
+      ],
+      "frequent_deletions": []
+    },
+    "restore-low-band": {
+      "errors": 8,
+      "words": 90,
+      "exact": 10,
+      "substitutions": 8,
+      "deletions": 0,
+      "insertions": 0,
+      "position_2": 1,
+      "position_3": 6,
+      "position_1": 1,
+      "wer": 0.08888888888888889,
+      "clips": 18,
+      "frequent_substitutions": [
+        [
+          "pack \u2192 pass",
+          4
+        ],
+        [
+          "she \u2192 you",
+          1
+        ],
+        [
+          "did \u2192 good",
+          1
+        ],
+        [
+          "see \u2192 feel",
+          1
+        ],
+        [
+          "pack \u2192 have",
+          1
+        ]
+      ],
+      "frequent_deletions": []
+    }
+  }
+}

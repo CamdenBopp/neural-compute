@@ -1,0 +1,87 @@
+{
+  "starting": {
+    "all": {
+      "words": 1800,
+      "word_observer_accuracy": 0.9761111111111112,
+      "log_spectral_rmse": 0.33174341917037964
+    },
+    "conversational": {
+      "words": 240,
+      "word_observer_accuracy": 0.9833333333333333,
+      "log_spectral_rmse": 0.3493170440196991
+    },
+    "other": {
+      "words": 1560,
+      "word_observer_accuracy": 0.975,
+      "log_spectral_rmse": 0.3289564847946167
+    }
+  },
+  "matched": {
+    "all": {
+      "words": 1800,
+      "word_observer_accuracy": 0.975,
+      "log_spectral_rmse": 0.3279421925544739
+    },
+    "conversational": {
+      "words": 240,
+      "word_observer_accuracy": 0.975,
+      "log_spectral_rmse": 0.34680840373039246
+    },
+    "other": {
+      "words": 1560,
+      "word_observer_accuracy": 0.975,
+      "log_spectral_rmse": 0.3249424993991852
+    }
+  },
+  "word-loss": {
+    "all": {
+      "words": 1800,
+      "word_observer_accuracy": 1.0,
+      "log_spectral_rmse": 0.3285585343837738
+    },
+    "conversational": {
+      "words": 240,
+      "word_observer_accuracy": 1.0,
+      "log_spectral_rmse": 0.3471820056438446
+    },
+    "other": {
+      "words": 1560,
+      "word_observer_accuracy": 1.0,
+      "log_spectral_rmse": 0.32559889554977417
+    }
+  },
+  "wide": {
+    "all": {
+      "words": 1800,
+      "word_observer_accuracy": 0.9816666666666667,
+      "log_spectral_rmse": 0.3204420208930969
+    },
+    "conversational": {
+      "words": 240,
+      "word_observer_accuracy": 0.9833333333333333,
+      "log_spectral_rmse": 0.33843767642974854
+    },
+    "other": {
+      "words": 1560,
+      "word_observer_accuracy": 0.9814102564102564,
+      "log_spectral_rmse": 0.31758299469947815
+    }
+  },
+  "split-style": {
+    "all": {
+      "words": 1800,
+      "word_observer_accuracy": 0.9733333333333334,
+      "log_spectral_rmse": 0.32373344898223877
+    },
+    "conversational": {
+      "words": 240,
+      "word_observer_accuracy": 0.9666666666666667,
+      "log_spectral_rmse": 0.3221445083618164
+    },
+    "other": {
+      "words": 1560,
+      "word_observer_accuracy": 0.9743589743589743,
+      "log_spectral_rmse": 0.3239772319793701
+    }
+  }
+}

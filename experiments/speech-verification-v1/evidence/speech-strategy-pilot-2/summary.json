@@ -1,0 +1,153 @@
+{
+  "train_best_fixed": "minimum-phase-12",
+  "train_reward_means": {
+    "griffin-49": 0.8547437315334472,
+    "griffin-12": 0.8596507287622146,
+    "minimum-phase": 0.3105589158626484,
+    "minimum-phase-12": 0.8779497936932124,
+    "momentum-24": 0.8346260268281224
+  },
+  "heldout": {
+    "griffin-49": {
+      "errors": 145,
+      "words": 448,
+      "exact": 3,
+      "sentences": 48,
+      "distance": 0.20191389108705518,
+      "transforms": 2112563,
+      "render_seconds": 2.919714417308569,
+      "reward": 0.5999192217386256,
+      "frequency": {
+        "griffin-49": 48,
+        "griffin-12": 0,
+        "minimum-phase": 0,
+        "minimum-phase-12": 0,
+        "momentum-24": 0
+      }
+    },
+    "griffin-12": {
+      "errors": 147,
+      "words": 448,
+      "exact": 3,
+      "sentences": 48,
+      "distance": 0.20289064505683865,
+      "transforms": 500917,
+      "render_seconds": 1.9681953326798975,
+      "reward": 0.6213706445708861,
+      "frequency": {
+        "griffin-49": 0,
+        "griffin-12": 48,
+        "minimum-phase": 0,
+        "minimum-phase-12": 0,
+        "momentum-24": 0
+      }
+    },
+    "minimum-phase": {
+      "errors": 475,
+      "words": 448,
+      "exact": 0,
+      "sentences": 48,
+      "distance": 0.23687137193995889,
+      "transforms": 65337,
+      "render_seconds": 0.305053835734725,
+      "reward": 0.14622712024270124,
+      "frequency": {
+        "griffin-49": 0,
+        "griffin-12": 0,
+        "minimum-phase": 48,
+        "minimum-phase-12": 0,
+        "momentum-24": 0
+      }
+    },
+    "minimum-phase-12": {
+      "errors": 153,
+      "words": 448,
+      "exact": 2,
+      "sentences": 48,
+      "distance": 0.20149563743167587,
+      "transforms": 544475,
+      "render_seconds": 1.554584295488894,
+      "reward": 0.6067197856527747,
+      "frequency": {
+        "griffin-49": 0,
+        "griffin-12": 0,
+        "minimum-phase": 0,
+        "minimum-phase-12": 48,
+        "momentum-24": 0
+      }
+    },
+    "momentum-24": {
+      "errors": 146,
+      "words": 448,
+      "exact": 1,
+      "sentences": 48,
+      "distance": 0.2035737208268924,
+      "transforms": 1023613,
+      "render_seconds": 3.0075902924872935,
+      "reward": 0.6131971481611154,
+      "frequency": {
+        "griffin-49": 0,
+        "griffin-12": 0,
+        "minimum-phase": 0,
+        "minimum-phase-12": 0,
+        "momentum-24": 48
+      }
+    },
+    "trained-policy": {
+      "errors": 182,
+      "words": 448,
+      "exact": 2,
+      "sentences": 48,
+      "distance": 0.2069460814008981,
+      "transforms": 447345,
+      "render_seconds": 1.8597352509386837,
+      "reward": 0.5382125551044027,
+      "frequency": {
+        "griffin-49": 0,
+        "griffin-12": 20,
+        "minimum-phase": 9,
+        "minimum-phase-12": 19,
+        "momentum-24": 0
+      }
+    },
+    "train-best-fixed": {
+      "errors": 153,
+      "words": 448,
+      "exact": 2,
+      "sentences": 48,
+      "distance": 0.20149563743167587,
+      "transforms": 544475,
+      "render_seconds": 1.554584295488894,
+      "reward": 0.6067197856527747,
+      "frequency": {
+        "griffin-49": 0,
+        "griffin-12": 0,
+        "minimum-phase": 0,
+        "minimum-phase-12": 48,
+        "momentum-24": 0
+      }
+    },
+    "oracle-on-heldout": {
+      "errors": 124,
+      "words": 448,
+      "exact": 4,
+      "sentences": 48,
+      "distance": 0.20231412389831568,
+      "transforms": 642935,
+      "render_seconds": 2.0631805057637393,
+      "reward": 0.6751014311157956,
+      "frequency": {
+        "griffin-49": 3,
+        "griffin-12": 24,
+        "minimum-phase": 1,
+        "minimum-phase-12": 15,
+        "momentum-24": 5
+      }
+    },
+    "say": {
+      "errors": 11,
+      "words": 448,
+      "exact": 37
+    }
+  }
+}

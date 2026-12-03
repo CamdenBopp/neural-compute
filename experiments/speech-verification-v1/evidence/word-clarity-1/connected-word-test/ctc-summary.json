@@ -1,0 +1,430 @@
+{
+  "all": {
+    "connected-words": {
+      "errors": 126,
+      "words": 336,
+      "exact": 1,
+      "substitutions": 101,
+      "deletions": 21,
+      "insertions": 4,
+      "position_2": 12,
+      "position_1": 16,
+      "position_4": 10,
+      "position_3": 18,
+      "position_5": 6,
+      "position_8": 12,
+      "position_6": 6,
+      "position_11": 10,
+      "position_10": 5,
+      "position_12": 4,
+      "position_7": 9,
+      "position_14": 3,
+      "position_13": 5,
+      "position_9": 6,
+      "wer": 0.375,
+      "clips": 32,
+      "frequent_substitutions": [
+        [
+          "blue \u2192 glue",
+          4
+        ],
+        [
+          "the \u2192 a",
+          3
+        ],
+        [
+          "name \u2192 dame",
+          2
+        ],
+        [
+          "book \u2192 or",
+          2
+        ],
+        [
+          "pink \u2192 king",
+          2
+        ],
+        [
+          "lake \u2192 glake",
+          2
+        ],
+        [
+          "put \u2192 ut",
+          2
+        ],
+        [
+          "will \u2192 ll",
+          2
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "the",
+          5
+        ],
+        [
+          "she",
+          2
+        ],
+        [
+          "pink",
+          2
+        ],
+        [
+          "shop",
+          2
+        ],
+        [
+          "red",
+          2
+        ],
+        [
+          "can",
+          1
+        ],
+        [
+          "will",
+          1
+        ],
+        [
+          "did",
+          1
+        ]
+      ]
+    },
+    "say": {
+      "errors": 23,
+      "words": 336,
+      "exact": 17,
+      "substitutions": 19,
+      "deletions": 4,
+      "insertions": 0,
+      "position_1": 4,
+      "position_4": 3,
+      "position_3": 4,
+      "position_14": 2,
+      "position_9": 1,
+      "position_8": 3,
+      "position_7": 1,
+      "position_6": 1,
+      "position_5": 1,
+      "position_10": 2,
+      "position_2": 1,
+      "wer": 0.06845238095238096,
+      "clips": 32,
+      "frequent_substitutions": [
+        [
+          "red \u2192 read",
+          2
+        ],
+        [
+          "she \u2192 he",
+          1
+        ],
+        [
+          "cup \u2192 pinkcar",
+          1
+        ],
+        [
+          "cup \u2192 pinkap",
+          1
+        ],
+        [
+          "move \u2192 mootes",
+          1
+        ],
+        [
+          "the \u2192 a",
+          1
+        ],
+        [
+          "map \u2192 mas",
+          1
+        ],
+        [
+          "to \u2192 thenwalkto",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "pink",
+          2
+        ],
+        [
+          "then",
+          1
+        ],
+        [
+          "farm",
+          1
+        ]
+      ]
+    }
+  },
+  "long": {
+    "connected-words": {
+      "errors": 103,
+      "words": 300,
+      "exact": 1,
+      "substitutions": 83,
+      "deletions": 16,
+      "insertions": 4,
+      "position_8": 12,
+      "position_6": 6,
+      "position_2": 7,
+      "position_1": 11,
+      "position_11": 10,
+      "position_10": 5,
+      "position_12": 4,
+      "position_7": 9,
+      "position_5": 4,
+      "position_4": 5,
+      "position_3": 12,
+      "position_14": 3,
+      "position_13": 5,
+      "position_9": 6,
+      "wer": 0.3433333333333333,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "blue \u2192 glue",
+          4
+        ],
+        [
+          "the \u2192 a",
+          3
+        ],
+        [
+          "pink \u2192 king",
+          2
+        ],
+        [
+          "lake \u2192 glake",
+          2
+        ],
+        [
+          "put \u2192 ut",
+          2
+        ],
+        [
+          "will \u2192 ll",
+          2
+        ],
+        [
+          "lake \u2192 glade",
+          2
+        ],
+        [
+          "turn \u2192 turned",
+          2
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "the",
+          5
+        ],
+        [
+          "shop",
+          2
+        ],
+        [
+          "red",
+          2
+        ],
+        [
+          "did",
+          1
+        ],
+        [
+          "pink",
+          1
+        ],
+        [
+          "put",
+          1
+        ],
+        [
+          "chair",
+          1
+        ],
+        [
+          "get",
+          1
+        ]
+      ]
+    },
+    "say": {
+      "errors": 17,
+      "words": 300,
+      "exact": 12,
+      "substitutions": 15,
+      "deletions": 2,
+      "insertions": 0,
+      "position_4": 1,
+      "position_14": 2,
+      "position_9": 1,
+      "position_8": 3,
+      "position_7": 1,
+      "position_6": 1,
+      "position_3": 2,
+      "position_1": 2,
+      "position_5": 1,
+      "position_10": 2,
+      "position_2": 1,
+      "wer": 0.056666666666666664,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "red \u2192 read",
+          2
+        ],
+        [
+          "the \u2192 a",
+          1
+        ],
+        [
+          "map \u2192 mas",
+          1
+        ],
+        [
+          "to \u2192 thenwalkto",
+          1
+        ],
+        [
+          "walk \u2192 farms",
+          1
+        ],
+        [
+          "put \u2192 with",
+          1
+        ],
+        [
+          "cup \u2192 cut",
+          1
+        ],
+        [
+          "turn \u2192 turned",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "then",
+          1
+        ],
+        [
+          "farm",
+          1
+        ]
+      ]
+    }
+  },
+  "short": {
+    "connected-words": {
+      "errors": 23,
+      "words": 36,
+      "exact": 0,
+      "substitutions": 18,
+      "deletions": 5,
+      "insertions": 0,
+      "position_2": 5,
+      "position_1": 5,
+      "position_4": 5,
+      "position_3": 6,
+      "position_5": 2,
+      "wer": 0.6388888888888888,
+      "clips": 8,
+      "frequent_substitutions": [
+        [
+          "they \u2192 theys",
+          1
+        ],
+        [
+          "can \u2192 in",
+          1
+        ],
+        [
+          "book \u2192 a",
+          1
+        ],
+        [
+          "blue \u2192 believ",
+          1
+        ],
+        [
+          "the \u2192 then",
+          1
+        ],
+        [
+          "read \u2192 reed",
+          1
+        ],
+        [
+          "name \u2192 dame",
+          1
+        ],
+        [
+          "they \u2192 kin",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "she",
+          2
+        ],
+        [
+          "can",
+          1
+        ],
+        [
+          "will",
+          1
+        ],
+        [
+          "pink",
+          1
+        ]
+      ]
+    },
+    "say": {
+      "errors": 6,
+      "words": 36,
+      "exact": 5,
+      "substitutions": 4,
+      "deletions": 2,
+      "insertions": 0,
+      "position_1": 2,
+      "position_4": 2,
+      "position_3": 2,
+      "wer": 0.16666666666666666,
+      "clips": 8,
+      "frequent_substitutions": [
+        [
+          "she \u2192 he",
+          1
+        ],
+        [
+          "cup \u2192 pinkcar",
+          1
+        ],
+        [
+          "cup \u2192 pinkap",
+          1
+        ],
+        [
+          "move \u2192 mootes",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "pink",
+          2
+        ]
+      ]
+    }
+  }
+}

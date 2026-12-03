@@ -1,0 +1,17 @@
+{
+  "seed": 735063,
+  "checkpoint": "artifacts/unified-model/say-head-study-3f4j32do/split-style.safetensors",
+  "training_sentences": 56,
+  "heldout_sentences": 48,
+  "speech_model_frozen": true,
+  "strategies": [
+    "griffin-49",
+    "griffin-12",
+    "minimum-phase",
+    "minimum-phase-12",
+    "momentum-24"
+  ],
+  "reward": "1 - min(WER, 1.5) + 0.10 * exact - 0.22 * min(reference_distance, 2) - 0.035 * FFT_fraction",
+  "reference": "Fixed-time and average log-mel difference at 256 and 512 FFT points, with duration difference",
+  "policy": "Single decision per sentence. Enumerate verifier rewards for all five actions. Optimize expected reward under a contextual categorical policy."
+}

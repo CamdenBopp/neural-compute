@@ -1,0 +1,692 @@
+{
+  "all": {
+    "calibrated-fixed": {
+      "errors": 85,
+      "words": 204,
+      "exact": 0,
+      "substitutions": 69,
+      "deletions": 14,
+      "insertions": 2,
+      "position_12": 5,
+      "position_8": 7,
+      "position_7": 11,
+      "position_4": 6,
+      "position_3": 10,
+      "position_1": 8,
+      "position_11": 7,
+      "position_14": 1,
+      "position_13": 2,
+      "position_6": 8,
+      "position_2": 9,
+      "position_5": 2,
+      "position_10": 2,
+      "position_9": 4,
+      "position_15": 1,
+      "wer": 0.4166666666666667,
+      "clips": 16,
+      "frequent_substitutions": [
+        [
+          "pink \u2192 king",
+          2
+        ],
+        [
+          "the \u2192 a",
+          2
+        ],
+        [
+          "gate \u2192 shopgade",
+          1
+        ],
+        [
+          "book \u2192 goup",
+          1
+        ],
+        [
+          "the \u2192 n",
+          1
+        ],
+        [
+          "the \u2192 puttin",
+          1
+        ],
+        [
+          "put \u2192 s",
+          1
+        ],
+        [
+          "did \u2192 but",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "the",
+          3
+        ],
+        [
+          "shop",
+          2
+        ],
+        [
+          "with",
+          1
+        ],
+        [
+          "red",
+          1
+        ],
+        [
+          "near",
+          1
+        ],
+        [
+          "cup",
+          1
+        ],
+        [
+          "he",
+          1
+        ],
+        [
+          "will",
+          1
+        ]
+      ]
+    },
+    "connected-words": {
+      "errors": 79,
+      "words": 204,
+      "exact": 0,
+      "substitutions": 60,
+      "deletions": 15,
+      "insertions": 4,
+      "position_12": 4,
+      "position_7": 7,
+      "position_5": 2,
+      "position_4": 4,
+      "position_3": 10,
+      "position_1": 9,
+      "position_11": 8,
+      "position_14": 3,
+      "position_8": 7,
+      "position_6": 5,
+      "position_13": 2,
+      "position_10": 2,
+      "position_9": 6,
+      "position_2": 6,
+      "wer": 0.3872549019607843,
+      "clips": 16,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          3
+        ],
+        [
+          "pink \u2192 king",
+          2
+        ],
+        [
+          "put \u2192 ut",
+          2
+        ],
+        [
+          "will \u2192 ll",
+          2
+        ],
+        [
+          "gate \u2192 shopgate",
+          1
+        ],
+        [
+          "the \u2192 ne",
+          1
+        ],
+        [
+          "map \u2192 mack",
+          1
+        ],
+        [
+          "the \u2192 puttin",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "the",
+          5
+        ],
+        [
+          "shop",
+          2
+        ],
+        [
+          "red",
+          2
+        ],
+        [
+          "pink",
+          1
+        ],
+        [
+          "put",
+          1
+        ],
+        [
+          "chair",
+          1
+        ],
+        [
+          "get",
+          1
+        ],
+        [
+          "he",
+          1
+        ]
+      ]
+    },
+    "say": {
+      "errors": 14,
+      "words": 204,
+      "exact": 7,
+      "substitutions": 12,
+      "deletions": 2,
+      "insertions": 0,
+      "position_4": 1,
+      "position_14": 2,
+      "position_9": 1,
+      "position_8": 1,
+      "position_7": 1,
+      "position_6": 1,
+      "position_3": 2,
+      "position_1": 2,
+      "position_5": 1,
+      "position_10": 1,
+      "position_2": 1,
+      "wer": 0.06862745098039216,
+      "clips": 16,
+      "frequent_substitutions": [
+        [
+          "red \u2192 read",
+          2
+        ],
+        [
+          "the \u2192 a",
+          1
+        ],
+        [
+          "map \u2192 mas",
+          1
+        ],
+        [
+          "to \u2192 thenwalkto",
+          1
+        ],
+        [
+          "walk \u2192 farms",
+          1
+        ],
+        [
+          "put \u2192 with",
+          1
+        ],
+        [
+          "cup \u2192 cut",
+          1
+        ],
+        [
+          "the \u2192 e",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "then",
+          1
+        ],
+        [
+          "farm",
+          1
+        ]
+      ]
+    },
+    "self-tuned": {
+      "errors": 101,
+      "words": 204,
+      "exact": 0,
+      "substitutions": 79,
+      "deletions": 20,
+      "insertions": 2,
+      "position_12": 5,
+      "position_8": 8,
+      "position_7": 12,
+      "position_5": 4,
+      "position_4": 8,
+      "position_3": 12,
+      "position_1": 10,
+      "position_11": 8,
+      "position_14": 3,
+      "position_13": 2,
+      "position_6": 9,
+      "position_2": 10,
+      "position_9": 5,
+      "position_10": 2,
+      "position_15": 1,
+      "wer": 0.4950980392156863,
+      "clips": 16,
+      "frequent_substitutions": [
+        [
+          "then \u2192 and",
+          2
+        ],
+        [
+          "shirt \u2192 pincshire",
+          2
+        ],
+        [
+          "the \u2192 of",
+          2
+        ],
+        [
+          "the \u2192 a",
+          2
+        ],
+        [
+          "gate \u2192 jhopgade",
+          1
+        ],
+        [
+          "book \u2192 gook",
+          1
+        ],
+        [
+          "the \u2192 me",
+          1
+        ],
+        [
+          "map \u2192 macp",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "the",
+          5
+        ],
+        [
+          "shop",
+          2
+        ],
+        [
+          "put",
+          2
+        ],
+        [
+          "can",
+          2
+        ],
+        [
+          "they",
+          2
+        ],
+        [
+          "with",
+          1
+        ],
+        [
+          "red",
+          1
+        ],
+        [
+          "from",
+          1
+        ]
+      ]
+    }
+  },
+  "long": {
+    "calibrated-fixed": {
+      "errors": 85,
+      "words": 204,
+      "exact": 0,
+      "substitutions": 69,
+      "deletions": 14,
+      "insertions": 2,
+      "position_12": 5,
+      "position_8": 7,
+      "position_7": 11,
+      "position_4": 6,
+      "position_3": 10,
+      "position_1": 8,
+      "position_11": 7,
+      "position_14": 1,
+      "position_13": 2,
+      "position_6": 8,
+      "position_2": 9,
+      "position_5": 2,
+      "position_10": 2,
+      "position_9": 4,
+      "position_15": 1,
+      "wer": 0.4166666666666667,
+      "clips": 16,
+      "frequent_substitutions": [
+        [
+          "pink \u2192 king",
+          2
+        ],
+        [
+          "the \u2192 a",
+          2
+        ],
+        [
+          "gate \u2192 shopgade",
+          1
+        ],
+        [
+          "book \u2192 goup",
+          1
+        ],
+        [
+          "the \u2192 n",
+          1
+        ],
+        [
+          "the \u2192 puttin",
+          1
+        ],
+        [
+          "put \u2192 s",
+          1
+        ],
+        [
+          "did \u2192 but",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "the",
+          3
+        ],
+        [
+          "shop",
+          2
+        ],
+        [
+          "with",
+          1
+        ],
+        [
+          "red",
+          1
+        ],
+        [
+          "near",
+          1
+        ],
+        [
+          "cup",
+          1
+        ],
+        [
+          "he",
+          1
+        ],
+        [
+          "will",
+          1
+        ]
+      ]
+    },
+    "connected-words": {
+      "errors": 79,
+      "words": 204,
+      "exact": 0,
+      "substitutions": 60,
+      "deletions": 15,
+      "insertions": 4,
+      "position_12": 4,
+      "position_7": 7,
+      "position_5": 2,
+      "position_4": 4,
+      "position_3": 10,
+      "position_1": 9,
+      "position_11": 8,
+      "position_14": 3,
+      "position_8": 7,
+      "position_6": 5,
+      "position_13": 2,
+      "position_10": 2,
+      "position_9": 6,
+      "position_2": 6,
+      "wer": 0.3872549019607843,
+      "clips": 16,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          3
+        ],
+        [
+          "pink \u2192 king",
+          2
+        ],
+        [
+          "put \u2192 ut",
+          2
+        ],
+        [
+          "will \u2192 ll",
+          2
+        ],
+        [
+          "gate \u2192 shopgate",
+          1
+        ],
+        [
+          "the \u2192 ne",
+          1
+        ],
+        [
+          "map \u2192 mack",
+          1
+        ],
+        [
+          "the \u2192 puttin",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "the",
+          5
+        ],
+        [
+          "shop",
+          2
+        ],
+        [
+          "red",
+          2
+        ],
+        [
+          "pink",
+          1
+        ],
+        [
+          "put",
+          1
+        ],
+        [
+          "chair",
+          1
+        ],
+        [
+          "get",
+          1
+        ],
+        [
+          "he",
+          1
+        ]
+      ]
+    },
+    "say": {
+      "errors": 14,
+      "words": 204,
+      "exact": 7,
+      "substitutions": 12,
+      "deletions": 2,
+      "insertions": 0,
+      "position_4": 1,
+      "position_14": 2,
+      "position_9": 1,
+      "position_8": 1,
+      "position_7": 1,
+      "position_6": 1,
+      "position_3": 2,
+      "position_1": 2,
+      "position_5": 1,
+      "position_10": 1,
+      "position_2": 1,
+      "wer": 0.06862745098039216,
+      "clips": 16,
+      "frequent_substitutions": [
+        [
+          "red \u2192 read",
+          2
+        ],
+        [
+          "the \u2192 a",
+          1
+        ],
+        [
+          "map \u2192 mas",
+          1
+        ],
+        [
+          "to \u2192 thenwalkto",
+          1
+        ],
+        [
+          "walk \u2192 farms",
+          1
+        ],
+        [
+          "put \u2192 with",
+          1
+        ],
+        [
+          "cup \u2192 cut",
+          1
+        ],
+        [
+          "the \u2192 e",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "then",
+          1
+        ],
+        [
+          "farm",
+          1
+        ]
+      ]
+    },
+    "self-tuned": {
+      "errors": 101,
+      "words": 204,
+      "exact": 0,
+      "substitutions": 79,
+      "deletions": 20,
+      "insertions": 2,
+      "position_12": 5,
+      "position_8": 8,
+      "position_7": 12,
+      "position_5": 4,
+      "position_4": 8,
+      "position_3": 12,
+      "position_1": 10,
+      "position_11": 8,
+      "position_14": 3,
+      "position_13": 2,
+      "position_6": 9,
+      "position_2": 10,
+      "position_9": 5,
+      "position_10": 2,
+      "position_15": 1,
+      "wer": 0.4950980392156863,
+      "clips": 16,
+      "frequent_substitutions": [
+        [
+          "then \u2192 and",
+          2
+        ],
+        [
+          "shirt \u2192 pincshire",
+          2
+        ],
+        [
+          "the \u2192 of",
+          2
+        ],
+        [
+          "the \u2192 a",
+          2
+        ],
+        [
+          "gate \u2192 jhopgade",
+          1
+        ],
+        [
+          "book \u2192 gook",
+          1
+        ],
+        [
+          "the \u2192 me",
+          1
+        ],
+        [
+          "map \u2192 macp",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "the",
+          5
+        ],
+        [
+          "shop",
+          2
+        ],
+        [
+          "put",
+          2
+        ],
+        [
+          "can",
+          2
+        ],
+        [
+          "they",
+          2
+        ],
+        [
+          "with",
+          1
+        ],
+        [
+          "red",
+          1
+        ],
+        [
+          "from",
+          1
+        ]
+      ]
+    }
+  }
+}

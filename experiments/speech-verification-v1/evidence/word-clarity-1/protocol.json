@@ -1,0 +1,25 @@
+{
+  "seed": 651286,
+  "source": "Local macOS say, isolated words only",
+  "checkpoint": "artifacts/unified-model/say-head-study-3f4j32do/split-style.safetensors",
+  "anchor_renders": [
+    "fixed-anchor",
+    "learned-anchor",
+    "recorded-units"
+  ],
+  "vocabulary": 57,
+  "voices": [
+    "Alex",
+    "Ava (Premium)",
+    "Daniel (English (UK))",
+    "Nathan (Enhanced)",
+    "Rachel",
+    "Samantha (English (US))",
+    "Tessa",
+    "Zoe (Premium)"
+  ],
+  "training": "artifacts/unified-model/say-voice-bank-1",
+  "evaluation_manifest": "artifacts/unified-model/speech-strategy-confirm-1/heldout/cases.json",
+  "anchor_timing": "Fixed and learned spectral corrections preserve the original predicted lengths.",
+  "unit_timing": "Recorded-unit control keeps native word lengths with short joins."
+}

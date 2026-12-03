@@ -1,0 +1,36 @@
+{
+  "new-10": {
+    "text": "Can he read the name near the farm though they walk from the tree?",
+    "word": "read",
+    "carrier": "Can he reed the name near the farm though she will walk to the lake?",
+    "carrier_word": "reed",
+    "start_sample": 3945,
+    "end_sample": 6203,
+    "changed_samples": 2253,
+    "same_elsewhere": true,
+    "file": "artifacts/unified-model/word-clarity-1/fresh-50/listener-repair/pronunciation/new-10-read-touchup.wav",
+    "word_checks": {
+      "whisper_errors": 0,
+      "whisper": "Can he read the name near the farm though they walk from the tree?",
+      "wav2vec2_errors": 1,
+      "wav2vec2": "an he read the name near the farm though they walk from the tree"
+    }
+  },
+  "new-17": {
+    "text": "We will stop near the map near the gate.",
+    "word": "map",
+    "carrier": "We will stop near the map again, then walk to the gate.",
+    "carrier_word": "map",
+    "start_sample": 11058,
+    "end_sample": 13517,
+    "changed_samples": 2456,
+    "same_elsewhere": true,
+    "file": "artifacts/unified-model/word-clarity-1/fresh-50/listener-repair/pronunciation/new-17-map-touchup.wav",
+    "word_checks": {
+      "whisper_errors": 0,
+      "whisper": "We will stop near the map near the gate.",
+      "wav2vec2_errors": 2,
+      "wav2vec2": "we will stop near the maphneer the gate"
+    }
+  }
+}

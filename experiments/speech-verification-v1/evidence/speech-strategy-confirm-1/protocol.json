@@ -1,0 +1,31 @@
+{
+  "seed": 735063,
+  "checkpoint": "artifacts/unified-model/say-head-study-3f4j32do/split-style.safetensors",
+  "training_sentences": 24,
+  "heldout_sentences": 32,
+  "speech_model_frozen": true,
+  "strategies": [
+    "griffin-49",
+    "griffin-12",
+    "minimum-phase",
+    "minimum-phase-12",
+    "momentum-24"
+  ],
+  "reward": "1 - min(WER, 1.5) + 0.10 * exact - 0.22 * min(reference_distance, 2) - 0.035 * FFT_fraction",
+  "reference": "Fixed-time and average log-mel difference at 256 and 512 FFT points, with duration difference",
+  "policy": "Single decision per sentence. Enumerate verifier rewards for all five actions. Optimize expected reward under a contextual categorical policy.",
+  "prior": "artifacts/unified-model/speech-strategy-pilot-2",
+  "fresh_training_distinct": 24,
+  "fresh_test_distinct": 16,
+  "fresh_text_sources_checked": [
+    "artifacts/unified-model/say-voice-bank-1/prompts.json",
+    "artifacts/source_filter/six-thousand/manifest.json",
+    "artifacts/unified-model/standalone-teacher-data/teacher-training.json"
+  ],
+  "length_balance": [
+    0.5,
+    0.5
+  ],
+  "frozen_checkpoint": true,
+  "promotion": "Keep original default; report fixed and policy results separately."
+}

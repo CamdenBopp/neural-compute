@@ -1,0 +1,449 @@
+{
+  "all": {
+    "matched": {
+      "errors": 89,
+      "words": 240,
+      "exact": 1,
+      "substitutions": 73,
+      "deletions": 11,
+      "insertions": 5,
+      "position_5": 14,
+      "position_6": 18,
+      "position_10": 9,
+      "position_9": 7,
+      "position_8": 7,
+      "position_7": 5,
+      "position_4": 6,
+      "position_12": 1,
+      "position_11": 1,
+      "position_2": 5,
+      "position_1": 7,
+      "position_3": 4,
+      "wer": 0.37083333333333335,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "then \u2192 and",
+          5
+        ],
+        [
+          "shop \u2192 shot",
+          3
+        ],
+        [
+          "will \u2192 t",
+          3
+        ],
+        [
+          "to \u2192 in",
+          2
+        ],
+        [
+          "cup \u2192 cuffs",
+          2
+        ],
+        [
+          "though \u2192 and",
+          2
+        ],
+        [
+          "near \u2192 or",
+          2
+        ],
+        [
+          "turn \u2192 me",
+          2
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "cup",
+          2
+        ],
+        [
+          "walk",
+          1
+        ],
+        [
+          "then",
+          1
+        ],
+        [
+          "you",
+          1
+        ],
+        [
+          "they",
+          1
+        ],
+        [
+          "tree",
+          1
+        ],
+        [
+          "near",
+          1
+        ],
+        [
+          "book",
+          1
+        ]
+      ]
+    },
+    "say": {
+      "errors": 4,
+      "words": 240,
+      "exact": 20,
+      "substitutions": 4,
+      "deletions": 0,
+      "insertions": 0,
+      "position_6": 3,
+      "position_5": 1,
+      "wer": 0.016666666666666666,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "then \u2192 and",
+          3
+        ],
+        [
+          "cup \u2192 cut",
+          1
+        ]
+      ],
+      "frequent_deletions": []
+    },
+    "split-style": {
+      "errors": 81,
+      "words": 240,
+      "exact": 1,
+      "substitutions": 59,
+      "deletions": 16,
+      "insertions": 6,
+      "position_5": 11,
+      "position_4": 5,
+      "position_1": 10,
+      "position_8": 11,
+      "position_6": 14,
+      "position_10": 6,
+      "position_7": 6,
+      "position_9": 5,
+      "position_2": 5,
+      "position_12": 1,
+      "position_3": 1,
+      "wer": 0.3375,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "then \u2192 and",
+          5
+        ],
+        [
+          "will \u2192 t",
+          4
+        ],
+        [
+          "shop \u2192 shot",
+          3
+        ],
+        [
+          "will \u2192 then",
+          3
+        ],
+        [
+          "near \u2192 hear",
+          2
+        ],
+        [
+          "book \u2192 clock",
+          1
+        ],
+        [
+          "that \u2192 a",
+          1
+        ],
+        [
+          "will \u2192 if",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "to",
+          3
+        ],
+        [
+          "that",
+          2
+        ],
+        [
+          "though",
+          2
+        ],
+        [
+          "they",
+          2
+        ],
+        [
+          "walk",
+          1
+        ],
+        [
+          "then",
+          1
+        ],
+        [
+          "tree",
+          1
+        ],
+        [
+          "near",
+          1
+        ]
+      ]
+    },
+    "starting": {
+      "errors": 84,
+      "words": 240,
+      "exact": 1,
+      "substitutions": 70,
+      "deletions": 8,
+      "insertions": 6,
+      "position_6": 18,
+      "position_5": 14,
+      "position_4": 5,
+      "position_10": 10,
+      "position_9": 7,
+      "position_8": 6,
+      "position_7": 6,
+      "position_2": 4,
+      "position_1": 4,
+      "position_12": 2,
+      "position_3": 2,
+      "wer": 0.35,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "then \u2192 and",
+          5
+        ],
+        [
+          "cup \u2192 cuffs",
+          4
+        ],
+        [
+          "near \u2192 hear",
+          3
+        ],
+        [
+          "turn \u2192 can",
+          3
+        ],
+        [
+          "though \u2192 and",
+          3
+        ],
+        [
+          "near \u2192 or",
+          2
+        ],
+        [
+          "shop \u2192 shot",
+          2
+        ],
+        [
+          "book \u2192 foot",
+          2
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "cup",
+          2
+        ],
+        [
+          "walk",
+          1
+        ],
+        [
+          "then",
+          1
+        ],
+        [
+          "to",
+          1
+        ],
+        [
+          "they",
+          1
+        ],
+        [
+          "though",
+          1
+        ],
+        [
+          "the",
+          1
+        ]
+      ]
+    },
+    "wide": {
+      "errors": 78,
+      "words": 240,
+      "exact": 1,
+      "substitutions": 62,
+      "deletions": 6,
+      "insertions": 10,
+      "position_5": 10,
+      "position_4": 6,
+      "position_6": 16,
+      "position_10": 7,
+      "position_7": 6,
+      "position_2": 6,
+      "position_1": 6,
+      "position_3": 1,
+      "position_9": 6,
+      "position_8": 4,
+      "wer": 0.325,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "then \u2192 and",
+          4
+        ],
+        [
+          "that \u2192 the",
+          3
+        ],
+        [
+          "shop \u2192 shot",
+          3
+        ],
+        [
+          "book \u2192 hook",
+          2
+        ],
+        [
+          "will \u2192 we",
+          2
+        ],
+        [
+          "they \u2192 then",
+          2
+        ],
+        [
+          "turn \u2192 come",
+          2
+        ],
+        [
+          "though \u2192 and",
+          2
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "then",
+          3
+        ],
+        [
+          "walk",
+          2
+        ],
+        [
+          "to",
+          1
+        ]
+      ]
+    },
+    "word-loss": {
+      "errors": 79,
+      "words": 240,
+      "exact": 1,
+      "substitutions": 67,
+      "deletions": 10,
+      "insertions": 2,
+      "position_5": 14,
+      "position_1": 7,
+      "position_6": 17,
+      "position_10": 6,
+      "position_9": 6,
+      "position_8": 7,
+      "position_7": 5,
+      "position_4": 5,
+      "position_12": 1,
+      "position_11": 1,
+      "position_2": 4,
+      "position_3": 4,
+      "wer": 0.32916666666666666,
+      "clips": 24,
+      "frequent_substitutions": [
+        [
+          "then \u2192 and",
+          6
+        ],
+        [
+          "cup \u2192 cuffs",
+          4
+        ],
+        [
+          "though \u2192 and",
+          3
+        ],
+        [
+          "book \u2192 foot",
+          2
+        ],
+        [
+          "near \u2192 hear",
+          2
+        ],
+        [
+          "will \u2192 t",
+          2
+        ],
+        [
+          "will \u2192 and",
+          2
+        ],
+        [
+          "book \u2192 hook",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "they",
+          2
+        ],
+        [
+          "then",
+          1
+        ],
+        [
+          "you",
+          1
+        ],
+        [
+          "tree",
+          1
+        ],
+        [
+          "near",
+          1
+        ],
+        [
+          "book",
+          1
+        ],
+        [
+          "that",
+          1
+        ],
+        [
+          "the",
+          1
+        ]
+      ]
+    }
+  }
+}

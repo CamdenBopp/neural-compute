@@ -1,0 +1,210 @@
+{
+  "attempts": [
+    {
+      "attempt": 1,
+      "plans": {
+        "new-10": {
+          "fade_ms": 7,
+          "pitch": 0.6,
+          "ending": 0,
+          "energy": 0.8,
+          "tail": 0,
+          "isolated_words": [
+            "name",
+            "farm"
+          ]
+        },
+        "new-17": {
+          "fade_ms": 5,
+          "pitch": 0.7,
+          "ending": -0.1,
+          "energy": 0.75,
+          "tail": 0,
+          "isolated_words": [
+            "map"
+          ]
+        }
+      },
+      "grades": {
+        "new-10": {
+          "whisper_errors": 1,
+          "whisper": "Can he read the name near the thang though they walk from the tree?",
+          "wav2vec2_errors": 3,
+          "wav2vec2": "can't he read the name near the gunb though theys walk from the tree",
+          "join_score": 2.1666666666666665,
+          "join_limit": "voiced_break",
+          "terminal_change_st": -1.5749343993390426,
+          "reference_terminal_change_st": null,
+          "terminal_error_st": null,
+          "interior_spectral_flux": 0.13608521887384248,
+          "reference_distance": 0.10362961058903966,
+          "passes": false,
+          "file": "artifacts/unified-model/word-clarity-1/fresh-50/listener-repair/new-10-attempt-1.wav"
+        },
+        "new-17": {
+          "whisper_errors": 1,
+          "whisper": "We will stop near the map near the cave.",
+          "wav2vec2_errors": 1,
+          "wav2vec2": "we will stop near the map neer the gate",
+          "join_score": 1.1178698487897207,
+          "join_limit": "pitch_reset_st",
+          "terminal_change_st": -0.8446719346967768,
+          "reference_terminal_change_st": -7.483964427444434,
+          "terminal_error_st": 6.639292492747657,
+          "interior_spectral_flux": 0.07132407674098065,
+          "reference_distance": 0.06213311543934693,
+          "passes": false,
+          "file": "artifacts/unified-model/word-clarity-1/fresh-50/listener-repair/new-17-attempt-1.wav"
+        }
+      }
+    },
+    {
+      "attempt": 2,
+      "plans": {
+        "new-10": {
+          "fade_ms": 7,
+          "pitch": 0.6,
+          "ending": 0.1,
+          "energy": 0.8,
+          "tail": 0,
+          "isolated_words": [
+            "name",
+            "farm"
+          ]
+        },
+        "new-17": {
+          "fade_ms": 5,
+          "pitch": 0.7,
+          "ending": 0,
+          "energy": 0.75,
+          "tail": 0,
+          "isolated_words": [
+            "map"
+          ]
+        }
+      },
+      "grades": {
+        "new-10": {
+          "whisper_errors": 1,
+          "whisper": "Can he read the name near the thang though they walk from the tree?",
+          "wav2vec2_errors": 3,
+          "wav2vec2": "can't he read the name near the glumb though theys walk from the tree",
+          "join_score": 2.1666666666666665,
+          "join_limit": "voiced_break",
+          "terminal_change_st": -1.5572144996439476,
+          "reference_terminal_change_st": null,
+          "terminal_error_st": null,
+          "interior_spectral_flux": 0.1319800745067835,
+          "reference_distance": 0.10402207524469295,
+          "passes": false,
+          "file": "artifacts/unified-model/word-clarity-1/fresh-50/listener-repair/new-10-attempt-2.wav"
+        },
+        "new-17": {
+          "whisper_errors": 1,
+          "whisper": "We will stop near the map near the cave.",
+          "wav2vec2_errors": 1,
+          "wav2vec2": "we will stop near the map neer the gate",
+          "join_score": 1.1178698487897207,
+          "join_limit": "pitch_reset_st",
+          "terminal_change_st": -0.8446719346967768,
+          "reference_terminal_change_st": -7.483964427444434,
+          "terminal_error_st": 6.639292492747657,
+          "interior_spectral_flux": 0.07132407674098065,
+          "reference_distance": 0.06213311543934693,
+          "passes": false,
+          "file": "artifacts/unified-model/word-clarity-1/fresh-50/listener-repair/new-17-attempt-2.wav"
+        }
+      }
+    },
+    {
+      "attempt": 3,
+      "plans": {
+        "new-10": {
+          "fade_ms": 7,
+          "pitch": 0.6,
+          "ending": 0.2,
+          "energy": 0.8,
+          "tail": 0,
+          "isolated_words": [
+            "name",
+            "farm"
+          ]
+        },
+        "new-17": {
+          "fade_ms": 5,
+          "pitch": 0.7,
+          "ending": 0,
+          "energy": 0.75,
+          "tail": 0,
+          "isolated_words": [
+            "map"
+          ]
+        }
+      },
+      "grades": {
+        "new-10": {
+          "whisper_errors": 1,
+          "whisper": "Can he read the name near the gun though they walk from the tree?",
+          "wav2vec2_errors": 3,
+          "wav2vec2": "can't he read the name near the glumb though theys walk from the tree",
+          "join_score": 2.1666666666666665,
+          "join_limit": "voiced_break",
+          "terminal_change_st": -1.5398891637064764,
+          "reference_terminal_change_st": null,
+          "terminal_error_st": null,
+          "interior_spectral_flux": 0.1319470151322394,
+          "reference_distance": 0.10400736747928203,
+          "passes": false,
+          "file": "artifacts/unified-model/word-clarity-1/fresh-50/listener-repair/new-10-attempt-3.wav"
+        },
+        "new-17": {
+          "whisper_errors": 1,
+          "whisper": "We will stop near the map near the cave.",
+          "wav2vec2_errors": 1,
+          "wav2vec2": "we will stop near the map neer the gate",
+          "join_score": 1.1178698487897207,
+          "join_limit": "pitch_reset_st",
+          "terminal_change_st": -0.8446719346967768,
+          "reference_terminal_change_st": -7.483964427444434,
+          "terminal_error_st": 6.639292492747657,
+          "interior_spectral_flux": 0.07132407674098065,
+          "reference_distance": 0.06213311543934693,
+          "passes": false,
+          "file": "artifacts/unified-model/word-clarity-1/fresh-50/listener-repair/new-17-attempt-3.wav"
+        }
+      }
+    }
+  ],
+  "manual": {
+    "new-10": {
+      "whisper_errors": 0,
+      "whisper": "Can he read the name near the farm though they walk from the tree?",
+      "wav2vec2_errors": 1,
+      "wav2vec2": "and he read the name near the farm though they walk from the tree",
+      "join_score": 0.31539917329169603,
+      "join_limit": "pitch_reset_st",
+      "terminal_change_st": null,
+      "reference_terminal_change_st": null,
+      "terminal_error_st": null,
+      "interior_spectral_flux": 0.04585395926848037,
+      "reference_distance": 0.007583419683233751,
+      "passes": false,
+      "file": "artifacts/unified-model/word-clarity-1/fresh-50/listener-repair/new-10-manual.wav"
+    },
+    "new-17": {
+      "whisper_errors": 0,
+      "whisper": "We will stop near the map near the gate.",
+      "wav2vec2_errors": 0,
+      "wav2vec2": "we will stop near the map near the gate",
+      "join_score": 0.5344646755269188,
+      "join_limit": "pitch_reset_st",
+      "terminal_change_st": -7.921069877624404,
+      "reference_terminal_change_st": -7.483964427444434,
+      "terminal_error_st": 0.4371054501799705,
+      "interior_spectral_flux": 0.043135888702678135,
+      "reference_distance": 0.02884822600844995,
+      "passes": true,
+      "file": "artifacts/unified-model/word-clarity-1/fresh-50/listener-repair/new-17-manual.wav"
+    }
+  }
+}

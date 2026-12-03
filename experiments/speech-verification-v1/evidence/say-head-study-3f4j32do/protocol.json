@@ -1,0 +1,12 @@
+{
+  "starting_checkpoint": "artifacts/unified-model/say-voices-2i63aq81/unified-say.safetensors",
+  "steps": 1500,
+  "observer_steps": 980,
+  "seed": 658527,
+  "identical": "Training bank, 128 words per update, draws, regular loss, learning-rate schedule",
+  "losses": "Baseline acoustic objective vs same loss plus 0.035 \u00d7 frozen word classifier cross entropy",
+  "capacity": "160 vs 320 internal channels in spectral residual profile; eight time knots unchanged",
+  "sharing": "Separate residual profiles for eight conversational and 52 other voices, initialized as identical copies",
+  "frozen": "Original shared backbone, CAD, 3D, temporal speech decoder; only named-voice adapter parameters vary",
+  "heldout": "Six new prompts on eight conversational voices; Whisper confirms alternating three on all eight"
+}

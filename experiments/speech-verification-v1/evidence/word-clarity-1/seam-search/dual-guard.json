@@ -1,0 +1,170 @@
+{
+  "passed": 4,
+  "clips": 16,
+  "median_seam_score": 1.5392559899350298,
+  "whisper_errors": 29,
+  "wav2vec2_errors": 74,
+  "words": 204,
+  "selections": [
+    {
+      "uid": "fresh-01-002",
+      "arm": "connected-words",
+      "file": "artifacts/unified-model/word-clarity-1/connected-word-test/fresh-01-002-connected-words.wav",
+      "score": 2.0665499260276747,
+      "passed": false,
+      "whisper": 1,
+      "ctc": 5,
+      "words": 11
+    },
+    {
+      "uid": "fresh-01-038",
+      "arm": "local-tuned",
+      "file": "artifacts/unified-model/word-clarity-1/seam-search/local/fresh-01-038-local-tuned.wav",
+      "score": 1.4561402259716703,
+      "passed": false,
+      "whisper": 3,
+      "ctc": 5,
+      "words": 11
+    },
+    {
+      "uid": "fresh-04-038",
+      "arm": "calibrated-fixed",
+      "file": "artifacts/unified-model/word-clarity-1/seam-search/fresh-04-038-calibrated-fixed.wav",
+      "score": 1.4284353765801598,
+      "passed": false,
+      "whisper": 4,
+      "ctc": 2,
+      "words": 12
+    },
+    {
+      "uid": "fresh-04-054",
+      "arm": "connected-words",
+      "file": "artifacts/unified-model/word-clarity-1/connected-word-test/fresh-04-054-connected-words.wav",
+      "score": 1.6844643953465275,
+      "passed": false,
+      "whisper": 2,
+      "ctc": 4,
+      "words": 12
+    },
+    {
+      "uid": "fresh-05-041",
+      "arm": "connected-words",
+      "file": "artifacts/unified-model/word-clarity-1/connected-word-test/fresh-05-041-connected-words.wav",
+      "score": 1.5746738390173225,
+      "passed": false,
+      "whisper": 2,
+      "ctc": 9,
+      "words": 12
+    },
+    {
+      "uid": "fresh-05-059",
+      "arm": "connected-words",
+      "file": "artifacts/unified-model/word-clarity-1/connected-word-test/fresh-05-059-connected-words.wav",
+      "score": 2.583860198394878,
+      "passed": false,
+      "whisper": 2,
+      "ctc": 4,
+      "words": 12
+    },
+    {
+      "uid": "fresh-06-048",
+      "arm": "conservative",
+      "file": "artifacts/unified-model/word-clarity-1/seam-search/conservative/fresh-06-048-conservative.wav",
+      "score": 0.8778998445384771,
+      "passed": true,
+      "whisper": 0,
+      "ctc": 0,
+      "words": 12
+    },
+    {
+      "uid": "fresh-06-002",
+      "arm": "connected-words",
+      "file": "artifacts/unified-model/word-clarity-1/connected-word-test/fresh-06-002-connected-words.wav",
+      "score": 1.4983465608465607,
+      "passed": false,
+      "whisper": 0,
+      "ctc": 8,
+      "words": 12
+    },
+    {
+      "uid": "fresh-07-054",
+      "arm": "conservative",
+      "file": "artifacts/unified-model/word-clarity-1/seam-search/conservative/fresh-07-054-conservative.wav",
+      "score": 0.8545908910629648,
+      "passed": true,
+      "whisper": 0,
+      "ctc": 2,
+      "words": 15
+    },
+    {
+      "uid": "fresh-07-005",
+      "arm": "connected-words",
+      "file": "artifacts/unified-model/word-clarity-1/connected-word-test/fresh-07-005-connected-words.wav",
+      "score": 3.1559970117069156,
+      "passed": false,
+      "whisper": 0,
+      "ctc": 4,
+      "words": 15
+    },
+    {
+      "uid": "fresh-09-002",
+      "arm": "connected-words",
+      "file": "artifacts/unified-model/word-clarity-1/connected-word-test/fresh-09-002-connected-words.wav",
+      "score": 1.5038381408527373,
+      "passed": false,
+      "whisper": 2,
+      "ctc": 3,
+      "words": 14
+    },
+    {
+      "uid": "fresh-09-038",
+      "arm": "connected-words",
+      "file": "artifacts/unified-model/word-clarity-1/connected-word-test/fresh-09-038-connected-words.wav",
+      "score": 2.5509145612272373,
+      "passed": false,
+      "whisper": 1,
+      "ctc": 6,
+      "words": 14
+    },
+    {
+      "uid": "fresh-10-005",
+      "arm": "calibrated-fixed",
+      "file": "artifacts/unified-model/word-clarity-1/seam-search/fresh-10-005-calibrated-fixed.wav",
+      "score": 2.672184440494482,
+      "passed": false,
+      "whisper": 3,
+      "ctc": 6,
+      "words": 14
+    },
+    {
+      "uid": "fresh-10-041",
+      "arm": "connected-words",
+      "file": "artifacts/unified-model/word-clarity-1/connected-word-test/fresh-10-041-connected-words.wav",
+      "score": 2.287918410391587,
+      "passed": false,
+      "whisper": 3,
+      "ctc": 6,
+      "words": 14
+    },
+    {
+      "uid": "fresh-12-038",
+      "arm": "calibrated-fixed",
+      "file": "artifacts/unified-model/word-clarity-1/seam-search/fresh-12-038-calibrated-fixed.wav",
+      "score": 0.7010150182879182,
+      "passed": true,
+      "whisper": 6,
+      "ctc": 7,
+      "words": 12
+    },
+    {
+      "uid": "fresh-12-054",
+      "arm": "calibrated-fixed",
+      "file": "artifacts/unified-model/word-clarity-1/seam-search/fresh-12-054-calibrated-fixed.wav",
+      "score": 0.5895402938062752,
+      "passed": true,
+      "whisper": 0,
+      "ctc": 3,
+      "words": 12
+    }
+  ]
+}

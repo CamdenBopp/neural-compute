@@ -1,0 +1,525 @@
+{
+  "all": {
+    "matched": {
+      "errors": 240,
+      "words": 448,
+      "exact": 0,
+      "substitutions": 205,
+      "deletions": 33,
+      "insertions": 2,
+      "position_6": 34,
+      "position_5": 35,
+      "position_9": 22,
+      "position_7": 18,
+      "position_3": 29,
+      "position_2": 16,
+      "position_1": 36,
+      "position_8": 20,
+      "position_4": 19,
+      "position_10": 8,
+      "position_12": 1,
+      "wer": 0.5357142857142857,
+      "clips": 48,
+      "frequent_substitutions": [
+        [
+          "map \u2192 lad",
+          3
+        ],
+        [
+          "can \u2192 and",
+          3
+        ],
+        [
+          "then \u2192 and",
+          3
+        ],
+        [
+          "though \u2192 won",
+          3
+        ],
+        [
+          "key \u2192 grain",
+          2
+        ],
+        [
+          "put \u2192 wit",
+          2
+        ],
+        [
+          "the \u2192 a",
+          2
+        ],
+        [
+          "will \u2192 bill",
+          2
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "will",
+          5
+        ],
+        [
+          "they",
+          5
+        ],
+        [
+          "can",
+          4
+        ],
+        [
+          "red",
+          3
+        ],
+        [
+          "name",
+          3
+        ],
+        [
+          "green",
+          2
+        ],
+        [
+          "then",
+          2
+        ],
+        [
+          "to",
+          2
+        ]
+      ]
+    },
+    "say": {
+      "errors": 48,
+      "words": 448,
+      "exact": 26,
+      "substitutions": 43,
+      "deletions": 5,
+      "insertions": 0,
+      "position_1": 12,
+      "position_9": 5,
+      "position_6": 9,
+      "position_5": 4,
+      "position_4": 6,
+      "position_3": 4,
+      "position_2": 5,
+      "position_10": 2,
+      "position_7": 1,
+      "wer": 0.10714285714285714,
+      "clips": 48,
+      "frequent_substitutions": [
+        [
+          "can \u2192 an",
+          5
+        ],
+        [
+          "the \u2192 he",
+          3
+        ],
+        [
+          "map \u2192 ma",
+          2
+        ],
+        [
+          "key \u2192 tea",
+          2
+        ],
+        [
+          "then \u2192 and",
+          2
+        ],
+        [
+          "will \u2192 ill",
+          1
+        ],
+        [
+          "chair \u2192 chaire",
+          1
+        ],
+        [
+          "near \u2192 booknear",
+          1
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "keep",
+          1
+        ],
+        [
+          "you",
+          1
+        ],
+        [
+          "will",
+          1
+        ],
+        [
+          "pack",
+          1
+        ],
+        [
+          "they",
+          1
+        ]
+      ]
+    },
+    "split-style": {
+      "errors": 207,
+      "words": 448,
+      "exact": 0,
+      "substitutions": 173,
+      "deletions": 32,
+      "insertions": 2,
+      "position_9": 22,
+      "position_7": 17,
+      "position_6": 31,
+      "position_5": 34,
+      "position_4": 18,
+      "position_2": 15,
+      "position_1": 29,
+      "position_3": 21,
+      "position_8": 17,
+      "position_10": 1,
+      "wer": 0.46205357142857145,
+      "clips": 48,
+      "frequent_substitutions": [
+        [
+          "then \u2192 and",
+          5
+        ],
+        [
+          "can \u2192 and",
+          4
+        ],
+        [
+          "gate \u2192 gas",
+          2
+        ],
+        [
+          "map \u2192 man",
+          2
+        ],
+        [
+          "put \u2192 with",
+          2
+        ],
+        [
+          "gate \u2192 gase",
+          2
+        ],
+        [
+          "did \u2192 id",
+          2
+        ],
+        [
+          "gate \u2192 gaze",
+          2
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "they",
+          5
+        ],
+        [
+          "though",
+          4
+        ],
+        [
+          "can",
+          3
+        ],
+        [
+          "red",
+          3
+        ],
+        [
+          "she",
+          3
+        ],
+        [
+          "will",
+          3
+        ],
+        [
+          "name",
+          2
+        ],
+        [
+          "to",
+          2
+        ]
+      ]
+    },
+    "starting": {
+      "errors": 243,
+      "words": 448,
+      "exact": 0,
+      "substitutions": 194,
+      "deletions": 47,
+      "insertions": 2,
+      "position_7": 18,
+      "position_6": 33,
+      "position_3": 28,
+      "position_1": 37,
+      "position_9": 21,
+      "position_2": 21,
+      "position_5": 34,
+      "position_8": 22,
+      "position_4": 20,
+      "position_10": 6,
+      "position_12": 1,
+      "wer": 0.5424107142857143,
+      "clips": 48,
+      "frequent_substitutions": [
+        [
+          "move \u2192 moved",
+          4
+        ],
+        [
+          "then \u2192 and",
+          4
+        ],
+        [
+          "the \u2192 a",
+          3
+        ],
+        [
+          "gate \u2192 gaze",
+          2
+        ],
+        [
+          "map \u2192 lap",
+          2
+        ],
+        [
+          "you \u2192 yo",
+          2
+        ],
+        [
+          "map \u2192 mat",
+          2
+        ],
+        [
+          "with \u2192 it",
+          2
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "they",
+          7
+        ],
+        [
+          "can",
+          6
+        ],
+        [
+          "will",
+          5
+        ],
+        [
+          "did",
+          4
+        ],
+        [
+          "red",
+          3
+        ],
+        [
+          "read",
+          3
+        ],
+        [
+          "then",
+          3
+        ],
+        [
+          "green",
+          2
+        ]
+      ]
+    },
+    "wide": {
+      "errors": 214,
+      "words": 448,
+      "exact": 0,
+      "substitutions": 186,
+      "deletions": 25,
+      "insertions": 3,
+      "position_6": 28,
+      "position_5": 36,
+      "position_1": 32,
+      "position_9": 21,
+      "position_7": 14,
+      "position_2": 16,
+      "position_8": 18,
+      "position_4": 19,
+      "position_3": 20,
+      "position_10": 4,
+      "position_12": 2,
+      "position_11": 1,
+      "wer": 0.47767857142857145,
+      "clips": 48,
+      "frequent_substitutions": [
+        [
+          "the \u2192 a",
+          5
+        ],
+        [
+          "key \u2192 he",
+          3
+        ],
+        [
+          "did \u2192 id",
+          2
+        ],
+        [
+          "green \u2192 brain",
+          2
+        ],
+        [
+          "did \u2192 if",
+          2
+        ],
+        [
+          "read \u2192 me",
+          2
+        ],
+        [
+          "the \u2192 to",
+          2
+        ],
+        [
+          "turn \u2192 her",
+          2
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "can",
+          4
+        ],
+        [
+          "will",
+          4
+        ],
+        [
+          "they",
+          3
+        ],
+        [
+          "did",
+          2
+        ],
+        [
+          "then",
+          2
+        ],
+        [
+          "red",
+          1
+        ],
+        [
+          "put",
+          1
+        ],
+        [
+          "pack",
+          1
+        ]
+      ]
+    },
+    "word-loss": {
+      "errors": 223,
+      "words": 448,
+      "exact": 0,
+      "substitutions": 191,
+      "deletions": 30,
+      "insertions": 2,
+      "position_7": 16,
+      "position_6": 30,
+      "position_5": 35,
+      "position_9": 22,
+      "position_3": 23,
+      "position_2": 14,
+      "position_1": 34,
+      "position_8": 20,
+      "position_4": 18,
+      "position_10": 6,
+      "position_12": 2,
+      "position_11": 1,
+      "wer": 0.49776785714285715,
+      "clips": 48,
+      "frequent_substitutions": [
+        [
+          "turn \u2192 her",
+          3
+        ],
+        [
+          "map \u2192 mat",
+          3
+        ],
+        [
+          "red \u2192 right",
+          2
+        ],
+        [
+          "map \u2192 lad",
+          2
+        ],
+        [
+          "put \u2192 wit",
+          2
+        ],
+        [
+          "gate \u2192 case",
+          2
+        ],
+        [
+          "did \u2192 id",
+          2
+        ],
+        [
+          "move \u2192 moved",
+          2
+        ]
+      ],
+      "frequent_deletions": [
+        [
+          "can",
+          6
+        ],
+        [
+          "they",
+          5
+        ],
+        [
+          "will",
+          4
+        ],
+        [
+          "to",
+          3
+        ],
+        [
+          "read",
+          2
+        ],
+        [
+          "name",
+          2
+        ],
+        [
+          "cup",
+          2
+        ],
+        [
+          "though",
+          2
+        ]
+      ]
+    }
+  }
+}

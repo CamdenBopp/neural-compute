@@ -1,0 +1,413 @@
+[
+  {
+    "seed": 40101,
+    "results": {
+      "heldout_combination": {
+        "dsp": [
+          {
+            "mae": 0.12700817809714735,
+            "recovered": 0.0,
+            "observer_center_mape": 0.0001939840814721357,
+            "observer_width_mape": 0.0033677433705398088
+          },
+          {
+            "mae": 0.022920830841952917,
+            "recovered": 1.0,
+            "observer_center_mape": 0.0001433223986287615,
+            "observer_width_mape": 0.002968791125296231
+          },
+          {
+            "mae": 0.004330236105621358,
+            "recovered": 1.0,
+            "observer_center_mape": 0.00014324463500242952,
+            "observer_width_mape": 0.002961696916800401
+          },
+          {
+            "mae": 0.0015343970768638632,
+            "recovered": 1.0,
+            "observer_center_mape": 0.000144326510196755,
+            "observer_width_mape": 0.002958642350006117
+          },
+          {
+            "mae": 0.001220535975753855,
+            "recovered": 1.0,
+            "observer_center_mape": 0.0001445000808416415,
+            "observer_width_mape": 0.0029576390327561283
+          }
+        ],
+        "learned": [
+          {
+            "mae": 0.12700817809714735,
+            "recovered": 0.0,
+            "observer_center_mape": 0.015556464532578673,
+            "observer_width_mape": 0.09208799101565081
+          },
+          {
+            "mae": 0.04682472780727472,
+            "recovered": 0.575,
+            "observer_center_mape": 0.014510590180561594,
+            "observer_width_mape": 0.10075626770354869
+          },
+          {
+            "mae": 0.03827181990437874,
+            "recovered": 0.7375,
+            "observer_center_mape": 0.01546960815998882,
+            "observer_width_mape": 0.12975428023719404
+          },
+          {
+            "mae": 0.039683686625475285,
+            "recovered": 0.8,
+            "observer_center_mape": 0.016089000044973437,
+            "observer_width_mape": 0.15687589613177444
+          },
+          {
+            "mae": 0.039833895566848285,
+            "recovered": 0.775,
+            "observer_center_mape": 0.016730279945830255,
+            "observer_width_mape": 0.15632034596830202
+          }
+        ]
+      },
+      "heldout_pitch_width": {
+        "dsp": [
+          {
+            "mae": 0.11848109469695046,
+            "recovered": 0.0,
+            "observer_center_mape": 0.000332242740803914,
+            "observer_width_mape": 0.0026077626125813247
+          },
+          {
+            "mae": 0.021327338415045746,
+            "recovered": 1.0,
+            "observer_center_mape": 0.0003275896765270522,
+            "observer_width_mape": 0.002514502850874887
+          },
+          {
+            "mae": 0.004261360978826805,
+            "recovered": 1.0,
+            "observer_center_mape": 0.00031684824578709684,
+            "observer_width_mape": 0.0025143686406775612
+          },
+          {
+            "mae": 0.0020519981991487506,
+            "recovered": 1.0,
+            "observer_center_mape": 0.00031649834101355774,
+            "observer_width_mape": 0.0025239189858574473
+          },
+          {
+            "mae": 0.0019035918538843264,
+            "recovered": 1.0,
+            "observer_center_mape": 0.00031670102381901074,
+            "observer_width_mape": 0.002525838337404136
+          }
+        ],
+        "learned": [
+          {
+            "mae": 0.11848109469695046,
+            "recovered": 0.0,
+            "observer_center_mape": 0.02274898165591332,
+            "observer_width_mape": 0.0838323231491423
+          },
+          {
+            "mae": 0.06460772610624003,
+            "recovered": 0.25,
+            "observer_center_mape": 0.024247796996116507,
+            "observer_width_mape": 0.0903855146255989
+          },
+          {
+            "mae": 0.06926716979391832,
+            "recovered": 0.25,
+            "observer_center_mape": 0.026405014609798796,
+            "observer_width_mape": 0.10231983660570577
+          },
+          {
+            "mae": 0.07801163589773363,
+            "recovered": 0.175,
+            "observer_center_mape": 0.028696058622701658,
+            "observer_width_mape": 0.11363878069615237
+          },
+          {
+            "mae": 0.08436209588564786,
+            "recovered": 0.1125,
+            "observer_center_mape": 0.030129340497997693,
+            "observer_width_mape": 0.12337103267894652
+          }
+        ]
+      }
+    }
+  },
+  {
+    "seed": 40117,
+    "results": {
+      "heldout_combination": {
+        "dsp": [
+          {
+            "mae": 0.12372669217836903,
+            "recovered": 0.0,
+            "observer_center_mape": 0.0001352837141597151,
+            "observer_width_mape": 0.00234942019094279
+          },
+          {
+            "mae": 0.022180773879358358,
+            "recovered": 1.0,
+            "observer_center_mape": 0.00010396850120022704,
+            "observer_width_mape": 0.002248815326409031
+          },
+          {
+            "mae": 0.004052151860280474,
+            "recovered": 1.0,
+            "observer_center_mape": 0.00010294065658906681,
+            "observer_width_mape": 0.002173160857434888
+          },
+          {
+            "mae": 0.0012356797063524702,
+            "recovered": 1.0,
+            "observer_center_mape": 0.00010352885118912511,
+            "observer_width_mape": 0.0021625346843674224
+          },
+          {
+            "mae": 0.0009174145102864536,
+            "recovered": 1.0,
+            "observer_center_mape": 0.00010366564550291266,
+            "observer_width_mape": 0.002161597674722125
+          }
+        ],
+        "learned": [
+          {
+            "mae": 0.12372669217836903,
+            "recovered": 0.0,
+            "observer_center_mape": 0.01562950602058218,
+            "observer_width_mape": 0.07125645509458614
+          },
+          {
+            "mae": 0.041352755905676025,
+            "recovered": 0.625,
+            "observer_center_mape": 0.015250162485298906,
+            "observer_width_mape": 0.08666021889023746
+          },
+          {
+            "mae": 0.03679904955556481,
+            "recovered": 0.7125,
+            "observer_center_mape": 0.015695262353520197,
+            "observer_width_mape": 0.10852947117855169
+          },
+          {
+            "mae": 0.04361182238789081,
+            "recovered": 0.6625,
+            "observer_center_mape": 0.015956794874850248,
+            "observer_width_mape": 0.1252187726271372
+          },
+          {
+            "mae": 0.04659169140761774,
+            "recovered": 0.6,
+            "observer_center_mape": 0.016275761596922966,
+            "observer_width_mape": 0.1431934687072404
+          }
+        ]
+      },
+      "heldout_pitch_width": {
+        "dsp": [
+          {
+            "mae": 0.12069207634474122,
+            "recovered": 0.0,
+            "observer_center_mape": 0.0002051092850752499,
+            "observer_width_mape": 0.0020935866257592796
+          },
+          {
+            "mae": 0.021756266261794922,
+            "recovered": 1.0,
+            "observer_center_mape": 0.00021917137713029007,
+            "observer_width_mape": 0.0020125944934267313
+          },
+          {
+            "mae": 0.004173933027693477,
+            "recovered": 1.0,
+            "observer_center_mape": 0.00022595109698380917,
+            "observer_width_mape": 0.002066058937142438
+          },
+          {
+            "mae": 0.0017397314903980874,
+            "recovered": 1.0,
+            "observer_center_mape": 0.00022936764731812598,
+            "observer_width_mape": 0.0020860650811567296
+          },
+          {
+            "mae": 0.0015426060284919336,
+            "recovered": 1.0,
+            "observer_center_mape": 0.00022987417248920472,
+            "observer_width_mape": 0.002089274648960683
+          }
+        ],
+        "learned": [
+          {
+            "mae": 0.12069207634474122,
+            "recovered": 0.0,
+            "observer_center_mape": 0.022648381008779625,
+            "observer_width_mape": 0.0839089530648252
+          },
+          {
+            "mae": 0.06279500446596759,
+            "recovered": 0.2625,
+            "observer_center_mape": 0.022604987240559638,
+            "observer_width_mape": 0.08752747228288969
+          },
+          {
+            "mae": 0.0641210694295285,
+            "recovered": 0.2625,
+            "observer_center_mape": 0.023887738433568374,
+            "observer_width_mape": 0.09806825532130266
+          },
+          {
+            "mae": 0.07045886981967178,
+            "recovered": 0.2,
+            "observer_center_mape": 0.02480963741893352,
+            "observer_width_mape": 0.10717002146330015
+          },
+          {
+            "mae": 0.07543242302581096,
+            "recovered": 0.1625,
+            "observer_center_mape": 0.025277870080829913,
+            "observer_width_mape": 0.11295717658462492
+          }
+        ]
+      }
+    }
+  },
+  {
+    "seed": 40129,
+    "results": {
+      "heldout_combination": {
+        "dsp": [
+          {
+            "mae": 0.12220101572466877,
+            "recovered": 0.0,
+            "observer_center_mape": 0.0024026906265872975,
+            "observer_width_mape": 0.015563527325340125
+          },
+          {
+            "mae": 0.023357635726678077,
+            "recovered": 0.975,
+            "observer_center_mape": 0.00186647108139609,
+            "observer_width_mape": 0.013320954688602714
+          },
+          {
+            "mae": 0.007004799756732804,
+            "recovered": 0.9875,
+            "observer_center_mape": 0.0003223262469786027,
+            "observer_width_mape": 0.009403784142334464
+          },
+          {
+            "mae": 0.004188613210238912,
+            "recovered": 1.0,
+            "observer_center_mape": 0.0003024073041656833,
+            "observer_width_mape": 0.009312712572176526
+          },
+          {
+            "mae": 0.003825386124200653,
+            "recovered": 1.0,
+            "observer_center_mape": 0.0002997988536750888,
+            "observer_width_mape": 0.009305328929083149
+          }
+        ],
+        "learned": [
+          {
+            "mae": 0.12220101572466877,
+            "recovered": 0.0,
+            "observer_center_mape": 0.01715876183614519,
+            "observer_width_mape": 0.07410105480016933
+          },
+          {
+            "mae": 0.042854565703972884,
+            "recovered": 0.575,
+            "observer_center_mape": 0.015191386380349864,
+            "observer_width_mape": 0.08238737001332795
+          },
+          {
+            "mae": 0.037411684731191955,
+            "recovered": 0.6875,
+            "observer_center_mape": 0.015379256711363583,
+            "observer_width_mape": 0.09570781110441404
+          },
+          {
+            "mae": 0.040389150243000736,
+            "recovered": 0.725,
+            "observer_center_mape": 0.01629727419245521,
+            "observer_width_mape": 0.10715898066407216
+          },
+          {
+            "mae": 0.04233412555042835,
+            "recovered": 0.7375,
+            "observer_center_mape": 0.016829284678615688,
+            "observer_width_mape": 0.12454834155908283
+          }
+        ]
+      },
+      "heldout_pitch_width": {
+        "dsp": [
+          {
+            "mae": 0.11760547834331968,
+            "recovered": 0.0,
+            "observer_center_mape": 0.0006547346281909489,
+            "observer_width_mape": 0.008098183403224758
+          },
+          {
+            "mae": 0.022067204478724758,
+            "recovered": 1.0,
+            "observer_center_mape": 0.0006065885851664621,
+            "observer_width_mape": 0.008175849789633455
+          },
+          {
+            "mae": 0.00740045639404552,
+            "recovered": 1.0,
+            "observer_center_mape": 0.000588209011852465,
+            "observer_width_mape": 0.00815255456891395
+          },
+          {
+            "mae": 0.005831657914515964,
+            "recovered": 1.0,
+            "observer_center_mape": 0.0005885853704405699,
+            "observer_width_mape": 0.00815806261488346
+          },
+          {
+            "mae": 0.005751438931036792,
+            "recovered": 1.0,
+            "observer_center_mape": 0.0005874170663199482,
+            "observer_width_mape": 0.008163029239976607
+          }
+        ],
+        "learned": [
+          {
+            "mae": 0.11760547834331968,
+            "recovered": 0.0,
+            "observer_center_mape": 0.022171288117553988,
+            "observer_width_mape": 0.06618953106962486
+          },
+          {
+            "mae": 0.059069091343103806,
+            "recovered": 0.25,
+            "observer_center_mape": 0.023004486788700033,
+            "observer_width_mape": 0.07381188349813028
+          },
+          {
+            "mae": 0.06009362968727734,
+            "recovered": 0.225,
+            "observer_center_mape": 0.025359441616087816,
+            "observer_width_mape": 0.08704551885440373
+          },
+          {
+            "mae": 0.06780891683085441,
+            "recovered": 0.2,
+            "observer_center_mape": 0.02777901112556754,
+            "observer_width_mape": 0.10163378343481302
+          },
+          {
+            "mae": 0.07458464459534347,
+            "recovered": 0.1375,
+            "observer_center_mape": 0.02970908812317891,
+            "observer_width_mape": 0.12111325598495569
+          }
+        ]
+      }
+    }
+  }
+]

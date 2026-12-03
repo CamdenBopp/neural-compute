@@ -1,0 +1,37 @@
+{
+  "training_utterances": [
+    "artifacts/source_filter/lj-limited-1/recordings/LJ045-0167.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ045-0173.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ011-0173.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ002-0012.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ012-0159.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ016-0058.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ040-0098.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ004-0039.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ011-0182.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ044-0045.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ042-0104.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ033-0017.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ016-0388.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ045-0155.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ018-0142.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ042-0191.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ021-0182.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ028-0164.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ001-0110.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ017-0068.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ004-0023.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ040-0046.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ015-0254.wav",
+    "artifacts/source_filter/lj-limited-1/recordings/LJ020-0090.wav"
+  ],
+  "variance": 0.9514154195785522,
+  "rank": 14,
+  "teacher_is_human": true,
+  "external_tts_calls": 0,
+  "limits": "Analysis-resynthesis. A human input supplies acoustic control estimates and durations. No waveform/phase is copied to the derived arms. No text-only claim. Same speaker across books.",
+  "sources": [
+    "https://keithito.com/LJ-Speech-Dataset/",
+    "https://librivox.org/lodore-by-mary-wollstonecraft-shelley/"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "cases": 24,
+  "seed": 67230,
+  "render_seconds": 31.624387125018984,
+  "tts_inference_calls": 0,
+  "phoneme_recording_lookups_at_neural_inference": 0,
+  "clock": "The same cached reference timing for every condition.",
+  "neural": "Word identity, known voice and word position predicted bands, pitch, energy and voicing. Phase from shared learned sine. Resonance kernel reused for spectral interpolation.",
+  "matched_recordings": "Raw connected clips used for previous baseline and offline training targets only.",
+  "oracle": "Precomputed acoustic descriptors from the connected clips directly drive the same waveform synthesis; waveform samples and phases are never replayed in this arm.",
+  "scope": "New sentences over a fixed known vocabulary and familiar voices. No text-to-phoneme generalization."
+}

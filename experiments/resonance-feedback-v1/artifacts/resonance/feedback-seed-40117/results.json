@@ -1,0 +1,615 @@
+{
+  "seed": 40117,
+  "training_cases": 960,
+  "loss": {
+    "kernel": 1.9621073477082973e-07,
+    "analyzer": 0.0002770919818431139,
+    "controller": 0.0007974805193953216
+  },
+  "conditions": {
+    "in_distribution": {
+      "pitch_accuracy": 1.0,
+      "observer": {
+        "dsp": {
+          "center_relative_mae": 8.141306496227863e-05,
+          "bandwidth_relative_mae": 0.00212675629402271
+        },
+        "learned": {
+          "center_relative_mae": 0.008070406660132694,
+          "bandwidth_relative_mae": 0.03954185267493844
+        }
+      },
+      "arms": {
+        "open": [
+          {
+            "normalized_mae": 0.13467097899749264,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 119.66879460543144,
+            "width_mae_hz": 32.77959593042697,
+            "waveform_envelope_rmse": 0.3441566080015195,
+            "recovery": 0.0
+          },
+          {
+            "normalized_mae": 0.13467097899749264,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 119.66879460543144,
+            "width_mae_hz": 32.77959593042697,
+            "waveform_envelope_rmse": 0.3441566080015195,
+            "recovery": 0.0
+          },
+          {
+            "normalized_mae": 0.13467097899749264,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 119.66879460543144,
+            "width_mae_hz": 32.77959593042697,
+            "waveform_envelope_rmse": 0.3441566080015195,
+            "recovery": 0.0
+          },
+          {
+            "normalized_mae": 0.13467097899749264,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 119.66879460543144,
+            "width_mae_hz": 32.77959593042697,
+            "waveform_envelope_rmse": 0.3441566080015195,
+            "recovery": 0.0
+          },
+          {
+            "normalized_mae": 0.13467097899749264,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 119.66879460543144,
+            "width_mae_hz": 32.77959593042697,
+            "waveform_envelope_rmse": 0.3441566080015195,
+            "recovery": 0.0
+          }
+        ],
+        "proportional_dsp": [
+          {
+            "normalized_mae": 0.13467097899749264,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 119.66879460543144,
+            "width_mae_hz": 32.77959593042697,
+            "waveform_envelope_rmse": 0.3441566080015195,
+            "recovery": 0.0
+          },
+          {
+            "normalized_mae": 0.020033994542241307,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 17.92338365695946,
+            "width_mae_hz": 4.844179859788868,
+            "waveform_envelope_rmse": 0.06645384349333247,
+            "recovery": 1.0
+          },
+          {
+            "normalized_mae": 0.0031353659719397685,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 2.681745593402742,
+            "width_mae_hz": 0.7926809774693712,
+            "waveform_envelope_rmse": 0.010211785781531446,
+            "recovery": 1.0
+          },
+          {
+            "normalized_mae": 0.0009968963144465304,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 0.4053268395929396,
+            "width_mae_hz": 0.3764767112956845,
+            "waveform_envelope_rmse": 0.002182340462967341,
+            "recovery": 1.0
+          },
+          {
+            "normalized_mae": 0.0007888052133611226,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 0.09542541821604213,
+            "width_mae_hz": 0.36094502696325387,
+            "waveform_envelope_rmse": 0.0015797094993572165,
+            "recovery": 1.0
+          }
+        ],
+        "learned_dsp": [
+          {
+            "normalized_mae": 0.13467097899749264,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 119.66879460543144,
+            "width_mae_hz": 32.77959593042697,
+            "waveform_envelope_rmse": 0.3441566080015195,
+            "recovery": 0.0
+          },
+          {
+            "normalized_mae": 0.009039132064965727,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 8.033601000031164,
+            "width_mae_hz": 2.33358660172574,
+            "waveform_envelope_rmse": 0.034581227089083365,
+            "recovery": 0.9875
+          },
+          {
+            "normalized_mae": 0.008083748904616876,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 7.612139311669655,
+            "width_mae_hz": 1.9289963378778983,
+            "waveform_envelope_rmse": 0.03028801624287315,
+            "recovery": 1.0
+          },
+          {
+            "normalized_mae": 0.008984232421353088,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 8.455659555234593,
+            "width_mae_hz": 2.142785422112923,
+            "waveform_envelope_rmse": 0.033550745781490976,
+            "recovery": 1.0
+          },
+          {
+            "normalized_mae": 0.009111178966171047,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 8.569150700818083,
+            "width_mae_hz": 2.1760217401091695,
+            "waveform_envelope_rmse": 0.034086066379230194,
+            "recovery": 1.0
+          }
+        ],
+        "learned_analyzer": [
+          {
+            "normalized_mae": 0.13467097899749264,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 119.66879460543144,
+            "width_mae_hz": 32.77959593042697,
+            "waveform_envelope_rmse": 0.3441566080015195,
+            "recovery": 0.0
+          },
+          {
+            "normalized_mae": 0.02079742343962914,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 12.54582457036374,
+            "width_mae_hz": 6.792954120537166,
+            "waveform_envelope_rmse": 0.053130780606916825,
+            "recovery": 0.9125
+          },
+          {
+            "normalized_mae": 0.014075780516060428,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 9.416608992618256,
+            "width_mae_hz": 4.371422125532532,
+            "waveform_envelope_rmse": 0.040921302630967465,
+            "recovery": 1.0
+          },
+          {
+            "normalized_mae": 0.014902603525549138,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 10.289054245894663,
+            "width_mae_hz": 4.5269320490986615,
+            "waveform_envelope_rmse": 0.045031489179233275,
+            "recovery": 0.9875
+          },
+          {
+            "normalized_mae": 0.015174501026901478,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 10.485519672548188,
+            "width_mae_hz": 4.607787778799028,
+            "waveform_envelope_rmse": 0.04585203639343584,
+            "recovery": 0.9875
+          }
+        ]
+      }
+    },
+    "heldout_combinations": {
+      "pitch_accuracy": 1.0,
+      "observer": {
+        "dsp": {
+          "center_relative_mae": 9.48311419469757e-05,
+          "bandwidth_relative_mae": 0.0024497685696738733
+        },
+        "learned": {
+          "center_relative_mae": 0.01726804908071546,
+          "bandwidth_relative_mae": 0.09325109625804903
+        }
+      },
+      "arms": {
+        "open": [
+          {
+            "normalized_mae": 0.13234008540724376,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 120.58322408714591,
+            "width_mae_hz": 31.656932752120248,
+            "waveform_envelope_rmse": 0.36289964217609194,
+            "recovery": 0.0
+          },
+          {
+            "normalized_mae": 0.13234008540724376,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 120.58322408714591,
+            "width_mae_hz": 31.656932752120248,
+            "waveform_envelope_rmse": 0.36289964217609194,
+            "recovery": 0.0
+          },
+          {
+            "normalized_mae": 0.13234008540724376,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 120.58322408714591,
+            "width_mae_hz": 31.656932752120248,
+            "waveform_envelope_rmse": 0.36289964217609194,
+            "recovery": 0.0
+          },
+          {
+            "normalized_mae": 0.13234008540724376,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 120.58322408714591,
+            "width_mae_hz": 31.656932752120248,
+            "waveform_envelope_rmse": 0.36289964217609194,
+            "recovery": 0.0
+          },
+          {
+            "normalized_mae": 0.13234008540724376,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 120.58322408714591,
+            "width_mae_hz": 31.656932752120248,
+            "waveform_envelope_rmse": 0.36289964217609194,
+            "recovery": 0.0
+          }
+        ],
+        "proportional_dsp": [
+          {
+            "normalized_mae": 0.13234008540724376,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 120.58322408714591,
+            "width_mae_hz": 31.656932752120248,
+            "waveform_envelope_rmse": 0.36289964217609194,
+            "recovery": 0.0
+          },
+          {
+            "normalized_mae": 0.019786253664290956,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 18.075307929206655,
+            "width_mae_hz": 4.7199949277674,
+            "waveform_envelope_rmse": 0.06694068061038111,
+            "recovery": 1.0
+          },
+          {
+            "normalized_mae": 0.0031362378867859863,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 2.71136255607908,
+            "width_mae_hz": 0.7909449701407121,
+            "waveform_envelope_rmse": 0.010223896090202387,
+            "recovery": 1.0
+          },
+          {
+            "normalized_mae": 0.00104166690113545,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 0.4187294875591749,
+            "width_mae_hz": 0.39498340209198557,
+            "waveform_envelope_rmse": 0.0022195780748034046,
+            "recovery": 1.0
+          },
+          {
+            "normalized_mae": 0.0008482849556811004,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 0.12160748919332202,
+            "width_mae_hz": 0.3809777136495512,
+            "waveform_envelope_rmse": 0.0016388029975610333,
+            "recovery": 1.0
+          }
+        ],
+        "learned_dsp": [
+          {
+            "normalized_mae": 0.13234008540724376,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 120.58322408714591,
+            "width_mae_hz": 31.656932752120248,
+            "waveform_envelope_rmse": 0.36289964217609194,
+            "recovery": 0.0
+          },
+          {
+            "normalized_mae": 0.010000045788634383,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 8.224947805198306,
+            "width_mae_hz": 2.6505992008535064,
+            "waveform_envelope_rmse": 0.034236990202827104,
+            "recovery": 1.0
+          },
+          {
+            "normalized_mae": 0.010481264301404329,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 9.162193768568764,
+            "width_mae_hz": 2.6641954514403627,
+            "waveform_envelope_rmse": 0.035077520310906087,
+            "recovery": 1.0
+          },
+          {
+            "normalized_mae": 0.011071330420352887,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 9.782579489345233,
+            "width_mae_hz": 2.780306664289563,
+            "waveform_envelope_rmse": 0.03742081580599992,
+            "recovery": 1.0
+          },
+          {
+            "normalized_mae": 0.011159337856098758,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 9.87770712249714,
+            "width_mae_hz": 2.7983223027102317,
+            "waveform_envelope_rmse": 0.03775136861430677,
+            "recovery": 1.0
+          }
+        ],
+        "learned_analyzer": [
+          {
+            "normalized_mae": 0.13234008540724376,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 120.58322408714591,
+            "width_mae_hz": 31.656932752120248,
+            "waveform_envelope_rmse": 0.36289964217609194,
+            "recovery": 0.0
+          },
+          {
+            "normalized_mae": 0.03657746506207019,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 22.540865151855407,
+            "width_mae_hz": 11.357230097640091,
+            "waveform_envelope_rmse": 0.11485089250016846,
+            "recovery": 0.7
+          },
+          {
+            "normalized_mae": 0.03172392725175284,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 16.668196775507212,
+            "width_mae_hz": 10.73337838831405,
+            "waveform_envelope_rmse": 0.08769926561402767,
+            "recovery": 0.8125
+          },
+          {
+            "normalized_mae": 0.029463410412273093,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 16.044435070918798,
+            "width_mae_hz": 9.927877843304882,
+            "waveform_envelope_rmse": 0.0813003156368134,
+            "recovery": 0.85
+          },
+          {
+            "normalized_mae": 0.027513247301197145,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 15.251666894380488,
+            "width_mae_hz": 9.227969709746349,
+            "waveform_envelope_rmse": 0.07341405540247371,
+            "recovery": 0.825
+          }
+        ]
+      }
+    },
+    "heldout_pitch_width": {
+      "pitch_accuracy": 1.0,
+      "observer": {
+        "dsp": {
+          "center_relative_mae": 0.00014493417350366417,
+          "bandwidth_relative_mae": 0.0012758307377621176
+        },
+        "learned": {
+          "center_relative_mae": 0.016976837231483362,
+          "bandwidth_relative_mae": 0.06499483905240823
+        }
+      },
+      "arms": {
+        "open": [
+          {
+            "normalized_mae": 0.1289851707624103,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 114.73810435296906,
+            "width_mae_hz": 31.368546975525117,
+            "waveform_envelope_rmse": 0.20399653224687483,
+            "recovery": 0.0
+          },
+          {
+            "normalized_mae": 0.1289851707624103,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 114.73810435296906,
+            "width_mae_hz": 31.368546975525117,
+            "waveform_envelope_rmse": 0.20399653224687483,
+            "recovery": 0.0
+          },
+          {
+            "normalized_mae": 0.1289851707624103,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 114.73810435296906,
+            "width_mae_hz": 31.368546975525117,
+            "waveform_envelope_rmse": 0.20399653224687483,
+            "recovery": 0.0
+          },
+          {
+            "normalized_mae": 0.1289851707624103,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 114.73810435296906,
+            "width_mae_hz": 31.368546975525117,
+            "waveform_envelope_rmse": 0.20399653224687483,
+            "recovery": 0.0
+          },
+          {
+            "normalized_mae": 0.1289851707624103,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 114.73810435296906,
+            "width_mae_hz": 31.368546975525117,
+            "waveform_envelope_rmse": 0.20399653224687483,
+            "recovery": 0.0
+          }
+        ],
+        "proportional_dsp": [
+          {
+            "normalized_mae": 0.1289851707624103,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 114.73810435296906,
+            "width_mae_hz": 31.368546975525117,
+            "waveform_envelope_rmse": 0.20399653224687483,
+            "recovery": 0.0
+          },
+          {
+            "normalized_mae": 0.0193548722918286,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 17.248750000961206,
+            "width_mae_hz": 4.699703926370287,
+            "waveform_envelope_rmse": 0.033187590792612694,
+            "recovery": 1.0
+          },
+          {
+            "normalized_mae": 0.003246567509896032,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 2.5836212914523466,
+            "width_mae_hz": 0.8733807988445131,
+            "waveform_envelope_rmse": 0.005185603509749791,
+            "recovery": 1.0
+          },
+          {
+            "normalized_mae": 0.0011354724930114338,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 0.41137589668393915,
+            "width_mae_hz": 0.4403104725417075,
+            "waveform_envelope_rmse": 0.0016415085911812752,
+            "recovery": 1.0
+          },
+          {
+            "normalized_mae": 0.0009630878742725967,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 0.17700734757910297,
+            "width_mae_hz": 0.4194810757686106,
+            "waveform_envelope_rmse": 0.0014648216052474663,
+            "recovery": 1.0
+          }
+        ],
+        "learned_dsp": [
+          {
+            "normalized_mae": 0.1289851707624103,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 114.73810435296906,
+            "width_mae_hz": 31.368546975525117,
+            "waveform_envelope_rmse": 0.20399653224687483,
+            "recovery": 0.0
+          },
+          {
+            "normalized_mae": 0.014633691636805165,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 11.37814112374353,
+            "width_mae_hz": 4.032271433853257,
+            "waveform_envelope_rmse": 0.027639905905589766,
+            "recovery": 0.925
+          },
+          {
+            "normalized_mae": 0.014332723928905727,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 12.854263487567072,
+            "width_mae_hz": 3.6826960983395094,
+            "waveform_envelope_rmse": 0.029255600297215016,
+            "recovery": 0.9625
+          },
+          {
+            "normalized_mae": 0.014784922771152323,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 13.287363067748448,
+            "width_mae_hz": 3.7825127468848936,
+            "waveform_envelope_rmse": 0.029756658845128507,
+            "recovery": 0.9625
+          },
+          {
+            "normalized_mae": 0.014857734695573381,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 13.340193257835805,
+            "width_mae_hz": 3.80319159655814,
+            "waveform_envelope_rmse": 0.02980052253322232,
+            "recovery": 0.9625
+          }
+        ],
+        "learned_analyzer": [
+          {
+            "normalized_mae": 0.1289851707624103,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 114.73810435296906,
+            "width_mae_hz": 31.368546975525117,
+            "waveform_envelope_rmse": 0.20399653224687483,
+            "recovery": 0.0
+          },
+          {
+            "normalized_mae": 0.051403451013415695,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 19.03413296096666,
+            "width_mae_hz": 19.791592272495595,
+            "waveform_envelope_rmse": 0.04309263419027076,
+            "recovery": 0.3875
+          },
+          {
+            "normalized_mae": 0.05629454152996436,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 21.049275855038115,
+            "width_mae_hz": 22.041605434956477,
+            "waveform_envelope_rmse": 0.0421476261049032,
+            "recovery": 0.25
+          },
+          {
+            "normalized_mae": 0.060864391091501185,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 22.758060932632155,
+            "width_mae_hz": 23.908097284462407,
+            "waveform_envelope_rmse": 0.045043646871202075,
+            "recovery": 0.25
+          },
+          {
+            "normalized_mae": 0.06355263390819814,
+            "pitch_accuracy": 1.0,
+            "formant_mae_hz": 23.617537876021796,
+            "width_mae_hz": 24.99592923130813,
+            "waveform_envelope_rmse": 0.04634742834096752,
+            "recovery": 0.175
+          }
+        ]
+      }
+    }
+  },
+  "synthetic_vowels": {
+    "accuracy": 1.0,
+    "items": 120,
+    "pitch_accuracy": 1.0,
+    "label_definition": "Five synthetic prototype regions. No human speech recognition claimed."
+  },
+  "transfer": {
+    "musical": {
+      "nrmse": 0.010106094420988213,
+      "independent_training_updates": 0,
+      "frequencies_hz": [
+        145.0,
+        620.0,
+        1490.0
+      ],
+      "bandwidths_hz": [
+        42.0,
+        110.0,
+        210.0
+      ]
+    },
+    "radio-frequency-scaled": {
+      "nrmse": 0.001281431608118221,
+      "independent_training_updates": 0,
+      "frequencies_hz": [
+        7800.0,
+        11200.0,
+        16850.0
+      ],
+      "bandwidths_hz": [
+        520.0,
+        740.0,
+        410.0
+      ]
+    }
+  },
+  "elapsed_seconds": 10.705199499614537,
+  "external_tts_calls": 0,
+  "audit": {
+    "learned": [
+      "existing sine oscillator",
+      "one resonance kernel",
+      "audio analyzer",
+      "correction controller"
+    ],
+    "explicit": [
+      "phase addresses and lookup",
+      "seeded dense excitation phases",
+      "harmonic selection",
+      "numerical scaling and additive sum",
+      "FFT analyzer frontend",
+      "optional analytic DSP verifier",
+      "command state and projection onto safe bounds"
+    ]
+  }
+}

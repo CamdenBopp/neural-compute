@@ -1,0 +1,19 @@
+{
+  "held_word_types": [
+    "coat",
+    "green",
+    "map",
+    "name",
+    "pack",
+    "read",
+    "road",
+    "tree"
+  ],
+  "training_recordings": 392,
+  "sentences": 20,
+  "phases": "Equal phoneme regions within each known timing slot. The model learns acoustic trajectories from recordings; durations within the word are approximated and were not independently aligned.",
+  "context": "Compare same dense architecture with outside-word phone context on and off, plus a recurrent arm.",
+  "local_lexicon": "artifacts/unified-model/context-factorial-data/phonemes.json",
+  "tts_inference_calls": 0,
+  "waveform_lookups_in_neural_inference": 0
+}

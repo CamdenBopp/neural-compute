@@ -1,0 +1,463 @@
+{
+  "whisper": {
+    "all": {
+      "aligned-phonemes": {
+        "errors": 332,
+        "words": 230,
+        "exact": 0,
+        "substitutions": 99,
+        "deletions": 11,
+        "insertions": 222,
+        "position_6": 9,
+        "position_5": 11,
+        "position_4": 10,
+        "position_3": 11,
+        "position_1": 5,
+        "position_8": 10,
+        "position_7": 7,
+        "position_2": 10,
+        "position_15": 3,
+        "position_13": 4,
+        "position_12": 7,
+        "position_11": 6,
+        "position_10": 5,
+        "position_16": 2,
+        "position_9": 6,
+        "position_14": 4,
+        "wer": 1.4434782608695653,
+        "clips": 20,
+        "frequent_substitutions": [
+          [
+            "pack \u2192 s",
+            2
+          ],
+          [
+            "the \u2192 we",
+            2
+          ],
+          [
+            "the \u2192 a",
+            2
+          ],
+          [
+            "then \u2192 and",
+            2
+          ],
+          [
+            "book \u2192 books",
+            2
+          ],
+          [
+            "though \u2192 so",
+            2
+          ],
+          [
+            "book \u2192 redwood",
+            1
+          ],
+          [
+            "red \u2192 the",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "the",
+            2
+          ],
+          [
+            "near",
+            2
+          ],
+          [
+            "did",
+            1
+          ],
+          [
+            "will",
+            1
+          ],
+          [
+            "chair",
+            1
+          ],
+          [
+            "you",
+            1
+          ],
+          [
+            "shop",
+            1
+          ],
+          [
+            "coat",
+            1
+          ]
+        ]
+      },
+      "recorded": {
+        "errors": 33,
+        "words": 230,
+        "exact": 5,
+        "substitutions": 27,
+        "deletions": 3,
+        "insertions": 3,
+        "position_5": 3,
+        "position_3": 3,
+        "position_13": 3,
+        "position_12": 4,
+        "position_11": 3,
+        "position_10": 4,
+        "position_17": 1,
+        "position_1": 4,
+        "position_7": 1,
+        "position_4": 1,
+        "position_2": 2,
+        "position_8": 1,
+        "wer": 0.14347826086956522,
+        "clips": 20,
+        "frequent_substitutions": [
+          [
+            "pack \u2192 packed",
+            2
+          ],
+          [
+            "the \u2192 a",
+            2
+          ],
+          [
+            "move \u2192 smooth",
+            2
+          ],
+          [
+            "red \u2192 grad",
+            1
+          ],
+          [
+            "pack \u2192 hack",
+            1
+          ],
+          [
+            "red \u2192 bread",
+            1
+          ],
+          [
+            "name \u2192 game",
+            1
+          ],
+          [
+            "will \u2192 people",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "though",
+            1
+          ],
+          [
+            "can",
+            1
+          ],
+          [
+            "did",
+            1
+          ]
+        ]
+      },
+      "say": {
+        "errors": 1,
+        "words": 230,
+        "exact": 19,
+        "substitutions": 1,
+        "deletions": 0,
+        "insertions": 0,
+        "position_4": 1,
+        "wer": 0.004347826086956522,
+        "clips": 20,
+        "frequent_substitutions": [
+          [
+            "the \u2192 a",
+            1
+          ]
+        ],
+        "frequent_deletions": []
+      }
+    }
+  },
+  "ctc": {
+    "all": {
+      "aligned-phonemes": {
+        "errors": 167,
+        "words": 230,
+        "exact": 0,
+        "substitutions": 124,
+        "deletions": 41,
+        "insertions": 2,
+        "position_4": 11,
+        "position_3": 14,
+        "position_2": 16,
+        "position_1": 17,
+        "position_8": 11,
+        "position_7": 10,
+        "position_6": 18,
+        "position_5": 13,
+        "position_9": 10,
+        "position_15": 4,
+        "position_14": 6,
+        "position_13": 7,
+        "position_12": 9,
+        "position_11": 8,
+        "position_10": 7,
+        "position_16": 3,
+        "position_17": 1,
+        "wer": 0.7260869565217392,
+        "clips": 20,
+        "frequent_substitutions": [
+          [
+            "the \u2192 te",
+            2
+          ],
+          [
+            "he \u2192 you",
+            2
+          ],
+          [
+            "blue \u2192 a",
+            2
+          ],
+          [
+            "gate \u2192 day",
+            2
+          ],
+          [
+            "near \u2192 of",
+            2
+          ],
+          [
+            "cup \u2192 grandson",
+            1
+          ],
+          [
+            "red \u2192 fo",
+            1
+          ],
+          [
+            "the \u2192 m",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "can",
+            6
+          ],
+          [
+            "the",
+            5
+          ],
+          [
+            "pack",
+            3
+          ],
+          [
+            "they",
+            3
+          ],
+          [
+            "will",
+            3
+          ],
+          [
+            "green",
+            2
+          ],
+          [
+            "put",
+            2
+          ],
+          [
+            "map",
+            2
+          ]
+        ]
+      },
+      "recorded": {
+        "errors": 91,
+        "words": 230,
+        "exact": 0,
+        "substitutions": 69,
+        "deletions": 14,
+        "insertions": 8,
+        "position_4": 8,
+        "position_3": 9,
+        "position_2": 10,
+        "position_1": 13,
+        "position_8": 5,
+        "position_7": 4,
+        "position_5": 6,
+        "position_6": 4,
+        "position_13": 5,
+        "position_10": 3,
+        "position_12": 5,
+        "position_11": 3,
+        "position_9": 2,
+        "position_14": 3,
+        "position_16": 2,
+        "position_17": 1,
+        "wer": 0.39565217391304347,
+        "clips": 20,
+        "frequent_substitutions": [
+          [
+            "road \u2192 groad",
+            2
+          ],
+          [
+            "pack \u2192 hack",
+            2
+          ],
+          [
+            "near \u2192 of",
+            2
+          ],
+          [
+            "cup \u2192 top",
+            1
+          ],
+          [
+            "red \u2192 atlegred",
+            1
+          ],
+          [
+            "that \u2192 there",
+            1
+          ],
+          [
+            "read \u2192 reave",
+            1
+          ],
+          [
+            "will \u2192 napls",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "the",
+            2
+          ],
+          [
+            "they",
+            2
+          ],
+          [
+            "can",
+            2
+          ],
+          [
+            "pack",
+            1
+          ],
+          [
+            "he",
+            1
+          ],
+          [
+            "map",
+            1
+          ],
+          [
+            "will",
+            1
+          ],
+          [
+            "she",
+            1
+          ]
+        ]
+      },
+      "say": {
+        "errors": 23,
+        "words": 230,
+        "exact": 7,
+        "substitutions": 20,
+        "deletions": 3,
+        "insertions": 0,
+        "position_4": 3,
+        "position_2": 2,
+        "position_8": 3,
+        "position_5": 3,
+        "position_6": 2,
+        "position_13": 2,
+        "position_9": 1,
+        "position_1": 4,
+        "position_12": 1,
+        "position_11": 2,
+        "wer": 0.1,
+        "clips": 20,
+        "frequent_substitutions": [
+          [
+            "cup \u2192 com",
+            1
+          ],
+          [
+            "the \u2192 he",
+            1
+          ],
+          [
+            "coat \u2192 cout",
+            1
+          ],
+          [
+            "cup \u2192 cop",
+            1
+          ],
+          [
+            "gate \u2192 gates",
+            1
+          ],
+          [
+            "coat \u2192 coach",
+            1
+          ],
+          [
+            "coat \u2192 bluecoat",
+            1
+          ],
+          [
+            "pack \u2192 willpack",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "blue",
+            1
+          ],
+          [
+            "will",
+            1
+          ],
+          [
+            "they",
+            1
+          ]
+        ]
+      }
+    }
+  },
+  "continuity": {
+    "aligned-phonemes": {
+      "passed": 0,
+      "score": 2.2246653298450463
+    },
+    "recorded": {
+      "passed": 1,
+      "score": 1.6253283353390975
+    },
+    "say": {
+      "passed": 20,
+      "score": 0.0
+    }
+  }
+}

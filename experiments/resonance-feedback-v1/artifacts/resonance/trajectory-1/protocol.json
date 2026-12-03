@@ -1,0 +1,21 @@
+{
+  "ranks": {
+    "16": {
+      "controls": 32916,
+      "bytes": 123875,
+      "descriptor_rmse": 0.48756808042526245,
+      "retained_variance": 0.7813963294029236
+    },
+    "96": {
+      "controls": 189796,
+      "bytes": 707951,
+      "descriptor_rmse": 0.20192335546016693,
+      "retained_variance": 0.9615045189857483
+    }
+  },
+  "elapsed_seconds": 26.424370666965842,
+  "examples": 456,
+  "waveform_samples_in_model": 0,
+  "learned_representation": "SVD of normalized time-frequency control trajectories. The fixed-word index selects learned coefficients. The shared sine and resonance weights render them. No waveform phase is used for training.",
+  "heldout": "Same sentence text, timing, voice, sample rate and shared synthesis as the neural/recorded comparison. Word types appeared in training."
+}

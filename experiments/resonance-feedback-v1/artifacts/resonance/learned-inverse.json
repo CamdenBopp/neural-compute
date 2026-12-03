@@ -1,0 +1,569 @@
+[
+  {
+    "seed": 40101,
+    "profiles": {
+      "new_combinations": {
+        "direct": {
+          "seconds": 0.11472450010478497,
+          "steps": [
+            {
+              "normalized_error": 0.12264980958353493,
+              "observer_mae": 0.03684338290849203,
+              "recovered": 0.0
+            },
+            {
+              "normalized_error": 0.04091614015948875,
+              "observer_mae": 0.031243638389380563,
+              "recovered": 0.546875
+            },
+            {
+              "normalized_error": 0.02973093293560618,
+              "observer_mae": 0.03412882902165732,
+              "recovered": 0.6875
+            },
+            {
+              "normalized_error": 0.0324570619685752,
+              "observer_mae": 0.03537004594896656,
+              "recovered": 0.65625
+            },
+            {
+              "normalized_error": 0.034488576048934724,
+              "observer_mae": 0.03550786203836581,
+              "recovered": 0.671875
+            }
+          ]
+        },
+        "learned_inverse": {
+          "seconds": 0.49104504100978374,
+          "steps": [
+            {
+              "normalized_error": 0.12264980958353493,
+              "observer_mae": 0.0005782712193330054,
+              "recovered": 0.0
+            },
+            {
+              "normalized_error": 0.020900344575808773,
+              "observer_mae": 0.00047281983958815353,
+              "recovered": 1.0
+            },
+            {
+              "normalized_error": 0.00358718861998038,
+              "observer_mae": 0.0004839616503253517,
+              "recovered": 1.0
+            },
+            {
+              "normalized_error": 0.0008016216799446714,
+              "observer_mae": 0.0004787129713608497,
+              "recovered": 1.0
+            },
+            {
+              "normalized_error": 0.0004938174930405921,
+              "observer_mae": 0.0004712306420119993,
+              "recovered": 1.0
+            }
+          ]
+        },
+        "dsp_fit": {
+          "seconds": 0.5464985831640661,
+          "steps": [
+            {
+              "normalized_error": 0.12264980958353493,
+              "observer_mae": 0.008551099471003083,
+              "recovered": 0.0
+            },
+            {
+              "normalized_error": 0.023825183797672594,
+              "observer_mae": 0.0011860719613783126,
+              "recovered": 0.96875
+            },
+            {
+              "normalized_error": 0.0049819234390180685,
+              "observer_mae": 0.009911325760258872,
+              "recovered": 0.984375
+            },
+            {
+              "normalized_error": 0.004212051651487866,
+              "observer_mae": 0.010554254912174441,
+              "recovered": 0.984375
+            },
+            {
+              "normalized_error": 0.005482818392490323,
+              "observer_mae": 0.0011815315813601312,
+              "recovered": 0.984375
+            }
+          ]
+        }
+      },
+      "pitch_width_extrapolation": {
+        "direct": {
+          "seconds": 0.1010706671513617,
+          "steps": [
+            {
+              "normalized_error": 0.1183195729994136,
+              "observer_mae": 0.07417515232926415,
+              "recovered": 0.0
+            },
+            {
+              "normalized_error": 0.06856879781358148,
+              "observer_mae": 0.0887508973778713,
+              "recovered": 0.171875
+            },
+            {
+              "normalized_error": 0.07585789202157596,
+              "observer_mae": 0.103468315649058,
+              "recovered": 0.15625
+            },
+            {
+              "normalized_error": 0.08582478536583803,
+              "observer_mae": 0.1155227706227423,
+              "recovered": 0.078125
+            },
+            {
+              "normalized_error": 0.09292305558400081,
+              "observer_mae": 0.12439204439596152,
+              "recovered": 0.0625
+            }
+          ]
+        },
+        "learned_inverse": {
+          "seconds": 0.3525535841472447,
+          "steps": [
+            {
+              "normalized_error": 0.1183195729994136,
+              "observer_mae": 0.0022165769081871375,
+              "recovered": 0.0
+            },
+            {
+              "normalized_error": 0.020809877784489467,
+              "observer_mae": 0.0009878809719191448,
+              "recovered": 0.984375
+            },
+            {
+              "normalized_error": 0.0037495724286330974,
+              "observer_mae": 0.000938953889384465,
+              "recovered": 1.0
+            },
+            {
+              "normalized_error": 0.0012360412193857483,
+              "observer_mae": 0.0009345445353607327,
+              "recovered": 1.0
+            },
+            {
+              "normalized_error": 0.0009681828595702798,
+              "observer_mae": 0.0009346667626748427,
+              "recovered": 1.0
+            }
+          ]
+        },
+        "dsp_fit": {
+          "seconds": 0.5990171669982374,
+          "steps": [
+            {
+              "normalized_error": 0.1183195729994136,
+              "observer_mae": 0.0020464855957666103,
+              "recovered": 0.0
+            },
+            {
+              "normalized_error": 0.020439480356250952,
+              "observer_mae": 0.0018261977948204368,
+              "recovered": 1.0
+            },
+            {
+              "normalized_error": 0.004130310465823918,
+              "observer_mae": 0.0017780292601025354,
+              "recovered": 1.0
+            },
+            {
+              "normalized_error": 0.002004782107615023,
+              "observer_mae": 0.0017775044735027373,
+              "recovered": 1.0
+            },
+            {
+              "normalized_error": 0.001807778558723601,
+              "observer_mae": 0.0017776296835573435,
+              "recovered": 1.0
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "seed": 40117,
+    "profiles": {
+      "new_combinations": {
+        "direct": {
+          "seconds": 0.10477779200300574,
+          "steps": [
+            {
+              "normalized_error": 0.1272193856145184,
+              "observer_mae": 0.0403679564813296,
+              "recovered": 0.0
+            },
+            {
+              "normalized_error": 0.04384329667436554,
+              "observer_mae": 0.0374762028918331,
+              "recovered": 0.625
+            },
+            {
+              "normalized_error": 0.033935033555192985,
+              "observer_mae": 0.04279888910290754,
+              "recovered": 0.734375
+            },
+            {
+              "normalized_error": 0.03833534435547113,
+              "observer_mae": 0.042717854036816355,
+              "recovered": 0.6875
+            },
+            {
+              "normalized_error": 0.03986732658089647,
+              "observer_mae": 0.04162913045325418,
+              "recovered": 0.640625
+            }
+          ]
+        },
+        "learned_inverse": {
+          "seconds": 0.37442129105329514,
+          "steps": [
+            {
+              "normalized_error": 0.1272193856145184,
+              "observer_mae": 0.0016636805273962081,
+              "recovered": 0.0
+            },
+            {
+              "normalized_error": 0.022575772343009812,
+              "observer_mae": 0.00037551419876896653,
+              "recovered": 0.984375
+            },
+            {
+              "normalized_error": 0.0038562062163704316,
+              "observer_mae": 0.0003805678709214603,
+              "recovered": 1.0
+            },
+            {
+              "normalized_error": 0.000793738566783091,
+              "observer_mae": 0.00038044349998360715,
+              "recovered": 1.0
+            },
+            {
+              "normalized_error": 0.0004006774901201516,
+              "observer_mae": 0.00038088977875643513,
+              "recovered": 1.0
+            }
+          ]
+        },
+        "dsp_fit": {
+          "seconds": 0.5236199591308832,
+          "steps": [
+            {
+              "normalized_error": 0.1272193856145184,
+              "observer_mae": 0.0009528397901569616,
+              "recovered": 0.0
+            },
+            {
+              "normalized_error": 0.021689025602784018,
+              "observer_mae": 0.0009070376661447595,
+              "recovered": 1.0
+            },
+            {
+              "normalized_error": 0.003894154164258473,
+              "observer_mae": 0.0008930289714588422,
+              "recovered": 1.0
+            },
+            {
+              "normalized_error": 0.0012307855176604456,
+              "observer_mae": 0.0008924037049064746,
+              "recovered": 1.0
+            },
+            {
+              "normalized_error": 0.0009186845810483778,
+              "observer_mae": 0.0008936368234341961,
+              "recovered": 1.0
+            }
+          ]
+        }
+      },
+      "pitch_width_extrapolation": {
+        "direct": {
+          "seconds": 0.102357208263129,
+          "steps": [
+            {
+              "normalized_error": 0.12664733380651413,
+              "observer_mae": 0.0665267056165643,
+              "recovered": 0.0
+            },
+            {
+              "normalized_error": 0.06091370641581003,
+              "observer_mae": 0.07130427406624198,
+              "recovered": 0.25
+            },
+            {
+              "normalized_error": 0.058517456223451524,
+              "observer_mae": 0.08024201492142383,
+              "recovered": 0.3125
+            },
+            {
+              "normalized_error": 0.06455633388310233,
+              "observer_mae": 0.08648894944585933,
+              "recovered": 0.203125
+            },
+            {
+              "normalized_error": 0.06952860417102895,
+              "observer_mae": 0.09064005396487464,
+              "recovered": 0.125
+            }
+          ]
+        },
+        "learned_inverse": {
+          "seconds": 0.35345870768651366,
+          "steps": [
+            {
+              "normalized_error": 0.12664733380651413,
+              "observer_mae": 0.0023621755789402774,
+              "recovered": 0.0
+            },
+            {
+              "normalized_error": 0.022271436455231414,
+              "observer_mae": 0.0010885027088691093,
+              "recovered": 0.984375
+            },
+            {
+              "normalized_error": 0.003971036370196155,
+              "observer_mae": 0.0010631785126405027,
+              "recovered": 1.0
+            },
+            {
+              "normalized_error": 0.0013867862671951838,
+              "observer_mae": 0.0010502898900968548,
+              "recovered": 1.0
+            },
+            {
+              "normalized_error": 0.00114636502731001,
+              "observer_mae": 0.001049400631780297,
+              "recovered": 1.0
+            }
+          ]
+        },
+        "dsp_fit": {
+          "seconds": 0.5872806250117719,
+          "steps": [
+            {
+              "normalized_error": 0.12664733380651413,
+              "observer_mae": 0.001474026814880774,
+              "recovered": 0.0
+            },
+            {
+              "normalized_error": 0.021512634809212856,
+              "observer_mae": 0.0014908673831922426,
+              "recovered": 1.0
+            },
+            {
+              "normalized_error": 0.004030744152200973,
+              "observer_mae": 0.0014847785326142255,
+              "recovered": 1.0
+            },
+            {
+              "normalized_error": 0.0017512951005135748,
+              "observer_mae": 0.0014827359838391625,
+              "recovered": 1.0
+            },
+            {
+              "normalized_error": 0.0015682460384666677,
+              "observer_mae": 0.0014802429815310766,
+              "recovered": 1.0
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "seed": 40129,
+    "profiles": {
+      "new_combinations": {
+        "direct": {
+          "seconds": 0.1040677078999579,
+          "steps": [
+            {
+              "normalized_error": 0.12341465651030797,
+              "observer_mae": 0.04695154892607093,
+              "recovered": 0.0
+            },
+            {
+              "normalized_error": 0.04728709446400873,
+              "observer_mae": 0.04909917015983429,
+              "recovered": 0.578125
+            },
+            {
+              "normalized_error": 0.043276311120313125,
+              "observer_mae": 0.054658529201690766,
+              "recovered": 0.703125
+            },
+            {
+              "normalized_error": 0.04721293937360884,
+              "observer_mae": 0.05945689986828704,
+              "recovered": 0.65625
+            },
+            {
+              "normalized_error": 0.0503572952768652,
+              "observer_mae": 0.06236483822140645,
+              "recovered": 0.65625
+            }
+          ]
+        },
+        "learned_inverse": {
+          "seconds": 0.36685783276334405,
+          "steps": [
+            {
+              "normalized_error": 0.12341465651030797,
+              "observer_mae": 0.0022138064961290545,
+              "recovered": 0.0
+            },
+            {
+              "normalized_error": 0.021938521773575487,
+              "observer_mae": 0.00041992309705458095,
+              "recovered": 0.984375
+            },
+            {
+              "normalized_error": 0.0037800007818968254,
+              "observer_mae": 0.0004073420814688753,
+              "recovered": 1.0
+            },
+            {
+              "normalized_error": 0.0007865520441006701,
+              "observer_mae": 0.00040713175747102696,
+              "recovered": 1.0
+            },
+            {
+              "normalized_error": 0.00042195322024405577,
+              "observer_mae": 0.0004049568763225147,
+              "recovered": 1.0
+            }
+          ]
+        },
+        "dsp_fit": {
+          "seconds": 0.5325086251832545,
+          "steps": [
+            {
+              "normalized_error": 0.12341465651030797,
+              "observer_mae": 0.0043974037546140295,
+              "recovered": 0.0
+            },
+            {
+              "normalized_error": 0.0220503972131581,
+              "observer_mae": 0.0059842866922470705,
+              "recovered": 1.0
+            },
+            {
+              "normalized_error": 0.007327203074356292,
+              "observer_mae": 0.003925604356279997,
+              "recovered": 0.984375
+            },
+            {
+              "normalized_error": 0.0043217083612284955,
+              "observer_mae": 0.003935465499024113,
+              "recovered": 1.0
+            },
+            {
+              "normalized_error": 0.003966038217961654,
+              "observer_mae": 0.003935721254750685,
+              "recovered": 1.0
+            }
+          ]
+        }
+      },
+      "pitch_width_extrapolation": {
+        "direct": {
+          "seconds": 0.10367187485098839,
+          "steps": [
+            {
+              "normalized_error": 0.1268564974128086,
+              "observer_mae": 0.05755411361515741,
+              "recovered": 0.0
+            },
+            {
+              "normalized_error": 0.05681844354415614,
+              "observer_mae": 0.06320001153002988,
+              "recovered": 0.21875
+            },
+            {
+              "normalized_error": 0.05563457158334042,
+              "observer_mae": 0.07470520958409103,
+              "recovered": 0.3125
+            },
+            {
+              "normalized_error": 0.0641903984474133,
+              "observer_mae": 0.08369067471404483,
+              "recovered": 0.234375
+            },
+            {
+              "normalized_error": 0.07131514008446892,
+              "observer_mae": 0.0909881567910636,
+              "recovered": 0.25
+            }
+          ]
+        },
+        "learned_inverse": {
+          "seconds": 0.4381224997341633,
+          "steps": [
+            {
+              "normalized_error": 0.1268564974128086,
+              "observer_mae": 0.0016053240413795838,
+              "recovered": 0.0
+            },
+            {
+              "normalized_error": 0.021893182064054172,
+              "observer_mae": 0.0010249582310191026,
+              "recovered": 1.0
+            },
+            {
+              "normalized_error": 0.0039364108100224515,
+              "observer_mae": 0.0010580838204378902,
+              "recovered": 1.0
+            },
+            {
+              "normalized_error": 0.001349334162873208,
+              "observer_mae": 0.0010711207438775106,
+              "recovered": 1.0
+            },
+            {
+              "normalized_error": 0.001144720365271298,
+              "observer_mae": 0.0010708114232407448,
+              "recovered": 1.0
+            }
+          ]
+        },
+        "dsp_fit": {
+          "seconds": 0.6035744999535382,
+          "steps": [
+            {
+              "normalized_error": 0.1268564974128086,
+              "observer_mae": 0.005803157508032471,
+              "recovered": 0.0
+            },
+            {
+              "normalized_error": 0.023112305610978833,
+              "observer_mae": 0.005728251029144717,
+              "recovered": 1.0
+            },
+            {
+              "normalized_error": 0.007423022181024097,
+              "observer_mae": 0.006053322032942538,
+              "recovered": 1.0
+            },
+            {
+              "normalized_error": 0.006088986880295665,
+              "observer_mae": 0.006075926430351885,
+              "recovered": 1.0
+            },
+            {
+              "normalized_error": 0.0060837290416066855,
+              "observer_mae": 0.006076070180078558,
+              "recovered": 1.0
+            }
+          ]
+        }
+      }
+    }
+  }
+]

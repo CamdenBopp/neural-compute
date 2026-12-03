@@ -1,0 +1,193 @@
+{
+  "whisper": {
+    "all": {
+      "free": {
+        "errors": 39,
+        "words": 216,
+        "exact": 5,
+        "substitutions": 28,
+        "deletions": 7,
+        "insertions": 4,
+        "position_1": 5,
+        "position_4": 3,
+        "position_3": 4,
+        "position_2": 4,
+        "position_6": 3,
+        "position_5": 2,
+        "position_9": 2,
+        "position_8": 2,
+        "position_13": 3,
+        "position_12": 1,
+        "position_11": 1,
+        "position_7": 2,
+        "position_14": 1,
+        "position_15": 1,
+        "position_10": 1,
+        "wer": 0.18055555555555555,
+        "clips": 24,
+        "frequent_substitutions": [
+          [
+            "map \u2192 math",
+            2
+          ],
+          [
+            "shop \u2192 job",
+            2
+          ],
+          [
+            "though \u2192 so",
+            2
+          ],
+          [
+            "she \u2192 you",
+            1
+          ],
+          [
+            "book \u2192 kingbook",
+            1
+          ],
+          [
+            "red \u2192 bread",
+            1
+          ],
+          [
+            "that \u2192 pregnant",
+            1
+          ],
+          [
+            "pack \u2192 was",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "will",
+            2
+          ],
+          [
+            "pink",
+            1
+          ],
+          [
+            "pack",
+            1
+          ],
+          [
+            "the",
+            1
+          ],
+          [
+            "did",
+            1
+          ],
+          [
+            "book",
+            1
+          ]
+        ]
+      }
+    }
+  },
+  "ctc": {
+    "all": {
+      "free": {
+        "errors": 122,
+        "words": 216,
+        "exact": 0,
+        "substitutions": 97,
+        "deletions": 24,
+        "insertions": 1,
+        "position_4": 9,
+        "position_3": 16,
+        "position_2": 14,
+        "position_1": 18,
+        "position_5": 8,
+        "position_7": 6,
+        "position_9": 8,
+        "position_6": 11,
+        "position_8": 8,
+        "position_13": 5,
+        "position_16": 2,
+        "position_14": 4,
+        "position_12": 4,
+        "position_10": 2,
+        "position_11": 4,
+        "position_15": 2,
+        "wer": 0.5648148148148148,
+        "clips": 24,
+        "frequent_substitutions": [
+          [
+            "gate \u2192 gay",
+            2
+          ],
+          [
+            "map \u2192 mat",
+            2
+          ],
+          [
+            "them \u2192 the",
+            1
+          ],
+          [
+            "see \u2192 save",
+            1
+          ],
+          [
+            "that \u2192 er",
+            1
+          ],
+          [
+            "choose \u2192 shoes",
+            1
+          ],
+          [
+            "did \u2192 a",
+            1
+          ],
+          [
+            "cup \u2192 en",
+            1
+          ]
+        ],
+        "frequent_deletions": [
+          [
+            "can",
+            5
+          ],
+          [
+            "you",
+            2
+          ],
+          [
+            "she",
+            2
+          ],
+          [
+            "pack",
+            2
+          ],
+          [
+            "pink",
+            2
+          ],
+          [
+            "will",
+            2
+          ],
+          [
+            "hear",
+            1
+          ],
+          [
+            "red",
+            1
+          ]
+        ]
+      }
+    }
+  },
+  "duration_ratio": {
+    "median": 1.0881984631898938,
+    "mean_absolute_departure": 0.11911539587912306
+  }
+}

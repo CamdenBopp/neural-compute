@@ -30,6 +30,14 @@ Adding a phone-conditioned upper band improved aggregate recognition while leavi
 
 [High-band outcomes](artifacts/resonance/phoneme-highband-1/scores.json) · [Matched context results](artifacts/resonance/context-training-1/scores.json) · [Held-out word audit](artifacts/resonance/context-training-1/held-word-audit.json)
 
+## Listening repair, unassisted timing and training scale
+
+A listening verifier chose changes to individual generated words. Held-back Whisper improved from 82 to 77 edits and wav2vec2 from 154 to 153 on the original evaluation. The released prospective results also compare text-driven timing against supplied word timings. One local text-only replay reproduced the waveform byte for byte using numerical checkpoints with no recording access.
+
+A new nested sample of connected speech tests training scale. Adding 1,684 word segments reduced prospective text-driven edits from 79 to 71 in Whisper and 111 to 109 in wav2vec2. The improvement concentrated in voices represented in the additional archive examples. Newly registered words remained difficult.
+
+[Listening repair](artifacts/resonance/phonetic-repair-1/repair-audit.json) · [Prospective scores](artifacts/resonance/prospective-scores-1/scores.json) · [Training scale audit](artifacts/resonance/archive-scale-1/scale-audit.json)
+
 ## Replay and rerun
 
 Run from this package directory on Apple Silicon. The verified environment used Python 3.15.2 with MLX 0.32.4. The synthetic replay uses the included learned oscillator, resonance weights and sparse observer. No speech recordings or TTS service are needed.

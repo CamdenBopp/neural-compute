@@ -1,0 +1,29 @@
+{
+  "router": "base.en.pt",
+  "held_word_types": [
+    "coat",
+    "green",
+    "map",
+    "name",
+    "pack",
+    "read",
+    "road",
+    "tree"
+  ],
+  "heldback": [
+    "Whisper small",
+    "wav2vec2"
+  ],
+  "candidates": [
+    "phone-highband",
+    "targeted-contexts-fixed-upper",
+    "matched-control-fixed-upper",
+    "single-neighbor-fixed-upper"
+  ],
+  "maximum_patch_passes": 2,
+  "routing_objective": "Whole sentence chooses minimum base.en word edits. Local repair starts from the original phone-highband arm, and accepts a patch only if base.en confirms the target word, sees strictly fewer edits, and records no newly wrong reference word position.",
+  "timing": "Same pre-existing word intervals. Every splice uses 6 ms internal fades and leaves surrounding PCM identical.",
+  "query_accounting": "Up to four full sentence candidates plus four patch candidates per triggered pass. The two held-back recognizers contribute no routing information.",
+  "use_of_held_word_labels": "Used for reporting only, never for candidate choice.",
+  "no_recorded_word_replay": true
+}

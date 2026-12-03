@@ -54,13 +54,17 @@ def run(folder):
     cached={}
     archives = (frozen, frozen.parent/"split-excitation-1", frozen.parent/"control-capacity-1",
                 frozen.parent/"noise-recurrence-2", frozen.parent/"teacher-boundaries-1",
-                frozen.parent/"phoneme-highband-1")
+                frozen.parent/"phoneme-highband-1", frozen.parent/"phone-context-1",
+                frozen.parent/"context-training-1")
+    aliases = {}
     for archive in archives:
         if folder.resolve()==archive.resolve() or not (archive/"whisper-all.json").is_file():
             continue
         cases={r["uid"]:r["files"] for r in load(archive/"audio.json")}
         cached.update({(r["uid"],r["arm"],cases[r["uid"]][r["arm"]]):r
                        for r in load(archive/"whisper-all.json") if r["arm"] not in ("recorded","say")})
+    for (uid, arm, path), grade in cached.items():
+        aliases[uid,path,grade["text"],grade["voice"]] = grade
     selection=BANK/"fresh-50/selected-audio.json"
     if selection.is_file():
         for row in load(selection):
@@ -76,6 +80,9 @@ def run(folder):
             key=row["uid"],arm,file
             if key in cached:
                 replay.append(cached[key])
+            elif arm in ("whole-sentence-route","local-listening-repair") and (
+                    alias := aliases.get((row["uid"],file,row["text"],row["voice"]))):
+                replay.append(dict(alias,arm=arm))
             else:
                 new[arm]=file
         detached.append(dict(row,files=new))

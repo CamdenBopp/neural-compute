@@ -1,0 +1,354 @@
+{
+  "whisper": {
+    "phone-base-text": {
+      "speakers": {
+        "archive_voice": {
+          "words": 52,
+          "edits": 28
+        },
+        "other_voice": {
+          "words": 87,
+          "edits": 51
+        }
+      },
+      "vocabulary": {
+        "training_word": {
+          "words": 107,
+          "substitutions": 37,
+          "deletions": 9
+        },
+        "withheld_word": {
+          "words": 16,
+          "substitutions": 14,
+          "deletions": 1
+        },
+        "registered_word": {
+          "words": 16,
+          "substitutions": 13,
+          "deletions": 0
+        }
+      }
+    },
+    "phone-targeted-text": {
+      "speakers": {
+        "archive_voice": {
+          "words": 52,
+          "edits": 15
+        },
+        "other_voice": {
+          "words": 87,
+          "edits": 55
+        }
+      },
+      "vocabulary": {
+        "training_word": {
+          "words": 107,
+          "substitutions": 25,
+          "deletions": 22
+        },
+        "withheld_word": {
+          "words": 16,
+          "substitutions": 5,
+          "deletions": 2
+        },
+        "registered_word": {
+          "words": 16,
+          "substitutions": 9,
+          "deletions": 4
+        }
+      }
+    },
+    "phone-base-timed": {
+      "speakers": {
+        "archive_voice": {
+          "words": 52,
+          "edits": 22
+        },
+        "other_voice": {
+          "words": 87,
+          "edits": 45
+        }
+      },
+      "vocabulary": {
+        "training_word": {
+          "words": 107,
+          "substitutions": 32,
+          "deletions": 2
+        },
+        "withheld_word": {
+          "words": 16,
+          "substitutions": 12,
+          "deletions": 1
+        },
+        "registered_word": {
+          "words": 16,
+          "substitutions": 13,
+          "deletions": 0
+        }
+      }
+    },
+    "reference": {
+      "speakers": {
+        "archive_voice": {
+          "words": 52,
+          "edits": 1
+        },
+        "other_voice": {
+          "words": 87,
+          "edits": 1
+        }
+      },
+      "vocabulary": {
+        "training_word": {
+          "words": 107,
+          "substitutions": 1,
+          "deletions": 0
+        },
+        "withheld_word": {
+          "words": 16,
+          "substitutions": 1,
+          "deletions": 0
+        },
+        "registered_word": {
+          "words": 16,
+          "substitutions": 0,
+          "deletions": 0
+        }
+      }
+    },
+    "archive-small": {
+      "speakers": {
+        "archive_voice": {
+          "words": 52,
+          "edits": 23
+        },
+        "other_voice": {
+          "words": 87,
+          "edits": 154
+        }
+      },
+      "vocabulary": {
+        "training_word": {
+          "words": 107,
+          "substitutions": 42,
+          "deletions": 8
+        },
+        "withheld_word": {
+          "words": 16,
+          "substitutions": 8,
+          "deletions": 3
+        },
+        "registered_word": {
+          "words": 16,
+          "substitutions": 13,
+          "deletions": 1
+        }
+      }
+    },
+    "archive-large": {
+      "speakers": {
+        "archive_voice": {
+          "words": 52,
+          "edits": 19
+        },
+        "other_voice": {
+          "words": 87,
+          "edits": 52
+        }
+      },
+      "vocabulary": {
+        "training_word": {
+          "words": 107,
+          "substitutions": 28,
+          "deletions": 16
+        },
+        "withheld_word": {
+          "words": 16,
+          "substitutions": 10,
+          "deletions": 3
+        },
+        "registered_word": {
+          "words": 16,
+          "substitutions": 11,
+          "deletions": 2
+        }
+      }
+    }
+  },
+  "ctc": {
+    "phone-base-text": {
+      "speakers": {
+        "archive_voice": {
+          "words": 52,
+          "edits": 36
+        },
+        "other_voice": {
+          "words": 87,
+          "edits": 75
+        }
+      },
+      "vocabulary": {
+        "training_word": {
+          "words": 107,
+          "substitutions": 60,
+          "deletions": 20
+        },
+        "withheld_word": {
+          "words": 16,
+          "substitutions": 13,
+          "deletions": 3
+        },
+        "registered_word": {
+          "words": 16,
+          "substitutions": 14,
+          "deletions": 1
+        }
+      }
+    },
+    "phone-targeted-text": {
+      "speakers": {
+        "archive_voice": {
+          "words": 52,
+          "edits": 38
+        },
+        "other_voice": {
+          "words": 87,
+          "edits": 69
+        }
+      },
+      "vocabulary": {
+        "training_word": {
+          "words": 107,
+          "substitutions": 61,
+          "deletions": 16
+        },
+        "withheld_word": {
+          "words": 16,
+          "substitutions": 11,
+          "deletions": 3
+        },
+        "registered_word": {
+          "words": 16,
+          "substitutions": 14,
+          "deletions": 2
+        }
+      }
+    },
+    "archive-small": {
+      "speakers": {
+        "archive_voice": {
+          "words": 52,
+          "edits": 32
+        },
+        "other_voice": {
+          "words": 87,
+          "edits": 78
+        }
+      },
+      "vocabulary": {
+        "training_word": {
+          "words": 107,
+          "substitutions": 58,
+          "deletions": 24
+        },
+        "withheld_word": {
+          "words": 16,
+          "substitutions": 13,
+          "deletions": 1
+        },
+        "registered_word": {
+          "words": 16,
+          "substitutions": 13,
+          "deletions": 1
+        }
+      }
+    },
+    "archive-large": {
+      "speakers": {
+        "archive_voice": {
+          "words": 52,
+          "edits": 33
+        },
+        "other_voice": {
+          "words": 87,
+          "edits": 76
+        }
+      },
+      "vocabulary": {
+        "training_word": {
+          "words": 107,
+          "substitutions": 61,
+          "deletions": 18
+        },
+        "withheld_word": {
+          "words": 16,
+          "substitutions": 13,
+          "deletions": 1
+        },
+        "registered_word": {
+          "words": 16,
+          "substitutions": 16,
+          "deletions": 0
+        }
+      }
+    },
+    "phone-base-timed": {
+      "speakers": {
+        "archive_voice": {
+          "words": 52,
+          "edits": 38
+        },
+        "other_voice": {
+          "words": 87,
+          "edits": 71
+        }
+      },
+      "vocabulary": {
+        "training_word": {
+          "words": 107,
+          "substitutions": 64,
+          "deletions": 13
+        },
+        "withheld_word": {
+          "words": 16,
+          "substitutions": 12,
+          "deletions": 2
+        },
+        "registered_word": {
+          "words": 16,
+          "substitutions": 16,
+          "deletions": 0
+        }
+      }
+    },
+    "reference": {
+      "speakers": {
+        "archive_voice": {
+          "words": 52,
+          "edits": 4
+        },
+        "other_voice": {
+          "words": 87,
+          "edits": 6
+        }
+      },
+      "vocabulary": {
+        "training_word": {
+          "words": 107,
+          "substitutions": 8,
+          "deletions": 0
+        },
+        "withheld_word": {
+          "words": 16,
+          "substitutions": 0,
+          "deletions": 0
+        },
+        "registered_word": {
+          "words": 16,
+          "substitutions": 2,
+          "deletions": 0
+        }
+      }
+    }
+  }
+}

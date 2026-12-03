@@ -1,0 +1,2085 @@
+[
+  {
+    "uid": "new-02",
+    "arm": "phone-highband",
+    "voice": "Daniel (English (UK))",
+    "group": "short",
+    "text": "Pack the red cup.",
+    "transcript": "That's the great song.",
+    "errors": 4,
+    "words": 4,
+    "substitutions": [
+      [
+        3,
+        "cup",
+        "song"
+      ],
+      [
+        2,
+        "red",
+        "great"
+      ],
+      [
+        0,
+        "pack",
+        "s"
+      ]
+    ],
+    "deletions": [],
+    "insertions": [
+      [
+        0,
+        "that"
+      ]
+    ]
+  },
+  {
+    "uid": "new-02",
+    "arm": "targeted-contexts-fixed-upper",
+    "voice": "Daniel (English (UK))",
+    "group": "short",
+    "text": "Pack the red cup.",
+    "transcript": "up to the great top.",
+    "errors": 4,
+    "words": 4,
+    "substitutions": [
+      [
+        3,
+        "cup",
+        "top"
+      ],
+      [
+        2,
+        "red",
+        "great"
+      ],
+      [
+        0,
+        "pack",
+        "to"
+      ]
+    ],
+    "deletions": [],
+    "insertions": [
+      [
+        0,
+        "up"
+      ]
+    ]
+  },
+  {
+    "uid": "new-02",
+    "arm": "matched-control-fixed-upper",
+    "voice": "Daniel (English (UK))",
+    "group": "short",
+    "text": "Pack the red cup.",
+    "transcript": "That's the great cop.",
+    "errors": 4,
+    "words": 4,
+    "substitutions": [
+      [
+        3,
+        "cup",
+        "cop"
+      ],
+      [
+        2,
+        "red",
+        "great"
+      ],
+      [
+        0,
+        "pack",
+        "s"
+      ]
+    ],
+    "deletions": [],
+    "insertions": [
+      [
+        0,
+        "that"
+      ]
+    ]
+  },
+  {
+    "uid": "new-02",
+    "arm": "single-neighbor-fixed-upper",
+    "voice": "Daniel (English (UK))",
+    "group": "short",
+    "text": "Pack the red cup.",
+    "transcript": "That's the great song.",
+    "errors": 4,
+    "words": 4,
+    "substitutions": [
+      [
+        3,
+        "cup",
+        "song"
+      ],
+      [
+        2,
+        "red",
+        "great"
+      ],
+      [
+        0,
+        "pack",
+        "s"
+      ]
+    ],
+    "deletions": [],
+    "insertions": [
+      [
+        0,
+        "that"
+      ]
+    ]
+  },
+  {
+    "uid": "new-03",
+    "arm": "phone-highband",
+    "voice": "Nathan (Enhanced)",
+    "group": "medium",
+    "text": "He will read the name from the book.",
+    "transcript": "He will sleep in me from the book.",
+    "errors": 3,
+    "words": 8,
+    "substitutions": [
+      [
+        4,
+        "name",
+        "me"
+      ],
+      [
+        3,
+        "the",
+        "in"
+      ],
+      [
+        2,
+        "read",
+        "sleep"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-03",
+    "arm": "targeted-contexts-fixed-upper",
+    "voice": "Nathan (Enhanced)",
+    "group": "medium",
+    "text": "He will read the name from the book.",
+    "transcript": "He will sleep at me from the book.",
+    "errors": 3,
+    "words": 8,
+    "substitutions": [
+      [
+        4,
+        "name",
+        "me"
+      ],
+      [
+        3,
+        "the",
+        "at"
+      ],
+      [
+        2,
+        "read",
+        "sleep"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-03",
+    "arm": "matched-control-fixed-upper",
+    "voice": "Nathan (Enhanced)",
+    "group": "medium",
+    "text": "He will read the name from the book.",
+    "transcript": "He will sweeten me from the book.",
+    "errors": 3,
+    "words": 8,
+    "substitutions": [
+      [
+        4,
+        "name",
+        "me"
+      ],
+      [
+        3,
+        "the",
+        "sweeten"
+      ]
+    ],
+    "deletions": [
+      [
+        2,
+        "read"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-03",
+    "arm": "single-neighbor-fixed-upper",
+    "voice": "Nathan (Enhanced)",
+    "group": "medium",
+    "text": "He will read the name from the book.",
+    "transcript": "He was sleeping in the book.",
+    "errors": 5,
+    "words": 8,
+    "substitutions": [
+      [
+        5,
+        "from",
+        "in"
+      ],
+      [
+        4,
+        "name",
+        "sleeping"
+      ],
+      [
+        3,
+        "the",
+        "was"
+      ]
+    ],
+    "deletions": [
+      [
+        2,
+        "read"
+      ],
+      [
+        1,
+        "will"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-06",
+    "arm": "phone-highband",
+    "voice": "Ava (Premium)",
+    "group": "long",
+    "text": "You will hear them say the name near the gate though she will walk to the shop.",
+    "transcript": "You will hear them say the thing near the gate coach, you will swap to the chump",
+    "errors": 5,
+    "words": 17,
+    "substitutions": [
+      [
+        16,
+        "shop",
+        "chump"
+      ],
+      [
+        13,
+        "walk",
+        "swap"
+      ],
+      [
+        11,
+        "she",
+        "you"
+      ],
+      [
+        10,
+        "though",
+        "coach"
+      ],
+      [
+        6,
+        "name",
+        "thing"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-06",
+    "arm": "targeted-contexts-fixed-upper",
+    "voice": "Ava (Premium)",
+    "group": "long",
+    "text": "You will hear them say the name near the gate though she will walk to the shop.",
+    "transcript": "You will hear them say the name near the gate coach, you will swap to the chump",
+    "errors": 4,
+    "words": 17,
+    "substitutions": [
+      [
+        16,
+        "shop",
+        "chump"
+      ],
+      [
+        13,
+        "walk",
+        "swap"
+      ],
+      [
+        11,
+        "she",
+        "you"
+      ],
+      [
+        10,
+        "though",
+        "coach"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-06",
+    "arm": "matched-control-fixed-upper",
+    "voice": "Ava (Premium)",
+    "group": "long",
+    "text": "You will hear them say the name near the gate though she will walk to the shop.",
+    "transcript": "You will hear them say that we are near the gate coach, you will swap to the chump",
+    "errors": 7,
+    "words": 17,
+    "substitutions": [
+      [
+        16,
+        "shop",
+        "chump"
+      ],
+      [
+        13,
+        "walk",
+        "swap"
+      ],
+      [
+        11,
+        "she",
+        "you"
+      ],
+      [
+        10,
+        "though",
+        "coach"
+      ],
+      [
+        6,
+        "name",
+        "are"
+      ],
+      [
+        5,
+        "the",
+        "we"
+      ]
+    ],
+    "deletions": [],
+    "insertions": [
+      [
+        5,
+        "that"
+      ]
+    ]
+  },
+  {
+    "uid": "new-06",
+    "arm": "single-neighbor-fixed-upper",
+    "voice": "Ava (Premium)",
+    "group": "long",
+    "text": "You will hear them say the name near the gate though she will walk to the shop.",
+    "transcript": "You will hear them say the name near the gate coach, you will swap to the chump",
+    "errors": 4,
+    "words": 17,
+    "substitutions": [
+      [
+        16,
+        "shop",
+        "chump"
+      ],
+      [
+        13,
+        "walk",
+        "swap"
+      ],
+      [
+        11,
+        "she",
+        "you"
+      ],
+      [
+        10,
+        "though",
+        "coach"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-07",
+    "arm": "phone-highband",
+    "voice": "Alex",
+    "group": "long",
+    "text": "Did he see the pink coat with the blue shirt near the road to the farm?",
+    "transcript": "Did he see the game still with the blue shirt near the middle of the",
+    "errors": 5,
+    "words": 16,
+    "substitutions": [
+      [
+        13,
+        "to",
+        "of"
+      ],
+      [
+        12,
+        "road",
+        "middle"
+      ],
+      [
+        5,
+        "coat",
+        "still"
+      ],
+      [
+        4,
+        "pink",
+        "game"
+      ]
+    ],
+    "deletions": [
+      [
+        15,
+        "farm"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-07",
+    "arm": "targeted-contexts-fixed-upper",
+    "voice": "Alex",
+    "group": "long",
+    "text": "Did he see the pink coat with the blue shirt near the road to the farm?",
+    "transcript": "Did he see the game still with the blue shirt near the milky 7 farm?",
+    "errors": 5,
+    "words": 16,
+    "substitutions": [
+      [
+        14,
+        "the",
+        "milky"
+      ],
+      [
+        5,
+        "coat",
+        "still"
+      ],
+      [
+        4,
+        "pink",
+        "game"
+      ]
+    ],
+    "deletions": [
+      [
+        13,
+        "to"
+      ],
+      [
+        12,
+        "road"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-07",
+    "arm": "matched-control-fixed-upper",
+    "voice": "Alex",
+    "group": "long",
+    "text": "Did he see the pink coat with the blue shirt near the road to the farm?",
+    "transcript": "Did he see the game still with the blue shirt near the milky 7th farm?",
+    "errors": 5,
+    "words": 16,
+    "substitutions": [
+      [
+        14,
+        "the",
+        "th"
+      ],
+      [
+        13,
+        "to",
+        "milky"
+      ],
+      [
+        5,
+        "coat",
+        "still"
+      ],
+      [
+        4,
+        "pink",
+        "game"
+      ]
+    ],
+    "deletions": [
+      [
+        12,
+        "road"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-07",
+    "arm": "single-neighbor-fixed-upper",
+    "voice": "Alex",
+    "group": "long",
+    "text": "Did he see the pink coat with the blue shirt near the road to the farm?",
+    "transcript": "Did he see the game still with the blue shirt near the milky to the far?",
+    "errors": 4,
+    "words": 16,
+    "substitutions": [
+      [
+        15,
+        "farm",
+        "far"
+      ],
+      [
+        12,
+        "road",
+        "milky"
+      ],
+      [
+        5,
+        "coat",
+        "still"
+      ],
+      [
+        4,
+        "pink",
+        "game"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-08",
+    "arm": "phone-highband",
+    "voice": "Tessa",
+    "group": "long",
+    "text": "We can pack the coat from the chair then put the green cup near the book.",
+    "transcript": "He's had the guilt from the chair then put the demean cop near the book",
+    "errors": 6,
+    "words": 16,
+    "substitutions": [
+      [
+        12,
+        "cup",
+        "cop"
+      ],
+      [
+        11,
+        "green",
+        "demean"
+      ],
+      [
+        4,
+        "coat",
+        "guilt"
+      ],
+      [
+        2,
+        "pack",
+        "had"
+      ],
+      [
+        1,
+        "can",
+        "s"
+      ],
+      [
+        0,
+        "we",
+        "he"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-08",
+    "arm": "targeted-contexts-fixed-upper",
+    "voice": "Tessa",
+    "group": "long",
+    "text": "We can pack the coat from the chair then put the green cup near the book.",
+    "transcript": "He sends XA to the field from the chair then puts the team top near the book",
+    "errors": 8,
+    "words": 16,
+    "substitutions": [
+      [
+        12,
+        "cup",
+        "top"
+      ],
+      [
+        11,
+        "green",
+        "team"
+      ],
+      [
+        9,
+        "put",
+        "puts"
+      ],
+      [
+        4,
+        "coat",
+        "field"
+      ],
+      [
+        2,
+        "pack",
+        "to"
+      ],
+      [
+        1,
+        "can",
+        "xa"
+      ],
+      [
+        0,
+        "we",
+        "sends"
+      ]
+    ],
+    "deletions": [],
+    "insertions": [
+      [
+        0,
+        "he"
+      ]
+    ]
+  },
+  {
+    "uid": "new-08",
+    "arm": "matched-control-fixed-upper",
+    "voice": "Tessa",
+    "group": "long",
+    "text": "We can pack the coat from the chair then put the green cup near the book.",
+    "transcript": "He stands at the gym from the chair then puts the team top near the book",
+    "errors": 7,
+    "words": 16,
+    "substitutions": [
+      [
+        12,
+        "cup",
+        "top"
+      ],
+      [
+        11,
+        "green",
+        "team"
+      ],
+      [
+        9,
+        "put",
+        "puts"
+      ],
+      [
+        4,
+        "coat",
+        "gym"
+      ],
+      [
+        2,
+        "pack",
+        "at"
+      ],
+      [
+        1,
+        "can",
+        "stands"
+      ],
+      [
+        0,
+        "we",
+        "he"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-08",
+    "arm": "single-neighbor-fixed-upper",
+    "voice": "Tessa",
+    "group": "long",
+    "text": "We can pack the coat from the chair then put the green cup near the book.",
+    "transcript": "He sends out the bill from the chair then puts the team up near the book",
+    "errors": 7,
+    "words": 16,
+    "substitutions": [
+      [
+        12,
+        "cup",
+        "up"
+      ],
+      [
+        11,
+        "green",
+        "team"
+      ],
+      [
+        9,
+        "put",
+        "puts"
+      ],
+      [
+        4,
+        "coat",
+        "bill"
+      ],
+      [
+        2,
+        "pack",
+        "out"
+      ],
+      [
+        1,
+        "can",
+        "sends"
+      ],
+      [
+        0,
+        "we",
+        "he"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-10",
+    "arm": "phone-highband",
+    "voice": "Daniel (English (UK))",
+    "group": "long",
+    "text": "Can he read the name near the farm though they walk from the tree?",
+    "transcript": "Can be made of a wing near the tons of air",
+    "errors": 12,
+    "words": 14,
+    "substitutions": [
+      [
+        13,
+        "tree",
+        "air"
+      ],
+      [
+        12,
+        "the",
+        "of"
+      ],
+      [
+        11,
+        "from",
+        "tons"
+      ],
+      [
+        4,
+        "name",
+        "wing"
+      ],
+      [
+        3,
+        "the",
+        "a"
+      ],
+      [
+        2,
+        "read",
+        "of"
+      ],
+      [
+        1,
+        "he",
+        "made"
+      ]
+    ],
+    "deletions": [
+      [
+        10,
+        "walk"
+      ],
+      [
+        9,
+        "they"
+      ],
+      [
+        8,
+        "though"
+      ],
+      [
+        7,
+        "farm"
+      ]
+    ],
+    "insertions": [
+      [
+        1,
+        "be"
+      ]
+    ]
+  },
+  {
+    "uid": "new-10",
+    "arm": "targeted-contexts-fixed-upper",
+    "voice": "Daniel (English (UK))",
+    "group": "long",
+    "text": "Can he read the name near the farm though they walk from the tree?",
+    "transcript": "Can't hear me but be near the times of a war from the To Me",
+    "errors": 11,
+    "words": 14,
+    "substitutions": [
+      [
+        13,
+        "tree",
+        "me"
+      ],
+      [
+        10,
+        "walk",
+        "war"
+      ],
+      [
+        9,
+        "they",
+        "a"
+      ],
+      [
+        8,
+        "though",
+        "of"
+      ],
+      [
+        7,
+        "farm",
+        "times"
+      ],
+      [
+        4,
+        "name",
+        "be"
+      ],
+      [
+        3,
+        "the",
+        "but"
+      ],
+      [
+        2,
+        "read",
+        "me"
+      ],
+      [
+        1,
+        "he",
+        "hear"
+      ]
+    ],
+    "deletions": [],
+    "insertions": [
+      [
+        13,
+        "to"
+      ],
+      [
+        1,
+        "t"
+      ]
+    ]
+  },
+  {
+    "uid": "new-10",
+    "arm": "matched-control-fixed-upper",
+    "voice": "Daniel (English (UK))",
+    "group": "long",
+    "text": "Can he read the name near the farm though they walk from the tree?",
+    "transcript": "Can he meet the big near the time the vessel converts me?",
+    "errors": 9,
+    "words": 14,
+    "substitutions": [
+      [
+        13,
+        "tree",
+        "me"
+      ],
+      [
+        12,
+        "the",
+        "converts"
+      ],
+      [
+        11,
+        "from",
+        "vessel"
+      ],
+      [
+        10,
+        "walk",
+        "the"
+      ],
+      [
+        9,
+        "they",
+        "time"
+      ],
+      [
+        4,
+        "name",
+        "big"
+      ],
+      [
+        2,
+        "read",
+        "meet"
+      ]
+    ],
+    "deletions": [
+      [
+        8,
+        "though"
+      ],
+      [
+        7,
+        "farm"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-10",
+    "arm": "single-neighbor-fixed-upper",
+    "voice": "Daniel (English (UK))",
+    "group": "long",
+    "text": "Can he read the name near the farm though they walk from the tree?",
+    "transcript": "And he's me but me neither Tom's available from the To Me",
+    "errors": 12,
+    "words": 14,
+    "substitutions": [
+      [
+        13,
+        "tree",
+        "me"
+      ],
+      [
+        10,
+        "walk",
+        "available"
+      ],
+      [
+        9,
+        "they",
+        "s"
+      ],
+      [
+        8,
+        "though",
+        "tom"
+      ],
+      [
+        7,
+        "farm",
+        "neither"
+      ],
+      [
+        6,
+        "the",
+        "me"
+      ],
+      [
+        5,
+        "near",
+        "but"
+      ],
+      [
+        4,
+        "name",
+        "me"
+      ],
+      [
+        3,
+        "the",
+        "s"
+      ],
+      [
+        0,
+        "can",
+        "and"
+      ]
+    ],
+    "deletions": [
+      [
+        2,
+        "read"
+      ]
+    ],
+    "insertions": [
+      [
+        13,
+        "to"
+      ]
+    ]
+  },
+  {
+    "uid": "new-18",
+    "arm": "phone-highband",
+    "voice": "Daniel (English (UK))",
+    "group": "medium",
+    "text": "Can you keep the coat near the gate?",
+    "transcript": "and use people to get me the pain.",
+    "errors": 7,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "gate",
+        "pain"
+      ],
+      [
+        5,
+        "near",
+        "me"
+      ],
+      [
+        4,
+        "coat",
+        "get"
+      ],
+      [
+        3,
+        "the",
+        "to"
+      ],
+      [
+        2,
+        "keep",
+        "people"
+      ],
+      [
+        1,
+        "you",
+        "use"
+      ],
+      [
+        0,
+        "can",
+        "and"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-18",
+    "arm": "targeted-contexts-fixed-upper",
+    "voice": "Daniel (English (UK))",
+    "group": "medium",
+    "text": "Can you keep the coat near the gate?",
+    "transcript": "and use people to get me the pain.",
+    "errors": 7,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "gate",
+        "pain"
+      ],
+      [
+        5,
+        "near",
+        "me"
+      ],
+      [
+        4,
+        "coat",
+        "get"
+      ],
+      [
+        3,
+        "the",
+        "to"
+      ],
+      [
+        2,
+        "keep",
+        "people"
+      ],
+      [
+        1,
+        "you",
+        "use"
+      ],
+      [
+        0,
+        "can",
+        "and"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-18",
+    "arm": "matched-control-fixed-upper",
+    "voice": "Daniel (English (UK))",
+    "group": "medium",
+    "text": "Can you keep the coat near the gate?",
+    "transcript": "and you see the dead near the bay.",
+    "errors": 4,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "gate",
+        "bay"
+      ],
+      [
+        4,
+        "coat",
+        "dead"
+      ],
+      [
+        2,
+        "keep",
+        "see"
+      ],
+      [
+        0,
+        "can",
+        "and"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-18",
+    "arm": "single-neighbor-fixed-upper",
+    "voice": "Daniel (English (UK))",
+    "group": "medium",
+    "text": "Can you keep the coat near the gate?",
+    "transcript": "and use people to get me the pain.",
+    "errors": 7,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "gate",
+        "pain"
+      ],
+      [
+        5,
+        "near",
+        "me"
+      ],
+      [
+        4,
+        "coat",
+        "get"
+      ],
+      [
+        3,
+        "the",
+        "to"
+      ],
+      [
+        2,
+        "keep",
+        "people"
+      ],
+      [
+        1,
+        "you",
+        "use"
+      ],
+      [
+        0,
+        "can",
+        "and"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-19",
+    "arm": "phone-highband",
+    "voice": "Nathan (Enhanced)",
+    "group": "long",
+    "text": "Can you see the green chair near the tree though they will move the coat?",
+    "transcript": "Can you see the bridge here near the table? Let's move it to...",
+    "errors": 8,
+    "words": 15,
+    "substitutions": [
+      [
+        14,
+        "coat",
+        "to"
+      ],
+      [
+        13,
+        "the",
+        "it"
+      ],
+      [
+        11,
+        "will",
+        "s"
+      ],
+      [
+        10,
+        "they",
+        "let"
+      ],
+      [
+        9,
+        "though",
+        "table"
+      ],
+      [
+        5,
+        "chair",
+        "here"
+      ],
+      [
+        4,
+        "green",
+        "bridge"
+      ]
+    ],
+    "deletions": [
+      [
+        8,
+        "tree"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-19",
+    "arm": "targeted-contexts-fixed-upper",
+    "voice": "Nathan (Enhanced)",
+    "group": "long",
+    "text": "Can you see the green chair near the tree though they will move the coat?",
+    "transcript": "Can you see the green chair near the table? Let's move it to...",
+    "errors": 6,
+    "words": 15,
+    "substitutions": [
+      [
+        14,
+        "coat",
+        "to"
+      ],
+      [
+        13,
+        "the",
+        "it"
+      ],
+      [
+        11,
+        "will",
+        "s"
+      ],
+      [
+        10,
+        "they",
+        "let"
+      ],
+      [
+        9,
+        "though",
+        "table"
+      ]
+    ],
+    "deletions": [
+      [
+        8,
+        "tree"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-19",
+    "arm": "matched-control-fixed-upper",
+    "voice": "Nathan (Enhanced)",
+    "group": "long",
+    "text": "Can you see the green chair near the tree though they will move the coat?",
+    "transcript": "Can you see the bridge here that the vehicle is moving to?",
+    "errors": 10,
+    "words": 15,
+    "substitutions": [
+      [
+        14,
+        "coat",
+        "to"
+      ],
+      [
+        13,
+        "the",
+        "moving"
+      ],
+      [
+        12,
+        "move",
+        "is"
+      ],
+      [
+        11,
+        "will",
+        "vehicle"
+      ],
+      [
+        6,
+        "near",
+        "that"
+      ],
+      [
+        5,
+        "chair",
+        "here"
+      ],
+      [
+        4,
+        "green",
+        "bridge"
+      ]
+    ],
+    "deletions": [
+      [
+        10,
+        "they"
+      ],
+      [
+        9,
+        "though"
+      ],
+      [
+        8,
+        "tree"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-19",
+    "arm": "single-neighbor-fixed-upper",
+    "voice": "Nathan (Enhanced)",
+    "group": "long",
+    "text": "Can you see the green chair near the tree though they will move the coat?",
+    "transcript": "Can you see the bridge here near the vehicle? Let's move it to...",
+    "errors": 8,
+    "words": 15,
+    "substitutions": [
+      [
+        14,
+        "coat",
+        "to"
+      ],
+      [
+        13,
+        "the",
+        "it"
+      ],
+      [
+        11,
+        "will",
+        "s"
+      ],
+      [
+        10,
+        "they",
+        "let"
+      ],
+      [
+        9,
+        "though",
+        "vehicle"
+      ],
+      [
+        5,
+        "chair",
+        "here"
+      ],
+      [
+        4,
+        "green",
+        "bridge"
+      ]
+    ],
+    "deletions": [
+      [
+        8,
+        "tree"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-21",
+    "arm": "phone-highband",
+    "voice": "Rachel",
+    "group": "medium",
+    "text": "They will read the map near the road.",
+    "transcript": "It will be the most beautiful.",
+    "errors": 6,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "road",
+        "beautiful"
+      ],
+      [
+        6,
+        "the",
+        "most"
+      ],
+      [
+        2,
+        "read",
+        "be"
+      ],
+      [
+        0,
+        "they",
+        "it"
+      ]
+    ],
+    "deletions": [
+      [
+        5,
+        "near"
+      ],
+      [
+        4,
+        "map"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-21",
+    "arm": "targeted-contexts-fixed-upper",
+    "voice": "Rachel",
+    "group": "medium",
+    "text": "They will read the map near the road.",
+    "transcript": "This will be the walk near the road.",
+    "errors": 3,
+    "words": 8,
+    "substitutions": [
+      [
+        4,
+        "map",
+        "walk"
+      ],
+      [
+        2,
+        "read",
+        "be"
+      ],
+      [
+        0,
+        "they",
+        "this"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-21",
+    "arm": "matched-control-fixed-upper",
+    "voice": "Rachel",
+    "group": "medium",
+    "text": "They will read the map near the road.",
+    "transcript": "It will be a block you can go.",
+    "errors": 7,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "road",
+        "go"
+      ],
+      [
+        6,
+        "the",
+        "can"
+      ],
+      [
+        5,
+        "near",
+        "you"
+      ],
+      [
+        4,
+        "map",
+        "block"
+      ],
+      [
+        3,
+        "the",
+        "a"
+      ],
+      [
+        2,
+        "read",
+        "be"
+      ],
+      [
+        0,
+        "they",
+        "it"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-21",
+    "arm": "single-neighbor-fixed-upper",
+    "voice": "Rachel",
+    "group": "medium",
+    "text": "They will read the map near the road.",
+    "transcript": "It will be the most beautiful.",
+    "errors": 6,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "road",
+        "beautiful"
+      ],
+      [
+        6,
+        "the",
+        "most"
+      ],
+      [
+        2,
+        "read",
+        "be"
+      ],
+      [
+        0,
+        "they",
+        "it"
+      ]
+    ],
+    "deletions": [
+      [
+        5,
+        "near"
+      ],
+      [
+        4,
+        "map"
+      ]
+    ],
+    "insertions": []
+  },
+  {
+    "uid": "new-22",
+    "arm": "phone-highband",
+    "voice": "Ava (Premium)",
+    "group": "long",
+    "text": "Can he get the map from the shop then put the book near the gate?",
+    "transcript": "Can you get the map from the top and put the book near the gate?",
+    "errors": 3,
+    "words": 15,
+    "substitutions": [
+      [
+        8,
+        "then",
+        "and"
+      ],
+      [
+        7,
+        "shop",
+        "top"
+      ],
+      [
+        1,
+        "he",
+        "you"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-22",
+    "arm": "targeted-contexts-fixed-upper",
+    "voice": "Ava (Premium)",
+    "group": "long",
+    "text": "Can he get the map from the shop then put the book near the gate?",
+    "transcript": "Can you get the map from the top and put the book near the gate?",
+    "errors": 3,
+    "words": 15,
+    "substitutions": [
+      [
+        8,
+        "then",
+        "and"
+      ],
+      [
+        7,
+        "shop",
+        "top"
+      ],
+      [
+        1,
+        "he",
+        "you"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-22",
+    "arm": "matched-control-fixed-upper",
+    "voice": "Ava (Premium)",
+    "group": "long",
+    "text": "Can he get the map from the shop then put the book near the gate?",
+    "transcript": "Can you get the map from the top and put the book near the gate?",
+    "errors": 3,
+    "words": 15,
+    "substitutions": [
+      [
+        8,
+        "then",
+        "and"
+      ],
+      [
+        7,
+        "shop",
+        "top"
+      ],
+      [
+        1,
+        "he",
+        "you"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-22",
+    "arm": "single-neighbor-fixed-upper",
+    "voice": "Ava (Premium)",
+    "group": "long",
+    "text": "Can he get the map from the shop then put the book near the gate?",
+    "transcript": "Can he get the map from the top then put the book near the gate?",
+    "errors": 1,
+    "words": 15,
+    "substitutions": [
+      [
+        7,
+        "shop",
+        "top"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-23",
+    "arm": "phone-highband",
+    "voice": "Alex",
+    "group": "medium",
+    "text": "Put the green cup with the blue coat.",
+    "transcript": "Put the green top with the blue shield",
+    "errors": 2,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "coat",
+        "shield"
+      ],
+      [
+        3,
+        "cup",
+        "top"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-23",
+    "arm": "targeted-contexts-fixed-upper",
+    "voice": "Alex",
+    "group": "medium",
+    "text": "Put the green cup with the blue coat.",
+    "transcript": "Put the green cup with the blue shield",
+    "errors": 1,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "coat",
+        "shield"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-23",
+    "arm": "matched-control-fixed-upper",
+    "voice": "Alex",
+    "group": "medium",
+    "text": "Put the green cup with the blue coat.",
+    "transcript": "Put the green cuff with the blue shield",
+    "errors": 2,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "coat",
+        "shield"
+      ],
+      [
+        3,
+        "cup",
+        "cuff"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-23",
+    "arm": "single-neighbor-fixed-upper",
+    "voice": "Alex",
+    "group": "medium",
+    "text": "Put the green cup with the blue coat.",
+    "transcript": "Put the green top with the blue shield",
+    "errors": 2,
+    "words": 8,
+    "substitutions": [
+      [
+        7,
+        "coat",
+        "shield"
+      ],
+      [
+        3,
+        "cup",
+        "top"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-24",
+    "arm": "phone-highband",
+    "voice": "Tessa",
+    "group": "long",
+    "text": "They can read the map near the wall though he will move the book.",
+    "transcript": "They can't read the map near the border, these will smooth the book.",
+    "errors": 5,
+    "words": 14,
+    "substitutions": [
+      [
+        11,
+        "move",
+        "smooth"
+      ],
+      [
+        9,
+        "he",
+        "these"
+      ],
+      [
+        8,
+        "though",
+        "border"
+      ]
+    ],
+    "deletions": [
+      [
+        7,
+        "wall"
+      ]
+    ],
+    "insertions": [
+      [
+        2,
+        "t"
+      ]
+    ]
+  },
+  {
+    "uid": "new-24",
+    "arm": "targeted-contexts-fixed-upper",
+    "voice": "Tessa",
+    "group": "long",
+    "text": "They can read the map near the wall though he will move the book.",
+    "transcript": "They can't read the map near the border, these will smooth the book.",
+    "errors": 5,
+    "words": 14,
+    "substitutions": [
+      [
+        11,
+        "move",
+        "smooth"
+      ],
+      [
+        9,
+        "he",
+        "these"
+      ],
+      [
+        8,
+        "though",
+        "border"
+      ]
+    ],
+    "deletions": [
+      [
+        7,
+        "wall"
+      ]
+    ],
+    "insertions": [
+      [
+        2,
+        "t"
+      ]
+    ]
+  },
+  {
+    "uid": "new-24",
+    "arm": "matched-control-fixed-upper",
+    "voice": "Tessa",
+    "group": "long",
+    "text": "They can read the map near the wall though he will move the book.",
+    "transcript": "They can't read the map near the walls of the east, we'll smooth the book.",
+    "errors": 8,
+    "words": 14,
+    "substitutions": [
+      [
+        11,
+        "move",
+        "smooth"
+      ],
+      [
+        10,
+        "will",
+        "ll"
+      ],
+      [
+        9,
+        "he",
+        "we"
+      ],
+      [
+        8,
+        "though",
+        "east"
+      ],
+      [
+        7,
+        "wall",
+        "the"
+      ]
+    ],
+    "deletions": [],
+    "insertions": [
+      [
+        7,
+        "of"
+      ],
+      [
+        7,
+        "walls"
+      ],
+      [
+        2,
+        "t"
+      ]
+    ]
+  },
+  {
+    "uid": "new-24",
+    "arm": "single-neighbor-fixed-upper",
+    "voice": "Tessa",
+    "group": "long",
+    "text": "They can read the map near the wall though he will move the book.",
+    "transcript": "They can't meet the map near the walls of the east, we'll smooth the book.",
+    "errors": 9,
+    "words": 14,
+    "substitutions": [
+      [
+        11,
+        "move",
+        "smooth"
+      ],
+      [
+        10,
+        "will",
+        "ll"
+      ],
+      [
+        9,
+        "he",
+        "we"
+      ],
+      [
+        8,
+        "though",
+        "east"
+      ],
+      [
+        7,
+        "wall",
+        "the"
+      ],
+      [
+        2,
+        "read",
+        "meet"
+      ]
+    ],
+    "deletions": [],
+    "insertions": [
+      [
+        7,
+        "of"
+      ],
+      [
+        7,
+        "walls"
+      ],
+      [
+        2,
+        "t"
+      ]
+    ]
+  },
+  {
+    "uid": "new-28",
+    "arm": "phone-highband",
+    "voice": "Zoe (Premium)",
+    "group": "long",
+    "text": "They can stop near the gate, then turn to see the green coat near the wall.",
+    "transcript": "They can stop near the gate and turn to see the train show near the wall.",
+    "errors": 3,
+    "words": 16,
+    "substitutions": [
+      [
+        12,
+        "coat",
+        "show"
+      ],
+      [
+        11,
+        "green",
+        "train"
+      ],
+      [
+        6,
+        "then",
+        "and"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-28",
+    "arm": "targeted-contexts-fixed-upper",
+    "voice": "Zoe (Premium)",
+    "group": "long",
+    "text": "They can stop near the gate, then turn to see the green coat near the wall.",
+    "transcript": "They can stop near the gate and turn to see the green show near the wall.",
+    "errors": 2,
+    "words": 16,
+    "substitutions": [
+      [
+        12,
+        "coat",
+        "show"
+      ],
+      [
+        6,
+        "then",
+        "and"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-28",
+    "arm": "matched-control-fixed-upper",
+    "voice": "Zoe (Premium)",
+    "group": "long",
+    "text": "They can stop near the gate, then turn to see the green coat near the wall.",
+    "transcript": "They can stop near the gate and turn to see the green show near the wall.",
+    "errors": 2,
+    "words": 16,
+    "substitutions": [
+      [
+        12,
+        "coat",
+        "show"
+      ],
+      [
+        6,
+        "then",
+        "and"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  },
+  {
+    "uid": "new-28",
+    "arm": "single-neighbor-fixed-upper",
+    "voice": "Zoe (Premium)",
+    "group": "long",
+    "text": "They can stop near the gate, then turn to see the green coat near the wall.",
+    "transcript": "They can stop near the gate and turn to see the dream so near the wall.",
+    "errors": 3,
+    "words": 16,
+    "substitutions": [
+      [
+        12,
+        "coat",
+        "so"
+      ],
+      [
+        11,
+        "green",
+        "dream"
+      ],
+      [
+        6,
+        "then",
+        "and"
+      ]
+    ],
+    "deletions": [],
+    "insertions": []
+  }
+]

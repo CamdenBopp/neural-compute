@@ -1,0 +1,15 @@
+{
+  "seed": 39117,
+  "source": "Existing 6,000-sentence teacher archive",
+  "voices": {
+    "1": 5,
+    "2": 38,
+    "3": 12
+  },
+  "fixed_exclusion": "Every labeled word must belong to the original accepted training vocabulary. Exact evaluation sentence texts are excluded.",
+  "small_sentences": 45,
+  "large_sentences": 180,
+  "small_words": 439,
+  "large_words": 1684,
+  "waveforms_distributed": false
+}

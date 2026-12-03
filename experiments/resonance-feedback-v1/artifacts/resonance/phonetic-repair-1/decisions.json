@@ -1,0 +1,1126 @@
+{
+  "new-01": {
+    "whole_sentence": "phone-highband",
+    "patch_file": "artifacts/resonance/phoneme-highband-1/new-01-phone-highband.wav",
+    "patch_score": {
+      "uid": "new-01",
+      "arm": "phone-highband",
+      "voice": "Samantha (English (US))",
+      "group": "medium",
+      "text": "Did she pack the red book near me?",
+      "transcript": "Did she have the red book near me?",
+      "errors": 1,
+      "words": 8,
+      "substitutions": [
+        [
+          2,
+          "pack",
+          "have"
+        ]
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "attempted": [],
+    "trials": []
+  },
+  "new-02": {
+    "whole_sentence": "matched-control-fixed-upper",
+    "patch_file": "artifacts/resonance/phonetic-repair-1/new-02-pass1-matched-control-fixed-upper.wav",
+    "patch_score": {
+      "uid": "new-02",
+      "arm": "matched-control-fixed-upper",
+      "voice": "Daniel (English (UK))",
+      "group": "short",
+      "text": "Pack the red cup.",
+      "transcript": "That's the great song.",
+      "errors": 4,
+      "words": 4,
+      "substitutions": [
+        [
+          3,
+          "cup",
+          "song"
+        ],
+        [
+          2,
+          "red",
+          "great"
+        ],
+        [
+          0,
+          "pack",
+          "s"
+        ]
+      ],
+      "deletions": [],
+      "insertions": [
+        [
+          0,
+          "that"
+        ]
+      ]
+    },
+    "attempted": [
+      1,
+      3
+    ],
+    "trials": [
+      {
+        "pass_number": 1,
+        "index": 1,
+        "selected": "matched-control-fixed-upper",
+        "router_errors": {
+          "phone-highband": 5,
+          "targeted-contexts-fixed-upper": 5,
+          "matched-control-fixed-upper": 4,
+          "single-neighbor-fixed-upper": 5
+        }
+      },
+      {
+        "pass_number": 2,
+        "index": 3,
+        "selected": null,
+        "router_errors": {
+          "phone-highband": 4,
+          "targeted-contexts-fixed-upper": 4,
+          "matched-control-fixed-upper": 4,
+          "single-neighbor-fixed-upper": 4
+        }
+      }
+    ]
+  },
+  "new-03": {
+    "whole_sentence": "matched-control-fixed-upper",
+    "patch_file": "artifacts/resonance/phonetic-repair-1/new-03-pass1-targeted-contexts-fixed-upper.wav",
+    "patch_score": {
+      "uid": "new-03",
+      "arm": "targeted-contexts-fixed-upper",
+      "voice": "Nathan (Enhanced)",
+      "group": "medium",
+      "text": "He will read the name from the book.",
+      "transcript": "He will sleep in me from the book.",
+      "errors": 3,
+      "words": 8,
+      "substitutions": [
+        [
+          4,
+          "name",
+          "me"
+        ],
+        [
+          3,
+          "the",
+          "in"
+        ],
+        [
+          2,
+          "read",
+          "sleep"
+        ]
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "attempted": [
+      1,
+      3
+    ],
+    "trials": [
+      {
+        "pass_number": 1,
+        "index": 1,
+        "selected": "targeted-contexts-fixed-upper",
+        "router_errors": {
+          "phone-highband": 5,
+          "targeted-contexts-fixed-upper": 3,
+          "matched-control-fixed-upper": 4,
+          "single-neighbor-fixed-upper": 4
+        }
+      },
+      {
+        "pass_number": 2,
+        "index": 3,
+        "selected": null,
+        "router_errors": {
+          "phone-highband": 3,
+          "targeted-contexts-fixed-upper": 3,
+          "matched-control-fixed-upper": 3,
+          "single-neighbor-fixed-upper": 5
+        }
+      }
+    ]
+  },
+  "new-04": {
+    "whole_sentence": "phone-highband",
+    "patch_file": "artifacts/resonance/phoneme-highband-1/new-04-phone-highband.wav",
+    "patch_score": {
+      "uid": "new-04",
+      "arm": "phone-highband",
+      "voice": "Zoe (Premium)",
+      "group": "long",
+      "text": "Can we get the red shirt from the chair though he will pack the coat?",
+      "transcript": "and we get the red shirt from the chair who we will have to tell.",
+      "errors": 6,
+      "words": 15,
+      "substitutions": [
+        [
+          14,
+          "coat",
+          "tell"
+        ],
+        [
+          13,
+          "the",
+          "to"
+        ],
+        [
+          12,
+          "pack",
+          "have"
+        ],
+        [
+          10,
+          "he",
+          "we"
+        ],
+        [
+          9,
+          "though",
+          "who"
+        ],
+        [
+          0,
+          "can",
+          "and"
+        ]
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "attempted": [
+      0
+    ],
+    "trials": [
+      {
+        "pass_number": 1,
+        "index": 0,
+        "selected": null,
+        "router_errors": {
+          "phone-highband": 6,
+          "targeted-contexts-fixed-upper": 7,
+          "matched-control-fixed-upper": 7,
+          "single-neighbor-fixed-upper": 8
+        }
+      }
+    ]
+  },
+  "new-06": {
+    "whole_sentence": "single-neighbor-fixed-upper",
+    "patch_file": "artifacts/resonance/phonetic-repair-1/new-06-pass2-targeted-contexts-fixed-upper.wav",
+    "patch_score": {
+      "uid": "new-06",
+      "arm": "targeted-contexts-fixed-upper",
+      "voice": "Ava (Premium)",
+      "group": "long",
+      "text": "You will hear them say the name near the gate though she will walk to the shop.",
+      "transcript": "You will hear them say the name near the gate coach, you will swap to the chump",
+      "errors": 4,
+      "words": 17,
+      "substitutions": [
+        [
+          16,
+          "shop",
+          "chump"
+        ],
+        [
+          13,
+          "walk",
+          "swap"
+        ],
+        [
+          11,
+          "she",
+          "you"
+        ],
+        [
+          10,
+          "though",
+          "coach"
+        ]
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "attempted": [
+      13,
+      6
+    ],
+    "trials": [
+      {
+        "pass_number": 1,
+        "index": 13,
+        "selected": null,
+        "router_errors": {
+          "phone-highband": 5,
+          "targeted-contexts-fixed-upper": 5,
+          "matched-control-fixed-upper": 5,
+          "single-neighbor-fixed-upper": 5
+        }
+      },
+      {
+        "pass_number": 2,
+        "index": 6,
+        "selected": "targeted-contexts-fixed-upper",
+        "router_errors": {
+          "phone-highband": 5,
+          "targeted-contexts-fixed-upper": 4,
+          "matched-control-fixed-upper": 7,
+          "single-neighbor-fixed-upper": 4
+        }
+      }
+    ]
+  },
+  "new-07": {
+    "whole_sentence": "single-neighbor-fixed-upper",
+    "patch_file": "artifacts/resonance/phonetic-repair-1/new-07-pass2-single-neighbor-fixed-upper.wav",
+    "patch_score": {
+      "uid": "new-07",
+      "arm": "single-neighbor-fixed-upper",
+      "voice": "Alex",
+      "group": "long",
+      "text": "Did he see the pink coat with the blue shirt near the road to the farm?",
+      "transcript": "Did he see the game still with the blue shirt near the milky to the far?",
+      "errors": 4,
+      "words": 16,
+      "substitutions": [
+        [
+          15,
+          "farm",
+          "far"
+        ],
+        [
+          12,
+          "road",
+          "milky"
+        ],
+        [
+          5,
+          "coat",
+          "still"
+        ],
+        [
+          4,
+          "pink",
+          "game"
+        ]
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "attempted": [
+      0,
+      13
+    ],
+    "trials": [
+      {
+        "pass_number": 1,
+        "index": 0,
+        "selected": "matched-control-fixed-upper",
+        "router_errors": {
+          "phone-highband": 9,
+          "targeted-contexts-fixed-upper": 6,
+          "matched-control-fixed-upper": 5,
+          "single-neighbor-fixed-upper": 5
+        }
+      },
+      {
+        "pass_number": 2,
+        "index": 13,
+        "selected": "single-neighbor-fixed-upper",
+        "router_errors": {
+          "phone-highband": 5,
+          "targeted-contexts-fixed-upper": 5,
+          "matched-control-fixed-upper": 5,
+          "single-neighbor-fixed-upper": 4
+        }
+      }
+    ]
+  },
+  "new-08": {
+    "whole_sentence": "targeted-contexts-fixed-upper",
+    "patch_file": "artifacts/resonance/phonetic-repair-1/new-08-pass1-matched-control-fixed-upper.wav",
+    "patch_score": {
+      "uid": "new-08",
+      "arm": "matched-control-fixed-upper",
+      "voice": "Tessa",
+      "group": "long",
+      "text": "We can pack the coat from the chair then put the green cup near the book.",
+      "transcript": "He's had the guilt from the chair then put the demean cop near the book",
+      "errors": 6,
+      "words": 16,
+      "substitutions": [
+        [
+          12,
+          "cup",
+          "cop"
+        ],
+        [
+          11,
+          "green",
+          "demean"
+        ],
+        [
+          4,
+          "coat",
+          "guilt"
+        ],
+        [
+          2,
+          "pack",
+          "had"
+        ],
+        [
+          1,
+          "can",
+          "s"
+        ],
+        [
+          0,
+          "we",
+          "he"
+        ]
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "attempted": [
+      15,
+      1
+    ],
+    "trials": [
+      {
+        "pass_number": 1,
+        "index": 15,
+        "selected": "matched-control-fixed-upper",
+        "router_errors": {
+          "phone-highband": 7,
+          "targeted-contexts-fixed-upper": 7,
+          "matched-control-fixed-upper": 6,
+          "single-neighbor-fixed-upper": 6
+        }
+      },
+      {
+        "pass_number": 2,
+        "index": 1,
+        "selected": null,
+        "router_errors": {
+          "phone-highband": 6,
+          "targeted-contexts-fixed-upper": 8,
+          "matched-control-fixed-upper": 7,
+          "single-neighbor-fixed-upper": 7
+        }
+      }
+    ]
+  },
+  "new-10": {
+    "whole_sentence": "targeted-contexts-fixed-upper",
+    "patch_file": "artifacts/resonance/phonetic-repair-1/new-10-pass2-matched-control-fixed-upper.wav",
+    "patch_score": {
+      "uid": "new-10",
+      "arm": "matched-control-fixed-upper",
+      "voice": "Daniel (English (UK))",
+      "group": "long",
+      "text": "Can he read the name near the farm though they walk from the tree?",
+      "transcript": "Can he meet the big near the time the vessel converts me?",
+      "errors": 9,
+      "words": 14,
+      "substitutions": [
+        [
+          13,
+          "tree",
+          "me"
+        ],
+        [
+          12,
+          "the",
+          "converts"
+        ],
+        [
+          11,
+          "from",
+          "vessel"
+        ],
+        [
+          10,
+          "walk",
+          "the"
+        ],
+        [
+          9,
+          "they",
+          "time"
+        ],
+        [
+          4,
+          "name",
+          "big"
+        ],
+        [
+          2,
+          "read",
+          "meet"
+        ]
+      ],
+      "deletions": [
+        [
+          8,
+          "though"
+        ],
+        [
+          7,
+          "farm"
+        ]
+      ],
+      "insertions": []
+    },
+    "attempted": [
+      3,
+      1
+    ],
+    "trials": [
+      {
+        "pass_number": 1,
+        "index": 3,
+        "selected": null,
+        "router_errors": {
+          "phone-highband": 12,
+          "targeted-contexts-fixed-upper": 10,
+          "matched-control-fixed-upper": 8,
+          "single-neighbor-fixed-upper": 11
+        }
+      },
+      {
+        "pass_number": 2,
+        "index": 1,
+        "selected": "matched-control-fixed-upper",
+        "router_errors": {
+          "phone-highband": 12,
+          "targeted-contexts-fixed-upper": 11,
+          "matched-control-fixed-upper": 9,
+          "single-neighbor-fixed-upper": 12
+        }
+      }
+    ]
+  },
+  "new-11": {
+    "whole_sentence": "phone-highband",
+    "patch_file": "artifacts/resonance/phoneme-highband-1/new-11-phone-highband.wav",
+    "patch_score": {
+      "uid": "new-11",
+      "arm": "phone-highband",
+      "voice": "Nathan (Enhanced)",
+      "group": "long",
+      "text": "She will pack the book with the map, then turn near the shop.",
+      "transcript": "She will step the book with a nap and turn near the job.",
+      "errors": 5,
+      "words": 13,
+      "substitutions": [
+        [
+          12,
+          "shop",
+          "job"
+        ],
+        [
+          8,
+          "then",
+          "and"
+        ],
+        [
+          7,
+          "map",
+          "nap"
+        ],
+        [
+          6,
+          "the",
+          "a"
+        ],
+        [
+          2,
+          "pack",
+          "step"
+        ]
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "attempted": [],
+    "trials": []
+  },
+  "new-14": {
+    "whole_sentence": "phone-highband",
+    "patch_file": "artifacts/resonance/phoneme-highband-1/new-14-phone-highband.wav",
+    "patch_score": {
+      "uid": "new-14",
+      "arm": "phone-highband",
+      "voice": "Ava (Premium)",
+      "group": "long",
+      "text": "Put the cup near the blue book then move the map to the chair.",
+      "transcript": "But the cup near the blue jolt can move the map to the chair.",
+      "errors": 3,
+      "words": 14,
+      "substitutions": [
+        [
+          7,
+          "then",
+          "can"
+        ],
+        [
+          6,
+          "book",
+          "jolt"
+        ],
+        [
+          0,
+          "put",
+          "but"
+        ]
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "attempted": [],
+    "trials": []
+  },
+  "new-16": {
+    "whole_sentence": "phone-highband",
+    "patch_file": "artifacts/resonance/phoneme-highband-1/new-16-phone-highband.wav",
+    "patch_score": {
+      "uid": "new-16",
+      "arm": "phone-highband",
+      "voice": "Tessa",
+      "group": "short",
+      "text": "They can read that.",
+      "transcript": "They can read that.",
+      "errors": 0,
+      "words": 4,
+      "substitutions": [],
+      "deletions": [],
+      "insertions": []
+    },
+    "attempted": [],
+    "trials": []
+  },
+  "new-17": {
+    "whole_sentence": "phone-highband",
+    "patch_file": "artifacts/resonance/phoneme-highband-1/new-17-phone-highband.wav",
+    "patch_score": {
+      "uid": "new-17",
+      "arm": "phone-highband",
+      "voice": "Samantha (English (US))",
+      "group": "medium",
+      "text": "We will stop near the map near the gate.",
+      "transcript": "we will stop near the gap near the gate.",
+      "errors": 1,
+      "words": 9,
+      "substitutions": [
+        [
+          5,
+          "map",
+          "gap"
+        ]
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "attempted": [],
+    "trials": []
+  },
+  "new-18": {
+    "whole_sentence": "matched-control-fixed-upper",
+    "patch_file": "artifacts/resonance/phonetic-repair-1/new-18-pass2-matched-control-fixed-upper.wav",
+    "patch_score": {
+      "uid": "new-18",
+      "arm": "matched-control-fixed-upper",
+      "voice": "Daniel (English (UK))",
+      "group": "medium",
+      "text": "Can you keep the coat near the gate?",
+      "transcript": "and you see the dead near the bay.",
+      "errors": 4,
+      "words": 8,
+      "substitutions": [
+        [
+          7,
+          "gate",
+          "bay"
+        ],
+        [
+          4,
+          "coat",
+          "dead"
+        ],
+        [
+          2,
+          "keep",
+          "see"
+        ],
+        [
+          0,
+          "can",
+          "and"
+        ]
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "attempted": [
+      0,
+      1
+    ],
+    "trials": [
+      {
+        "pass_number": 1,
+        "index": 0,
+        "selected": null,
+        "router_errors": {
+          "phone-highband": 7,
+          "targeted-contexts-fixed-upper": 7,
+          "matched-control-fixed-upper": 8,
+          "single-neighbor-fixed-upper": 7
+        }
+      },
+      {
+        "pass_number": 2,
+        "index": 1,
+        "selected": "matched-control-fixed-upper",
+        "router_errors": {
+          "phone-highband": 7,
+          "targeted-contexts-fixed-upper": 7,
+          "matched-control-fixed-upper": 4,
+          "single-neighbor-fixed-upper": 7
+        }
+      }
+    ]
+  },
+  "new-19": {
+    "whole_sentence": "phone-highband",
+    "patch_file": "artifacts/resonance/phonetic-repair-1/new-19-pass2-targeted-contexts-fixed-upper.wav",
+    "patch_score": {
+      "uid": "new-19",
+      "arm": "targeted-contexts-fixed-upper",
+      "voice": "Nathan (Enhanced)",
+      "group": "long",
+      "text": "Can you see the green chair near the tree though they will move the coat?",
+      "transcript": "Can you see the green chair near the table? Let's move it to...",
+      "errors": 6,
+      "words": 15,
+      "substitutions": [
+        [
+          14,
+          "coat",
+          "to"
+        ],
+        [
+          13,
+          "the",
+          "it"
+        ],
+        [
+          11,
+          "will",
+          "s"
+        ],
+        [
+          10,
+          "they",
+          "let"
+        ],
+        [
+          9,
+          "though",
+          "table"
+        ]
+      ],
+      "deletions": [
+        [
+          8,
+          "tree"
+        ]
+      ],
+      "insertions": []
+    },
+    "attempted": [
+      4,
+      5
+    ],
+    "trials": [
+      {
+        "pass_number": 1,
+        "index": 4,
+        "selected": null,
+        "router_errors": {
+          "phone-highband": 8,
+          "targeted-contexts-fixed-upper": 8,
+          "matched-control-fixed-upper": 9,
+          "single-neighbor-fixed-upper": 8
+        }
+      },
+      {
+        "pass_number": 2,
+        "index": 5,
+        "selected": "targeted-contexts-fixed-upper",
+        "router_errors": {
+          "phone-highband": 8,
+          "targeted-contexts-fixed-upper": 6,
+          "matched-control-fixed-upper": 10,
+          "single-neighbor-fixed-upper": 8
+        }
+      }
+    ]
+  },
+  "new-21": {
+    "whole_sentence": "matched-control-fixed-upper",
+    "patch_file": "artifacts/resonance/phonetic-repair-1/new-21-pass2-targeted-contexts-fixed-upper.wav",
+    "patch_score": {
+      "uid": "new-21",
+      "arm": "targeted-contexts-fixed-upper",
+      "voice": "Rachel",
+      "group": "medium",
+      "text": "They will read the map near the road.",
+      "transcript": "This will be the walk near the road.",
+      "errors": 3,
+      "words": 8,
+      "substitutions": [
+        [
+          4,
+          "map",
+          "walk"
+        ],
+        [
+          2,
+          "read",
+          "be"
+        ],
+        [
+          0,
+          "they",
+          "this"
+        ]
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "attempted": [
+      2,
+      5
+    ],
+    "trials": [
+      {
+        "pass_number": 1,
+        "index": 2,
+        "selected": null,
+        "router_errors": {
+          "phone-highband": 6,
+          "targeted-contexts-fixed-upper": 8,
+          "matched-control-fixed-upper": 8,
+          "single-neighbor-fixed-upper": 7
+        }
+      },
+      {
+        "pass_number": 2,
+        "index": 5,
+        "selected": "targeted-contexts-fixed-upper",
+        "router_errors": {
+          "phone-highband": 6,
+          "targeted-contexts-fixed-upper": 3,
+          "matched-control-fixed-upper": 7,
+          "single-neighbor-fixed-upper": 6
+        }
+      }
+    ]
+  },
+  "new-22": {
+    "whole_sentence": "phone-highband",
+    "patch_file": "artifacts/resonance/phonetic-repair-1/new-22-pass2-single-neighbor-fixed-upper.wav",
+    "patch_score": {
+      "uid": "new-22",
+      "arm": "single-neighbor-fixed-upper",
+      "voice": "Ava (Premium)",
+      "group": "long",
+      "text": "Can he get the map from the shop then put the book near the gate?",
+      "transcript": "Can he get the map from the top then put the book near the gate?",
+      "errors": 1,
+      "words": 15,
+      "substitutions": [
+        [
+          7,
+          "shop",
+          "top"
+        ]
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "attempted": [
+      11,
+      1
+    ],
+    "trials": [
+      {
+        "pass_number": 1,
+        "index": 11,
+        "selected": "targeted-contexts-fixed-upper",
+        "router_errors": {
+          "phone-highband": 4,
+          "targeted-contexts-fixed-upper": 3,
+          "matched-control-fixed-upper": 3,
+          "single-neighbor-fixed-upper": 3
+        }
+      },
+      {
+        "pass_number": 2,
+        "index": 1,
+        "selected": "single-neighbor-fixed-upper",
+        "router_errors": {
+          "phone-highband": 3,
+          "targeted-contexts-fixed-upper": 3,
+          "matched-control-fixed-upper": 3,
+          "single-neighbor-fixed-upper": 1
+        }
+      }
+    ]
+  },
+  "new-23": {
+    "whole_sentence": "targeted-contexts-fixed-upper",
+    "patch_file": "artifacts/resonance/phonetic-repair-1/new-23-pass2-targeted-contexts-fixed-upper.wav",
+    "patch_score": {
+      "uid": "new-23",
+      "arm": "targeted-contexts-fixed-upper",
+      "voice": "Alex",
+      "group": "medium",
+      "text": "Put the green cup with the blue coat.",
+      "transcript": "Put the green cup with the blue shield",
+      "errors": 1,
+      "words": 8,
+      "substitutions": [
+        [
+          7,
+          "coat",
+          "shield"
+        ]
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "attempted": [
+      4,
+      3
+    ],
+    "trials": [
+      {
+        "pass_number": 1,
+        "index": 4,
+        "selected": "single-neighbor-fixed-upper",
+        "router_errors": {
+          "phone-highband": 6,
+          "targeted-contexts-fixed-upper": 3,
+          "matched-control-fixed-upper": 4,
+          "single-neighbor-fixed-upper": 2
+        }
+      },
+      {
+        "pass_number": 2,
+        "index": 3,
+        "selected": "targeted-contexts-fixed-upper",
+        "router_errors": {
+          "phone-highband": 2,
+          "targeted-contexts-fixed-upper": 1,
+          "matched-control-fixed-upper": 2,
+          "single-neighbor-fixed-upper": 2
+        }
+      }
+    ]
+  },
+  "new-24": {
+    "whole_sentence": "targeted-contexts-fixed-upper",
+    "patch_file": "artifacts/resonance/phonetic-repair-1/new-24-pass1-matched-control-fixed-upper.wav",
+    "patch_score": {
+      "uid": "new-24",
+      "arm": "matched-control-fixed-upper",
+      "voice": "Tessa",
+      "group": "long",
+      "text": "They can read the map near the wall though he will move the book.",
+      "transcript": "They can't read the map near the border, these will smooth the book.",
+      "errors": 5,
+      "words": 14,
+      "substitutions": [
+        [
+          11,
+          "move",
+          "smooth"
+        ],
+        [
+          9,
+          "he",
+          "these"
+        ],
+        [
+          8,
+          "though",
+          "border"
+        ]
+      ],
+      "deletions": [
+        [
+          7,
+          "wall"
+        ]
+      ],
+      "insertions": [
+        [
+          2,
+          "t"
+        ]
+      ]
+    },
+    "attempted": [
+      4,
+      7
+    ],
+    "trials": [
+      {
+        "pass_number": 1,
+        "index": 4,
+        "selected": "matched-control-fixed-upper",
+        "router_errors": {
+          "phone-highband": 6,
+          "targeted-contexts-fixed-upper": 7,
+          "matched-control-fixed-upper": 5,
+          "single-neighbor-fixed-upper": 5
+        }
+      },
+      {
+        "pass_number": 2,
+        "index": 7,
+        "selected": null,
+        "router_errors": {
+          "phone-highband": 5,
+          "targeted-contexts-fixed-upper": 5,
+          "matched-control-fixed-upper": 8,
+          "single-neighbor-fixed-upper": 9
+        }
+      }
+    ]
+  },
+  "new-27": {
+    "whole_sentence": "matched-control-fixed-upper",
+    "patch_file": "artifacts/resonance/phonetic-repair-1/new-27-pass1-targeted-contexts-fixed-upper.wav",
+    "patch_score": {
+      "uid": "new-27",
+      "arm": "targeted-contexts-fixed-upper",
+      "voice": "Nathan (Enhanced)",
+      "group": "medium",
+      "text": "Did they choose the blue coat near me?",
+      "transcript": "The snake shoots the blue smoke near me.",
+      "errors": 4,
+      "words": 8,
+      "substitutions": [
+        [
+          5,
+          "coat",
+          "smoke"
+        ],
+        [
+          2,
+          "choose",
+          "shoots"
+        ],
+        [
+          1,
+          "they",
+          "snake"
+        ],
+        [
+          0,
+          "did",
+          "the"
+        ]
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "attempted": [
+      6
+    ],
+    "trials": [
+      {
+        "pass_number": 1,
+        "index": 6,
+        "selected": "targeted-contexts-fixed-upper",
+        "router_errors": {
+          "phone-highband": 7,
+          "targeted-contexts-fixed-upper": 4,
+          "matched-control-fixed-upper": 4,
+          "single-neighbor-fixed-upper": 6
+        }
+      }
+    ]
+  },
+  "new-28": {
+    "whole_sentence": "targeted-contexts-fixed-upper",
+    "patch_file": "artifacts/resonance/phonetic-repair-1/new-28-pass2-targeted-contexts-fixed-upper.wav",
+    "patch_score": {
+      "uid": "new-28",
+      "arm": "targeted-contexts-fixed-upper",
+      "voice": "Zoe (Premium)",
+      "group": "long",
+      "text": "They can stop near the gate, then turn to see the green coat near the wall.",
+      "transcript": "They can stop near the gate and turn to see the green show near the wall.",
+      "errors": 2,
+      "words": 16,
+      "substitutions": [
+        [
+          12,
+          "coat",
+          "show"
+        ],
+        [
+          6,
+          "then",
+          "and"
+        ]
+      ],
+      "deletions": [],
+      "insertions": []
+    },
+    "attempted": [
+      6,
+      11
+    ],
+    "trials": [
+      {
+        "pass_number": 1,
+        "index": 6,
+        "selected": null,
+        "router_errors": {
+          "phone-highband": 3,
+          "targeted-contexts-fixed-upper": 3,
+          "matched-control-fixed-upper": 3,
+          "single-neighbor-fixed-upper": 3
+        }
+      },
+      {
+        "pass_number": 2,
+        "index": 11,
+        "selected": "targeted-contexts-fixed-upper",
+        "router_errors": {
+          "phone-highband": 3,
+          "targeted-contexts-fixed-upper": 2,
+          "matched-control-fixed-upper": 2,
+          "single-neighbor-fixed-upper": 3
+        }
+      }
+    ]
+  }
+}

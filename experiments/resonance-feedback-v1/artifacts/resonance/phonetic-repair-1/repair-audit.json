@@ -1,0 +1,43 @@
+{
+  "router": {
+    "fixed_edits": 106,
+    "whole_route_edits": 71,
+    "local_repair_edits": 72,
+    "whole_candidates": 80,
+    "additional_patch_candidates": 112,
+    "attempted_patches": 28,
+    "accepted_patches": 17
+  },
+  "whisper": {
+    "paired_against_fixed": {
+      "whole-sentence-route": {
+        "better": 4,
+        "same": 11,
+        "worse": 5
+      },
+      "local-listening-repair": {
+        "better": 6,
+        "same": 13,
+        "worse": 1
+      }
+    },
+    "hindsight_best_sentence_candidate_edits": 63,
+    "same_hindsight_candidates_held_substitutions_and_deletions": 24
+  },
+  "ctc": {
+    "paired_against_fixed": {
+      "whole-sentence-route": {
+        "better": 3,
+        "same": 10,
+        "worse": 7
+      },
+      "local-listening-repair": {
+        "better": 2,
+        "same": 17,
+        "worse": 1
+      }
+    },
+    "hindsight_best_sentence_candidate_edits": 131,
+    "same_hindsight_candidates_held_substitutions_and_deletions": 34
+  }
+}

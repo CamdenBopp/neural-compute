@@ -1,0 +1,186 @@
+{
+  "word_groups": {
+    "withheld_original": [
+      "coat",
+      "green",
+      "map",
+      "name",
+      "pack",
+      "read",
+      "road",
+      "tree"
+    ],
+    "registered_new": [
+      "and",
+      "dog",
+      "fish",
+      "flag",
+      "rose",
+      "smoke",
+      "stone",
+      "tape",
+      "train"
+    ]
+  },
+  "duration_ratio": {
+    "median": 0.8669721833103403,
+    "ratios": [
+      0.8502691790040376,
+      0.9257222784932234,
+      0.9366496040600254,
+      0.8191994732138658,
+      0.8709426627793975,
+      0.8891066761701116,
+      0.8592155470760493,
+      0.8903611032129656,
+      0.8659661996886814,
+      0.8134328358208955,
+      0.898194870727774,
+      0.8519954062589722,
+      0.772625058339344,
+      0.8953945214449416,
+      0.8679781669319991,
+      0.6853862973760932
+    ]
+  },
+  "whisper": {
+    "phone-base-text": {
+      "known": {
+        "occurrences": 107,
+        "substitutions": 37,
+        "deletions": 9
+      },
+      "withheld_original": {
+        "occurrences": 16,
+        "substitutions": 14,
+        "deletions": 1
+      },
+      "registered_new": {
+        "occurrences": 16,
+        "substitutions": 13,
+        "deletions": 0
+      }
+    },
+    "phone-targeted-text": {
+      "known": {
+        "occurrences": 107,
+        "substitutions": 25,
+        "deletions": 22
+      },
+      "withheld_original": {
+        "occurrences": 16,
+        "substitutions": 5,
+        "deletions": 2
+      },
+      "registered_new": {
+        "occurrences": 16,
+        "substitutions": 9,
+        "deletions": 4
+      }
+    },
+    "phone-base-timed": {
+      "known": {
+        "occurrences": 107,
+        "substitutions": 32,
+        "deletions": 2
+      },
+      "withheld_original": {
+        "occurrences": 16,
+        "substitutions": 12,
+        "deletions": 1
+      },
+      "registered_new": {
+        "occurrences": 16,
+        "substitutions": 13,
+        "deletions": 0
+      }
+    },
+    "reference": {
+      "known": {
+        "occurrences": 107,
+        "substitutions": 1,
+        "deletions": 0
+      },
+      "withheld_original": {
+        "occurrences": 16,
+        "substitutions": 1,
+        "deletions": 0
+      },
+      "registered_new": {
+        "occurrences": 16,
+        "substitutions": 0,
+        "deletions": 0
+      }
+    }
+  },
+  "ctc": {
+    "phone-base-text": {
+      "known": {
+        "occurrences": 107,
+        "substitutions": 60,
+        "deletions": 20
+      },
+      "withheld_original": {
+        "occurrences": 16,
+        "substitutions": 13,
+        "deletions": 3
+      },
+      "registered_new": {
+        "occurrences": 16,
+        "substitutions": 14,
+        "deletions": 1
+      }
+    },
+    "phone-targeted-text": {
+      "known": {
+        "occurrences": 107,
+        "substitutions": 61,
+        "deletions": 16
+      },
+      "withheld_original": {
+        "occurrences": 16,
+        "substitutions": 11,
+        "deletions": 3
+      },
+      "registered_new": {
+        "occurrences": 16,
+        "substitutions": 14,
+        "deletions": 2
+      }
+    },
+    "phone-base-timed": {
+      "known": {
+        "occurrences": 107,
+        "substitutions": 64,
+        "deletions": 13
+      },
+      "withheld_original": {
+        "occurrences": 16,
+        "substitutions": 12,
+        "deletions": 2
+      },
+      "registered_new": {
+        "occurrences": 16,
+        "substitutions": 16,
+        "deletions": 0
+      }
+    },
+    "reference": {
+      "known": {
+        "occurrences": 107,
+        "substitutions": 8,
+        "deletions": 0
+      },
+      "withheld_original": {
+        "occurrences": 16,
+        "substitutions": 0,
+        "deletions": 0
+      },
+      "registered_new": {
+        "occurrences": 16,
+        "substitutions": 2,
+        "deletions": 0
+      }
+    }
+  }
+}

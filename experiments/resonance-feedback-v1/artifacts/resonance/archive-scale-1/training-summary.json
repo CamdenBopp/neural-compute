@@ -1,0 +1,33 @@
+{
+  "base_words": 392,
+  "held_word_types": [
+    "coat",
+    "green",
+    "map",
+    "name",
+    "pack",
+    "read",
+    "road",
+    "tree"
+  ],
+  "training": {
+    "archive-small": {
+      "added_words": 439,
+      "per_voice": {
+        "5": 155,
+        "38": 141,
+        "12": 143
+      },
+      "normalized_loss": 0.28480982780456543
+    },
+    "archive-large": {
+      "added_words": 1684,
+      "per_voice": {
+        "5": 570,
+        "38": 553,
+        "12": 561
+      },
+      "normalized_loss": 0.31964942812919617
+    }
+  }
+}

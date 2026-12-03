@@ -253,3 +253,54 @@ The targeted narrowband arm did better than the matched data control on both mea
 From the study root, use `python3.11 -m resonance_lab.context_recordings PLAN RECORDINGS`, `python -m resonance_lab.context_recording_audit PLAN RECORDINGS --library /path/to/libespeak-ng.dylib`, `python -m resonance_lab.context_training OUT --plan PLAN --recordings RECORDINGS --library /path/to/libespeak-ng.dylib` and `python3.11 -m resonance_lab.word_scores OUT`. The existing independent-alignment and generated high-band archives supply the frozen baselines.
 
 [Capture audit](context-recordings-1/capture-summary.json) · [Relative pronunciation evidence](context-recordings-1/relative-pronunciation-audit.json) · [Scores](context-training-1/scores.json) · [Per-word counts](context-training-1/held-word-audit.json)
+
+## Can a separate listener repair generated words?
+
+Whisper base.en listened to four frozen generated versions of each of the 20 sentences. Whole-sentence routing picked its lowest-error candidate. The local loop starts from the fixed phone-conditioned wideband model. It selects a word the router missed and at least one candidate got right, swaps a generated span into the same time slot with 6 ms internal fades, and listens again. It accepts a patch only when the router hears the intended word, has fewer total edits and flags no newly wrong reference position. It tries at most two positions per sentence. Target text and previously frozen timing are available. Recordings and the held-back recognizers are not used for decisions. Whisper small shares a model family with the router, while wav2vec2 provides a separate recognizer family.
+
+| Method | Router edits / 230 | Held-back Whisper edits / 230 | Wav2vec2 edits / 230 | Held word substitutions/deletions out of 35, Whisper / wav2vec2 |
+|---|---:|---:|---:|---:|
+| Fixed phone-conditioned wideband | 106 | 82 | 154 | 30 / 35 |
+| Route whole sentences | 71 | 84 | 160 | 26 / 33 |
+| Repair individual words | 72 | 77 | 153 | 27 / 34 |
+
+The router accepted 17 of 28 attempted splices. A PCM audit confirmed that no accepted splice changed samples outside its chosen word interval. Local repair still passed the join check on only three of 20 clips, equal to the fixed baseline. On aggregate, routing whole sentences selected outputs that the held-back recognizers scored worse even though its own score improved. Local repair yielded a modest improvement with the same baseline. The large router gain did not transfer. Across the four full-sentence candidates, the best per-case choice in hindsight would have made 63 Whisper small edits or 131 wav2vec2 edits. Each hindsight figure uses its own recognizer's labels and is a diagnostic of the candidate set. It does not represent operational accuracy.
+
+Whole-sentence routing used 80 candidate judgments. Local repair reused those judgments and added 112 patch judgments. This comparison does not match the two inference budgets. It tests a fixed feedback rule on the current frozen renderers. It does not train a correction policy. The “map near the gate” example remained unchanged by local repair.
+
+Run `python3.11 -m resonance_lab.phonetic_repair OUT`, followed by `python3.11 -m resonance_lab.word_scores OUT` and `python3.11 -m resonance_lab.repair_audit OUT`.
+
+[Held-back results](phonetic-repair-1/scores.json) · [Patch choices](phonetic-repair-1/decisions.json) · [Independent repair audit](phonetic-repair-1/repair-audit.json)
+
+## Prospective sentences from text and a learned clock
+
+Sixteen new sentence texts were fixed before rendering and checked for exact overlap with the preceding 50-sentence evaluation. The set has 139 reference words, including 16 occurrences of the original withheld types and 16 occurrences from nine newly registered spellings excluded from both acoustic fits. The supplied pronunciations of the new spellings use the existing phone inventory. Native stock speech was generated in a separate reference stage. In the full-context speaker-conditioned renderer, the timed comparison receives only the reference word intervals and total length. The two text-driven arms instead learn those lengths from phone counts and speaker weights, with the duration model trained on the original 392 aligned clips and excluding the original withheld words. The phone-duration prior inside each predicted word span and the learned upper band are held fixed.
+
+| Method | Whisper edits / 139 | Wav2vec2 edits / 139 | Original withheld errors / 16, Whisper / wav2vec2 | Newly registered errors / 16, Whisper / wav2vec2 |
+|---|---:|---:|---:|---:|
+| Reference-timed original phone model | 67 | 109 | 13 / 14 | 13 / 16 |
+| Text-driven original phone model | 79 | 111 | 15 / 16 | 13 / 15 |
+| Text-driven model trained on targeted contexts | 70 | 107 | 7 / 14 | 13 / 16 |
+| Native reference | 2 | 10 | 1 / 0 | 0 / 2 |
+
+Substitutions and deletions determine the two word-group columns. Median text-driven duration was 86.7% of the native reference. Supplying reference timing improves the original phone model modestly. The large errors even with those timings point to a broader production problem. The targeted training arm still helps with the original withheld words when the system supplies its own timings. There is no corresponding gain on the newly registered spellings. One text-driven WAV was replayed byte for byte from a directory containing only code inputs and numerical checkpoints. Reading reference audio and starting subprocesses were explicitly disabled during the replay.
+
+To reproduce, freeze prompts with `python3.11 -m resonance_lab.prospective_plan PLAN freeze`, capture separate references with `python3.11 -m resonance_lab.prospective_plan PLAN references`, and fit the duration checkpoint with `python -m resonance_lab.phone_text CLOCK`. Render with `python -m resonance_lab.phone_text OUT --plan PLAN --clock CLOCK`; add `--timed` and a different output directory for the timed control. Run `python3.11 -m resonance_lab.prospective_scores SCORES --plan PLAN --clock CLOCK --free FREE --timed TIMED` for grading. Direct local synthesis accepts `--text`, a registered `--voice-id`, and `--clock`; use `--pronunciations` to supply new spellings in JSON.
+
+[Prospective word scores](prospective-scores-1/scores.json) · [Word groups and timing](prospective-scores-1/word-groups.json)
+
+## Scaling connected-word examples without changing the renderer
+
+The existing 6,000-sentence speech archive provided two nested additions to the original 392 clips. The small arm adds 439 segments from 45 sentences. The large arm adds 1,684 segments from 180 sentences. Both sample the same three stock voices. The larger arm contains the exact smaller sample. Source texts were restricted to the original accepted training vocabulary, and all exact evaluation prompts were excluded. No extra recording contains either an original withheld word or a newly registered spelling. The comparison uses the same training update budget, phone-duration prior, text clock, upper-band generator, initial seed and frozen normalization. The only retrained component is the low-band phone controller.
+
+| Extra connected clips | Whisper edits / 139 | Wav2vec2 edits / 139 | Original withheld errors / 16, Whisper / wav2vec2 | Newly registered errors / 16, Whisper / wav2vec2 |
+|---|---:|---:|---:|---:|
+| None | 79 | 111 | 15 / 16 | 13 / 15 |
+| 439 | 177 | 110 | 11 / 14 | 14 / 14 |
+| 1,684 | 71 | 109 | 13 / 14 | 13 / 16 |
+
+In the small arm Whisper inserted 102 words on a single sentence, which remains in the reported total. The larger arm reduced total edits in both recognizers compared with the original training set. In Whisper it improved from 28 to 19 edits on 52 words spoken by the three archive voices and moved from 51 to 52 on the other voices. Wav2vec2 also improved on the three archive voices while slightly regressing on the others. The effect on newly registered words was mixed. These results track more observations of already supported voices and words. The larger pool did not establish more portable phonetic composition. Training is single-seed and the two sample sizes share one nested draw.
+
+Extract the nested corpus with `python3.11 -m resonance_lab.archive_word_segments ARCHIVE`. Run `python -m resonance_lab.archive_scale OUT --archive ARCHIVE --library /path/to/libespeak-ng.dylib`, `python3.11 -m resonance_lab.speech_feedback_scores OUT`, then `python3.11 -m resonance_lab.archive_scale_audit OUT --archive ARCHIVE`. The archived 6,000 teacher recordings remain local. The extraction uses the saved manifest and matches the eight-voice inventory's Ava, Nathan and Daniel IDs to their archive voice IDs.
+
+[Scores](archive-scale-1/scores.json) · [Per-voice and vocabulary breakdown](archive-scale-1/scale-audit.json) · [Selection protocol](archive-word-segments-1/protocol.json)

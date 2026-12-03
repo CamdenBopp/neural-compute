@@ -1,0 +1,49 @@
+{
+  "base_words": 392,
+  "held_word_types": [
+    "coat",
+    "green",
+    "map",
+    "name",
+    "pack",
+    "read",
+    "road",
+    "tree"
+  ],
+  "training": {
+    "archive-small": {
+      "added_words": 439,
+      "per_voice": {
+        "5": 155,
+        "38": 141,
+        "12": 143
+      },
+      "normalized_loss": 0.28480982780456543
+    },
+    "archive-large": {
+      "added_words": 1684,
+      "per_voice": {
+        "5": 570,
+        "38": 553,
+        "12": 561
+      },
+      "normalized_loss": 0.31964942812919617
+    }
+  },
+  "new_spellings": [
+    "and",
+    "dog",
+    "fish",
+    "flag",
+    "rose",
+    "smoke",
+    "stone",
+    "tape",
+    "train"
+  ],
+  "seed": 84529,
+  "updates": 1600,
+  "sample_design": "Nested 45 and 180 source sentences, balanced across the same three voices. Both add to the same 392 base segments. Every extra utterance uses only accepted training words. Two models start from the same seed with the same update count and base normalization.",
+  "frozen": "Text-only clock, within-word phone priors, upper-band model and numerical waveform generator. Only the low-band phone-to-controls planner is retrained.",
+  "reference_audio_used_in_generation": false
+}

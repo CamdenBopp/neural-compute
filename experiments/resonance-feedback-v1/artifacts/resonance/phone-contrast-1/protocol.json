@@ -1,0 +1,9 @@
+{
+  "cases": 112,
+  "repair_cases": 48,
+  "target": "Minimal-pair phone ID. Timing is predicted from the intended text and frozen across the alternatives.",
+  "patch": "A correction changes the low-band control trajectory over one estimated phone span. The rest of the control trajectory and the planted upper-band controls stay fixed.",
+  "inference_tts_calls": 0,
+  "reference_waveform_access": false,
+  "limitation": "Planted contrasts in short generated phrases with a fixed prefix. The controller was trained on isolated phoneme segments and is applied to the changed section of a whole-word control trajectory."
+}

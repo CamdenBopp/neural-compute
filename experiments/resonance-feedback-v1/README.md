@@ -38,6 +38,12 @@ A new nested sample of connected speech tests training scale. Adding 1,684 word 
 
 [Listening repair](artifacts/resonance/phonetic-repair-1/repair-audit.json) · [Prospective scores](artifacts/resonance/prospective-scores-1/scores.json) · [Training scale audit](artifacts/resonance/archive-scale-1/scale-audit.json)
 
+## Phoneme verification and correction
+
+An isolated consonant feedback loop did not reliably outperform a controller with waveform feedback masked. An independent whole-phrase forced-choice judge identified 109 of 112 native pronunciations. In generated phrases, the controller trained on isolated sounds failed to restore any of the 13 independently detectable planted substitutions and made four previously correct choices worse.
+
+[Consonant correction experiment](artifacts/resonance/phone-feedback-2/independent-phoneme-scores.json) · [Whole-word contrast scores](artifacts/resonance/phone-contrast-scores-1/scores.json) · [Paired repair audit](artifacts/resonance/phone-contrast-scores-1/audit.json)
+
 ## Replay and rerun
 
 Run from this package directory on Apple Silicon. The verified environment used Python 3.15.2 with MLX 0.32.4. The synthetic replay uses the included learned oscillator, resonance weights and sparse observer. No speech recordings or TTS service are needed.

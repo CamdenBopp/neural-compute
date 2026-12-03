@@ -1,0 +1,37 @@
+{
+  "model": "facebook/wav2vec2-lv-60-espeak-cv-ft",
+  "revision": "ae45363bf3413b374fecd9dc8bc1df0e24c3b7f4",
+  "results": {
+    "closed-loop": {
+      "cases": 15,
+      "correct": 3,
+      "full_vocabulary_correct": 2,
+      "intended_beats_planted": 6
+    },
+    "native-calibration": {
+      "cases": 15,
+      "correct": 7,
+      "full_vocabulary_correct": 5,
+      "intended_beats_planted": 8
+    },
+    "prototype": {
+      "cases": 15,
+      "correct": 1,
+      "full_vocabulary_correct": 0,
+      "intended_beats_planted": 5
+    },
+    "state-only": {
+      "cases": 15,
+      "correct": 4,
+      "full_vocabulary_correct": 1,
+      "intended_beats_planted": 6
+    },
+    "wrong": {
+      "cases": 15,
+      "correct": 2,
+      "full_vocabulary_correct": 1,
+      "intended_beats_planted": 5
+    }
+  },
+  "scope": "Fixed-duration consonant slices. Scores are acoustic CTC mass rankings, not sentence phone error. No intended transcript or route decisions enter the external network."
+}

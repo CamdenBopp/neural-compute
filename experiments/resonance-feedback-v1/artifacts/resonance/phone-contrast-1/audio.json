@@ -1,0 +1,7682 @@
+[
+  {
+    "uid": "00-002-0",
+    "pair_id": 0,
+    "voice_index": 2,
+    "voice": "Alex",
+    "text": "We can say map.",
+    "alternate_text": "We can say mat.",
+    "word": "map",
+    "alternate": "mat",
+    "expected": [
+      "m",
+      "\u00e6",
+      "p"
+    ],
+    "competitor": [
+      "m",
+      "\u00e6",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 2,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/00-002-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/00-002-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/00-002-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/00-002-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1763
+      ],
+      [
+        1763,
+        3975
+      ],
+      [
+        3975,
+        6561
+      ],
+      [
+        6561,
+        8805
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        0.9806082248687744,
+        0.9806082248687744,
+        0.9806082248687744,
+        0.9806082248687744
+      ]
+    }
+  },
+  {
+    "uid": "00-002-1",
+    "pair_id": 0,
+    "voice_index": 2,
+    "voice": "Alex",
+    "text": "We can say mat.",
+    "alternate_text": "We can say map.",
+    "word": "mat",
+    "alternate": "map",
+    "expected": [
+      "m",
+      "\u00e6",
+      "t"
+    ],
+    "competitor": [
+      "m",
+      "\u00e6",
+      "p"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 2,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/00-002-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/00-002-1-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/00-002-1-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/00-002-1-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1763
+      ],
+      [
+        1763,
+        3975
+      ],
+      [
+        3975,
+        6561
+      ],
+      [
+        6561,
+        8264
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        2.9410430215648375e-05,
+        2.9410430215648375e-05,
+        2.9410430215648375e-05,
+        2.9410430215648375e-05
+      ]
+    }
+  },
+  {
+    "uid": "00-005-0",
+    "pair_id": 0,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "text": "We can say map.",
+    "alternate_text": "We can say mat.",
+    "word": "map",
+    "alternate": "mat",
+    "expected": [
+      "m",
+      "\u00e6",
+      "p"
+    ],
+    "competitor": [
+      "m",
+      "\u00e6",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 2,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/00-005-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/00-005-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/00-005-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/00-005-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1980
+      ],
+      [
+        1980,
+        4463
+      ],
+      [
+        4463,
+        7366
+      ],
+      [
+        7366,
+        9885
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        1.0580043863228639e-06,
+        0.03174827620387077,
+        0.03174827620387077,
+        0.03174827620387077
+      ]
+    }
+  },
+  {
+    "uid": "00-005-1",
+    "pair_id": 0,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "text": "We can say mat.",
+    "alternate_text": "We can say map.",
+    "word": "mat",
+    "alternate": "map",
+    "expected": [
+      "m",
+      "\u00e6",
+      "t"
+    ],
+    "competitor": [
+      "m",
+      "\u00e6",
+      "p"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 2,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/00-005-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/00-005-1-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/00-005-1-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/00-005-1-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1980
+      ],
+      [
+        1980,
+        4463
+      ],
+      [
+        4463,
+        7366
+      ],
+      [
+        7366,
+        9278
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        0.00018217728938907385,
+        0.9328022003173828,
+        0.9328022003173828,
+        0.9328022003173828
+      ]
+    }
+  },
+  {
+    "uid": "00-012-0",
+    "pair_id": 0,
+    "voice_index": 12,
+    "voice": "Daniel (English (UK))",
+    "text": "We can say map.",
+    "alternate_text": "We can say mat.",
+    "word": "map",
+    "alternate": "mat",
+    "expected": [
+      "m",
+      "\u00e6",
+      "p"
+    ],
+    "competitor": [
+      "m",
+      "\u00e6",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 2,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/00-012-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/00-012-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/00-012-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/00-012-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1921
+      ],
+      [
+        1921,
+        4331
+      ],
+      [
+        4331,
+        7148
+      ],
+      [
+        7148,
+        9593
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        0.00312773697078228,
+        0.751805305480957,
+        0.9457750916481018,
+        0.9457750916481018
+      ]
+    }
+  },
+  {
+    "uid": "00-012-1",
+    "pair_id": 0,
+    "voice_index": 12,
+    "voice": "Daniel (English (UK))",
+    "text": "We can say mat.",
+    "alternate_text": "We can say map.",
+    "word": "mat",
+    "alternate": "map",
+    "expected": [
+      "m",
+      "\u00e6",
+      "t"
+    ],
+    "competitor": [
+      "m",
+      "\u00e6",
+      "p"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 2,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/00-012-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/00-012-1-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/00-012-1-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/00-012-1-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1921
+      ],
+      [
+        1921,
+        4331
+      ],
+      [
+        4331,
+        7148
+      ],
+      [
+        7148,
+        9004
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        0.0012022260343655944,
+        0.9709012508392334,
+        0.9709012508392334,
+        0.9709012508392334
+      ]
+    }
+  },
+  {
+    "uid": "00-038-0",
+    "pair_id": 0,
+    "voice_index": 38,
+    "voice": "Nathan (Enhanced)",
+    "text": "We can say map.",
+    "alternate_text": "We can say mat.",
+    "word": "map",
+    "alternate": "mat",
+    "expected": [
+      "m",
+      "\u00e6",
+      "p"
+    ],
+    "competitor": [
+      "m",
+      "\u00e6",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 2,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/00-038-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/00-038-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/00-038-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/00-038-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1761
+      ],
+      [
+        1761,
+        3971
+      ],
+      [
+        3971,
+        6554
+      ],
+      [
+        6554,
+        8795
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        0.11146267503499985,
+        0.11146267503499985,
+        0.11146267503499985,
+        0.11146267503499985
+      ]
+    }
+  },
+  {
+    "uid": "00-038-1",
+    "pair_id": 0,
+    "voice_index": 38,
+    "voice": "Nathan (Enhanced)",
+    "text": "We can say mat.",
+    "alternate_text": "We can say map.",
+    "word": "mat",
+    "alternate": "map",
+    "expected": [
+      "m",
+      "\u00e6",
+      "t"
+    ],
+    "competitor": [
+      "m",
+      "\u00e6",
+      "p"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 2,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/00-038-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/00-038-1-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/00-038-1-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/00-038-1-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1761
+      ],
+      [
+        1761,
+        3971
+      ],
+      [
+        3971,
+        6554
+      ],
+      [
+        6554,
+        8255
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        2.544497328926809e-05,
+        0.00047680429997853935,
+        0.00047680429997853935,
+        0.00047680429997853935
+      ]
+    }
+  },
+  {
+    "uid": "00-041-0",
+    "pair_id": 0,
+    "voice_index": 41,
+    "voice": "Rachel",
+    "text": "We can say map.",
+    "alternate_text": "We can say mat.",
+    "word": "map",
+    "alternate": "mat",
+    "expected": [
+      "m",
+      "\u00e6",
+      "p"
+    ],
+    "competitor": [
+      "m",
+      "\u00e6",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 2,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/00-041-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/00-041-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/00-041-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/00-041-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1445
+      ],
+      [
+        1445,
+        3257
+      ],
+      [
+        3257,
+        5376
+      ],
+      [
+        5376,
+        7214
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        0.17935258150100708,
+        0.17935258150100708,
+        0.17935258150100708,
+        0.17935258150100708
+      ]
+    }
+  },
+  {
+    "uid": "00-041-1",
+    "pair_id": 0,
+    "voice_index": 41,
+    "voice": "Rachel",
+    "text": "We can say mat.",
+    "alternate_text": "We can say map.",
+    "word": "mat",
+    "alternate": "map",
+    "expected": [
+      "m",
+      "\u00e6",
+      "t"
+    ],
+    "competitor": [
+      "m",
+      "\u00e6",
+      "p"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 2,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/00-041-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/00-041-1-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/00-041-1-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/00-041-1-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1445
+      ],
+      [
+        1445,
+        3257
+      ],
+      [
+        3257,
+        5376
+      ],
+      [
+        5376,
+        6771
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        0.003952118568122387,
+        0.016032300889492035,
+        0.016032300889492035,
+        0.016032300889492035
+      ]
+    }
+  },
+  {
+    "uid": "00-048-0",
+    "pair_id": 0,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "text": "We can say map.",
+    "alternate_text": "We can say mat.",
+    "word": "map",
+    "alternate": "mat",
+    "expected": [
+      "m",
+      "\u00e6",
+      "p"
+    ],
+    "competitor": [
+      "m",
+      "\u00e6",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 2,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/00-048-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/00-048-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/00-048-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/00-048-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1802
+      ],
+      [
+        1802,
+        4063
+      ],
+      [
+        4063,
+        6706
+      ],
+      [
+        6706,
+        9000
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        0.0004201224946882576,
+        0.0004201224946882576,
+        0.0004201224946882576,
+        0.0004201224946882576
+      ]
+    }
+  },
+  {
+    "uid": "00-048-1",
+    "pair_id": 0,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "text": "We can say mat.",
+    "alternate_text": "We can say map.",
+    "word": "mat",
+    "alternate": "map",
+    "expected": [
+      "m",
+      "\u00e6",
+      "t"
+    ],
+    "competitor": [
+      "m",
+      "\u00e6",
+      "p"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 2,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/00-048-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/00-048-1-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/00-048-1-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/00-048-1-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1802
+      ],
+      [
+        1802,
+        4063
+      ],
+      [
+        4063,
+        6706
+      ],
+      [
+        6706,
+        8447
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        6.557205889379247e-10,
+        1.3396225240214221e-09,
+        2.4522638142343567e-08,
+        1.0188043688685866e-06
+      ]
+    }
+  },
+  {
+    "uid": "00-054-0",
+    "pair_id": 0,
+    "voice_index": 54,
+    "voice": "Tessa",
+    "text": "We can say map.",
+    "alternate_text": "We can say mat.",
+    "word": "map",
+    "alternate": "mat",
+    "expected": [
+      "m",
+      "\u00e6",
+      "p"
+    ],
+    "competitor": [
+      "m",
+      "\u00e6",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 2,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/00-054-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/00-054-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/00-054-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/00-054-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        2114
+      ],
+      [
+        2114,
+        4766
+      ],
+      [
+        4766,
+        7866
+      ],
+      [
+        7866,
+        10556
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        7.739962626374108e-08,
+        7.628875209775288e-06,
+        0.00027509164647199214,
+        0.00027509164647199214
+      ]
+    }
+  },
+  {
+    "uid": "00-054-1",
+    "pair_id": 0,
+    "voice_index": 54,
+    "voice": "Tessa",
+    "text": "We can say mat.",
+    "alternate_text": "We can say map.",
+    "word": "mat",
+    "alternate": "map",
+    "expected": [
+      "m",
+      "\u00e6",
+      "t"
+    ],
+    "competitor": [
+      "m",
+      "\u00e6",
+      "p"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 2,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/00-054-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/00-054-1-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/00-054-1-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/00-054-1-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        2114
+      ],
+      [
+        2114,
+        4766
+      ],
+      [
+        4766,
+        7866
+      ],
+      [
+        7866,
+        9908
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        0.0008677153382450342,
+        0.0008677153382450342,
+        0.0008677153382450342,
+        0.0008677153382450342
+      ]
+    }
+  },
+  {
+    "uid": "00-059-0",
+    "pair_id": 0,
+    "voice_index": 59,
+    "voice": "Zoe (Premium)",
+    "text": "We can say map.",
+    "alternate_text": "We can say mat.",
+    "word": "map",
+    "alternate": "mat",
+    "expected": [
+      "m",
+      "\u00e6",
+      "p"
+    ],
+    "competitor": [
+      "m",
+      "\u00e6",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 2,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/00-059-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/00-059-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/00-059-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/00-059-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1639
+      ],
+      [
+        1639,
+        3695
+      ],
+      [
+        3695,
+        6098
+      ],
+      [
+        6098,
+        8184
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        0.07353191822767258,
+        0.07353191822767258,
+        0.07353191822767258,
+        0.07353191822767258
+      ]
+    }
+  },
+  {
+    "uid": "00-059-1",
+    "pair_id": 0,
+    "voice_index": 59,
+    "voice": "Zoe (Premium)",
+    "text": "We can say mat.",
+    "alternate_text": "We can say map.",
+    "word": "mat",
+    "alternate": "map",
+    "expected": [
+      "m",
+      "\u00e6",
+      "t"
+    ],
+    "competitor": [
+      "m",
+      "\u00e6",
+      "p"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 2,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/00-059-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/00-059-1-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/00-059-1-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/00-059-1-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1639
+      ],
+      [
+        1639,
+        3695
+      ],
+      [
+        3695,
+        6098
+      ],
+      [
+        6098,
+        7681
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        2.6851023449125933e-06,
+        2.0506249711615965e-05,
+        2.0506249711615965e-05,
+        2.0506249711615965e-05
+      ]
+    }
+  },
+  {
+    "uid": "01-002-0",
+    "pair_id": 1,
+    "voice_index": 2,
+    "voice": "Alex",
+    "text": "We can say coat.",
+    "alternate_text": "We can say goat.",
+    "word": "coat",
+    "alternate": "goat",
+    "expected": [
+      "k",
+      "o\u028a",
+      "t"
+    ],
+    "competitor": [
+      "\u0261",
+      "o\u028a",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/01-002-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/01-002-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/01-002-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/01-002-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1763
+      ],
+      [
+        1763,
+        3975
+      ],
+      [
+        3975,
+        6561
+      ],
+      [
+        6561,
+        8703
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        0.9900128841400146,
+        0.9900128841400146,
+        0.9900128841400146,
+        0.9900128841400146
+      ]
+    }
+  },
+  {
+    "uid": "01-002-1",
+    "pair_id": 1,
+    "voice_index": 2,
+    "voice": "Alex",
+    "text": "We can say goat.",
+    "alternate_text": "We can say coat.",
+    "word": "goat",
+    "alternate": "coat",
+    "expected": [
+      "\u0261",
+      "o\u028a",
+      "t"
+    ],
+    "competitor": [
+      "k",
+      "o\u028a",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/01-002-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/01-002-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1763
+      ],
+      [
+        1763,
+        3975
+      ],
+      [
+        3975,
+        6561
+      ],
+      [
+        6561,
+        8731
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "01-005-0",
+    "pair_id": 1,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "text": "We can say coat.",
+    "alternate_text": "We can say goat.",
+    "word": "coat",
+    "alternate": "goat",
+    "expected": [
+      "k",
+      "o\u028a",
+      "t"
+    ],
+    "competitor": [
+      "\u0261",
+      "o\u028a",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/01-005-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/01-005-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/01-005-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/01-005-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1980
+      ],
+      [
+        1980,
+        4463
+      ],
+      [
+        4463,
+        7366
+      ],
+      [
+        7366,
+        9771
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        0.9999366998672485,
+        0.9999366998672485,
+        0.9999366998672485,
+        0.9999366998672485
+      ]
+    }
+  },
+  {
+    "uid": "01-005-1",
+    "pair_id": 1,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "text": "We can say goat.",
+    "alternate_text": "We can say coat.",
+    "word": "goat",
+    "alternate": "coat",
+    "expected": [
+      "\u0261",
+      "o\u028a",
+      "t"
+    ],
+    "competitor": [
+      "k",
+      "o\u028a",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/01-005-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/01-005-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1980
+      ],
+      [
+        1980,
+        4463
+      ],
+      [
+        4463,
+        7366
+      ],
+      [
+        7366,
+        9802
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "01-012-0",
+    "pair_id": 1,
+    "voice_index": 12,
+    "voice": "Daniel (English (UK))",
+    "text": "We can say coat.",
+    "alternate_text": "We can say goat.",
+    "word": "coat",
+    "alternate": "goat",
+    "expected": [
+      "k",
+      "o\u028a",
+      "t"
+    ],
+    "competitor": [
+      "\u0261",
+      "o\u028a",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/01-012-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/01-012-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/01-012-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/01-012-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1921
+      ],
+      [
+        1921,
+        4331
+      ],
+      [
+        4331,
+        7148
+      ],
+      [
+        7148,
+        9482
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        1.3070723170471865e-08,
+        0.0002920716651715338,
+        0.953923225402832,
+        0.9940001964569092
+      ]
+    }
+  },
+  {
+    "uid": "01-012-1",
+    "pair_id": 1,
+    "voice_index": 12,
+    "voice": "Daniel (English (UK))",
+    "text": "We can say goat.",
+    "alternate_text": "We can say coat.",
+    "word": "goat",
+    "alternate": "coat",
+    "expected": [
+      "\u0261",
+      "o\u028a",
+      "t"
+    ],
+    "competitor": [
+      "k",
+      "o\u028a",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/01-012-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/01-012-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1921
+      ],
+      [
+        1921,
+        4331
+      ],
+      [
+        4331,
+        7148
+      ],
+      [
+        7148,
+        9512
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "01-038-0",
+    "pair_id": 1,
+    "voice_index": 38,
+    "voice": "Nathan (Enhanced)",
+    "text": "We can say coat.",
+    "alternate_text": "We can say goat.",
+    "word": "coat",
+    "alternate": "goat",
+    "expected": [
+      "k",
+      "o\u028a",
+      "t"
+    ],
+    "competitor": [
+      "\u0261",
+      "o\u028a",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/01-038-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/01-038-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/01-038-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/01-038-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1761
+      ],
+      [
+        1761,
+        3971
+      ],
+      [
+        3971,
+        6554
+      ],
+      [
+        6554,
+        8694
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        0.7781997919082642,
+        0.7950106859207153,
+        0.7950106859207153,
+        0.7950106859207153
+      ]
+    }
+  },
+  {
+    "uid": "01-038-1",
+    "pair_id": 1,
+    "voice_index": 38,
+    "voice": "Nathan (Enhanced)",
+    "text": "We can say goat.",
+    "alternate_text": "We can say coat.",
+    "word": "goat",
+    "alternate": "coat",
+    "expected": [
+      "\u0261",
+      "o\u028a",
+      "t"
+    ],
+    "competitor": [
+      "k",
+      "o\u028a",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/01-038-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/01-038-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1761
+      ],
+      [
+        1761,
+        3971
+      ],
+      [
+        3971,
+        6554
+      ],
+      [
+        6554,
+        8722
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "01-041-0",
+    "pair_id": 1,
+    "voice_index": 41,
+    "voice": "Rachel",
+    "text": "We can say coat.",
+    "alternate_text": "We can say goat.",
+    "word": "coat",
+    "alternate": "goat",
+    "expected": [
+      "k",
+      "o\u028a",
+      "t"
+    ],
+    "competitor": [
+      "\u0261",
+      "o\u028a",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/01-041-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/01-041-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/01-041-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/01-041-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1445
+      ],
+      [
+        1445,
+        3257
+      ],
+      [
+        3257,
+        5376
+      ],
+      [
+        5376,
+        7131
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        0.8931821584701538,
+        0.8931821584701538,
+        0.8931821584701538,
+        0.8931821584701538
+      ]
+    }
+  },
+  {
+    "uid": "01-041-1",
+    "pair_id": 1,
+    "voice_index": 41,
+    "voice": "Rachel",
+    "text": "We can say goat.",
+    "alternate_text": "We can say coat.",
+    "word": "goat",
+    "alternate": "coat",
+    "expected": [
+      "\u0261",
+      "o\u028a",
+      "t"
+    ],
+    "competitor": [
+      "k",
+      "o\u028a",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/01-041-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/01-041-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1445
+      ],
+      [
+        1445,
+        3257
+      ],
+      [
+        3257,
+        5376
+      ],
+      [
+        5376,
+        7154
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "01-048-0",
+    "pair_id": 1,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "text": "We can say coat.",
+    "alternate_text": "We can say goat.",
+    "word": "coat",
+    "alternate": "goat",
+    "expected": [
+      "k",
+      "o\u028a",
+      "t"
+    ],
+    "competitor": [
+      "\u0261",
+      "o\u028a",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/01-048-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/01-048-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/01-048-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/01-048-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1802
+      ],
+      [
+        1802,
+        4063
+      ],
+      [
+        4063,
+        6706
+      ],
+      [
+        6706,
+        8896
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        0.9999377727508545,
+        0.9999377727508545,
+        0.9999377727508545,
+        0.9999377727508545
+      ]
+    }
+  },
+  {
+    "uid": "01-048-1",
+    "pair_id": 1,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "text": "We can say goat.",
+    "alternate_text": "We can say coat.",
+    "word": "goat",
+    "alternate": "coat",
+    "expected": [
+      "\u0261",
+      "o\u028a",
+      "t"
+    ],
+    "competitor": [
+      "k",
+      "o\u028a",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/01-048-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/01-048-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1802
+      ],
+      [
+        1802,
+        4063
+      ],
+      [
+        4063,
+        6706
+      ],
+      [
+        6706,
+        8924
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "01-054-0",
+    "pair_id": 1,
+    "voice_index": 54,
+    "voice": "Tessa",
+    "text": "We can say coat.",
+    "alternate_text": "We can say goat.",
+    "word": "coat",
+    "alternate": "goat",
+    "expected": [
+      "k",
+      "o\u028a",
+      "t"
+    ],
+    "competitor": [
+      "\u0261",
+      "o\u028a",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/01-054-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/01-054-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/01-054-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/01-054-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        2114
+      ],
+      [
+        2114,
+        4766
+      ],
+      [
+        4766,
+        7866
+      ],
+      [
+        7866,
+        10435
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        1.9255062397860456e-06,
+        0.9462569952011108,
+        0.9925622344017029,
+        0.9925622344017029
+      ]
+    }
+  },
+  {
+    "uid": "01-054-1",
+    "pair_id": 1,
+    "voice_index": 54,
+    "voice": "Tessa",
+    "text": "We can say goat.",
+    "alternate_text": "We can say coat.",
+    "word": "goat",
+    "alternate": "coat",
+    "expected": [
+      "\u0261",
+      "o\u028a",
+      "t"
+    ],
+    "competitor": [
+      "k",
+      "o\u028a",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/01-054-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/01-054-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        2114
+      ],
+      [
+        2114,
+        4766
+      ],
+      [
+        4766,
+        7866
+      ],
+      [
+        7866,
+        10468
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "01-059-0",
+    "pair_id": 1,
+    "voice_index": 59,
+    "voice": "Zoe (Premium)",
+    "text": "We can say coat.",
+    "alternate_text": "We can say goat.",
+    "word": "coat",
+    "alternate": "goat",
+    "expected": [
+      "k",
+      "o\u028a",
+      "t"
+    ],
+    "competitor": [
+      "\u0261",
+      "o\u028a",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/01-059-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/01-059-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/01-059-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/01-059-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1639
+      ],
+      [
+        1639,
+        3695
+      ],
+      [
+        3695,
+        6098
+      ],
+      [
+        6098,
+        8089
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        0.004525529220700264,
+        0.004525529220700264,
+        0.004525529220700264,
+        0.004525529220700264
+      ]
+    }
+  },
+  {
+    "uid": "01-059-1",
+    "pair_id": 1,
+    "voice_index": 59,
+    "voice": "Zoe (Premium)",
+    "text": "We can say goat.",
+    "alternate_text": "We can say coat.",
+    "word": "goat",
+    "alternate": "coat",
+    "expected": [
+      "\u0261",
+      "o\u028a",
+      "t"
+    ],
+    "competitor": [
+      "k",
+      "o\u028a",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/01-059-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/01-059-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1639
+      ],
+      [
+        1639,
+        3695
+      ],
+      [
+        3695,
+        6098
+      ],
+      [
+        6098,
+        8115
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "02-002-0",
+    "pair_id": 2,
+    "voice_index": 2,
+    "voice": "Alex",
+    "text": "We can say gate.",
+    "alternate_text": "We can say date.",
+    "word": "gate",
+    "alternate": "date",
+    "expected": [
+      "\u0261",
+      "e\u026a",
+      "t"
+    ],
+    "competitor": [
+      "d",
+      "e\u026a",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/02-002-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/02-002-0-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1763
+      ],
+      [
+        1763,
+        3975
+      ],
+      [
+        3975,
+        6561
+      ],
+      [
+        6561,
+        8626
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "02-002-1",
+    "pair_id": 2,
+    "voice_index": 2,
+    "voice": "Alex",
+    "text": "We can say date.",
+    "alternate_text": "We can say gate.",
+    "word": "date",
+    "alternate": "gate",
+    "expected": [
+      "d",
+      "e\u026a",
+      "t"
+    ],
+    "competitor": [
+      "\u0261",
+      "e\u026a",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/02-002-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/02-002-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1763
+      ],
+      [
+        1763,
+        3975
+      ],
+      [
+        3975,
+        6561
+      ],
+      [
+        6561,
+        8457
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "02-005-0",
+    "pair_id": 2,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "text": "We can say gate.",
+    "alternate_text": "We can say date.",
+    "word": "gate",
+    "alternate": "date",
+    "expected": [
+      "\u0261",
+      "e\u026a",
+      "t"
+    ],
+    "competitor": [
+      "d",
+      "e\u026a",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/02-005-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/02-005-0-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1980
+      ],
+      [
+        1980,
+        4463
+      ],
+      [
+        4463,
+        7366
+      ],
+      [
+        7366,
+        9685
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "02-005-1",
+    "pair_id": 2,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "text": "We can say date.",
+    "alternate_text": "We can say gate.",
+    "word": "date",
+    "alternate": "gate",
+    "expected": [
+      "d",
+      "e\u026a",
+      "t"
+    ],
+    "competitor": [
+      "\u0261",
+      "e\u026a",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/02-005-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/02-005-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1980
+      ],
+      [
+        1980,
+        4463
+      ],
+      [
+        4463,
+        7366
+      ],
+      [
+        7366,
+        9495
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "02-012-0",
+    "pair_id": 2,
+    "voice_index": 12,
+    "voice": "Daniel (English (UK))",
+    "text": "We can say gate.",
+    "alternate_text": "We can say date.",
+    "word": "gate",
+    "alternate": "date",
+    "expected": [
+      "\u0261",
+      "e\u026a",
+      "t"
+    ],
+    "competitor": [
+      "d",
+      "e\u026a",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/02-012-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/02-012-0-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1921
+      ],
+      [
+        1921,
+        4331
+      ],
+      [
+        4331,
+        7148
+      ],
+      [
+        7148,
+        9398
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "02-012-1",
+    "pair_id": 2,
+    "voice_index": 12,
+    "voice": "Daniel (English (UK))",
+    "text": "We can say date.",
+    "alternate_text": "We can say gate.",
+    "word": "date",
+    "alternate": "gate",
+    "expected": [
+      "d",
+      "e\u026a",
+      "t"
+    ],
+    "competitor": [
+      "\u0261",
+      "e\u026a",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/02-012-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/02-012-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1921
+      ],
+      [
+        1921,
+        4331
+      ],
+      [
+        4331,
+        7148
+      ],
+      [
+        7148,
+        9214
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "02-038-0",
+    "pair_id": 2,
+    "voice_index": 38,
+    "voice": "Nathan (Enhanced)",
+    "text": "We can say gate.",
+    "alternate_text": "We can say date.",
+    "word": "gate",
+    "alternate": "date",
+    "expected": [
+      "\u0261",
+      "e\u026a",
+      "t"
+    ],
+    "competitor": [
+      "d",
+      "e\u026a",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/02-038-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/02-038-0-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1761
+      ],
+      [
+        1761,
+        3971
+      ],
+      [
+        3971,
+        6554
+      ],
+      [
+        6554,
+        8617
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "02-038-1",
+    "pair_id": 2,
+    "voice_index": 38,
+    "voice": "Nathan (Enhanced)",
+    "text": "We can say date.",
+    "alternate_text": "We can say gate.",
+    "word": "date",
+    "alternate": "gate",
+    "expected": [
+      "d",
+      "e\u026a",
+      "t"
+    ],
+    "competitor": [
+      "\u0261",
+      "e\u026a",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/02-038-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/02-038-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1761
+      ],
+      [
+        1761,
+        3971
+      ],
+      [
+        3971,
+        6554
+      ],
+      [
+        6554,
+        8448
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "02-041-0",
+    "pair_id": 2,
+    "voice_index": 41,
+    "voice": "Rachel",
+    "text": "We can say gate.",
+    "alternate_text": "We can say date.",
+    "word": "gate",
+    "alternate": "date",
+    "expected": [
+      "\u0261",
+      "e\u026a",
+      "t"
+    ],
+    "competitor": [
+      "d",
+      "e\u026a",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/02-041-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/02-041-0-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1445
+      ],
+      [
+        1445,
+        3257
+      ],
+      [
+        3257,
+        5376
+      ],
+      [
+        5376,
+        7068
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "02-041-1",
+    "pair_id": 2,
+    "voice_index": 41,
+    "voice": "Rachel",
+    "text": "We can say date.",
+    "alternate_text": "We can say gate.",
+    "word": "date",
+    "alternate": "gate",
+    "expected": [
+      "d",
+      "e\u026a",
+      "t"
+    ],
+    "competitor": [
+      "\u0261",
+      "e\u026a",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/02-041-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/02-041-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1445
+      ],
+      [
+        1445,
+        3257
+      ],
+      [
+        3257,
+        5376
+      ],
+      [
+        5376,
+        6930
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "02-048-0",
+    "pair_id": 2,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "text": "We can say gate.",
+    "alternate_text": "We can say date.",
+    "word": "gate",
+    "alternate": "date",
+    "expected": [
+      "\u0261",
+      "e\u026a",
+      "t"
+    ],
+    "competitor": [
+      "d",
+      "e\u026a",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/02-048-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/02-048-0-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1802
+      ],
+      [
+        1802,
+        4063
+      ],
+      [
+        4063,
+        6706
+      ],
+      [
+        6706,
+        8817
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "02-048-1",
+    "pair_id": 2,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "text": "We can say date.",
+    "alternate_text": "We can say gate.",
+    "word": "date",
+    "alternate": "gate",
+    "expected": [
+      "d",
+      "e\u026a",
+      "t"
+    ],
+    "competitor": [
+      "\u0261",
+      "e\u026a",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/02-048-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/02-048-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1802
+      ],
+      [
+        1802,
+        4063
+      ],
+      [
+        4063,
+        6706
+      ],
+      [
+        6706,
+        8645
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "02-054-0",
+    "pair_id": 2,
+    "voice_index": 54,
+    "voice": "Tessa",
+    "text": "We can say gate.",
+    "alternate_text": "We can say date.",
+    "word": "gate",
+    "alternate": "date",
+    "expected": [
+      "\u0261",
+      "e\u026a",
+      "t"
+    ],
+    "competitor": [
+      "d",
+      "e\u026a",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/02-054-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/02-054-0-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        2114
+      ],
+      [
+        2114,
+        4766
+      ],
+      [
+        4766,
+        7866
+      ],
+      [
+        7866,
+        10342
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "02-054-1",
+    "pair_id": 2,
+    "voice_index": 54,
+    "voice": "Tessa",
+    "text": "We can say date.",
+    "alternate_text": "We can say gate.",
+    "word": "date",
+    "alternate": "gate",
+    "expected": [
+      "d",
+      "e\u026a",
+      "t"
+    ],
+    "competitor": [
+      "\u0261",
+      "e\u026a",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/02-054-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/02-054-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        2114
+      ],
+      [
+        2114,
+        4766
+      ],
+      [
+        4766,
+        7866
+      ],
+      [
+        7866,
+        10140
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "02-059-0",
+    "pair_id": 2,
+    "voice_index": 59,
+    "voice": "Zoe (Premium)",
+    "text": "We can say gate.",
+    "alternate_text": "We can say date.",
+    "word": "gate",
+    "alternate": "date",
+    "expected": [
+      "\u0261",
+      "e\u026a",
+      "t"
+    ],
+    "competitor": [
+      "d",
+      "e\u026a",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/02-059-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/02-059-0-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1639
+      ],
+      [
+        1639,
+        3695
+      ],
+      [
+        3695,
+        6098
+      ],
+      [
+        6098,
+        8018
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "02-059-1",
+    "pair_id": 2,
+    "voice_index": 59,
+    "voice": "Zoe (Premium)",
+    "text": "We can say date.",
+    "alternate_text": "We can say gate.",
+    "word": "date",
+    "alternate": "gate",
+    "expected": [
+      "d",
+      "e\u026a",
+      "t"
+    ],
+    "competitor": [
+      "\u0261",
+      "e\u026a",
+      "t"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/02-059-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/02-059-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1639
+      ],
+      [
+        1639,
+        3695
+      ],
+      [
+        3695,
+        6098
+      ],
+      [
+        6098,
+        7861
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "03-002-0",
+    "pair_id": 3,
+    "voice_index": 2,
+    "voice": "Alex",
+    "text": "We can say pack.",
+    "alternate_text": "We can say back.",
+    "word": "pack",
+    "alternate": "back",
+    "expected": [
+      "p",
+      "\u00e6",
+      "k"
+    ],
+    "competitor": [
+      "b",
+      "\u00e6",
+      "k"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/03-002-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/03-002-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/03-002-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/03-002-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1763
+      ],
+      [
+        1763,
+        3975
+      ],
+      [
+        3975,
+        6561
+      ],
+      [
+        6561,
+        8975
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        0.8648355007171631,
+        0.8648355007171631,
+        0.8648355007171631,
+        0.8648355007171631
+      ]
+    }
+  },
+  {
+    "uid": "03-002-1",
+    "pair_id": 3,
+    "voice_index": 2,
+    "voice": "Alex",
+    "text": "We can say back.",
+    "alternate_text": "We can say pack.",
+    "word": "back",
+    "alternate": "pack",
+    "expected": [
+      "b",
+      "\u00e6",
+      "k"
+    ],
+    "competitor": [
+      "p",
+      "\u00e6",
+      "k"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/03-002-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/03-002-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1763
+      ],
+      [
+        1763,
+        3975
+      ],
+      [
+        3975,
+        6561
+      ],
+      [
+        6561,
+        8932
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "03-005-0",
+    "pair_id": 3,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "text": "We can say pack.",
+    "alternate_text": "We can say back.",
+    "word": "pack",
+    "alternate": "back",
+    "expected": [
+      "p",
+      "\u00e6",
+      "k"
+    ],
+    "competitor": [
+      "b",
+      "\u00e6",
+      "k"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/03-005-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/03-005-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/03-005-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/03-005-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1980
+      ],
+      [
+        1980,
+        4463
+      ],
+      [
+        4463,
+        7366
+      ],
+      [
+        7366,
+        10077
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        0.10468694567680359,
+        0.99870765209198,
+        0.9999939203262329,
+        0.9999939203262329
+      ]
+    }
+  },
+  {
+    "uid": "03-005-1",
+    "pair_id": 3,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "text": "We can say back.",
+    "alternate_text": "We can say pack.",
+    "word": "back",
+    "alternate": "pack",
+    "expected": [
+      "b",
+      "\u00e6",
+      "k"
+    ],
+    "competitor": [
+      "p",
+      "\u00e6",
+      "k"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/03-005-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/03-005-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1980
+      ],
+      [
+        1980,
+        4463
+      ],
+      [
+        4463,
+        7366
+      ],
+      [
+        7366,
+        10028
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "03-012-0",
+    "pair_id": 3,
+    "voice_index": 12,
+    "voice": "Daniel (English (UK))",
+    "text": "We can say pack.",
+    "alternate_text": "We can say back.",
+    "word": "pack",
+    "alternate": "back",
+    "expected": [
+      "p",
+      "\u00e6",
+      "k"
+    ],
+    "competitor": [
+      "b",
+      "\u00e6",
+      "k"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/03-012-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/03-012-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/03-012-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/03-012-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1921
+      ],
+      [
+        1921,
+        4331
+      ],
+      [
+        4331,
+        7148
+      ],
+      [
+        7148,
+        9779
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        0.007760775275528431,
+        0.9985621571540833,
+        0.9985621571540833,
+        0.9985621571540833
+      ]
+    }
+  },
+  {
+    "uid": "03-012-1",
+    "pair_id": 3,
+    "voice_index": 12,
+    "voice": "Daniel (English (UK))",
+    "text": "We can say back.",
+    "alternate_text": "We can say pack.",
+    "word": "back",
+    "alternate": "pack",
+    "expected": [
+      "b",
+      "\u00e6",
+      "k"
+    ],
+    "competitor": [
+      "p",
+      "\u00e6",
+      "k"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/03-012-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/03-012-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1921
+      ],
+      [
+        1921,
+        4331
+      ],
+      [
+        4331,
+        7148
+      ],
+      [
+        7148,
+        9731
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "03-038-0",
+    "pair_id": 3,
+    "voice_index": 38,
+    "voice": "Nathan (Enhanced)",
+    "text": "We can say pack.",
+    "alternate_text": "We can say back.",
+    "word": "pack",
+    "alternate": "back",
+    "expected": [
+      "p",
+      "\u00e6",
+      "k"
+    ],
+    "competitor": [
+      "b",
+      "\u00e6",
+      "k"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/03-038-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/03-038-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/03-038-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/03-038-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1761
+      ],
+      [
+        1761,
+        3971
+      ],
+      [
+        3971,
+        6554
+      ],
+      [
+        6554,
+        8966
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        3.807080929618678e-06,
+        0.009480842389166355,
+        0.9999569654464722,
+        0.9999569654464722
+      ]
+    }
+  },
+  {
+    "uid": "03-038-1",
+    "pair_id": 3,
+    "voice_index": 38,
+    "voice": "Nathan (Enhanced)",
+    "text": "We can say back.",
+    "alternate_text": "We can say pack.",
+    "word": "back",
+    "alternate": "pack",
+    "expected": [
+      "b",
+      "\u00e6",
+      "k"
+    ],
+    "competitor": [
+      "p",
+      "\u00e6",
+      "k"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/03-038-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/03-038-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1761
+      ],
+      [
+        1761,
+        3971
+      ],
+      [
+        3971,
+        6554
+      ],
+      [
+        6554,
+        8922
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "03-041-0",
+    "pair_id": 3,
+    "voice_index": 41,
+    "voice": "Rachel",
+    "text": "We can say pack.",
+    "alternate_text": "We can say back.",
+    "word": "pack",
+    "alternate": "back",
+    "expected": [
+      "p",
+      "\u00e6",
+      "k"
+    ],
+    "competitor": [
+      "b",
+      "\u00e6",
+      "k"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/03-041-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/03-041-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/03-041-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/03-041-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1445
+      ],
+      [
+        1445,
+        3257
+      ],
+      [
+        3257,
+        5376
+      ],
+      [
+        5376,
+        7354
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        0.9998149275779724,
+        0.9998149275779724,
+        0.9998149275779724,
+        0.9998149275779724
+      ]
+    }
+  },
+  {
+    "uid": "03-041-1",
+    "pair_id": 3,
+    "voice_index": 41,
+    "voice": "Rachel",
+    "text": "We can say back.",
+    "alternate_text": "We can say pack.",
+    "word": "back",
+    "alternate": "pack",
+    "expected": [
+      "b",
+      "\u00e6",
+      "k"
+    ],
+    "competitor": [
+      "p",
+      "\u00e6",
+      "k"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/03-041-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/03-041-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1445
+      ],
+      [
+        1445,
+        3257
+      ],
+      [
+        3257,
+        5376
+      ],
+      [
+        5376,
+        7318
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "03-048-0",
+    "pair_id": 3,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "text": "We can say pack.",
+    "alternate_text": "We can say back.",
+    "word": "pack",
+    "alternate": "back",
+    "expected": [
+      "p",
+      "\u00e6",
+      "k"
+    ],
+    "competitor": [
+      "b",
+      "\u00e6",
+      "k"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/03-048-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/03-048-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/03-048-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/03-048-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1802
+      ],
+      [
+        1802,
+        4063
+      ],
+      [
+        4063,
+        6706
+      ],
+      [
+        6706,
+        9174
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        0.03748685494065285,
+        0.8695732355117798,
+        0.8695732355117798,
+        0.8695732355117798
+      ]
+    }
+  },
+  {
+    "uid": "03-048-1",
+    "pair_id": 3,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "text": "We can say back.",
+    "alternate_text": "We can say pack.",
+    "word": "back",
+    "alternate": "pack",
+    "expected": [
+      "b",
+      "\u00e6",
+      "k"
+    ],
+    "competitor": [
+      "p",
+      "\u00e6",
+      "k"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/03-048-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/03-048-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1802
+      ],
+      [
+        1802,
+        4063
+      ],
+      [
+        4063,
+        6706
+      ],
+      [
+        6706,
+        9130
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "03-054-0",
+    "pair_id": 3,
+    "voice_index": 54,
+    "voice": "Tessa",
+    "text": "We can say pack.",
+    "alternate_text": "We can say back.",
+    "word": "pack",
+    "alternate": "back",
+    "expected": [
+      "p",
+      "\u00e6",
+      "k"
+    ],
+    "competitor": [
+      "b",
+      "\u00e6",
+      "k"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/03-054-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/03-054-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/03-054-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/03-054-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        2114
+      ],
+      [
+        2114,
+        4766
+      ],
+      [
+        4766,
+        7866
+      ],
+      [
+        7866,
+        10761
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        7.326370541704819e-05,
+        7.326370541704819e-05,
+        7.326370541704819e-05,
+        7.326370541704819e-05
+      ]
+    }
+  },
+  {
+    "uid": "03-054-1",
+    "pair_id": 3,
+    "voice_index": 54,
+    "voice": "Tessa",
+    "text": "We can say back.",
+    "alternate_text": "We can say pack.",
+    "word": "back",
+    "alternate": "pack",
+    "expected": [
+      "b",
+      "\u00e6",
+      "k"
+    ],
+    "competitor": [
+      "p",
+      "\u00e6",
+      "k"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/03-054-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/03-054-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        2114
+      ],
+      [
+        2114,
+        4766
+      ],
+      [
+        4766,
+        7866
+      ],
+      [
+        7866,
+        10709
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "03-059-0",
+    "pair_id": 3,
+    "voice_index": 59,
+    "voice": "Zoe (Premium)",
+    "text": "We can say pack.",
+    "alternate_text": "We can say back.",
+    "word": "pack",
+    "alternate": "back",
+    "expected": [
+      "p",
+      "\u00e6",
+      "k"
+    ],
+    "competitor": [
+      "b",
+      "\u00e6",
+      "k"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/03-059-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/03-059-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/03-059-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/03-059-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1639
+      ],
+      [
+        1639,
+        3695
+      ],
+      [
+        3695,
+        6098
+      ],
+      [
+        6098,
+        8342
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        0.07566758245229721,
+        0.07566758245229721,
+        0.07566758245229721,
+        0.07566758245229721
+      ]
+    }
+  },
+  {
+    "uid": "03-059-1",
+    "pair_id": 3,
+    "voice_index": 59,
+    "voice": "Zoe (Premium)",
+    "text": "We can say back.",
+    "alternate_text": "We can say pack.",
+    "word": "back",
+    "alternate": "pack",
+    "expected": [
+      "b",
+      "\u00e6",
+      "k"
+    ],
+    "competitor": [
+      "p",
+      "\u00e6",
+      "k"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/03-059-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/03-059-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1639
+      ],
+      [
+        1639,
+        3695
+      ],
+      [
+        3695,
+        6098
+      ],
+      [
+        6098,
+        8302
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "04-002-0",
+    "pair_id": 4,
+    "voice_index": 2,
+    "voice": "Alex",
+    "text": "We can say green.",
+    "alternate_text": "We can say greed.",
+    "word": "green",
+    "alternate": "greed",
+    "expected": [
+      "\u0261",
+      "\u0279",
+      "i\u02d0",
+      "n"
+    ],
+    "competitor": [
+      "\u0261",
+      "\u0279",
+      "i\u02d0",
+      "d"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 3,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/04-002-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/04-002-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/04-002-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/04-002-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1763
+      ],
+      [
+        1763,
+        3975
+      ],
+      [
+        3975,
+        6561
+      ],
+      [
+        6561,
+        8892
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        0.13515709340572357,
+        0.13515709340572357,
+        0.13515709340572357,
+        0.13515709340572357
+      ]
+    }
+  },
+  {
+    "uid": "04-002-1",
+    "pair_id": 4,
+    "voice_index": 2,
+    "voice": "Alex",
+    "text": "We can say greed.",
+    "alternate_text": "We can say green.",
+    "word": "greed",
+    "alternate": "green",
+    "expected": [
+      "\u0261",
+      "\u0279",
+      "i\u02d0",
+      "d"
+    ],
+    "competitor": [
+      "\u0261",
+      "\u0279",
+      "i\u02d0",
+      "n"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 3,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/04-002-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/04-002-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1763
+      ],
+      [
+        1763,
+        3975
+      ],
+      [
+        3975,
+        6561
+      ],
+      [
+        6561,
+        8720
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "04-005-0",
+    "pair_id": 4,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "text": "We can say green.",
+    "alternate_text": "We can say greed.",
+    "word": "green",
+    "alternate": "greed",
+    "expected": [
+      "\u0261",
+      "\u0279",
+      "i\u02d0",
+      "n"
+    ],
+    "competitor": [
+      "\u0261",
+      "\u0279",
+      "i\u02d0",
+      "d"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 3,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/04-005-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/04-005-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/04-005-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/04-005-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1980
+      ],
+      [
+        1980,
+        4463
+      ],
+      [
+        4463,
+        7366
+      ],
+      [
+        7366,
+        9983
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        0.9578105211257935,
+        0.9910751581192017,
+        0.9910751581192017,
+        0.9910751581192017
+      ]
+    }
+  },
+  {
+    "uid": "04-005-1",
+    "pair_id": 4,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "text": "We can say greed.",
+    "alternate_text": "We can say green.",
+    "word": "greed",
+    "alternate": "green",
+    "expected": [
+      "\u0261",
+      "\u0279",
+      "i\u02d0",
+      "d"
+    ],
+    "competitor": [
+      "\u0261",
+      "\u0279",
+      "i\u02d0",
+      "n"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 3,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/04-005-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/04-005-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1980
+      ],
+      [
+        1980,
+        4463
+      ],
+      [
+        4463,
+        7366
+      ],
+      [
+        7366,
+        9789
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "04-012-0",
+    "pair_id": 4,
+    "voice_index": 12,
+    "voice": "Daniel (English (UK))",
+    "text": "We can say green.",
+    "alternate_text": "We can say greed.",
+    "word": "green",
+    "alternate": "greed",
+    "expected": [
+      "\u0261",
+      "\u0279",
+      "i\u02d0",
+      "n"
+    ],
+    "competitor": [
+      "\u0261",
+      "\u0279",
+      "i\u02d0",
+      "d"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 3,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/04-012-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/04-012-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/04-012-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/04-012-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1921
+      ],
+      [
+        1921,
+        4331
+      ],
+      [
+        4331,
+        7148
+      ],
+      [
+        7148,
+        9688
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        0.999496340751648,
+        0.9996935129165649,
+        0.9998077750205994,
+        0.9998077750205994
+      ]
+    }
+  },
+  {
+    "uid": "04-012-1",
+    "pair_id": 4,
+    "voice_index": 12,
+    "voice": "Daniel (English (UK))",
+    "text": "We can say greed.",
+    "alternate_text": "We can say green.",
+    "word": "greed",
+    "alternate": "green",
+    "expected": [
+      "\u0261",
+      "\u0279",
+      "i\u02d0",
+      "d"
+    ],
+    "competitor": [
+      "\u0261",
+      "\u0279",
+      "i\u02d0",
+      "n"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 3,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/04-012-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/04-012-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1921
+      ],
+      [
+        1921,
+        4331
+      ],
+      [
+        4331,
+        7148
+      ],
+      [
+        7148,
+        9500
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "04-038-0",
+    "pair_id": 4,
+    "voice_index": 38,
+    "voice": "Nathan (Enhanced)",
+    "text": "We can say green.",
+    "alternate_text": "We can say greed.",
+    "word": "green",
+    "alternate": "greed",
+    "expected": [
+      "\u0261",
+      "\u0279",
+      "i\u02d0",
+      "n"
+    ],
+    "competitor": [
+      "\u0261",
+      "\u0279",
+      "i\u02d0",
+      "d"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 3,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/04-038-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/04-038-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/04-038-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/04-038-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1761
+      ],
+      [
+        1761,
+        3971
+      ],
+      [
+        3971,
+        6554
+      ],
+      [
+        6554,
+        8883
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        0.9762879610061646,
+        0.9762879610061646,
+        0.9762879610061646,
+        0.9762879610061646
+      ]
+    }
+  },
+  {
+    "uid": "04-038-1",
+    "pair_id": 4,
+    "voice_index": 38,
+    "voice": "Nathan (Enhanced)",
+    "text": "We can say greed.",
+    "alternate_text": "We can say green.",
+    "word": "greed",
+    "alternate": "green",
+    "expected": [
+      "\u0261",
+      "\u0279",
+      "i\u02d0",
+      "d"
+    ],
+    "competitor": [
+      "\u0261",
+      "\u0279",
+      "i\u02d0",
+      "n"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 3,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/04-038-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/04-038-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1761
+      ],
+      [
+        1761,
+        3971
+      ],
+      [
+        3971,
+        6554
+      ],
+      [
+        6554,
+        8710
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "04-041-0",
+    "pair_id": 4,
+    "voice_index": 41,
+    "voice": "Rachel",
+    "text": "We can say green.",
+    "alternate_text": "We can say greed.",
+    "word": "green",
+    "alternate": "greed",
+    "expected": [
+      "\u0261",
+      "\u0279",
+      "i\u02d0",
+      "n"
+    ],
+    "competitor": [
+      "\u0261",
+      "\u0279",
+      "i\u02d0",
+      "d"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 3,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/04-041-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/04-041-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/04-041-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/04-041-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1445
+      ],
+      [
+        1445,
+        3257
+      ],
+      [
+        3257,
+        5376
+      ],
+      [
+        5376,
+        7286
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        0.992466390132904,
+        0.992466390132904,
+        0.992466390132904,
+        0.992466390132904
+      ]
+    }
+  },
+  {
+    "uid": "04-041-1",
+    "pair_id": 4,
+    "voice_index": 41,
+    "voice": "Rachel",
+    "text": "We can say greed.",
+    "alternate_text": "We can say green.",
+    "word": "greed",
+    "alternate": "green",
+    "expected": [
+      "\u0261",
+      "\u0279",
+      "i\u02d0",
+      "d"
+    ],
+    "competitor": [
+      "\u0261",
+      "\u0279",
+      "i\u02d0",
+      "n"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 3,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/04-041-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/04-041-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1445
+      ],
+      [
+        1445,
+        3257
+      ],
+      [
+        3257,
+        5376
+      ],
+      [
+        5376,
+        7145
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "04-048-0",
+    "pair_id": 4,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "text": "We can say green.",
+    "alternate_text": "We can say greed.",
+    "word": "green",
+    "alternate": "greed",
+    "expected": [
+      "\u0261",
+      "\u0279",
+      "i\u02d0",
+      "n"
+    ],
+    "competitor": [
+      "\u0261",
+      "\u0279",
+      "i\u02d0",
+      "d"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 3,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/04-048-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/04-048-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/04-048-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/04-048-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1802
+      ],
+      [
+        1802,
+        4063
+      ],
+      [
+        4063,
+        6706
+      ],
+      [
+        6706,
+        9089
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        0.9916073083877563,
+        0.9916073083877563,
+        0.9916073083877563,
+        0.9916073083877563
+      ]
+    }
+  },
+  {
+    "uid": "04-048-1",
+    "pair_id": 4,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "text": "We can say greed.",
+    "alternate_text": "We can say green.",
+    "word": "greed",
+    "alternate": "green",
+    "expected": [
+      "\u0261",
+      "\u0279",
+      "i\u02d0",
+      "d"
+    ],
+    "competitor": [
+      "\u0261",
+      "\u0279",
+      "i\u02d0",
+      "n"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 3,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/04-048-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/04-048-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1802
+      ],
+      [
+        1802,
+        4063
+      ],
+      [
+        4063,
+        6706
+      ],
+      [
+        6706,
+        8913
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "04-054-0",
+    "pair_id": 4,
+    "voice_index": 54,
+    "voice": "Tessa",
+    "text": "We can say green.",
+    "alternate_text": "We can say greed.",
+    "word": "green",
+    "alternate": "greed",
+    "expected": [
+      "\u0261",
+      "\u0279",
+      "i\u02d0",
+      "n"
+    ],
+    "competitor": [
+      "\u0261",
+      "\u0279",
+      "i\u02d0",
+      "d"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 3,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/04-054-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/04-054-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/04-054-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/04-054-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        2114
+      ],
+      [
+        2114,
+        4766
+      ],
+      [
+        4766,
+        7866
+      ],
+      [
+        7866,
+        10661
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        0.8741182684898376,
+        0.9997665286064148,
+        0.9999921321868896,
+        0.9999921321868896
+      ]
+    }
+  },
+  {
+    "uid": "04-054-1",
+    "pair_id": 4,
+    "voice_index": 54,
+    "voice": "Tessa",
+    "text": "We can say greed.",
+    "alternate_text": "We can say green.",
+    "word": "greed",
+    "alternate": "green",
+    "expected": [
+      "\u0261",
+      "\u0279",
+      "i\u02d0",
+      "d"
+    ],
+    "competitor": [
+      "\u0261",
+      "\u0279",
+      "i\u02d0",
+      "n"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 3,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/04-054-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/04-054-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        2114
+      ],
+      [
+        2114,
+        4766
+      ],
+      [
+        4766,
+        7866
+      ],
+      [
+        7866,
+        10454
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "04-059-0",
+    "pair_id": 4,
+    "voice_index": 59,
+    "voice": "Zoe (Premium)",
+    "text": "We can say green.",
+    "alternate_text": "We can say greed.",
+    "word": "green",
+    "alternate": "greed",
+    "expected": [
+      "\u0261",
+      "\u0279",
+      "i\u02d0",
+      "n"
+    ],
+    "competitor": [
+      "\u0261",
+      "\u0279",
+      "i\u02d0",
+      "d"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 3,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/04-059-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/04-059-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/04-059-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/04-059-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1639
+      ],
+      [
+        1639,
+        3695
+      ],
+      [
+        3695,
+        6098
+      ],
+      [
+        6098,
+        8265
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        0.9900216460227966,
+        0.9900216460227966,
+        0.9900216460227966,
+        0.9900216460227966
+      ]
+    }
+  },
+  {
+    "uid": "04-059-1",
+    "pair_id": 4,
+    "voice_index": 59,
+    "voice": "Zoe (Premium)",
+    "text": "We can say greed.",
+    "alternate_text": "We can say green.",
+    "word": "greed",
+    "alternate": "green",
+    "expected": [
+      "\u0261",
+      "\u0279",
+      "i\u02d0",
+      "d"
+    ],
+    "competitor": [
+      "\u0261",
+      "\u0279",
+      "i\u02d0",
+      "n"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 3,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/04-059-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/04-059-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1639
+      ],
+      [
+        1639,
+        3695
+      ],
+      [
+        3695,
+        6098
+      ],
+      [
+        6098,
+        8105
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "05-002-0",
+    "pair_id": 5,
+    "voice_index": 2,
+    "voice": "Alex",
+    "text": "We can say name.",
+    "alternate_text": "We can say game.",
+    "word": "name",
+    "alternate": "game",
+    "expected": [
+      "n",
+      "e\u026a",
+      "m"
+    ],
+    "competitor": [
+      "\u0261",
+      "e\u026a",
+      "m"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/05-002-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/05-002-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/05-002-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/05-002-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1763
+      ],
+      [
+        1763,
+        3975
+      ],
+      [
+        3975,
+        6561
+      ],
+      [
+        6561,
+        8848
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        4.4669715748568706e-07,
+        0.38160720467567444,
+        0.38160720467567444,
+        0.38160720467567444
+      ]
+    }
+  },
+  {
+    "uid": "05-002-1",
+    "pair_id": 5,
+    "voice_index": 2,
+    "voice": "Alex",
+    "text": "We can say game.",
+    "alternate_text": "We can say name.",
+    "word": "game",
+    "alternate": "name",
+    "expected": [
+      "\u0261",
+      "e\u026a",
+      "m"
+    ],
+    "competitor": [
+      "n",
+      "e\u026a",
+      "m"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/05-002-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/05-002-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1763
+      ],
+      [
+        1763,
+        3975
+      ],
+      [
+        3975,
+        6561
+      ],
+      [
+        6561,
+        8867
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "05-005-0",
+    "pair_id": 5,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "text": "We can say name.",
+    "alternate_text": "We can say game.",
+    "word": "name",
+    "alternate": "game",
+    "expected": [
+      "n",
+      "e\u026a",
+      "m"
+    ],
+    "competitor": [
+      "\u0261",
+      "e\u026a",
+      "m"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/05-005-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/05-005-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/05-005-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/05-005-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1980
+      ],
+      [
+        1980,
+        4463
+      ],
+      [
+        4463,
+        7366
+      ],
+      [
+        7366,
+        9934
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        0.02423841506242752,
+        0.4183296859264374,
+        0.4183296859264374,
+        0.4183296859264374
+      ]
+    }
+  },
+  {
+    "uid": "05-005-1",
+    "pair_id": 5,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "text": "We can say game.",
+    "alternate_text": "We can say name.",
+    "word": "game",
+    "alternate": "name",
+    "expected": [
+      "\u0261",
+      "e\u026a",
+      "m"
+    ],
+    "competitor": [
+      "n",
+      "e\u026a",
+      "m"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/05-005-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/05-005-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1980
+      ],
+      [
+        1980,
+        4463
+      ],
+      [
+        4463,
+        7366
+      ],
+      [
+        7366,
+        9955
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "05-012-0",
+    "pair_id": 5,
+    "voice_index": 12,
+    "voice": "Daniel (English (UK))",
+    "text": "We can say name.",
+    "alternate_text": "We can say game.",
+    "word": "name",
+    "alternate": "game",
+    "expected": [
+      "n",
+      "e\u026a",
+      "m"
+    ],
+    "competitor": [
+      "\u0261",
+      "e\u026a",
+      "m"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/05-012-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/05-012-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/05-012-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/05-012-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1921
+      ],
+      [
+        1921,
+        4331
+      ],
+      [
+        4331,
+        7148
+      ],
+      [
+        7148,
+        9640
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        2.9726186767220497e-05,
+        5.2632160077337176e-05,
+        0.01663294993340969,
+        0.02188216522336006
+      ]
+    }
+  },
+  {
+    "uid": "05-012-1",
+    "pair_id": 5,
+    "voice_index": 12,
+    "voice": "Daniel (English (UK))",
+    "text": "We can say game.",
+    "alternate_text": "We can say name.",
+    "word": "game",
+    "alternate": "name",
+    "expected": [
+      "\u0261",
+      "e\u026a",
+      "m"
+    ],
+    "competitor": [
+      "n",
+      "e\u026a",
+      "m"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/05-012-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/05-012-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1921
+      ],
+      [
+        1921,
+        4331
+      ],
+      [
+        4331,
+        7148
+      ],
+      [
+        7148,
+        9661
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "05-038-0",
+    "pair_id": 5,
+    "voice_index": 38,
+    "voice": "Nathan (Enhanced)",
+    "text": "We can say name.",
+    "alternate_text": "We can say game.",
+    "word": "name",
+    "alternate": "game",
+    "expected": [
+      "n",
+      "e\u026a",
+      "m"
+    ],
+    "competitor": [
+      "\u0261",
+      "e\u026a",
+      "m"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/05-038-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/05-038-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/05-038-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/05-038-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1761
+      ],
+      [
+        1761,
+        3971
+      ],
+      [
+        3971,
+        6554
+      ],
+      [
+        6554,
+        8839
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        5.180361767997965e-05,
+        0.27969616651535034,
+        0.3453368544578552,
+        0.44169071316719055
+      ]
+    }
+  },
+  {
+    "uid": "05-038-1",
+    "pair_id": 5,
+    "voice_index": 38,
+    "voice": "Nathan (Enhanced)",
+    "text": "We can say game.",
+    "alternate_text": "We can say name.",
+    "word": "game",
+    "alternate": "name",
+    "expected": [
+      "\u0261",
+      "e\u026a",
+      "m"
+    ],
+    "competitor": [
+      "n",
+      "e\u026a",
+      "m"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/05-038-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/05-038-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1761
+      ],
+      [
+        1761,
+        3971
+      ],
+      [
+        3971,
+        6554
+      ],
+      [
+        6554,
+        8858
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "05-041-0",
+    "pair_id": 5,
+    "voice_index": 41,
+    "voice": "Rachel",
+    "text": "We can say name.",
+    "alternate_text": "We can say game.",
+    "word": "name",
+    "alternate": "game",
+    "expected": [
+      "n",
+      "e\u026a",
+      "m"
+    ],
+    "competitor": [
+      "\u0261",
+      "e\u026a",
+      "m"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/05-041-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/05-041-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/05-041-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/05-041-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1445
+      ],
+      [
+        1445,
+        3257
+      ],
+      [
+        3257,
+        5376
+      ],
+      [
+        5376,
+        7250
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        1.911169000834434e-09,
+        0.5905500650405884,
+        0.5905500650405884,
+        0.5905500650405884
+      ]
+    }
+  },
+  {
+    "uid": "05-041-1",
+    "pair_id": 5,
+    "voice_index": 41,
+    "voice": "Rachel",
+    "text": "We can say game.",
+    "alternate_text": "We can say name.",
+    "word": "game",
+    "alternate": "name",
+    "expected": [
+      "\u0261",
+      "e\u026a",
+      "m"
+    ],
+    "competitor": [
+      "n",
+      "e\u026a",
+      "m"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/05-041-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/05-041-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1445
+      ],
+      [
+        1445,
+        3257
+      ],
+      [
+        3257,
+        5376
+      ],
+      [
+        5376,
+        7266
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "05-048-0",
+    "pair_id": 5,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "text": "We can say name.",
+    "alternate_text": "We can say game.",
+    "word": "name",
+    "alternate": "game",
+    "expected": [
+      "n",
+      "e\u026a",
+      "m"
+    ],
+    "competitor": [
+      "\u0261",
+      "e\u026a",
+      "m"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/05-048-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/05-048-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/05-048-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/05-048-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1802
+      ],
+      [
+        1802,
+        4063
+      ],
+      [
+        4063,
+        6706
+      ],
+      [
+        6706,
+        9044
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        0.0005956819513812661,
+        0.0005956819513812661,
+        0.0005956819513812661,
+        0.0005956819513812661
+      ]
+    }
+  },
+  {
+    "uid": "05-048-1",
+    "pair_id": 5,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "text": "We can say game.",
+    "alternate_text": "We can say name.",
+    "word": "game",
+    "alternate": "name",
+    "expected": [
+      "\u0261",
+      "e\u026a",
+      "m"
+    ],
+    "competitor": [
+      "n",
+      "e\u026a",
+      "m"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/05-048-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/05-048-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1802
+      ],
+      [
+        1802,
+        4063
+      ],
+      [
+        4063,
+        6706
+      ],
+      [
+        6706,
+        9064
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "05-054-0",
+    "pair_id": 5,
+    "voice_index": 54,
+    "voice": "Tessa",
+    "text": "We can say name.",
+    "alternate_text": "We can say game.",
+    "word": "name",
+    "alternate": "game",
+    "expected": [
+      "n",
+      "e\u026a",
+      "m"
+    ],
+    "competitor": [
+      "\u0261",
+      "e\u026a",
+      "m"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/05-054-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/05-054-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/05-054-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/05-054-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        2114
+      ],
+      [
+        2114,
+        4766
+      ],
+      [
+        4766,
+        7866
+      ],
+      [
+        7866,
+        10608
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        0.0016041207127273083,
+        0.0063111744821071625,
+        0.0063111744821071625,
+        0.0063111744821071625
+      ]
+    }
+  },
+  {
+    "uid": "05-054-1",
+    "pair_id": 5,
+    "voice_index": 54,
+    "voice": "Tessa",
+    "text": "We can say game.",
+    "alternate_text": "We can say name.",
+    "word": "game",
+    "alternate": "name",
+    "expected": [
+      "\u0261",
+      "e\u026a",
+      "m"
+    ],
+    "competitor": [
+      "n",
+      "e\u026a",
+      "m"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/05-054-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/05-054-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        2114
+      ],
+      [
+        2114,
+        4766
+      ],
+      [
+        4766,
+        7866
+      ],
+      [
+        7866,
+        10631
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "05-059-0",
+    "pair_id": 5,
+    "voice_index": 59,
+    "voice": "Zoe (Premium)",
+    "text": "We can say name.",
+    "alternate_text": "We can say game.",
+    "word": "name",
+    "alternate": "game",
+    "expected": [
+      "n",
+      "e\u026a",
+      "m"
+    ],
+    "competitor": [
+      "\u0261",
+      "e\u026a",
+      "m"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/05-059-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/05-059-0-planted.wav",
+      "state-only": "artifacts/resonance/phone-contrast-1/05-059-0-state-only.wav",
+      "closed-loop": "artifacts/resonance/phone-contrast-1/05-059-0-closed-loop.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1639
+      ],
+      [
+        1639,
+        3695
+      ],
+      [
+        3695,
+        6098
+      ],
+      [
+        6098,
+        8224
+      ]
+    ],
+    "acoustic_observer_trace": {
+      "state-only": [],
+      "closed-loop": [
+        0.00752583984285593,
+        0.00752583984285593,
+        0.00752583984285593,
+        0.00752583984285593
+      ]
+    }
+  },
+  {
+    "uid": "05-059-1",
+    "pair_id": 5,
+    "voice_index": 59,
+    "voice": "Zoe (Premium)",
+    "text": "We can say game.",
+    "alternate_text": "We can say name.",
+    "word": "game",
+    "alternate": "name",
+    "expected": [
+      "\u0261",
+      "e\u026a",
+      "m"
+    ],
+    "competitor": [
+      "n",
+      "e\u026a",
+      "m"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/05-059-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/05-059-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1639
+      ],
+      [
+        1639,
+        3695
+      ],
+      [
+        3695,
+        6098
+      ],
+      [
+        6098,
+        8242
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "06-002-0",
+    "pair_id": 6,
+    "voice_index": 2,
+    "voice": "Alex",
+    "text": "We can say road.",
+    "alternate_text": "We can say load.",
+    "word": "road",
+    "alternate": "load",
+    "expected": [
+      "\u0279",
+      "o\u028a",
+      "d"
+    ],
+    "competitor": [
+      "l",
+      "o\u028a",
+      "d"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/06-002-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/06-002-0-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1763
+      ],
+      [
+        1763,
+        3975
+      ],
+      [
+        3975,
+        6561
+      ],
+      [
+        6561,
+        9012
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "06-002-1",
+    "pair_id": 6,
+    "voice_index": 2,
+    "voice": "Alex",
+    "text": "We can say load.",
+    "alternate_text": "We can say road.",
+    "word": "load",
+    "alternate": "road",
+    "expected": [
+      "l",
+      "o\u028a",
+      "d"
+    ],
+    "competitor": [
+      "\u0279",
+      "o\u028a",
+      "d"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/06-002-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/06-002-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1763
+      ],
+      [
+        1763,
+        3975
+      ],
+      [
+        3975,
+        6561
+      ],
+      [
+        6561,
+        9089
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "06-005-0",
+    "pair_id": 6,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "text": "We can say road.",
+    "alternate_text": "We can say load.",
+    "word": "road",
+    "alternate": "load",
+    "expected": [
+      "\u0279",
+      "o\u028a",
+      "d"
+    ],
+    "competitor": [
+      "l",
+      "o\u028a",
+      "d"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/06-005-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/06-005-0-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1980
+      ],
+      [
+        1980,
+        4463
+      ],
+      [
+        4463,
+        7366
+      ],
+      [
+        7366,
+        10118
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "06-005-1",
+    "pair_id": 6,
+    "voice_index": 5,
+    "voice": "Ava (Premium)",
+    "text": "We can say load.",
+    "alternate_text": "We can say road.",
+    "word": "load",
+    "alternate": "road",
+    "expected": [
+      "l",
+      "o\u028a",
+      "d"
+    ],
+    "competitor": [
+      "\u0279",
+      "o\u028a",
+      "d"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/06-005-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/06-005-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1980
+      ],
+      [
+        1980,
+        4463
+      ],
+      [
+        4463,
+        7366
+      ],
+      [
+        7366,
+        10204
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "06-012-0",
+    "pair_id": 6,
+    "voice_index": 12,
+    "voice": "Daniel (English (UK))",
+    "text": "We can say road.",
+    "alternate_text": "We can say load.",
+    "word": "road",
+    "alternate": "load",
+    "expected": [
+      "\u0279",
+      "o\u028a",
+      "d"
+    ],
+    "competitor": [
+      "l",
+      "o\u028a",
+      "d"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/06-012-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/06-012-0-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1921
+      ],
+      [
+        1921,
+        4331
+      ],
+      [
+        4331,
+        7148
+      ],
+      [
+        7148,
+        9819
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "06-012-1",
+    "pair_id": 6,
+    "voice_index": 12,
+    "voice": "Daniel (English (UK))",
+    "text": "We can say load.",
+    "alternate_text": "We can say road.",
+    "word": "load",
+    "alternate": "road",
+    "expected": [
+      "l",
+      "o\u028a",
+      "d"
+    ],
+    "competitor": [
+      "\u0279",
+      "o\u028a",
+      "d"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/06-012-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/06-012-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1921
+      ],
+      [
+        1921,
+        4331
+      ],
+      [
+        4331,
+        7148
+      ],
+      [
+        7148,
+        9902
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "06-038-0",
+    "pair_id": 6,
+    "voice_index": 38,
+    "voice": "Nathan (Enhanced)",
+    "text": "We can say road.",
+    "alternate_text": "We can say load.",
+    "word": "road",
+    "alternate": "load",
+    "expected": [
+      "\u0279",
+      "o\u028a",
+      "d"
+    ],
+    "competitor": [
+      "l",
+      "o\u028a",
+      "d"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/06-038-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/06-038-0-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1761
+      ],
+      [
+        1761,
+        3971
+      ],
+      [
+        3971,
+        6554
+      ],
+      [
+        6554,
+        9003
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "06-038-1",
+    "pair_id": 6,
+    "voice_index": 38,
+    "voice": "Nathan (Enhanced)",
+    "text": "We can say load.",
+    "alternate_text": "We can say road.",
+    "word": "load",
+    "alternate": "road",
+    "expected": [
+      "l",
+      "o\u028a",
+      "d"
+    ],
+    "competitor": [
+      "\u0279",
+      "o\u028a",
+      "d"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/06-038-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/06-038-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1761
+      ],
+      [
+        1761,
+        3971
+      ],
+      [
+        3971,
+        6554
+      ],
+      [
+        6554,
+        9079
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "06-041-0",
+    "pair_id": 6,
+    "voice_index": 41,
+    "voice": "Rachel",
+    "text": "We can say road.",
+    "alternate_text": "We can say load.",
+    "word": "road",
+    "alternate": "load",
+    "expected": [
+      "\u0279",
+      "o\u028a",
+      "d"
+    ],
+    "competitor": [
+      "l",
+      "o\u028a",
+      "d"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/06-041-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/06-041-0-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1445
+      ],
+      [
+        1445,
+        3257
+      ],
+      [
+        3257,
+        5376
+      ],
+      [
+        5376,
+        7384
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "06-041-1",
+    "pair_id": 6,
+    "voice_index": 41,
+    "voice": "Rachel",
+    "text": "We can say load.",
+    "alternate_text": "We can say road.",
+    "word": "load",
+    "alternate": "road",
+    "expected": [
+      "l",
+      "o\u028a",
+      "d"
+    ],
+    "competitor": [
+      "\u0279",
+      "o\u028a",
+      "d"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/06-041-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/06-041-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1445
+      ],
+      [
+        1445,
+        3257
+      ],
+      [
+        3257,
+        5376
+      ],
+      [
+        5376,
+        7447
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "06-048-0",
+    "pair_id": 6,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "text": "We can say road.",
+    "alternate_text": "We can say load.",
+    "word": "road",
+    "alternate": "load",
+    "expected": [
+      "\u0279",
+      "o\u028a",
+      "d"
+    ],
+    "competitor": [
+      "l",
+      "o\u028a",
+      "d"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/06-048-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/06-048-0-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1802
+      ],
+      [
+        1802,
+        4063
+      ],
+      [
+        4063,
+        6706
+      ],
+      [
+        6706,
+        9212
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "06-048-1",
+    "pair_id": 6,
+    "voice_index": 48,
+    "voice": "Samantha (English (US))",
+    "text": "We can say load.",
+    "alternate_text": "We can say road.",
+    "word": "load",
+    "alternate": "road",
+    "expected": [
+      "l",
+      "o\u028a",
+      "d"
+    ],
+    "competitor": [
+      "\u0279",
+      "o\u028a",
+      "d"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/06-048-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/06-048-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1802
+      ],
+      [
+        1802,
+        4063
+      ],
+      [
+        4063,
+        6706
+      ],
+      [
+        6706,
+        9290
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "06-054-0",
+    "pair_id": 6,
+    "voice_index": 54,
+    "voice": "Tessa",
+    "text": "We can say road.",
+    "alternate_text": "We can say load.",
+    "word": "road",
+    "alternate": "load",
+    "expected": [
+      "\u0279",
+      "o\u028a",
+      "d"
+    ],
+    "competitor": [
+      "l",
+      "o\u028a",
+      "d"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/06-054-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/06-054-0-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        2114
+      ],
+      [
+        2114,
+        4766
+      ],
+      [
+        4766,
+        7866
+      ],
+      [
+        7866,
+        10805
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "06-054-1",
+    "pair_id": 6,
+    "voice_index": 54,
+    "voice": "Tessa",
+    "text": "We can say load.",
+    "alternate_text": "We can say road.",
+    "word": "load",
+    "alternate": "road",
+    "expected": [
+      "l",
+      "o\u028a",
+      "d"
+    ],
+    "competitor": [
+      "\u0279",
+      "o\u028a",
+      "d"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/06-054-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/06-054-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        2114
+      ],
+      [
+        2114,
+        4766
+      ],
+      [
+        4766,
+        7866
+      ],
+      [
+        7866,
+        10897
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "06-059-0",
+    "pair_id": 6,
+    "voice_index": 59,
+    "voice": "Zoe (Premium)",
+    "text": "We can say road.",
+    "alternate_text": "We can say load.",
+    "word": "road",
+    "alternate": "load",
+    "expected": [
+      "\u0279",
+      "o\u028a",
+      "d"
+    ],
+    "competitor": [
+      "l",
+      "o\u028a",
+      "d"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/06-059-0-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/06-059-0-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1639
+      ],
+      [
+        1639,
+        3695
+      ],
+      [
+        3695,
+        6098
+      ],
+      [
+        6098,
+        8376
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  },
+  {
+    "uid": "06-059-1",
+    "pair_id": 6,
+    "voice_index": 59,
+    "voice": "Zoe (Premium)",
+    "text": "We can say load.",
+    "alternate_text": "We can say road.",
+    "word": "load",
+    "alternate": "road",
+    "expected": [
+      "l",
+      "o\u028a",
+      "d"
+    ],
+    "competitor": [
+      "\u0279",
+      "o\u028a",
+      "d"
+    ],
+    "prefix_options": [
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u00e6",
+        "n",
+        "s",
+        "e\u026a"
+      ],
+      [
+        "w",
+        "i\u02d0",
+        "k",
+        "\u0259",
+        "n",
+        "s",
+        "e\u026a"
+      ]
+    ],
+    "changed_phone": 0,
+    "files": {
+      "intended": "artifacts/resonance/phone-contrast-1/06-059-1-intended.wav",
+      "planted": "artifacts/resonance/phone-contrast-1/06-059-1-planted.wav"
+    },
+    "intervals": [
+      [
+        0,
+        1639
+      ],
+      [
+        1639,
+        3695
+      ],
+      [
+        3695,
+        6098
+      ],
+      [
+        6098,
+        8447
+      ]
+    ],
+    "acoustic_observer_trace": {}
+  }
+]

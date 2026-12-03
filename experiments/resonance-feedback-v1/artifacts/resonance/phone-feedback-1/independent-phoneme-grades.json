@@ -1,0 +1,1502 @@
+[
+  {
+    "uid": "phone-000",
+    "arm": "wrong",
+    "expected": "k",
+    "wrong": "m",
+    "chosen": "n",
+    "full_vocabulary_top": "a",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": false,
+    "ranked_consonants": [
+      [
+        "n",
+        0.49628669023513794
+      ],
+      [
+        "m",
+        0.36769983172416687
+      ],
+      [
+        "t",
+        0.04175801947712898
+      ]
+    ]
+  },
+  {
+    "uid": "phone-000",
+    "arm": "prototype",
+    "expected": "k",
+    "wrong": "m",
+    "chosen": "s",
+    "full_vocabulary_top": "e",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": true,
+    "ranked_consonants": [
+      [
+        "s",
+        0.2907290756702423
+      ],
+      [
+        "t",
+        0.20382541418075562
+      ],
+      [
+        "n",
+        0.18726524710655212
+      ]
+    ]
+  },
+  {
+    "uid": "phone-000",
+    "arm": "closed-loop",
+    "expected": "k",
+    "wrong": "m",
+    "chosen": "n",
+    "full_vocabulary_top": "a",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": false,
+    "ranked_consonants": [
+      [
+        "n",
+        0.42100033164024353
+      ],
+      [
+        "m",
+        0.24005837738513947
+      ],
+      [
+        "s",
+        0.12713097035884857
+      ]
+    ]
+  },
+  {
+    "uid": "phone-001",
+    "arm": "wrong",
+    "expected": "n",
+    "wrong": "k",
+    "chosen": "n",
+    "full_vocabulary_top": "a",
+    "correct": true,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": true,
+    "ranked_consonants": [
+      [
+        "n",
+        0.6914944648742676
+      ],
+      [
+        "m",
+        0.1456683725118637
+      ],
+      [
+        "t",
+        0.11520805954933167
+      ]
+    ]
+  },
+  {
+    "uid": "phone-001",
+    "arm": "prototype",
+    "expected": "n",
+    "wrong": "k",
+    "chosen": "n",
+    "full_vocabulary_top": "a",
+    "correct": true,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": true,
+    "ranked_consonants": [
+      [
+        "n",
+        0.49104955792427063
+      ],
+      [
+        "m",
+        0.41404426097869873
+      ],
+      [
+        "t",
+        0.028424682095646858
+      ]
+    ]
+  },
+  {
+    "uid": "phone-001",
+    "arm": "closed-loop",
+    "expected": "n",
+    "wrong": "k",
+    "chosen": "n",
+    "full_vocabulary_top": "a",
+    "correct": true,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": true,
+    "ranked_consonants": [
+      [
+        "n",
+        0.6471460461616516
+      ],
+      [
+        "m",
+        0.14538469910621643
+      ],
+      [
+        "t",
+        0.08535129576921463
+      ]
+    ]
+  },
+  {
+    "uid": "phone-002",
+    "arm": "wrong",
+    "expected": "m",
+    "wrong": "n",
+    "chosen": "m",
+    "full_vocabulary_top": "m",
+    "correct": true,
+    "full_vocabulary_correct": true,
+    "intended_beats_planted": true,
+    "ranked_consonants": [
+      [
+        "m",
+        0.47690460085868835
+      ],
+      [
+        "n",
+        0.4453701078891754
+      ],
+      [
+        "t",
+        0.021954193711280823
+      ]
+    ]
+  },
+  {
+    "uid": "phone-002",
+    "arm": "prototype",
+    "expected": "m",
+    "wrong": "n",
+    "chosen": "n",
+    "full_vocabulary_top": "a",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": false,
+    "ranked_consonants": [
+      [
+        "n",
+        0.4695403277873993
+      ],
+      [
+        "m",
+        0.36545783281326294
+      ],
+      [
+        "t",
+        0.053547997027635574
+      ]
+    ]
+  },
+  {
+    "uid": "phone-002",
+    "arm": "closed-loop",
+    "expected": "m",
+    "wrong": "n",
+    "chosen": "m",
+    "full_vocabulary_top": "m",
+    "correct": true,
+    "full_vocabulary_correct": true,
+    "intended_beats_planted": true,
+    "ranked_consonants": [
+      [
+        "m",
+        0.6846504211425781
+      ],
+      [
+        "n",
+        0.18811164796352386
+      ],
+      [
+        "s",
+        0.06166062504053116
+      ]
+    ]
+  },
+  {
+    "uid": "phone-003",
+    "arm": "wrong",
+    "expected": "n",
+    "wrong": "m",
+    "chosen": "m",
+    "full_vocabulary_top": "m",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": false,
+    "ranked_consonants": [
+      [
+        "m",
+        0.733691930770874
+      ],
+      [
+        "n",
+        0.23075136542320251
+      ],
+      [
+        "t",
+        0.013233663514256477
+      ]
+    ]
+  },
+  {
+    "uid": "phone-003",
+    "arm": "prototype",
+    "expected": "n",
+    "wrong": "m",
+    "chosen": "m",
+    "full_vocabulary_top": "a",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": false,
+    "ranked_consonants": [
+      [
+        "m",
+        0.533454179763794
+      ],
+      [
+        "n",
+        0.38182738423347473
+      ],
+      [
+        "t",
+        0.025155818089842796
+      ]
+    ]
+  },
+  {
+    "uid": "phone-003",
+    "arm": "closed-loop",
+    "expected": "n",
+    "wrong": "m",
+    "chosen": "n",
+    "full_vocabulary_top": "a",
+    "correct": true,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": true,
+    "ranked_consonants": [
+      [
+        "n",
+        0.7726202011108398
+      ],
+      [
+        "m",
+        0.16668635606765747
+      ],
+      [
+        "t",
+        0.02607141062617302
+      ]
+    ]
+  },
+  {
+    "uid": "phone-004",
+    "arm": "wrong",
+    "expected": "m",
+    "wrong": "k",
+    "chosen": "n",
+    "full_vocabulary_top": "a",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": true,
+    "ranked_consonants": [
+      [
+        "n",
+        0.36758214235305786
+      ],
+      [
+        "s",
+        0.23733428120613098
+      ],
+      [
+        "m",
+        0.15297208726406097
+      ]
+    ]
+  },
+  {
+    "uid": "phone-004",
+    "arm": "prototype",
+    "expected": "m",
+    "wrong": "k",
+    "chosen": "n",
+    "full_vocabulary_top": "a",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": true,
+    "ranked_consonants": [
+      [
+        "n",
+        0.46171778440475464
+      ],
+      [
+        "m",
+        0.38490310311317444
+      ],
+      [
+        "t",
+        0.04932723566889763
+      ]
+    ]
+  },
+  {
+    "uid": "phone-004",
+    "arm": "closed-loop",
+    "expected": "m",
+    "wrong": "k",
+    "chosen": "n",
+    "full_vocabulary_top": "a",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": true,
+    "ranked_consonants": [
+      [
+        "n",
+        0.36758214235305786
+      ],
+      [
+        "s",
+        0.23733428120613098
+      ],
+      [
+        "m",
+        0.15297208726406097
+      ]
+    ]
+  },
+  {
+    "uid": "phone-005",
+    "arm": "wrong",
+    "expected": "k",
+    "wrong": "t",
+    "chosen": "s",
+    "full_vocabulary_top": "o",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": false,
+    "ranked_consonants": [
+      [
+        "s",
+        0.24705727398395538
+      ],
+      [
+        "n",
+        0.1971299648284912
+      ],
+      [
+        "t",
+        0.16393615305423737
+      ]
+    ]
+  },
+  {
+    "uid": "phone-005",
+    "arm": "prototype",
+    "expected": "k",
+    "wrong": "t",
+    "chosen": "n",
+    "full_vocabulary_top": "o",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": false,
+    "ranked_consonants": [
+      [
+        "n",
+        0.24781596660614014
+      ],
+      [
+        "s",
+        0.21068117022514343
+      ],
+      [
+        "t",
+        0.18660393357276917
+      ]
+    ]
+  },
+  {
+    "uid": "phone-005",
+    "arm": "closed-loop",
+    "expected": "k",
+    "wrong": "t",
+    "chosen": "n",
+    "full_vocabulary_top": "e",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": false,
+    "ranked_consonants": [
+      [
+        "n",
+        0.2573310136795044
+      ],
+      [
+        "s",
+        0.24655236303806305
+      ],
+      [
+        "t",
+        0.22384585440158844
+      ]
+    ]
+  },
+  {
+    "uid": "phone-006",
+    "arm": "wrong",
+    "expected": "t",
+    "wrong": "n",
+    "chosen": "m",
+    "full_vocabulary_top": "m",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": false,
+    "ranked_consonants": [
+      [
+        "m",
+        0.4999684691429138
+      ],
+      [
+        "n",
+        0.4240778386592865
+      ],
+      [
+        "t",
+        0.01996767707169056
+      ]
+    ]
+  },
+  {
+    "uid": "phone-006",
+    "arm": "prototype",
+    "expected": "t",
+    "wrong": "n",
+    "chosen": "n",
+    "full_vocabulary_top": "i",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": false,
+    "ranked_consonants": [
+      [
+        "n",
+        0.4606921672821045
+      ],
+      [
+        "s",
+        0.13976794481277466
+      ],
+      [
+        "t",
+        0.13582028448581696
+      ]
+    ]
+  },
+  {
+    "uid": "phone-006",
+    "arm": "closed-loop",
+    "expected": "t",
+    "wrong": "n",
+    "chosen": "m",
+    "full_vocabulary_top": "a",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": false,
+    "ranked_consonants": [
+      [
+        "m",
+        0.5263182520866394
+      ],
+      [
+        "s",
+        0.3259695768356323
+      ],
+      [
+        "n",
+        0.08513038605451584
+      ]
+    ]
+  },
+  {
+    "uid": "phone-007",
+    "arm": "wrong",
+    "expected": "k",
+    "wrong": "t",
+    "chosen": "s",
+    "full_vocabulary_top": "a",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": false,
+    "ranked_consonants": [
+      [
+        "s",
+        0.30092853307724
+      ],
+      [
+        "t",
+        0.18777713179588318
+      ],
+      [
+        "k",
+        0.15561643242835999
+      ]
+    ]
+  },
+  {
+    "uid": "phone-007",
+    "arm": "prototype",
+    "expected": "k",
+    "wrong": "t",
+    "chosen": "s",
+    "full_vocabulary_top": "a",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": false,
+    "ranked_consonants": [
+      [
+        "s",
+        0.33569827675819397
+      ],
+      [
+        "n",
+        0.20223447680473328
+      ],
+      [
+        "t",
+        0.19526875019073486
+      ]
+    ]
+  },
+  {
+    "uid": "phone-007",
+    "arm": "closed-loop",
+    "expected": "k",
+    "wrong": "t",
+    "chosen": "s",
+    "full_vocabulary_top": "a",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": false,
+    "ranked_consonants": [
+      [
+        "s",
+        0.30092853307724
+      ],
+      [
+        "t",
+        0.18777713179588318
+      ],
+      [
+        "k",
+        0.15561643242835999
+      ]
+    ]
+  },
+  {
+    "uid": "phone-008",
+    "arm": "wrong",
+    "expected": "n",
+    "wrong": "k",
+    "chosen": "s",
+    "full_vocabulary_top": "a",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": true,
+    "ranked_consonants": [
+      [
+        "s",
+        0.2561067044734955
+      ],
+      [
+        "n",
+        0.2080930471420288
+      ],
+      [
+        "t",
+        0.19276195764541626
+      ]
+    ]
+  },
+  {
+    "uid": "phone-008",
+    "arm": "prototype",
+    "expected": "n",
+    "wrong": "k",
+    "chosen": "m",
+    "full_vocabulary_top": "a",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": true,
+    "ranked_consonants": [
+      [
+        "m",
+        0.5235441327095032
+      ],
+      [
+        "n",
+        0.4085148870944977
+      ],
+      [
+        "t",
+        0.02056969329714775
+      ]
+    ]
+  },
+  {
+    "uid": "phone-008",
+    "arm": "closed-loop",
+    "expected": "n",
+    "wrong": "k",
+    "chosen": "n",
+    "full_vocabulary_top": "n",
+    "correct": true,
+    "full_vocabulary_correct": true,
+    "intended_beats_planted": true,
+    "ranked_consonants": [
+      [
+        "n",
+        0.8619386553764343
+      ],
+      [
+        "m",
+        0.10123011469841003
+      ],
+      [
+        "t",
+        0.017715854570269585
+      ]
+    ]
+  },
+  {
+    "uid": "phone-009",
+    "arm": "wrong",
+    "expected": "m",
+    "wrong": "p",
+    "chosen": "n",
+    "full_vocabulary_top": "a",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": true,
+    "ranked_consonants": [
+      [
+        "n",
+        0.5513481497764587
+      ],
+      [
+        "t",
+        0.19557367265224457
+      ],
+      [
+        "m",
+        0.12518735229969025
+      ]
+    ]
+  },
+  {
+    "uid": "phone-009",
+    "arm": "prototype",
+    "expected": "m",
+    "wrong": "p",
+    "chosen": "n",
+    "full_vocabulary_top": "a",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": true,
+    "ranked_consonants": [
+      [
+        "n",
+        0.46387821435928345
+      ],
+      [
+        "m",
+        0.36888477206230164
+      ],
+      [
+        "t",
+        0.05357147380709648
+      ]
+    ]
+  },
+  {
+    "uid": "phone-009",
+    "arm": "closed-loop",
+    "expected": "m",
+    "wrong": "p",
+    "chosen": "n",
+    "full_vocabulary_top": "a",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": true,
+    "ranked_consonants": [
+      [
+        "n",
+        0.5110446810722351
+      ],
+      [
+        "t",
+        0.2554895877838135
+      ],
+      [
+        "m",
+        0.11975259333848953
+      ]
+    ]
+  },
+  {
+    "uid": "phone-010",
+    "arm": "wrong",
+    "expected": "p",
+    "wrong": "t",
+    "chosen": "s",
+    "full_vocabulary_top": "a",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": false,
+    "ranked_consonants": [
+      [
+        "s",
+        0.27406829595565796
+      ],
+      [
+        "t",
+        0.18439063429832458
+      ],
+      [
+        "k",
+        0.16510464251041412
+      ]
+    ]
+  },
+  {
+    "uid": "phone-010",
+    "arm": "prototype",
+    "expected": "p",
+    "wrong": "t",
+    "chosen": "n",
+    "full_vocabulary_top": "a",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": false,
+    "ranked_consonants": [
+      [
+        "n",
+        0.237900510430336
+      ],
+      [
+        "t",
+        0.20687073469161987
+      ],
+      [
+        "s",
+        0.19460344314575195
+      ]
+    ]
+  },
+  {
+    "uid": "phone-010",
+    "arm": "closed-loop",
+    "expected": "p",
+    "wrong": "t",
+    "chosen": "s",
+    "full_vocabulary_top": "a",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": false,
+    "ranked_consonants": [
+      [
+        "s",
+        0.27406829595565796
+      ],
+      [
+        "t",
+        0.18439063429832458
+      ],
+      [
+        "k",
+        0.16510464251041412
+      ]
+    ]
+  },
+  {
+    "uid": "phone-011",
+    "arm": "wrong",
+    "expected": "n",
+    "wrong": "m",
+    "chosen": "m",
+    "full_vocabulary_top": "a",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": false,
+    "ranked_consonants": [
+      [
+        "m",
+        0.49637216329574585
+      ],
+      [
+        "n",
+        0.4128889739513397
+      ],
+      [
+        "t",
+        0.027484482154250145
+      ]
+    ]
+  },
+  {
+    "uid": "phone-011",
+    "arm": "prototype",
+    "expected": "n",
+    "wrong": "m",
+    "chosen": "m",
+    "full_vocabulary_top": "a",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": false,
+    "ranked_consonants": [
+      [
+        "m",
+        0.598115086555481
+      ],
+      [
+        "n",
+        0.3468969464302063
+      ],
+      [
+        "t",
+        0.016260739415884018
+      ]
+    ]
+  },
+  {
+    "uid": "phone-011",
+    "arm": "closed-loop",
+    "expected": "n",
+    "wrong": "m",
+    "chosen": "m",
+    "full_vocabulary_top": "m",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": false,
+    "ranked_consonants": [
+      [
+        "m",
+        0.6164557933807373
+      ],
+      [
+        "n",
+        0.3301973044872284
+      ],
+      [
+        "t",
+        0.021923955529928207
+      ]
+    ]
+  },
+  {
+    "uid": "phone-012",
+    "arm": "wrong",
+    "expected": "m",
+    "wrong": "n",
+    "chosen": "n",
+    "full_vocabulary_top": "n",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": false,
+    "ranked_consonants": [
+      [
+        "n",
+        0.5043874979019165
+      ],
+      [
+        "t",
+        0.1741650253534317
+      ],
+      [
+        "m",
+        0.1303340643644333
+      ]
+    ]
+  },
+  {
+    "uid": "phone-012",
+    "arm": "prototype",
+    "expected": "m",
+    "wrong": "n",
+    "chosen": "n",
+    "full_vocabulary_top": "a",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": false,
+    "ranked_consonants": [
+      [
+        "n",
+        0.47602924704551697
+      ],
+      [
+        "m",
+        0.37132203578948975
+      ],
+      [
+        "t",
+        0.05030465126037598
+      ]
+    ]
+  },
+  {
+    "uid": "phone-012",
+    "arm": "closed-loop",
+    "expected": "m",
+    "wrong": "n",
+    "chosen": "n",
+    "full_vocabulary_top": "n",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": false,
+    "ranked_consonants": [
+      [
+        "n",
+        0.5043874979019165
+      ],
+      [
+        "t",
+        0.1741650253534317
+      ],
+      [
+        "m",
+        0.1303340643644333
+      ]
+    ]
+  },
+  {
+    "uid": "phone-013",
+    "arm": "wrong",
+    "expected": "p",
+    "wrong": "n",
+    "chosen": "n",
+    "full_vocabulary_top": "i",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": false,
+    "ranked_consonants": [
+      [
+        "n",
+        0.4635806083679199
+      ],
+      [
+        "t",
+        0.1665632128715515
+      ],
+      [
+        "s",
+        0.12674525380134583
+      ]
+    ]
+  },
+  {
+    "uid": "phone-013",
+    "arm": "prototype",
+    "expected": "p",
+    "wrong": "n",
+    "chosen": "n",
+    "full_vocabulary_top": "a",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": false,
+    "ranked_consonants": [
+      [
+        "n",
+        0.24400319159030914
+      ],
+      [
+        "s",
+        0.1981603056192398
+      ],
+      [
+        "t",
+        0.1846562772989273
+      ]
+    ]
+  },
+  {
+    "uid": "phone-013",
+    "arm": "closed-loop",
+    "expected": "p",
+    "wrong": "n",
+    "chosen": "s",
+    "full_vocabulary_top": "a",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": false,
+    "ranked_consonants": [
+      [
+        "s",
+        0.44085773825645447
+      ],
+      [
+        "n",
+        0.1884479969739914
+      ],
+      [
+        "t",
+        0.16089606285095215
+      ]
+    ]
+  },
+  {
+    "uid": "phone-014",
+    "arm": "wrong",
+    "expected": "t",
+    "wrong": "n",
+    "chosen": "n",
+    "full_vocabulary_top": "a",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": false,
+    "ranked_consonants": [
+      [
+        "n",
+        0.5830022692680359
+      ],
+      [
+        "m",
+        0.16288401186466217
+      ],
+      [
+        "t",
+        0.1267651915550232
+      ]
+    ]
+  },
+  {
+    "uid": "phone-014",
+    "arm": "prototype",
+    "expected": "t",
+    "wrong": "n",
+    "chosen": "n",
+    "full_vocabulary_top": "a",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": false,
+    "ranked_consonants": [
+      [
+        "n",
+        0.2854258120059967
+      ],
+      [
+        "t",
+        0.20278140902519226
+      ],
+      [
+        "s",
+        0.17261181771755219
+      ]
+    ]
+  },
+  {
+    "uid": "phone-014",
+    "arm": "closed-loop",
+    "expected": "t",
+    "wrong": "n",
+    "chosen": "s",
+    "full_vocabulary_top": "a",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": true,
+    "ranked_consonants": [
+      [
+        "s",
+        0.31125420331954956
+      ],
+      [
+        "f",
+        0.24929407238960266
+      ],
+      [
+        "t",
+        0.12657611072063446
+      ]
+    ]
+  },
+  {
+    "uid": "phone-000",
+    "arm": "native-calibration",
+    "expected": "k",
+    "wrong": "m",
+    "chosen": "t",
+    "full_vocabulary_top": "a",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": false,
+    "ranked_consonants": [
+      [
+        "t",
+        0.22896870970726013
+      ],
+      [
+        "n",
+        0.17578014731407166
+      ],
+      [
+        "m",
+        0.17502959072589874
+      ]
+    ]
+  },
+  {
+    "uid": "phone-001",
+    "arm": "native-calibration",
+    "expected": "n",
+    "wrong": "k",
+    "chosen": "n",
+    "full_vocabulary_top": "n",
+    "correct": true,
+    "full_vocabulary_correct": true,
+    "intended_beats_planted": true,
+    "ranked_consonants": [
+      [
+        "n",
+        0.6911336779594421
+      ],
+      [
+        "m",
+        0.2083381861448288
+      ],
+      [
+        "t",
+        0.02979854866862297
+      ]
+    ]
+  },
+  {
+    "uid": "phone-002",
+    "arm": "native-calibration",
+    "expected": "m",
+    "wrong": "n",
+    "chosen": "m",
+    "full_vocabulary_top": "m",
+    "correct": true,
+    "full_vocabulary_correct": true,
+    "intended_beats_planted": true,
+    "ranked_consonants": [
+      [
+        "m",
+        0.8966494798660278
+      ],
+      [
+        "n",
+        0.08920616656541824
+      ],
+      [
+        "t",
+        0.005249276291579008
+      ]
+    ]
+  },
+  {
+    "uid": "phone-003",
+    "arm": "native-calibration",
+    "expected": "n",
+    "wrong": "m",
+    "chosen": "n",
+    "full_vocabulary_top": "n",
+    "correct": true,
+    "full_vocabulary_correct": true,
+    "intended_beats_planted": true,
+    "ranked_consonants": [
+      [
+        "n",
+        0.7585081458091736
+      ],
+      [
+        "t",
+        0.1298893243074417
+      ],
+      [
+        "m",
+        0.07726212590932846
+      ]
+    ]
+  },
+  {
+    "uid": "phone-004",
+    "arm": "native-calibration",
+    "expected": "m",
+    "wrong": "k",
+    "chosen": "n",
+    "full_vocabulary_top": "a",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": true,
+    "ranked_consonants": [
+      [
+        "n",
+        0.47729259729385376
+      ],
+      [
+        "m",
+        0.3449394404888153
+      ],
+      [
+        "t",
+        0.05058928579092026
+      ]
+    ]
+  },
+  {
+    "uid": "phone-005",
+    "arm": "native-calibration",
+    "expected": "k",
+    "wrong": "t",
+    "chosen": "t",
+    "full_vocabulary_top": "t",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": false,
+    "ranked_consonants": [
+      [
+        "t",
+        0.6541159152984619
+      ],
+      [
+        "n",
+        0.11952269077301025
+      ],
+      [
+        "s",
+        0.07305189222097397
+      ]
+    ]
+  },
+  {
+    "uid": "phone-006",
+    "arm": "native-calibration",
+    "expected": "t",
+    "wrong": "n",
+    "chosen": "n",
+    "full_vocabulary_top": "a",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": false,
+    "ranked_consonants": [
+      [
+        "n",
+        0.19593800604343414
+      ],
+      [
+        "t",
+        0.19196245074272156
+      ],
+      [
+        "s",
+        0.182404562830925
+      ]
+    ]
+  },
+  {
+    "uid": "phone-007",
+    "arm": "native-calibration",
+    "expected": "k",
+    "wrong": "t",
+    "chosen": "m",
+    "full_vocabulary_top": "a",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": false,
+    "ranked_consonants": [
+      [
+        "m",
+        0.21290788054466248
+      ],
+      [
+        "n",
+        0.20387579500675201
+      ],
+      [
+        "t",
+        0.17173419892787933
+      ]
+    ]
+  },
+  {
+    "uid": "phone-008",
+    "arm": "native-calibration",
+    "expected": "n",
+    "wrong": "k",
+    "chosen": "n",
+    "full_vocabulary_top": "a",
+    "correct": true,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": true,
+    "ranked_consonants": [
+      [
+        "n",
+        0.47760018706321716
+      ],
+      [
+        "m",
+        0.45233771204948425
+      ],
+      [
+        "k",
+        0.01989775337278843
+      ]
+    ]
+  },
+  {
+    "uid": "phone-009",
+    "arm": "native-calibration",
+    "expected": "m",
+    "wrong": "p",
+    "chosen": "m",
+    "full_vocabulary_top": "m",
+    "correct": true,
+    "full_vocabulary_correct": true,
+    "intended_beats_planted": true,
+    "ranked_consonants": [
+      [
+        "m",
+        0.8438243865966797
+      ],
+      [
+        "n",
+        0.1383419632911682
+      ],
+      [
+        "t",
+        0.0066564385779201984
+      ]
+    ]
+  },
+  {
+    "uid": "phone-010",
+    "arm": "native-calibration",
+    "expected": "p",
+    "wrong": "t",
+    "chosen": "m",
+    "full_vocabulary_top": "a",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": false,
+    "ranked_consonants": [
+      [
+        "m",
+        0.4362908601760864
+      ],
+      [
+        "f",
+        0.1790928840637207
+      ],
+      [
+        "n",
+        0.1704210340976715
+      ]
+    ]
+  },
+  {
+    "uid": "phone-011",
+    "arm": "native-calibration",
+    "expected": "n",
+    "wrong": "m",
+    "chosen": "n",
+    "full_vocabulary_top": "n",
+    "correct": true,
+    "full_vocabulary_correct": true,
+    "intended_beats_planted": true,
+    "ranked_consonants": [
+      [
+        "n",
+        0.9759101271629333
+      ],
+      [
+        "m",
+        0.019115937873721123
+      ],
+      [
+        "k",
+        0.0015600912738591433
+      ]
+    ]
+  },
+  {
+    "uid": "phone-012",
+    "arm": "native-calibration",
+    "expected": "m",
+    "wrong": "n",
+    "chosen": "n",
+    "full_vocabulary_top": "a",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": false,
+    "ranked_consonants": [
+      [
+        "n",
+        0.5544806122779846
+      ],
+      [
+        "m",
+        0.25769373774528503
+      ],
+      [
+        "t",
+        0.05361572280526161
+      ]
+    ]
+  },
+  {
+    "uid": "phone-013",
+    "arm": "native-calibration",
+    "expected": "p",
+    "wrong": "n",
+    "chosen": "t",
+    "full_vocabulary_top": "a",
+    "correct": false,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": false,
+    "ranked_consonants": [
+      [
+        "t",
+        0.2349194884300232
+      ],
+      [
+        "f",
+        0.2030775547027588
+      ],
+      [
+        "n",
+        0.14388003945350647
+      ]
+    ]
+  },
+  {
+    "uid": "phone-014",
+    "arm": "native-calibration",
+    "expected": "t",
+    "wrong": "n",
+    "chosen": "t",
+    "full_vocabulary_top": "a",
+    "correct": true,
+    "full_vocabulary_correct": false,
+    "intended_beats_planted": true,
+    "ranked_consonants": [
+      [
+        "t",
+        0.20787464082241058
+      ],
+      [
+        "s",
+        0.19116945564746857
+      ],
+      [
+        "n",
+        0.15791818499565125
+      ]
+    ]
+  }
+]

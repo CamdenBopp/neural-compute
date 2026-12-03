@@ -87,6 +87,14 @@ class PhoneText:
             self.high_center,self.high_scale=z["center"],z["scale"]
         self.engine=AcousticProduction()
 
+    def acoustic_tracks(self,words,voice,arm):
+        phones=[self.lexicon[w] for w in words]
+        design=np.asarray([features(self.lexicon,self.symbols,self.voices,voice,("#",word,"#"),False,
+                                  prior_edges(seq,self.prior)) for word,seq in zip(words,phones,strict=True)])
+        low=infer(self.low[arm],design)*self.low_scale+self.low_center
+        high=np.clip(infer(self.high,design)*self.high_scale+self.high_center,np.log(1e-4),0)
+        return low,high
+
     def render(self,row,ordinal,arm,*,reference_intervals=False):
         voice=row["voice_index"]
         words=repair.tokenise(row["text"])
@@ -101,11 +109,9 @@ class PhoneText:
             x=np.stack([duration_features(seq,voice,self.symbols,self.voices) for seq in phones])
             total=np.r_[0,np.cumsum(np.rint(np.clip(np.exp(x@self.clock),.065,1.0)*repair.RATE).astype(int))]
             spec=dict(text=row["text"],intervals=list(zip(total[:-1].tolist(),total[1:].tolist())),samples=int(total[-1]))
-        design=np.asarray([features(self.lexicon,self.symbols,self.voices,voice,("#",word,"#"),False,
-                                  prior_edges(seq,self.prior)) for word,seq in zip(words,phones,strict=True)])
-        low=iter(infer(self.low[arm],design)*self.low_scale+self.low_center)
-        wave=sentence(self.engine,spec,lambda _:next(low),ordinal)
-        high=np.clip(infer(self.high,design)*self.high_scale+self.high_center,np.log(1e-4),0)
+        low,high=self.acoustic_tracks(words,voice,arm)
+        state=iter(low)
+        wave=sentence(self.engine,spec,lambda _:next(state),ordinal)
         lookup={(voice,word):interpolate(value,TIMES,POSITIONS) for word,value in zip(words,high,strict=True)}
         wave=extend(wave,spec["intervals"],words,voice,lookup,ordinal)
         return wave,spec["intervals"]

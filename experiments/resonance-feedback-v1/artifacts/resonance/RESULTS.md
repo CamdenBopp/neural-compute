@@ -304,3 +304,45 @@ In the small arm Whisper inserted 102 words on a single sentence, which remains 
 Extract the nested corpus with `python3.11 -m resonance_lab.archive_word_segments ARCHIVE`. Run `python -m resonance_lab.archive_scale OUT --archive ARCHIVE --library /path/to/libespeak-ng.dylib`, `python3.11 -m resonance_lab.speech_feedback_scores OUT`, then `python3.11 -m resonance_lab.archive_scale_audit OUT --archive ARCHIVE`. The archived 6,000 teacher recordings remain local. The extraction uses the saved manifest and matches the eight-voice inventory's Ava, Nathan and Daniel IDs to their archive voice IDs.
 
 [Scores](archive-scale-1/scores.json) · [Per-voice and vocabulary breakdown](archive-scale-1/scale-audit.json) · [Selection protocol](archive-word-segments-1/protocol.json)
+
+## First phoneme-specific auditory error map and correction trial
+
+The compact auditory observer learned eight consonant labels from 254 isolated native word clips. Its features summarize relative spectral bands, their movement through time, gain, pitch and voicing in 12 frames. A separate correction model trained on 588 artificially corrupted gestures from aligned carrier recordings. It consumes an intended phoneme, the existing control state, and features obtained from the synthesized waveform. It proposes updates to the control trajectory and keeps them only when the observer raises its score for the intended phone. The acoustic map compares synthesized features with the central 80% range measured on training pronunciations. Spectral change offers a transient cue. This implementation has no explicit vocal-tract formant tracker, calibrated nasality estimate, or across-phone transition objective.
+
+The pilot withheld eight word types and two voices from both model fits. Fifteen suitable test slices cover five of the eight consonants. Each starts from the synthesized trajectory of a different consonant. The intended phoneme ID is the only target instruction in the repair loop. Test recordings are used in offline preparation of the diagnostic and as separate native calibration. The target waveform and its controls never enter the repair algorithm. This design tests planted substitutions in isolated 180 ms slices. It does not test spontaneous pronunciation errors or complete words.
+
+The compact observer got 6 of 20 independently held native slices correct. A frozen phonetic CTC model from Meta then graded the waveform outputs independently. Its eight-way score ranks acoustic posterior mass among the predefined consonants; the unrestricted score ranks the full inventory other than the CTC blank. Native calibration checks the same target classes on separately recorded slices. [Frozen CTC model and license](https://huggingface.co/facebook/wav2vec2-lv-60-espeak-cv-ft)
+
+| Condition in the matched second run | Correct out of 15, eight-way | Correct out of 15, unrestricted |
+|---|---:|---:|
+| Planted wrong consonant | 2 | 1 |
+| Fixed learned mean gesture for the target | 1 | 0 |
+| Learned controller with waveform observations masked | 4 | 1 |
+| Learned controller with waveform feedback and acceptance gate | 3 | 2 |
+| Native calibration | 7 | 5 |
+
+The first feedback run scored 4/15 on the restricted recognizer. In the matched second run it recovered two initial misses and lost one initial hit. The masked controller recovered three misses and lost one hit. Closing the loop reduced median deviation in the broad spectral groups from 0.150 to 0.092 training-range units while yielding no reliable phonetic advantage over the same controller with waveform features masked. The low native calibration also limits what the external judge can establish in this isolated format. The experiment records the missing capabilities directly and makes no claim of connected-speech pronunciation repair.
+
+Use `python -m resonance_lab.phone_feedback OUT --library /path/to/libespeak-ng.dylib` and repeat with `--calibration-only` to export native evaluation clips. Use `python -m resonance_lab.phone_error_map OUT --library /path/to/libespeak-ng.dylib` to reproduce the maps. The independent scorer runs as `python -m resonance_lab.phone_feedback_score OUT` in an isolated Python 3.11 environment with PyTorch 2.6, Transformers 4.56.2, SciPy, and the pinned Meta checkpoint cached locally.
+
+[First independent grades](phone-feedback-1/independent-phoneme-scores.json) · [Matched controller grades](phone-feedback-2/independent-phoneme-scores.json) · [Acoustic error map](phone-feedback-2/acoustic-error-map.json)
+
+## Whole-word phoneme contrasts and embedded repairs
+
+Seven minimal pairs were recorded in the same short carrier phrase across eight stock voices, yielding 112 native recordings. The frozen independent phonetic CTC model compares the total acoustic likelihood for both complete phrase transcriptions. Both alternatives allow the same two pronunciations of the unstressed prefix. It favored 109 of the 112 correct native phrases, and got both sides right in 53 of 56 pair-and-voice cells. This is a forced-choice acoustic test, not open transcription or a naturalness judgment.
+
+The synthesis run generates each intended phrase and a deliberately substituted version at the same text-predicted timings. The controller can modify the changed phone in 48 cases, which are the cases whose intended replacement already belongs to its training phone inventory. It edits only the low-band controls in that estimated phone interval, leaving the existing upper-band controller and other control trajectories fixed. The feedback branch listens to a re-render of the local gesture, while the independent judge scores the resulting full phrase. Neither repair method receives the native waveform. Some alternative spellings have appeared in earlier donor training, so this contrast bank is not a new-vocabulary benchmark.
+
+| Output on the same 48 repair cases | Intended alternative chosen | Median log-likelihood margin |
+|---|---:|---:|
+| Native phrase | 46/48 | 6.10 |
+| Directly generated intended phrase | 43/48 | 4.29 |
+| Generated with the alternate phone specified | 35/48 | 1.93 |
+| State-only controller repair | 33/48 | 2.41 |
+| Closed-loop repair | 31/48 | 1.94 |
+
+Many planned substitutions failed to produce a recognizable alternate sound. The independent judge favored the alternate in 13 of 48 repair cases before correction. Closed-loop feedback recovered none of those 13 and made four of the previously correct cases newly wrong. The state-only controller recovered four and made six newly wrong. Restricting the comparison to pair-and-voice cells where both native pronunciations were identified preserves those findings. The controller trained on isolated sounds did not transfer to whole-word local repair. The native calibration shows the measurement can distinguish this set of contrasts when the cues are present.
+
+Run `python3.11 -m resonance_lab.phone_contrast_plan PLAN freeze` and `python3.11 -m resonance_lab.phone_contrast_plan PLAN references` for calibration recordings. Run `python -m resonance_lab.phone_contrast PLAN OUT` with the previous text production and consonant feedback checkpoints available. Score with `python -m resonance_lab.phone_contrast_score PLAN OUT SCORES` and `python -m resonance_lab.phone_contrast_audit SCORES` in the pinned CTC environment described above.
+
+[Contrast scores](phone-contrast-scores-1/scores.json) · [Paired repair audit](phone-contrast-scores-1/audit.json)

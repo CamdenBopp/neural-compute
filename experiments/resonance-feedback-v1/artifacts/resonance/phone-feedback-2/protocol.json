@@ -1,0 +1,28 @@
+{
+  "phones": [
+    "p",
+    "t",
+    "k",
+    "s",
+    "S",
+    "f",
+    "m",
+    "n"
+  ],
+  "test_voices": [
+    12,
+    48
+  ],
+  "observer_fit_clips": 254,
+  "correction_training_examples": 588,
+  "test_cases": 15,
+  "native_observer_test_cases": 20,
+  "native_observer_correct": 6,
+  "observer_fit_loss": 3.6037195059179794e-06,
+  "controller_fit_loss": 0.1040627658367157,
+  "state_only_fit_loss": 0.11936767399311066,
+  "state_only_control": "Same network, training cases and three iterations. Waveform features are masked during training and inference, and it takes each proposed update.",
+  "corruption": "A full planted substitution of another consonant's generated control trajectory.",
+  "inference": "Correction consumes expected phone ID, current controls and waveform features. Held target waveforms and their control tracks are excluded from the repair and prototype arms.",
+  "limitation": "Phone slices, fixed duration and planted starting errors. Spectral group and change traces are cues, not measured physical formants or calibrated estimates of nasality."
+}

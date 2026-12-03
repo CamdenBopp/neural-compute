@@ -1,0 +1,40 @@
+{
+  "calibrated_pair_voice_cells": 53,
+  "total_pair_voice_cells": 56,
+  "comparisons": {
+    "all_repair_cases": {
+      "cases": 48,
+      "by_arm": {
+        "closed-loop": {
+          "recovered": 0,
+          "newly_wrong": 4,
+          "stayed_wrong": 13,
+          "stayed_correct": 31
+        },
+        "state-only": {
+          "recovered": 4,
+          "newly_wrong": 6,
+          "stayed_wrong": 9,
+          "stayed_correct": 29
+        }
+      }
+    },
+    "native_calibrated": {
+      "cases": 43,
+      "by_arm": {
+        "closed-loop": {
+          "recovered": 0,
+          "newly_wrong": 4,
+          "stayed_wrong": 10,
+          "stayed_correct": 29
+        },
+        "state-only": {
+          "recovered": 4,
+          "newly_wrong": 6,
+          "stayed_wrong": 6,
+          "stayed_correct": 27
+        }
+      }
+    }
+  }
+}

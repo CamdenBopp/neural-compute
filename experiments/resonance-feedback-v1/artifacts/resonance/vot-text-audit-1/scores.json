@@ -1,0 +1,93 @@
+{
+  "cases": 24,
+  "changed_by_feedback": 17,
+  "intended_p_recognized_by_word": {
+    "pack": {
+      "cases": 4,
+      "base": 4,
+      "burst_only": 4,
+      "open_vot": 4,
+      "feedback_vot": 4,
+      "b_target": 4
+    },
+    "pat": {
+      "cases": 4,
+      "base": 4,
+      "burst_only": 4,
+      "open_vot": 4,
+      "feedback_vot": 4,
+      "b_target": 4
+    },
+    "pit": {
+      "cases": 4,
+      "base": 4,
+      "burst_only": 4,
+      "open_vot": 3,
+      "feedback_vot": 3,
+      "b_target": 3
+    },
+    "peck": {
+      "cases": 4,
+      "base": 4,
+      "burst_only": 4,
+      "open_vot": 4,
+      "feedback_vot": 4,
+      "b_target": 4
+    },
+    "pill": {
+      "cases": 4,
+      "base": 4,
+      "burst_only": 4,
+      "open_vot": 4,
+      "feedback_vot": 4,
+      "b_target": 4
+    },
+    "puck": {
+      "cases": 4,
+      "base": 4,
+      "burst_only": 4,
+      "open_vot": 4,
+      "feedback_vot": 4,
+      "b_target": 4
+    }
+  },
+  "paired_changes": {
+    "base_to_burst_only": {
+      "observer_improved": 1,
+      "ctc_margin_improved": 11,
+      "ctc_margin_worsened": 13,
+      "ctc_margin_improved_when_observer_improved": 0,
+      "median_ctc_margin_change": -0.1686687469482422,
+      "ctc_rescues": 0,
+      "ctc_regressions": 0
+    },
+    "base_to_open_vot": {
+      "observer_improved": 6,
+      "ctc_margin_improved": 11,
+      "ctc_margin_worsened": 13,
+      "ctc_margin_improved_when_observer_improved": 4,
+      "median_ctc_margin_change": -0.10514450073242188,
+      "ctc_rescues": 0,
+      "ctc_regressions": 1
+    },
+    "open_vot_to_feedback_vot": {
+      "observer_improved": 17,
+      "ctc_margin_improved": 5,
+      "ctc_margin_worsened": 12,
+      "ctc_margin_improved_when_observer_improved": 5,
+      "median_ctc_margin_change": -0.0071735382080078125,
+      "ctc_rescues": 0,
+      "ctc_regressions": 0
+    },
+    "base_to_feedback_vot": {
+      "observer_improved": 19,
+      "ctc_margin_improved": 10,
+      "ctc_margin_worsened": 14,
+      "ctc_margin_improved_when_observer_improved": 8,
+      "median_ctc_margin_change": -0.2923088073730469,
+      "ctc_rescues": 0,
+      "ctc_regressions": 1
+    }
+  },
+  "b_control": "The same likelihood margin is positive for /p/. Lower /p/ counts are better when the renderer received the /b/ word."
+}

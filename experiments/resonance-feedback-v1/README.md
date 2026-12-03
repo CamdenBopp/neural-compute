@@ -68,6 +68,14 @@ The acoustic audit adds STOI on synchronized controls and separate bandwidth, fl
 
 The recording-free release verifier replay is available with `python -m resonance_lab.release_verifier_replay`. Speech data and fitted speech weights are required to rerun the corpus experiments locally.
 
+## Voice onset timing and feedback
+
+A timing observer trained on external acoustic annotations reached a 6.5 ms mean error for the interval from release to voicing on 150 cross-validated /b/ and /p/ clips, with speaker and written word held out. The fixture's separate tutorial decoding tier has a different timestamp distribution and remains diagnostic. On edited human speech, a bounded waveform-feedback controller reduced average planted timing error from 22.5 to 6.0 ms.
+
+On generated /p/ phrases, the same idea improved agreement with the selecting observer. The more discriminating independent recognizer favored /p/ in 12 of 24 cases with or without feedback, versus 14 of 24 for the unmodified renderer. A phonetic judge favored /p/ even on most /b/ controls. These results separate control of an acoustic measure from reliable pronunciation correction.
+
+[Annotation audit and timing benchmark](artifacts/resonance/vot-benchmark-5/scores.json) · [Edited human speech repair](artifacts/resonance/vot-repair-2/scores.json) · [Text-only feedback scores](artifacts/resonance/vot-text-1/scores.json) · [Independent contrast audit](artifacts/resonance/vot-text-grapheme-paired-1/scores.json)
+
 ## Replay and rerun
 
 Run from this package directory on Apple Silicon. The verified environment used Python 3.15.2 with MLX 0.32.4. The synthetic replay uses the included learned oscillator, resonance weights and sparse observer. No speech recordings or TTS service are needed.

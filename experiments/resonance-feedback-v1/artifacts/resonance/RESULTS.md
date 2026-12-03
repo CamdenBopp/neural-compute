@@ -533,3 +533,67 @@ Greater local concentration can verify that an intended signal intervention occu
 Run `python -m resonance_lab.release_verifier OUT` with the archived stop-release renders and recognizer grades. The publication also supplies a deterministic synthetic replay that verifies equal-energy burst concentration and checks a known time shift without a recording.
 
 [Release scores](release-verifier-2/scores.json) · [Per-intervention measurements](release-verifier-2/measurements.json)
+
+## Positive voice onset time on external speech
+
+Voice onset time (VOT) measures the delay from a stop-consonant release to periodic voicing. This experiment uses the AutoVOT tutorial fixture at commit `7901092b870cde2d2e8a985deca9d01baffcecfc`. It contains 208 distinct WAV/TextGrid pairs from two speaker IDs. The verifier receives a target region from the fixture's word and phone tiers, independently of the supplied event timestamps. It evaluates candidates on a 1 ms grid using short-window energy in four frequency bands, local energy rise, periodicity and coarse timing. Its two event distributions are decoded jointly so voicing cannot precede release. A ridge scorer and a timing-only feature ablation provide matched controls. [AutoVOT repository and tutorial](https://github.com/mlml/autovot/tree/7901092b870cde2d2e8a985deca9d01baffcecfc) · [Sonderegger and Keshet, 2012](https://doi.org/10.1121/1.4763995)
+
+The annotation audit changed the evaluation. The tutorial uses its `test` tier for decoding. All 116 endpoints in those files fall on a 10 ms grid to within 10 microseconds, while only 3 of 300 training endpoints do. The median voiced-stop interval is 90.0 ms in that tutorial tier and 10.0 ms in training. The evidence is consistent with the tutorial test bounds being search windows or using a different annotation convention. Their provenance as event labels remains unverified. All comparisons against those intervals remain in the output as diagnostics.
+
+For the primary benchmark, each of the 150 source training examples is evaluated against a fit excluding both its speaker and its written target word. The source contains only initial /b/ and /p/ in controlled carriers.
+
+| Scorer and input | Mean absolute VOT error | Median absolute VOT error | Within 10 ms / 150 |
+|---|---:|---:|---:|
+| Nominal word and phone boundaries | 78.1 ms | 79.7 ms | 2 |
+| Event scoring, alignment features | 34.9 ms | 34.6 ms | 1 |
+| Ridge, alignment and waveform | 10.1 ms | 2.9 ms | 130 |
+| Event scoring, alignment and waveform | 6.5 ms | 2.9 ms | 133 |
+| Same event scorer, filtered to 300–3,100 Hz at evaluation | 6.7 ms | 3.3 ms | 136 |
+
+The scorer needs a supplied target region and covers positive VOT only. This offers evidence for acoustic timing on the two-speaker fixture. Reliability on generated speech, other consonants, prevoicing and unreleased stops still requires separate validation. The detector has no role in the synthesis reward. The code uses newly written NumPy/SciPy routines. AutoVOT code is LGPL-3.0 and the local external speech fixture is excluded from the publication packages. [Source license](https://github.com/mlml/autovot/blob/7901092b870cde2d2e8a985deca9d01baffcecfc/LICENSE)
+
+Download the pinned tutorial files from the AutoVOT repository and extract only `experiments/data/tutorialExample` to `FIXTURES`. Run `python -m resonance_lab.vot_benchmark FIXTURES OUT` and `python -m resonance_lab.vot_benchmark FIXTURES RIDGE --scorer ridge`. All 208 WAVs were checked for unique hashes across the original split.
+
+[Event scores and annotation audit](vot-benchmark-5/scores.json) · [Ridge comparison](vot-benchmark-ridge-5/scores.json) · [Case-level scoring](vot-benchmark-5/measurements.json)
+
+## Closed-loop aspiration timing on controlled speech edits
+
+The fitted event scorer controlled a single actuator that changes the positive VOT of word-initial /p/. Fifty-three recordings from the AutoVOT training partitions had enough aspiration to accept all four perturbations. The verifier was fit separately for each held speaker and written word. Each utterance received −30, −15, +15 and +30 ms edits, plus a clean control. The edit resamples only the central aspirated interval and retains the unedited release and vowel samples. The same coarse search clock is supplied across all variants, including the clock-only ablation. The scalar target was the annotated native VOT, and the renderer had the original speech waveform and known edit region. The controller saw the candidate waveform and target duration, so this isolates the timing feedback decision rather than testing unassisted synthesis or edit-region localization.
+
+The acoustic verifier identified the direction of 198 of 212 planted shifts. Its mean absolute error for measured change from the clean recording was 4.25 ms. The duration controller used an 8 ms abstention threshold, and the iterative arm could select the original candidate or any of up to three proposed fixes.
+
+| Controller | Mean absolute residual, perturbed | Within 10 ms / 212 | Perturbed cases made worse / 212 | Clean cases changed / 53 |
+|---|---:|---:|---:|---:|
+| Unrepaired | 22.5 ms | 0 | 0 | 0 |
+| Clock only | 34.6 ms | 44 | 139 | 53 |
+| One waveform-feedback proposal | 7.1 ms | 181 | 17 | 8 |
+| Up to three waveform-feedback proposals | 6.0 ms | 180 | 6 | 5 |
+| Oracle undo | 0.0 ms | 212 | 0 | 0 |
+
+The iterative controller lowered mean error and reduced harmful corrections relative to one step, while one step placed one more case inside the 10 ms threshold. The 212 perturbed cases are four repeated interventions on 53 originals, with two speaker IDs.
+
+An independent wav2vec2 phonetic model graded the shortened cases as a forced choice between the same pronunciation beginning with /p/ or /b/. The native audio favored /p/ in 53 of 53 cases. Shortened audio remained correct in 52 of 53. Both waveform-feedback variants returned to 53 of 53. The median /p/-over-/b/ log-likelihood margin moved from 4.98 after shortening back to 5.57 with iterative feedback, close to the native 5.57. The already high baseline leaves a one-case gain in categorical recognition and limits the claim to this perturbation, with no separate listener judgment.
+
+Run `python -m resonance_lab.vot_repair FIXTURES OUT` and `python -m resonance_lab.vot_repair_score FIXTURES OUT SCORES` using the local phonetic CTC dependencies and pinned model from `phone_feedback_score.py`.
+
+[Timing and clean-control results](vot-repair-2/scores.json) · [Independent phonetic scores](vot-repair-phonetic-1/scores.json)
+
+## Positive VOT feedback on text-only synthesis
+
+Twenty-four generated carrier sentences crossed six /p/–/b/ word contrasts with four voice labels. Five /p/ words were newly registered pronunciations and “pack” was already in the lexicon. The renderer reads text, the lexicon, model weights and seed. The observer learns from the positive-VOT AutoVOT training records with the evaluation words excluded. A population median for /p/ supplied the duration target, constrained by the generated word clock. No target recording or target-specific reference durations enter generation.
+
+Four matched /p/ renders used the frozen base, a seeded burst alone, the burst with a fixed voicing command, or the same fixed release and up to three feedback adjustments of the local voicing control. The /b/ control changed the text and used the frozen renderer. The burst insertion and voicing envelope are explicit signal processing. Feedback chooses a numerical onset command using the generated waveform.
+
+| Generated condition | Observer mean VOT target error | Phonetic CTC favored /p/ / 24 | Grapheme CTC favored /p/ / 24 |
+|---|---:|---:|---:|
+| Base /p/ | 33.9 ms | 24 | 14 |
+| Burst only | 42.1 ms | 24 | 11 |
+| Open-loop voicing | 38.9 ms | 23 | 12 |
+| Waveform feedback | 18.3 ms | 23 | 12 |
+| Base /b/ control | — | 23 | 5 |
+
+Feedback moved the observer estimate closer to target on 17 of 24 pairs against open-loop voicing. That comparison produced no categorical phonetic rescue or regression. The phonetic judge strongly favored /p/ even on /b/ controls, limiting its ability to measure this contrast on synthesized speech. The more discriminating grapheme judge showed no aggregate gain from feedback, and the unmodified /p/ arm retained the best count. The VOT error here is agreement with the same observer used for selection. It is not a generated-speech annotation or evidence for improved intelligibility. This experiment leaves the production controls, observer domain transfer and independent intelligibility checks as distinct research questions.
+
+Run `python -m resonance_lab.vot_text FIXTURES OUT`. Score phonetic CTC with `python -m resonance_lab.phone_contrast_score PRIOR_PLAN OUT PHONE --synthetic-only --match-arm feedback_vot`. Run `python3.11 -m resonance_lab.vot_text_audit OUT GRAPHEME --grade-grapheme`, then `python -m resonance_lab.vot_text_audit OUT GRAPHEME PAIRED` for the independent comparison.
+
+[Generated observer scores](vot-text-1/scores.json) · [Phonetic scores](vot-text-phonetic-1/scores.json) · [Grapheme paired audit](vot-text-grapheme-paired-1/scores.json)

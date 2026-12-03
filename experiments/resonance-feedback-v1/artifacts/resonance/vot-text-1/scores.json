@@ -1,0 +1,27 @@
+{
+  "cases": 24,
+  "human_training_rows": 132,
+  "native_p_median_ms": 74.79053031795775,
+  "limited_target_cases": 0,
+  "verifier_scores": {
+    "base": {
+      "mean_target_error_ms": 33.91553031795771,
+      "within_10_ms": 0
+    },
+    "burst_only": {
+      "mean_target_error_ms": 42.08219698462439,
+      "within_10_ms": 0
+    },
+    "open_vot": {
+      "mean_target_error_ms": 38.89526515897887,
+      "within_10_ms": 3
+    },
+    "feedback_vot": {
+      "mean_target_error_ms": 18.252809352142,
+      "within_10_ms": 10
+    }
+  },
+  "tts_inference_calls": 0,
+  "speech_recordings_read_by_renderer": 0,
+  "protocol": "Generated controls supply timing and all waveforms. Native waveform examples train the observer and provide a common /p/ scalar prior. Feedback chooses a local voicing control with the same explicit seeded release unchanged. Measured error comes from the controller's own observer. Independent phonetic scores test whether changes transfer to intended sound identity."
+}

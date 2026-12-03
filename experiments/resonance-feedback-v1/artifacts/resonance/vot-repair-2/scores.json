@@ -1,0 +1,86 @@
+{
+  "utterances": 53,
+  "perturbed_cases": 212,
+  "clean_cases": 53,
+  "tolerance_ms": 8,
+  "metrics": {
+    "unrepaired": {
+      "mean_absolute_residual_ms": 22.5,
+      "median_absolute_residual_ms": 22.5,
+      "within_10_ms": 0,
+      "improved": 0,
+      "worsened": 0
+    },
+    "clock_only": {
+      "mean_absolute_residual_ms": 34.58490566037736,
+      "median_absolute_residual_ms": 31.5,
+      "within_10_ms": 44,
+      "improved": 71,
+      "worsened": 139
+    },
+    "one_step": {
+      "mean_absolute_residual_ms": 7.05188679245283,
+      "median_absolute_residual_ms": 3.0,
+      "within_10_ms": 181,
+      "improved": 188,
+      "worsened": 17
+    },
+    "three_tries": {
+      "mean_absolute_residual_ms": 6.0,
+      "median_absolute_residual_ms": 3.0,
+      "within_10_ms": 180,
+      "improved": 188,
+      "worsened": 6
+    },
+    "oracle": {
+      "mean_absolute_residual_ms": 0.0,
+      "median_absolute_residual_ms": 0.0,
+      "within_10_ms": 212,
+      "improved": 212,
+      "worsened": 0
+    }
+  },
+  "clean_controls": {
+    "unrepaired": {
+      "mean_absolute_residual_ms": 0.0,
+      "median_absolute_residual_ms": 0.0,
+      "within_10_ms": 53,
+      "improved": 0,
+      "worsened": 0
+    },
+    "clock_only": {
+      "mean_absolute_residual_ms": 33.79245283018868,
+      "median_absolute_residual_ms": 34.0,
+      "within_10_ms": 0,
+      "improved": 0,
+      "worsened": 53
+    },
+    "one_step": {
+      "mean_absolute_residual_ms": 3.9056603773584904,
+      "median_absolute_residual_ms": 0.0,
+      "within_10_ms": 45,
+      "improved": 0,
+      "worsened": 8
+    },
+    "three_tries": {
+      "mean_absolute_residual_ms": 1.320754716981132,
+      "median_absolute_residual_ms": 0.0,
+      "within_10_ms": 48,
+      "improved": 0,
+      "worsened": 5
+    },
+    "oracle": {
+      "mean_absolute_residual_ms": 0.0,
+      "median_absolute_residual_ms": 0.0,
+      "within_10_ms": 53,
+      "improved": 0,
+      "worsened": 0
+    }
+  },
+  "measurement": {
+    "mean_absolute_shift_error_ms": 4.245283018867955,
+    "median_absolute_shift_error_ms": 8.526512829121202e-14,
+    "correct_shift_direction": 198
+  },
+  "protocol": "Positive /p/ aspiration. Fixed word/phone search timing. All fits exclude the evaluated speaker and written target. A native timestamp defines the edit region and scalar target. The repair policy sees the proposal waveform and scalar target. The renderer uses the pristine waveform to make each proposal."
+}

@@ -1,0 +1,32 @@
+{
+  "phonetizer": "facebook/wav2vec2-lv-60-espeak-cv-ft",
+  "revision": "ae45363bf3413b374fecd9dc8bc1df0e24c3b7f4",
+  "cohort": "Only 30 ms shortening, one per utterance.",
+  "systems": {
+    "native": {
+      "cases": 53,
+      "p_favored": 53,
+      "median_log_margin": 5.568653583526611,
+      "improved_over_perturbed": 43
+    },
+    "unrepaired": {
+      "cases": 53,
+      "p_favored": 52,
+      "median_log_margin": 4.977530002593994,
+      "improved_over_perturbed": 0
+    },
+    "one_step": {
+      "cases": 53,
+      "p_favored": 53,
+      "median_log_margin": 5.582904815673828,
+      "improved_over_perturbed": 45
+    },
+    "three_tries": {
+      "cases": 53,
+      "p_favored": 53,
+      "median_log_margin": 5.568126201629639,
+      "improved_over_perturbed": 43
+    }
+  },
+  "verifier_input": "Target word waveform cropped at coarse source word bounds. Forced choice with a shared tail inventory. The CTC model did not select repairs."
+}

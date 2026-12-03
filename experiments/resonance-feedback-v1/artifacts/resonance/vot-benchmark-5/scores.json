@@ -1,0 +1,1116 @@
+{
+  "tutorial_commit": "7901092b870cde2d2e8a985deca9d01baffcecfc",
+  "scorer": "distribution",
+  "train": 150,
+  "test": 58,
+  "reference_status": {
+    "training_partition": "Source training targets. Cross-validation uses only other-speaker recordings.",
+    "provided_test": "Source tutorial decoding targets. Annotation provenance differs and is unverified. Retained for diagnostics rather than gold scoring."
+  },
+  "test_by_speaker": {
+    "1054": 37,
+    "1144": 21
+  },
+  "annotations_inside_search_window": 58,
+  "annotation_audit": {
+    "train-B": {
+      "cases": 75,
+      "median_vot_ms": 9.961519345781934,
+      "median_release_after_word_start_ms": 93.81588294289145,
+      "releases_within_1ms_of_word_start": 2,
+      "endpoints_near_10ms_grid": 2,
+      "endpoints": 150
+    },
+    "train-P": {
+      "cases": 75,
+      "median_vot_ms": 74.80440927243959,
+      "median_release_after_word_start_ms": 90.22078123308508,
+      "releases_within_1ms_of_word_start": 0,
+      "endpoints_near_10ms_grid": 1,
+      "endpoints": 150
+    },
+    "test-B": {
+      "cases": 26,
+      "median_vot_ms": 89.99899999999994,
+      "median_release_after_word_start_ms": 40.00100000000006,
+      "releases_within_1ms_of_word_start": 0,
+      "endpoints_near_10ms_grid": 52,
+      "endpoints": 52
+    },
+    "test-P": {
+      "cases": 32,
+      "median_vot_ms": 124.99899999999991,
+      "median_release_after_word_start_ms": 50.001000000000076,
+      "releases_within_1ms_of_word_start": 0,
+      "endpoints_near_10ms_grid": 64,
+      "endpoints": 64
+    }
+  },
+  "systems": {
+    "provided_split-B": {
+      "cases": 26,
+      "nominal_boundaries": {
+        "release": {
+          "mae_ms": 40.001000000000055,
+          "median_ms": 40.00100000000006,
+          "within_10ms": 0
+        },
+        "voicing": {
+          "mae_ms": 30.000000000000025,
+          "median_ms": 30.00000000000003,
+          "within_10ms": 0
+        },
+        "vot": {
+          "mae_ms": 10.001000000000024,
+          "median_ms": 10.001000000000033,
+          "within_10ms": 0
+        }
+      },
+      "alignment": {
+        "release": {
+          "mae_ms": 28.845384615384628,
+          "median_ms": 28.998999999999995,
+          "within_10ms": 5
+        },
+        "voicing": {
+          "mae_ms": 16.999999999999922,
+          "median_ms": 16.999999999999904,
+          "within_10ms": 0
+        },
+        "vot": {
+          "mae_ms": 41.922307692307626,
+          "median_ms": 45.998999999999896,
+          "within_10ms": 2
+        }
+      },
+      "acoustic": {
+        "release": {
+          "mae_ms": 55.96061538461541,
+          "median_ms": 59.999000000000024,
+          "within_10ms": 2
+        },
+        "voicing": {
+          "mae_ms": 20.88461538461531,
+          "median_ms": 21.000000000000018,
+          "within_10ms": 2
+        },
+        "vot": {
+          "mae_ms": 75.22984615384611,
+          "median_ms": 83.99899999999994,
+          "within_10ms": 0
+        }
+      },
+      "narrow": {
+        "release": {
+          "mae_ms": 56.037615384615414,
+          "median_ms": 59.499000000000024,
+          "within_10ms": 2
+        },
+        "voicing": {
+          "mae_ms": 23.384615384615305,
+          "median_ms": 22.999999999999908,
+          "within_10ms": 1
+        },
+        "vot": {
+          "mae_ms": 77.72984615384611,
+          "median_ms": 83.99899999999994,
+          "within_10ms": 0
+        }
+      }
+    },
+    "provided_split-P": {
+      "cases": 32,
+      "nominal_boundaries": {
+        "release": {
+          "mae_ms": 50.00100000000007,
+          "median_ms": 50.001000000000076,
+          "within_10ms": 0
+        },
+        "voicing": {
+          "mae_ms": 30.00000000000003,
+          "median_ms": 30.00000000000003,
+          "within_10ms": 0
+        },
+        "vot": {
+          "mae_ms": 20.00100000000004,
+          "median_ms": 20.001000000000047,
+          "within_10ms": 0
+        }
+      },
+      "alignment": {
+        "release": {
+          "mae_ms": 66.49900000000005,
+          "median_ms": 63.99900000000003,
+          "within_10ms": 0
+        },
+        "voicing": {
+          "mae_ms": 16.999999999999872,
+          "median_ms": 16.999999999999904,
+          "within_10ms": 0
+        },
+        "vot": {
+          "mae_ms": 83.49899999999991,
+          "median_ms": 80.99899999999988,
+          "within_10ms": 0
+        }
+      },
+      "acoustic": {
+        "release": {
+          "mae_ms": 36.81150000000001,
+          "median_ms": 34.999,
+          "within_10ms": 1
+        },
+        "voicing": {
+          "mae_ms": 22.624999999999886,
+          "median_ms": 20.99999999999985,
+          "within_10ms": 2
+        },
+        "vot": {
+          "mae_ms": 59.43649999999988,
+          "median_ms": 54.49899999999991,
+          "within_10ms": 0
+        }
+      },
+      "narrow": {
+        "release": {
+          "mae_ms": 36.49900000000001,
+          "median_ms": 34.499,
+          "within_10ms": 1
+        },
+        "voicing": {
+          "mae_ms": 19.937499999999883,
+          "median_ms": 15.499999999999847,
+          "within_10ms": 8
+        },
+        "vot": {
+          "mae_ms": 55.81149999999988,
+          "median_ms": 50.99899999999985,
+          "within_10ms": 0
+        }
+      }
+    },
+    "provided_split-all": {
+      "cases": 58,
+      "nominal_boundaries": {
+        "release": {
+          "mae_ms": 45.51824137931042,
+          "median_ms": 50.001000000000076,
+          "within_10ms": 0
+        },
+        "voicing": {
+          "mae_ms": 30.00000000000003,
+          "median_ms": 30.00000000000003,
+          "within_10ms": 0
+        },
+        "vot": {
+          "mae_ms": 15.51824137931038,
+          "median_ms": 20.001000000000047,
+          "within_10ms": 0
+        }
+      },
+      "alignment": {
+        "release": {
+          "mae_ms": 49.619793103448316,
+          "median_ms": 48.99900000000002,
+          "within_10ms": 5
+        },
+        "voicing": {
+          "mae_ms": 16.999999999999893,
+          "median_ms": 16.999999999999904,
+          "within_10ms": 0
+        },
+        "vot": {
+          "mae_ms": 64.86117241379303,
+          "median_ms": 65.99899999999992,
+          "within_10ms": 2
+        }
+      },
+      "acoustic": {
+        "release": {
+          "mae_ms": 45.39558620689656,
+          "median_ms": 45.49900000000001,
+          "within_10ms": 3
+        },
+        "voicing": {
+          "mae_ms": 21.8448275862068,
+          "median_ms": 20.999999999999908,
+          "within_10ms": 4
+        },
+        "vot": {
+          "mae_ms": 66.51627586206887,
+          "median_ms": 65.99899999999991,
+          "within_10ms": 0
+        }
+      },
+      "narrow": {
+        "release": {
+          "mae_ms": 45.25768965517242,
+          "median_ms": 42.99900000000001,
+          "within_10ms": 3
+        },
+        "voicing": {
+          "mae_ms": 21.48275862068955,
+          "median_ms": 20.999999999999908,
+          "within_10ms": 9
+        },
+        "vot": {
+          "mae_ms": 65.6369655172413,
+          "median_ms": 64.49899999999987,
+          "within_10ms": 0
+        }
+      }
+    },
+    "held_speaker-B": {
+      "cases": 26,
+      "nominal_boundaries": {
+        "release": {
+          "mae_ms": 40.001000000000055,
+          "median_ms": 40.00100000000006,
+          "within_10ms": 0
+        },
+        "voicing": {
+          "mae_ms": 30.000000000000025,
+          "median_ms": 30.00000000000003,
+          "within_10ms": 0
+        },
+        "vot": {
+          "mae_ms": 10.001000000000024,
+          "median_ms": 10.001000000000033,
+          "within_10ms": 0
+        }
+      },
+      "alignment": {
+        "release": {
+          "mae_ms": 26.922307692307683,
+          "median_ms": 25.00000000000002,
+          "within_10ms": 2
+        },
+        "voicing": {
+          "mae_ms": 16.73076923076915,
+          "median_ms": 16.999999999999904,
+          "within_10ms": 0
+        },
+        "vot": {
+          "mae_ms": 39.806923076923,
+          "median_ms": 41.998999999999896,
+          "within_10ms": 2
+        }
+      },
+      "acoustic": {
+        "release": {
+          "mae_ms": 55.691384615384635,
+          "median_ms": 59.999000000000024,
+          "within_10ms": 2
+        },
+        "voicing": {
+          "mae_ms": 21.076923076923002,
+          "median_ms": 21.000000000000018,
+          "within_10ms": 2
+        },
+        "vot": {
+          "mae_ms": 75.15292307692303,
+          "median_ms": 81.99899999999994,
+          "within_10ms": 0
+        }
+      },
+      "narrow": {
+        "release": {
+          "mae_ms": 55.72992307692311,
+          "median_ms": 59.499000000000024,
+          "within_10ms": 2
+        },
+        "voicing": {
+          "mae_ms": 23.26923076923068,
+          "median_ms": 22.999999999999908,
+          "within_10ms": 1
+        },
+        "vot": {
+          "mae_ms": 77.30676923076918,
+          "median_ms": 83.99899999999994,
+          "within_10ms": 0
+        }
+      }
+    },
+    "held_speaker-P": {
+      "cases": 32,
+      "nominal_boundaries": {
+        "release": {
+          "mae_ms": 50.00100000000007,
+          "median_ms": 50.001000000000076,
+          "within_10ms": 0
+        },
+        "voicing": {
+          "mae_ms": 30.00000000000003,
+          "median_ms": 30.00000000000003,
+          "within_10ms": 0
+        },
+        "vot": {
+          "mae_ms": 20.00100000000004,
+          "median_ms": 20.001000000000047,
+          "within_10ms": 0
+        }
+      },
+      "alignment": {
+        "release": {
+          "mae_ms": 65.12400000000005,
+          "median_ms": 62.999000000000024,
+          "within_10ms": 0
+        },
+        "voicing": {
+          "mae_ms": 16.56249999999987,
+          "median_ms": 16.999999999999737,
+          "within_10ms": 0
+        },
+        "vot": {
+          "mae_ms": 81.68649999999991,
+          "median_ms": 79.49899999999988,
+          "within_10ms": 0
+        }
+      },
+      "acoustic": {
+        "release": {
+          "mae_ms": 36.59275000000001,
+          "median_ms": 33.999,
+          "within_10ms": 1
+        },
+        "voicing": {
+          "mae_ms": 24.281249999999876,
+          "median_ms": 20.99999999999985,
+          "within_10ms": 1
+        },
+        "vot": {
+          "mae_ms": 60.87399999999988,
+          "median_ms": 57.49899999999991,
+          "within_10ms": 0
+        }
+      },
+      "narrow": {
+        "release": {
+          "mae_ms": 36.24900000000001,
+          "median_ms": 33.499,
+          "within_10ms": 1
+        },
+        "voicing": {
+          "mae_ms": 21.406249999999893,
+          "median_ms": 16.499999999999957,
+          "within_10ms": 8
+        },
+        "vot": {
+          "mae_ms": 57.03024999999989,
+          "median_ms": 52.49899999999985,
+          "within_10ms": 0
+        }
+      }
+    },
+    "held_speaker-all": {
+      "cases": 58,
+      "nominal_boundaries": {
+        "release": {
+          "mae_ms": 45.51824137931042,
+          "median_ms": 50.001000000000076,
+          "within_10ms": 0
+        },
+        "voicing": {
+          "mae_ms": 30.00000000000003,
+          "median_ms": 30.00000000000003,
+          "within_10ms": 0
+        },
+        "vot": {
+          "mae_ms": 15.51824137931038,
+          "median_ms": 20.001000000000047,
+          "within_10ms": 0
+        }
+      },
+      "alignment": {
+        "release": {
+          "mae_ms": 47.99910344827589,
+          "median_ms": 44.99900000000001,
+          "within_10ms": 2
+        },
+        "voicing": {
+          "mae_ms": 16.637931034482644,
+          "median_ms": 16.999999999999904,
+          "within_10ms": 0
+        },
+        "vot": {
+          "mae_ms": 62.91289655172406,
+          "median_ms": 61.99899999999991,
+          "within_10ms": 2
+        }
+      },
+      "acoustic": {
+        "release": {
+          "mae_ms": 45.154206896551734,
+          "median_ms": 46.49900000000001,
+          "within_10ms": 3
+        },
+        "voicing": {
+          "mae_ms": 22.844827586206794,
+          "median_ms": 20.999999999999908,
+          "within_10ms": 3
+        },
+        "vot": {
+          "mae_ms": 67.27489655172404,
+          "median_ms": 67.49899999999985,
+          "within_10ms": 0
+        }
+      },
+      "narrow": {
+        "release": {
+          "mae_ms": 44.981827586206904,
+          "median_ms": 42.99900000000001,
+          "within_10ms": 3
+        },
+        "voicing": {
+          "mae_ms": 22.24137931034473,
+          "median_ms": 20.999999999999908,
+          "within_10ms": 9
+        },
+        "vot": {
+          "mae_ms": 66.11972413793094,
+          "median_ms": 63.49899999999987,
+          "within_10ms": 0
+        }
+      }
+    },
+    "held_speaker_and_word-B": {
+      "cases": 26,
+      "nominal_boundaries": {
+        "release": {
+          "mae_ms": 40.001000000000055,
+          "median_ms": 40.00100000000006,
+          "within_10ms": 0
+        },
+        "voicing": {
+          "mae_ms": 30.000000000000025,
+          "median_ms": 30.00000000000003,
+          "within_10ms": 0
+        },
+        "vot": {
+          "mae_ms": 10.001000000000024,
+          "median_ms": 10.001000000000033,
+          "within_10ms": 0
+        }
+      },
+      "alignment": {
+        "release": {
+          "mae_ms": 26.460769230769223,
+          "median_ms": 25.50000000000002,
+          "within_10ms": 3
+        },
+        "voicing": {
+          "mae_ms": 16.73076923076915,
+          "median_ms": 16.999999999999904,
+          "within_10ms": 0
+        },
+        "vot": {
+          "mae_ms": 39.34538461538454,
+          "median_ms": 41.998999999999896,
+          "within_10ms": 2
+        }
+      },
+      "acoustic": {
+        "release": {
+          "mae_ms": 55.691384615384635,
+          "median_ms": 59.999000000000024,
+          "within_10ms": 2
+        },
+        "voicing": {
+          "mae_ms": 21.307692307692232,
+          "median_ms": 21.500000000000018,
+          "within_10ms": 2
+        },
+        "vot": {
+          "mae_ms": 75.38369230769226,
+          "median_ms": 81.99899999999994,
+          "within_10ms": 0
+        }
+      },
+      "narrow": {
+        "release": {
+          "mae_ms": 55.72992307692311,
+          "median_ms": 59.499000000000024,
+          "within_10ms": 2
+        },
+        "voicing": {
+          "mae_ms": 23.26923076923068,
+          "median_ms": 22.999999999999908,
+          "within_10ms": 1
+        },
+        "vot": {
+          "mae_ms": 77.30676923076918,
+          "median_ms": 83.99899999999994,
+          "within_10ms": 0
+        }
+      }
+    },
+    "held_speaker_and_word-P": {
+      "cases": 32,
+      "nominal_boundaries": {
+        "release": {
+          "mae_ms": 50.00100000000007,
+          "median_ms": 50.001000000000076,
+          "within_10ms": 0
+        },
+        "voicing": {
+          "mae_ms": 30.00000000000003,
+          "median_ms": 30.00000000000003,
+          "within_10ms": 0
+        },
+        "vot": {
+          "mae_ms": 20.00100000000004,
+          "median_ms": 20.001000000000047,
+          "within_10ms": 0
+        }
+      },
+      "alignment": {
+        "release": {
+          "mae_ms": 65.87400000000004,
+          "median_ms": 62.999000000000024,
+          "within_10ms": 0
+        },
+        "voicing": {
+          "mae_ms": 16.56249999999987,
+          "median_ms": 16.999999999999737,
+          "within_10ms": 0
+        },
+        "vot": {
+          "mae_ms": 82.43649999999991,
+          "median_ms": 79.49899999999992,
+          "within_10ms": 0
+        }
+      },
+      "acoustic": {
+        "release": {
+          "mae_ms": 36.59275000000001,
+          "median_ms": 33.999,
+          "within_10ms": 1
+        },
+        "voicing": {
+          "mae_ms": 24.281249999999876,
+          "median_ms": 20.99999999999985,
+          "within_10ms": 1
+        },
+        "vot": {
+          "mae_ms": 60.87399999999988,
+          "median_ms": 57.49899999999991,
+          "within_10ms": 0
+        }
+      },
+      "narrow": {
+        "release": {
+          "mae_ms": 36.34275000000001,
+          "median_ms": 34.499,
+          "within_10ms": 1
+        },
+        "voicing": {
+          "mae_ms": 21.593749999999893,
+          "median_ms": 16.999999999999904,
+          "within_10ms": 8
+        },
+        "vot": {
+          "mae_ms": 57.31149999999989,
+          "median_ms": 52.49899999999985,
+          "within_10ms": 0
+        }
+      }
+    },
+    "held_speaker_and_word-all": {
+      "cases": 58,
+      "nominal_boundaries": {
+        "release": {
+          "mae_ms": 45.51824137931042,
+          "median_ms": 50.001000000000076,
+          "within_10ms": 0
+        },
+        "voicing": {
+          "mae_ms": 30.00000000000003,
+          "median_ms": 30.00000000000003,
+          "within_10ms": 0
+        },
+        "vot": {
+          "mae_ms": 15.51824137931038,
+          "median_ms": 20.001000000000047,
+          "within_10ms": 0
+        }
+      },
+      "alignment": {
+        "release": {
+          "mae_ms": 48.20600000000003,
+          "median_ms": 43.99900000000001,
+          "within_10ms": 3
+        },
+        "voicing": {
+          "mae_ms": 16.637931034482644,
+          "median_ms": 16.999999999999904,
+          "within_10ms": 0
+        },
+        "vot": {
+          "mae_ms": 63.11979310344819,
+          "median_ms": 60.99899999999991,
+          "within_10ms": 2
+        }
+      },
+      "acoustic": {
+        "release": {
+          "mae_ms": 45.154206896551734,
+          "median_ms": 46.49900000000001,
+          "within_10ms": 3
+        },
+        "voicing": {
+          "mae_ms": 22.948275862068865,
+          "median_ms": 21.000000000000018,
+          "within_10ms": 3
+        },
+        "vot": {
+          "mae_ms": 67.37834482758612,
+          "median_ms": 67.49899999999985,
+          "within_10ms": 0
+        }
+      },
+      "narrow": {
+        "release": {
+          "mae_ms": 45.033551724137936,
+          "median_ms": 42.99900000000001,
+          "within_10ms": 3
+        },
+        "voicing": {
+          "mae_ms": 22.344827586206797,
+          "median_ms": 20.999999999999908,
+          "within_10ms": 9
+        },
+        "vot": {
+          "mae_ms": 66.27489655172405,
+          "median_ms": 63.49899999999987,
+          "within_10ms": 0
+        }
+      }
+    },
+    "training_partition_held_speaker-B": {
+      "cases": 75,
+      "nominal_boundaries": {
+        "release": {
+          "mae_ms": 92.54095525476237,
+          "median_ms": 93.81588294289145,
+          "within_10ms": 2
+        },
+        "voicing": {
+          "mae_ms": 11.618271936231617,
+          "median_ms": 12.218750000000057,
+          "within_10ms": 25
+        },
+        "vot": {
+          "mae_ms": 81.03127506298974,
+          "median_ms": 82.68665949364683,
+          "within_10ms": 2
+        }
+      },
+      "alignment": {
+        "release": {
+          "mae_ms": 33.54095525476243,
+          "median_ms": 33.59229344550474,
+          "within_10ms": 0
+        },
+        "voicing": {
+          "mae_ms": 3.4179948300124368,
+          "median_ms": 2.6899038461537517,
+          "within_10ms": 73
+        },
+        "vot": {
+          "mae_ms": 34.76268331853071,
+          "median_ms": 34.304871237528786,
+          "within_10ms": 0
+        }
+      },
+      "acoustic": {
+        "release": {
+          "mae_ms": 4.613134704771492,
+          "median_ms": 1.8000813295560025,
+          "within_10ms": 72
+        },
+        "voicing": {
+          "mae_ms": 2.569865078977907,
+          "median_ms": 1.8111066878978566,
+          "within_10ms": 73
+        },
+        "vot": {
+          "mae_ms": 5.748540884055436,
+          "median_ms": 2.5383071365071563,
+          "within_10ms": 71
+        }
+      },
+      "narrow": {
+        "release": {
+          "mae_ms": 5.125443116778594,
+          "median_ms": 2.5590200790412965,
+          "within_10ms": 72
+        },
+        "voicing": {
+          "mae_ms": 3.3070564581754494,
+          "median_ms": 2.1832997311826974,
+          "within_10ms": 69
+        },
+        "vot": {
+          "mae_ms": 6.70813440236698,
+          "median_ms": 3.676875970328286,
+          "within_10ms": 69
+        }
+      }
+    },
+    "training_partition_held_speaker-P": {
+      "cases": 75,
+      "nominal_boundaries": {
+        "release": {
+          "mae_ms": 90.12067180448778,
+          "median_ms": 90.22078123308508,
+          "within_10ms": 0
+        },
+        "voicing": {
+          "mae_ms": 14.993869874357667,
+          "median_ms": 15.12168624161081,
+          "within_10ms": 13
+        },
+        "vot": {
+          "mae_ms": 75.17448113022998,
+          "median_ms": 73.90723408671896,
+          "within_10ms": 0
+        }
+      },
+      "alignment": {
+        "release": {
+          "mae_ms": 31.381916240658477,
+          "median_ms": 27.878326415476273,
+          "within_10ms": 8
+        },
+        "voicing": {
+          "mae_ms": 4.78915746574647,
+          "median_ms": 3.438978384991742,
+          "within_10ms": 66
+        },
+        "vot": {
+          "mae_ms": 32.78963951120857,
+          "median_ms": 29.524769014766083,
+          "within_10ms": 3
+        }
+      },
+      "acoustic": {
+        "release": {
+          "mae_ms": 2.2230172429119017,
+          "median_ms": 2.410727081552655,
+          "within_10ms": 75
+        },
+        "voicing": {
+          "mae_ms": 5.815085524883958,
+          "median_ms": 2.61426158301159,
+          "within_10ms": 64
+        },
+        "vot": {
+          "mae_ms": 6.541678813832978,
+          "median_ms": 3.277743835795488,
+          "within_10ms": 62
+        }
+      },
+      "narrow": {
+        "release": {
+          "mae_ms": 2.1680036426280527,
+          "median_ms": 2.136183939929537,
+          "within_10ms": 75
+        },
+        "voicing": {
+          "mae_ms": 5.358202028618187,
+          "median_ms": 1.5543699186988391,
+          "within_10ms": 69
+        },
+        "vot": {
+          "mae_ms": 5.997574681920213,
+          "median_ms": 2.8898041669681573,
+          "within_10ms": 69
+        }
+      }
+    },
+    "training_partition_held_speaker-all": {
+      "cases": 150,
+      "nominal_boundaries": {
+        "release": {
+          "mae_ms": 91.33081352962508,
+          "median_ms": 92.0811819892433,
+          "within_10ms": 2
+        },
+        "voicing": {
+          "mae_ms": 13.30607090529464,
+          "median_ms": 13.010396799504832,
+          "within_10ms": 38
+        },
+        "vot": {
+          "mae_ms": 78.10287809660986,
+          "median_ms": 79.70880259863944,
+          "within_10ms": 2
+        }
+      },
+      "alignment": {
+        "release": {
+          "mae_ms": 32.46143574771045,
+          "median_ms": 32.595392794093236,
+          "within_10ms": 8
+        },
+        "voicing": {
+          "mae_ms": 4.103576147879453,
+          "median_ms": 2.9375964367288065,
+          "within_10ms": 139
+        },
+        "vot": {
+          "mae_ms": 33.77616141486965,
+          "median_ms": 33.64722354283151,
+          "within_10ms": 3
+        }
+      },
+      "acoustic": {
+        "release": {
+          "mae_ms": 3.418075973841697,
+          "median_ms": 2.0247499611570907,
+          "within_10ms": 147
+        },
+        "voicing": {
+          "mae_ms": 4.192475301930933,
+          "median_ms": 2.1334873139332577,
+          "within_10ms": 137
+        },
+        "vot": {
+          "mae_ms": 6.145109848944207,
+          "median_ms": 2.8881846322398874,
+          "within_10ms": 133
+        }
+      },
+      "narrow": {
+        "release": {
+          "mae_ms": 3.6467233797033236,
+          "median_ms": 2.346397330015626,
+          "within_10ms": 147
+        },
+        "voicing": {
+          "mae_ms": 4.332629243396818,
+          "median_ms": 1.9336907996896358,
+          "within_10ms": 138
+        },
+        "vot": {
+          "mae_ms": 6.352854542143597,
+          "median_ms": 3.2178658776519375,
+          "within_10ms": 138
+        }
+      }
+    },
+    "training_partition_held_speaker_and_word-B": {
+      "cases": 75,
+      "nominal_boundaries": {
+        "release": {
+          "mae_ms": 92.54095525476237,
+          "median_ms": 93.81588294289145,
+          "within_10ms": 2
+        },
+        "voicing": {
+          "mae_ms": 11.618271936231617,
+          "median_ms": 12.218750000000057,
+          "within_10ms": 25
+        },
+        "vot": {
+          "mae_ms": 81.03127506298974,
+          "median_ms": 82.68665949364683,
+          "within_10ms": 2
+        }
+      },
+      "alignment": {
+        "release": {
+          "mae_ms": 34.18095525476244,
+          "median_ms": 34.512008700927524,
+          "within_10ms": 0
+        },
+        "voicing": {
+          "mae_ms": 3.444661496679102,
+          "median_ms": 2.6899038461537517,
+          "within_10ms": 73
+        },
+        "vot": {
+          "mae_ms": 35.42934998519738,
+          "median_ms": 35.25076766247104,
+          "within_10ms": 0
+        }
+      },
+      "acoustic": {
+        "release": {
+          "mae_ms": 4.7167614112553515,
+          "median_ms": 1.900823742540303,
+          "within_10ms": 72
+        },
+        "voicing": {
+          "mae_ms": 2.7197648031261203,
+          "median_ms": 1.8111066878978566,
+          "within_10ms": 72
+        },
+        "vot": {
+          "mae_ms": 5.886180501029383,
+          "median_ms": 2.857169238996815,
+          "within_10ms": 71
+        }
+      },
+      "narrow": {
+        "release": {
+          "mae_ms": 5.112109783445261,
+          "median_ms": 2.5590200790412965,
+          "within_10ms": 72
+        },
+        "voicing": {
+          "mae_ms": 3.2803897915087825,
+          "median_ms": 2.139880952381046,
+          "within_10ms": 69
+        },
+        "vot": {
+          "mae_ms": 6.674576750568219,
+          "median_ms": 3.676875970328286,
+          "within_10ms": 69
+        }
+      }
+    },
+    "training_partition_held_speaker_and_word-P": {
+      "cases": 75,
+      "nominal_boundaries": {
+        "release": {
+          "mae_ms": 90.12067180448778,
+          "median_ms": 90.22078123308508,
+          "within_10ms": 0
+        },
+        "voicing": {
+          "mae_ms": 14.993869874357667,
+          "median_ms": 15.12168624161081,
+          "within_10ms": 13
+        },
+        "vot": {
+          "mae_ms": 75.17448113022998,
+          "median_ms": 73.90723408671896,
+          "within_10ms": 0
+        }
+      },
+      "alignment": {
+        "release": {
+          "mae_ms": 32.91524957399181,
+          "median_ms": 29.878326415476273,
+          "within_10ms": 7
+        },
+        "voicing": {
+          "mae_ms": 4.802490799079805,
+          "median_ms": 3.438978384991742,
+          "within_10ms": 66
+        },
+        "vot": {
+          "mae_ms": 34.41218553643666,
+          "median_ms": 31.390179584615872,
+          "within_10ms": 1
+        }
+      },
+      "acoustic": {
+        "release": {
+          "mae_ms": 2.090460228582078,
+          "median_ms": 2.2081846025975294,
+          "within_10ms": 75
+        },
+        "voicing": {
+          "mae_ms": 6.388418858217292,
+          "median_ms": 2.61426158301159,
+          "within_10ms": 64
+        },
+        "vot": {
+          "mae_ms": 7.09764625283524,
+          "median_ms": 3.2086850391763733,
+          "within_10ms": 62
+        }
+      },
+      "narrow": {
+        "release": {
+          "mae_ms": 2.1946703092947204,
+          "median_ms": 2.136183939929537,
+          "within_10ms": 75
+        },
+        "voicing": {
+          "mae_ms": 5.829790684211887,
+          "median_ms": 1.6506048387096017,
+          "within_10ms": 69
+        },
+        "vot": {
+          "mae_ms": 6.755171563535688,
+          "median_ms": 2.9072340867190016,
+          "within_10ms": 67
+        }
+      }
+    },
+    "training_partition_held_speaker_and_word-all": {
+      "cases": 150,
+      "nominal_boundaries": {
+        "release": {
+          "mae_ms": 91.33081352962508,
+          "median_ms": 92.0811819892433,
+          "within_10ms": 2
+        },
+        "voicing": {
+          "mae_ms": 13.30607090529464,
+          "median_ms": 13.010396799504832,
+          "within_10ms": 38
+        },
+        "vot": {
+          "mae_ms": 78.10287809660986,
+          "median_ms": 79.70880259863944,
+          "within_10ms": 2
+        }
+      },
+      "alignment": {
+        "release": {
+          "mae_ms": 33.54810241437713,
+          "median_ms": 33.40883230770581,
+          "within_10ms": 7
+        },
+        "voicing": {
+          "mae_ms": 4.123576147879453,
+          "median_ms": 2.9375964367288065,
+          "within_10ms": 139
+        },
+        "vot": {
+          "mae_ms": 34.92076776081702,
+          "median_ms": 34.55605263938616,
+          "within_10ms": 1
+        }
+      },
+      "acoustic": {
+        "release": {
+          "mae_ms": 3.403610819918715,
+          "median_ms": 2.0012037555918183,
+          "within_10ms": 147
+        },
+        "voicing": {
+          "mae_ms": 4.554091830671706,
+          "median_ms": 2.1885509147160365,
+          "within_10ms": 136
+        },
+        "vot": {
+          "mae_ms": 6.4919133769323105,
+          "median_ms": 2.9154694003305504,
+          "within_10ms": 133
+        }
+      },
+      "narrow": {
+        "release": {
+          "mae_ms": 3.653390046369991,
+          "median_ms": 2.346397330015626,
+          "within_10ms": 147
+        },
+        "voicing": {
+          "mae_ms": 4.555090237860335,
+          "median_ms": 1.9336907996896358,
+          "within_10ms": 138
+        },
+        "vot": {
+          "mae_ms": 6.714874157051953,
+          "median_ms": 3.2536234967325273,
+          "within_10ms": 136
+        }
+      }
+    }
+  }
+}

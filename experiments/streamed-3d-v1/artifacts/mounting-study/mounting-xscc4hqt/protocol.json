@@ -1,0 +1,68 @@
+{
+  "seeds": [
+    1729,
+    3709,
+    7919
+  ],
+  "motifs": [
+    [
+      8,
+      0,
+      10
+    ],
+    [
+      9,
+      6,
+      8
+    ],
+    [
+      10,
+      2,
+      9
+    ]
+  ],
+  "instructions": [
+    "right_fraction",
+    "left_fraction",
+    "up_fraction",
+    "down_fraction",
+    "right_6mm",
+    "left_6mm",
+    "up_6mm",
+    "down_6mm",
+    "drill",
+    "slot_horizontal",
+    "slot_vertical"
+  ],
+  "shown": [
+    [
+      80,
+      72,
+      4
+    ],
+    [
+      96,
+      88,
+      4
+    ]
+  ],
+  "blind_sizes": [
+    [
+      110,
+      96,
+      6
+    ],
+    [
+      91,
+      101,
+      5
+    ]
+  ],
+  "tasks_per_seed": 24,
+  "lessons_per_seed": 36,
+  "search_limit": 5000,
+  "primitive_limit": 6500,
+  "expanded_instruction_limit": 8,
+  "primary": "Fraction of tasks whose exported mesh satisfies all four size specifications",
+  "controls": "Primitive search, unrelated routine, uniform search, analytic affine fit. A larger primitive search budget is diagnostic."
+}

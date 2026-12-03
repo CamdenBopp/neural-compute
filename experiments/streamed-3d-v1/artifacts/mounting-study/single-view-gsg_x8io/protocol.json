@@ -1,0 +1,32 @@
+{
+  "nominal": [
+    48,
+    48,
+    4
+  ],
+  "withheld_sizes": [
+    [
+      110,
+      96,
+      6
+    ],
+    [
+      91,
+      101,
+      5
+    ]
+  ],
+  "seeds": [
+    1729,
+    3709,
+    7919
+  ],
+  "task_count_per_seed": 24,
+  "limits": [
+    5000,
+    6500
+  ],
+  "library": "Frozen from the independent paired-blueprint support lessons",
+  "ambiguity": "At 48 mm, a 1/8-dimension move and a 6 mm move have identical footprints",
+  "outcome": "First returned program must pass exported STL verification at nominal and both unseen sizes"
+}

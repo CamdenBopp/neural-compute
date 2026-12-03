@@ -1,0 +1,16 @@
+{
+  "grid": 24,
+  "points_per_mesh": 45000,
+  "cap_bytes_per_object": 14680064,
+  "max_workers": 18,
+  "scratch_cap_bytes": 264241152,
+  "max_requests_per_source": 420,
+  "objaverse_shards": 8,
+  "heldout_max": 180,
+  "objective": "Predict unseen surface voxels from one orthographic depth view",
+  "split": "Whole Kenney and Quaternius packs plus Google Poly artists held out",
+  "changes": "One preview mesh per asset, material stripped, centered, rescaled and sampled as voxels",
+  "model_threshold": 0.5,
+  "min_free_bytes": 2147483648,
+  "resume": "artifacts/streamed-shapes/shape-stream-wr0kgxq4"
+}

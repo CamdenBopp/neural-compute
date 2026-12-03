@@ -1,0 +1,28 @@
+{
+  "seed": 3709,
+  "task": 0,
+  "instructions": [
+    "up_6mm",
+    "slot_horizontal",
+    "up_6mm",
+    "drill",
+    "left_6mm",
+    "drill"
+  ],
+  "calls": [
+    [
+      "up_6mm"
+    ],
+    [
+      "slot_horizontal",
+      "up_6mm",
+      "drill"
+    ],
+    [
+      "left_6mm"
+    ],
+    [
+      "drill"
+    ]
+  ]
+}

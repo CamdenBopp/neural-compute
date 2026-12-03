@@ -1,0 +1,65 @@
+{
+  "all": {
+    "count": 180,
+    "learned_hidden_iou": 0.3797454672717178,
+    "mirror_hidden_iou": 0.12665978285558102,
+    "extrusion_hidden_iou": 0.28108648290799054,
+    "bce": 0.6569075160407558,
+    "initial_hidden_iou": 0.21231001043090691,
+    "initial_bce": 0.6936651697929197
+  },
+  "Amazon Berkeley Objects": {
+    "count": 32,
+    "learned_hidden_iou": 0.37584827373876056,
+    "mirror_hidden_iou": 0.23040130764505598,
+    "extrusion_hidden_iou": 0.26289511572036395,
+    "bce": 0.6316746132562518,
+    "initial_hidden_iou": 0.20383766564586825,
+    "initial_bce": 0.6935638688327785
+  },
+  "Google Scanned Objects": {
+    "count": 30,
+    "learned_hidden_iou": 0.31590390977162525,
+    "mirror_hidden_iou": 0.06335424530222812,
+    "extrusion_hidden_iou": 0.26698643075849093,
+    "bce": 0.7453019442381172,
+    "initial_hidden_iou": 0.20930417494454087,
+    "initial_bce": 0.6935773037756108
+  },
+  "Objaverse 1.0": {
+    "count": 25,
+    "learned_hidden_iou": 0.43072027029631316,
+    "mirror_hidden_iou": 0.14321149653386775,
+    "extrusion_hidden_iou": 0.29694068606905055,
+    "bce": 0.6220417159156628,
+    "initial_hidden_iou": 0.21810281025711908,
+    "initial_bce": 0.6938043692390381
+  },
+  "Scenario 3D Collection": {
+    "count": 26,
+    "learned_hidden_iou": 0.4350733457878676,
+    "mirror_hidden_iou": 0.10674749906319032,
+    "extrusion_hidden_iou": 0.26665668336380344,
+    "bce": 0.5561444068570169,
+    "initial_hidden_iou": 0.2046074860956974,
+    "initial_bce": 0.6936933456836523
+  },
+  "Smithsonian Open Access": {
+    "count": 43,
+    "learned_hidden_iou": 0.3926577949816113,
+    "mirror_hidden_iou": 0.05281455224125079,
+    "extrusion_hidden_iou": 0.3260673520962132,
+    "bce": 0.7093390959009904,
+    "initial_hidden_iou": 0.2404485502440028,
+    "initial_bce": 0.6936261134137598
+  },
+  "Thingi10K": {
+    "count": 24,
+    "learned_hidden_iou": 0.328571796834101,
+    "mirror_hidden_iou": 0.20410598228885501,
+    "extrusion_hidden_iou": 0.2414934682629005,
+    "bce": 0.6315970140031606,
+    "initial_hidden_iou": 0.1792591155479584,
+    "initial_bce": 0.6938045229694051
+  }
+}

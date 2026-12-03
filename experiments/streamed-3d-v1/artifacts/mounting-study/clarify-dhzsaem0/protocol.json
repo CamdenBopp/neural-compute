@@ -1,0 +1,35 @@
+{
+  "source": "artifacts/mounting-study/single-view-gsg_x8io",
+  "diagnostic_size": [
+    64,
+    64
+  ],
+  "candidates": "All layouts with at most eight primitive instructions under the existing grammar",
+  "evaluation_sizes": [
+    [
+      48,
+      48,
+      4
+    ],
+    [
+      110,
+      96,
+      6
+    ],
+    [
+      91,
+      101,
+      5
+    ]
+  ],
+  "abstention": "Return a design only if the available answers uniquely determine its layout",
+  "oracle": "The simulated requester returns a requested coordinate from the hidden design",
+  "policies": [
+    "fixed",
+    "random",
+    "entropy",
+    "routine"
+  ],
+  "fixed_policy": "Fixed feature and axis order, skipping questions with identical answers on all remaining layouts",
+  "routine_policy": "Entropy with weight 4 for layouts reachable with the acquired routine and weight 1 otherwise"
+}

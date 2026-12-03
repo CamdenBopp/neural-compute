@@ -1,0 +1,54 @@
+{
+  "seed": 1729,
+  "task": 0,
+  "coordinates": [
+    "cut_type",
+    "x_eighths",
+    "y_eighths",
+    "x_6mm_steps",
+    "y_6mm_steps"
+  ],
+  "layout": [
+    [
+      8,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      10,
+      1,
+      0,
+      1,
+      0
+    ],
+    [
+      10,
+      2,
+      0,
+      1,
+      1
+    ]
+  ],
+  "questions": [
+    {
+      "feature": 2,
+      "coordinate": "x",
+      "mm": 54,
+      "remaining": 6
+    },
+    {
+      "feature": 2,
+      "coordinate": "y",
+      "mm": 38,
+      "remaining": 3
+    },
+    {
+      "feature": 0,
+      "coordinate": "x",
+      "mm": 38,
+      "remaining": 1
+    }
+  ]
+}

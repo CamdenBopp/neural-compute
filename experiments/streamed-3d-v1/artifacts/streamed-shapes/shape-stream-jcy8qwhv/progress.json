@@ -1,0 +1,36 @@
+{
+  "training": {
+    "Smithsonian Open Access": 251,
+    "Objaverse 1.0": 174,
+    "Google Poly Archive": 283,
+    "Google Scanned Objects": 252,
+    "Amazon Berkeley Objects": 206,
+    "Thingi10K": 234,
+    "Scenario 3D Collection": 97
+  },
+  "heldout": 187,
+  "rejected": {
+    "Amazon Berkeley Objects | duplicate voxel grid": 69,
+    "Scenario 3D Collection | over size limit": 192,
+    "Thingi10K | over size limit": 28,
+    "Objaverse 1.0 | over size limit": 94,
+    "Kenney | duplicate voxel grid": 46,
+    "Google Poly Archive | over size limit": 3,
+    "Thingi10K | HTTPError": 3,
+    "Google Scanned Objects | duplicate voxel grid": 18,
+    "Thingi10K | duplicate voxel grid": 5,
+    "Objaverse 1.0 | empty or invalid mesh": 4
+  },
+  "attempts": {
+    "Google Scanned Objects": 300,
+    "Smithsonian Open Access": 300,
+    "Amazon Berkeley Objects": 300,
+    "Scenario 3D Collection": 300,
+    "Thingi10K": 300,
+    "Objaverse 1.0": 300,
+    "Kenney": 46,
+    "Google Poly Archive": 300
+  },
+  "downloaded_bytes": 4859588228,
+  "updates": 504
+}

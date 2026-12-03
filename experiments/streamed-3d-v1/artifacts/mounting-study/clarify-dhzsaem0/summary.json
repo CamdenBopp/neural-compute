@@ -1,0 +1,63 @@
+{
+  "tasks": 72,
+  "geometry_passed": 72,
+  "median_hypotheses": 38.0,
+  "affordable": {
+    "fixed": {
+      "mean": 4.375,
+      "median": 4.0,
+      "maximum": 6,
+      "solved_by_budget": [
+        0,
+        0,
+        1,
+        14,
+        41,
+        61,
+        72
+      ]
+    },
+    "random": {
+      "mean": 4.416666666666667,
+      "median": 4.0,
+      "maximum": 6,
+      "solved_by_budget": [
+        0,
+        0,
+        1,
+        11,
+        38,
+        64,
+        72
+      ]
+    },
+    "entropy": {
+      "mean": 4.166666666666667,
+      "median": 4.0,
+      "maximum": 6,
+      "solved_by_budget": [
+        0,
+        0,
+        2,
+        21,
+        46,
+        63,
+        72
+      ]
+    },
+    "routine": {
+      "mean": 4.055555555555555,
+      "median": 4.0,
+      "maximum": 6,
+      "solved_by_budget": [
+        0,
+        0,
+        2,
+        21,
+        50,
+        67,
+        72
+      ]
+    }
+  }
+}

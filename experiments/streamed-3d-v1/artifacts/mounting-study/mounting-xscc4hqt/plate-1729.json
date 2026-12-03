@@ -1,0 +1,36 @@
+{
+  "seed": 1729,
+  "task": 5,
+  "instructions": [
+    "right_fraction",
+    "right_fraction",
+    "drill",
+    "right_fraction",
+    "slot_vertical",
+    "right_6mm",
+    "down_fraction",
+    "slot_vertical"
+  ],
+  "calls": [
+    [
+      "right_fraction"
+    ],
+    [
+      "right_fraction"
+    ],
+    [
+      "drill",
+      "right_fraction",
+      "slot_vertical"
+    ],
+    [
+      "right_6mm"
+    ],
+    [
+      "down_fraction"
+    ],
+    [
+      "slot_vertical"
+    ]
+  ]
+}

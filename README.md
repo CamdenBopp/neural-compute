@@ -12,6 +12,10 @@ Neural Compute investigates whether a model can acquire a computational routine 
 
 [Listen to a verified model-generated signal](examples/verified-signal/audio.wav) · [Download the MLX adapters](https://huggingface.co/cebopp1/neural-compute) · [Matched results](artifacts/executable/audio-visual-library/width-curriculum-1/paired-audio/RESULTS.md) · [Literature review](docs/LITERATURE.md)
 
+## Editable 3D parts and streamed shape completion
+
+CAD experiments produced resizable mounting plates and recovered missing dimensions through an interactive clarification loop. A separate depth-to-3D model trained on 3,802 credited meshes from nine collections. The latest training improved hidden-surface overlap on fresh and earlier test objects. [Results, limitations, samples and replay](experiments/streamed-3d-v1/README.md)
+
 ## Verified audio envelope transfer
 
 An image-derived routine library recovered 72 of 72 requested gain envelopes on two carriers per task. Matched search controls recovered 5 of 72. A listening check exposed why exact byte recovery had overstated the earlier audio claim. [Results, failed approaches and replay](experiments/acoustic-envelope-transfer-v1/README.md)

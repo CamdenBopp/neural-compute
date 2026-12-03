@@ -1,0 +1,57 @@
+{
+  "reference": {
+    "watertight": true,
+    "consistent_winding": true,
+    "one_body": true,
+    "hole_count": true,
+    "bounds": true,
+    "volume": true,
+    "through_cuts": true,
+    "surrounding_material": true,
+    "blueprint_clearance": true
+  },
+  "missing_drill": {
+    "watertight": true,
+    "consistent_winding": true,
+    "one_body": true,
+    "hole_count": false,
+    "bounds": true,
+    "volume": false,
+    "through_cuts": false,
+    "surrounding_material": true,
+    "blueprint_clearance": true
+  },
+  "misaligned_drill": {
+    "watertight": true,
+    "consistent_winding": true,
+    "one_body": true,
+    "hole_count": true,
+    "bounds": true,
+    "volume": true,
+    "through_cuts": false,
+    "surrounding_material": false,
+    "blueprint_clearance": true
+  },
+  "wrong_slot_orientation": {
+    "watertight": true,
+    "consistent_winding": true,
+    "one_body": true,
+    "hole_count": true,
+    "bounds": true,
+    "volume": true,
+    "through_cuts": false,
+    "surrounding_material": false,
+    "blueprint_clearance": true
+  },
+  "wrong_thickness": {
+    "watertight": true,
+    "consistent_winding": true,
+    "one_body": true,
+    "hole_count": true,
+    "bounds": false,
+    "volume": false,
+    "through_cuts": true,
+    "surrounding_material": false,
+    "blueprint_clearance": true
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "grid": 24,
+  "points_per_mesh": 45000,
+  "cap_bytes_per_object": 14680064,
+  "max_workers": 20,
+  "scratch_cap_bytes": 293601280,
+  "max_requests_per_source": 300,
+  "objaverse_shards": 18,
+  "heldout_max": 280,
+  "objective": "Predict unseen surface voxels from one orthographic depth view",
+  "split": "Stable grouped train/evaluation partition with exact voxel and asset-ID deduplication",
+  "changes": "One preview mesh per asset, material stripped, centered, rescaled and sampled as voxels",
+  "model_threshold": 0.5,
+  "min_free_bytes": 2147483648,
+  "resume": "artifacts/streamed-shapes/shape-stream-3vy7ie_g",
+  "prior_runs": [
+    "artifacts/streamed-shapes/shape-stream-wr0kgxq4"
+  ]
+}

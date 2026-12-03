@@ -1,0 +1,15 @@
+{
+  "grid": 24,
+  "points_per_mesh": 45000,
+  "cap_bytes_per_object": 14680064,
+  "max_workers": 16,
+  "scratch_cap_bytes": 234881024,
+  "max_requests_per_source": 360,
+  "objaverse_shards": 8,
+  "heldout_max": 180,
+  "objective": "Predict unseen surface voxels from one orthographic depth view",
+  "split": "Deterministic source and group hash, with exact normalized voxel deduplication",
+  "changes": "One preview mesh per asset, material stripped, centered, rescaled and sampled as voxels",
+  "model_threshold": 0.5,
+  "min_free_bytes": 2147483648
+}

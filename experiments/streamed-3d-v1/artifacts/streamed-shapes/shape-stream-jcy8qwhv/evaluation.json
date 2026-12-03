@@ -1,0 +1,74 @@
+{
+  "all": {
+    "count": 187,
+    "learned_hidden_iou": 0.3850696058571656,
+    "mirror_hidden_iou": 0.15239371149981432,
+    "extrusion_hidden_iou": 0.2696844062102462,
+    "bce": 0.5996999399493829,
+    "initial_hidden_iou": 0.3547527256490136,
+    "initial_bce": 0.6427303994535049
+  },
+  "Amazon Berkeley Objects": {
+    "count": 25,
+    "learned_hidden_iou": 0.398640732010537,
+    "mirror_hidden_iou": 0.19973771767240522,
+    "extrusion_hidden_iou": 0.2575781500283625,
+    "bce": 0.6135039173676076,
+    "initial_hidden_iou": 0.33422695794033985,
+    "initial_bce": 0.6484144591076898
+  },
+  "Google Poly Archive": {
+    "count": 14,
+    "learned_hidden_iou": 0.3650011739388543,
+    "mirror_hidden_iou": 0.10557350642810082,
+    "extrusion_hidden_iou": 0.2783375117507804,
+    "bce": 0.600103528554599,
+    "initial_hidden_iou": 0.3775889254942305,
+    "initial_bce": 0.5911316701494359
+  },
+  "Google Scanned Objects": {
+    "count": 30,
+    "learned_hidden_iou": 0.34330663993387905,
+    "mirror_hidden_iou": 0.10550186337769982,
+    "extrusion_hidden_iou": 0.21643362138487995,
+    "bce": 0.6188277318695407,
+    "initial_hidden_iou": 0.28676973191449134,
+    "initial_bce": 0.7189684248813939
+  },
+  "Objaverse 1.0": {
+    "count": 28,
+    "learned_hidden_iou": 0.38010252997773664,
+    "mirror_hidden_iou": 0.14622001713771407,
+    "extrusion_hidden_iou": 0.2327530103061767,
+    "bce": 0.5497622747130875,
+    "initial_hidden_iou": 0.3537237403105821,
+    "initial_bce": 0.5626974211858887
+  },
+  "Scenario 3D Collection": {
+    "count": 11,
+    "learned_hidden_iou": 0.5084148314781385,
+    "mirror_hidden_iou": 0.10477916143027718,
+    "extrusion_hidden_iou": 0.3721609555245186,
+    "bce": 0.5496201256029429,
+    "initial_hidden_iou": 0.4814024336026383,
+    "initial_bce": 0.5987072130874295
+  },
+  "Smithsonian Open Access": {
+    "count": 49,
+    "learned_hidden_iou": 0.4396610244706193,
+    "mirror_hidden_iou": 0.06510543005637663,
+    "extrusion_hidden_iou": 0.3507744165362361,
+    "bce": 0.6345249198537243,
+    "initial_hidden_iou": 0.43230818490076756,
+    "initial_bce": 0.6626409140684558
+  },
+  "Thingi10K": {
+    "count": 30,
+    "learned_hidden_iou": 0.2951319392389909,
+    "mirror_hidden_iou": 0.3474732929659748,
+    "extrusion_hidden_iou": 0.1934331731643808,
+    "bce": 0.576970777802083,
+    "initial_hidden_iou": 0.25703187583467246,
+    "initial_bce": 0.6441538388352768
+  }
+}

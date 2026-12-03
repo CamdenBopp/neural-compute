@@ -20,6 +20,8 @@ The same learned resonance kernel generated sound and estimated its controls fro
 
 A 50-sentence benchmark compared connected words, fixed mild settings and an automatic selector. They passed the word and join checks on 1, 5 and 8 clips. A blind listening check exposed within-word artifacts and final intonation that those scores missed. The release includes the reward, verifier, model source, full text and score replay, and a workflow for rerunning the study with authorized audio. [Speech methods, failures, and reproduction](experiments/speech-verification-v1/README.md)
 
+The standalone voice repaired 59 of 85 controlled substitutions using a sound generated in a different sentence. On spontaneous errors, ranked whole-word regeneration recovered 5 of 24 familiar words and regressed 4 of 24 correct controls. A conservative post-edit check recovered one familiar word and preserved every correct control. [Pronunciation repair methods and score audit](experiments/standalone-pronunciation-repair-v1/README.md)
+
 ## Editable 3D parts and streamed shape completion
 
 CAD experiments produced resizable mounting plates and recovered missing dimensions through an interactive clarification loop. A separate depth-to-3D model trained on 3,802 credited meshes from nine collections. The latest training improved hidden-surface overlap on fresh and earlier test objects. [Results, limitations, samples and replay](experiments/streamed-3d-v1/README.md)

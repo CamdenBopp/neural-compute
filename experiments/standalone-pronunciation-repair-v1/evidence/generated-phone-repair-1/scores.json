@@ -1,0 +1,105 @@
+{
+  "cases": 112,
+  "planted_alternate_count": 0,
+  "planted_intended_count": 0,
+  "localization": {
+    "native": {
+      "cases": 112,
+      "flags": 1,
+      "correct_slot": 1,
+      "exact_edit": 0,
+      "paired_alternate": 2
+    },
+    "intended": {
+      "cases": 112,
+      "flags": 76,
+      "correct_slot": 15,
+      "exact_edit": 2,
+      "paired_alternate": 55
+    },
+    "planted": {
+      "cases": 112,
+      "flags": 88,
+      "correct_slot": 28,
+      "exact_edit": 4,
+      "paired_alternate": 62
+    },
+    "independently_recognized_planted_alternate": {
+      "cases": 0,
+      "flags": 0,
+      "correct_slot": 0,
+      "exact_edit": 0,
+      "paired_alternate": 0
+    }
+  },
+  "arms": {
+    "intended": {
+      "whisper": 4,
+      "grapheme": 0,
+      "joint": 0,
+      "joint_alternate": 0,
+      "full_sentence": 0,
+      "recovered_alternate": 0,
+      "lost_correct": 0,
+      "paired_gains": 0
+    },
+    "planted": {
+      "whisper": 2,
+      "grapheme": 0,
+      "joint": 0,
+      "joint_alternate": 0,
+      "full_sentence": 0,
+      "recovered_alternate": 0,
+      "lost_correct": 0,
+      "paired_gains": 0
+    },
+    "native": {
+      "whisper": 78,
+      "grapheme": 73,
+      "joint": 61,
+      "joint_alternate": 0,
+      "full_sentence": 43,
+      "recovered_alternate": 0,
+      "lost_correct": 0,
+      "paired_gains": 61
+    },
+    "oracle": {
+      "whisper": 3,
+      "grapheme": 0,
+      "joint": 0,
+      "joint_alternate": 0,
+      "full_sentence": 0,
+      "recovered_alternate": 0,
+      "lost_correct": 0,
+      "paired_gains": 0
+    },
+    "ungated": {
+      "whisper": 1,
+      "grapheme": 0,
+      "joint": 0,
+      "joint_alternate": 0,
+      "full_sentence": 0,
+      "recovered_alternate": 0,
+      "lost_correct": 0,
+      "paired_gains": 0
+    },
+    "routed": {
+      "whisper": 2,
+      "grapheme": 0,
+      "joint": 0,
+      "joint_alternate": 0,
+      "full_sentence": 0,
+      "recovered_alternate": 0,
+      "lost_correct": 0,
+      "paired_gains": 0
+    }
+  },
+  "phonetic_proxy_gate": {
+    "accepted": 26,
+    "routed_changes": 88,
+    "routed_margin_improved": 45,
+    "paired_joint": 0,
+    "recovered_alternate": 0,
+    "lost_correct": 0
+  }
+}

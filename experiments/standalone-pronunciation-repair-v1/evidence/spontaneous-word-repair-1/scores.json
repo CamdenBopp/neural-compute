@@ -1,0 +1,401 @@
+{
+  "familiar_error": {
+    "total": 24,
+    "twice_wrong": 24,
+    "same_wrong": 6,
+    "twice_correct": 0,
+    "flagged": 5,
+    "donor_recognized": 9,
+    "word_total": 154,
+    "variants": {
+      "baseline": {
+        "joint_words": 0,
+        "recovered": 0,
+        "recovered_same_wrong": 0,
+        "lost_correct": 0,
+        "gained_cases": [],
+        "lost_cases": [],
+        "changed": 0,
+        "both_exact_sentences": 0,
+        "word_errors": {
+          "whisper": 49,
+          "grapheme": 69
+        }
+      },
+      "first-word": {
+        "joint_words": 3,
+        "recovered": 3,
+        "recovered_same_wrong": 1,
+        "lost_correct": 0,
+        "gained_cases": [
+          "learned-source-filter-1-phone-transfer-pot-2-4",
+          "standalone-exposure-scale-1-local-gold-1-2",
+          "learned-source-filter-1-phone-transfer-pot-1-4"
+        ],
+        "lost_cases": [],
+        "changed": 24,
+        "both_exact_sentences": 0,
+        "word_errors": {
+          "whisper": 35,
+          "grapheme": 71
+        }
+      },
+      "ranked-word": {
+        "joint_words": 5,
+        "recovered": 5,
+        "recovered_same_wrong": 1,
+        "lost_correct": 0,
+        "gained_cases": [
+          "standalone-coda-dose-fresh-1-prospective-seal-2-4",
+          "standalone-context-generalization-1-put-10-3-question-8",
+          "standalone-exposure-scale-1-local-gold-1-2",
+          "standalone-exposure-scale-1-scale-dime-2-4",
+          "learned-source-filter-1-phone-transfer-pot-1-4"
+        ],
+        "lost_cases": [],
+        "changed": 24,
+        "both_exact_sentences": 0,
+        "word_errors": {
+          "whisper": 36,
+          "grapheme": 67
+        }
+      },
+      "gated-word": {
+        "joint_words": 1,
+        "recovered": 1,
+        "recovered_same_wrong": 1,
+        "lost_correct": 0,
+        "gained_cases": [
+          "standalone-coda-dose-fresh-1-prospective-seal-2-4"
+        ],
+        "lost_cases": [],
+        "changed": 5,
+        "both_exact_sentences": 0,
+        "word_errors": {
+          "whisper": 45,
+          "grapheme": 68
+        }
+      },
+      "donor-checked-word": {
+        "joint_words": 1,
+        "recovered": 1,
+        "recovered_same_wrong": 1,
+        "lost_correct": 0,
+        "gained_cases": [
+          "standalone-coda-dose-fresh-1-prospective-seal-2-4"
+        ],
+        "lost_cases": [],
+        "changed": 5,
+        "both_exact_sentences": 0,
+        "word_errors": {
+          "whisper": 45,
+          "grapheme": 68
+        }
+      },
+      "routed-phone": {
+        "joint_words": 0,
+        "recovered": 0,
+        "recovered_same_wrong": 0,
+        "lost_correct": 0,
+        "gained_cases": [],
+        "lost_cases": [],
+        "changed": 5,
+        "both_exact_sentences": 0,
+        "word_errors": {
+          "whisper": 45,
+          "grapheme": 70
+        }
+      },
+      "accepted-word": {
+        "joint_words": 1,
+        "recovered": 1,
+        "recovered_same_wrong": 1,
+        "lost_correct": 0,
+        "gained_cases": [
+          "standalone-coda-dose-fresh-1-prospective-seal-2-4"
+        ],
+        "lost_cases": [],
+        "changed": 3,
+        "both_exact_sentences": 0,
+        "word_errors": {
+          "whisper": 47,
+          "grapheme": 67
+        }
+      },
+      "accepted-phone": {
+        "joint_words": 0,
+        "recovered": 0,
+        "recovered_same_wrong": 0,
+        "lost_correct": 0,
+        "gained_cases": [],
+        "lost_cases": [],
+        "changed": 1,
+        "both_exact_sentences": 0,
+        "word_errors": {
+          "whisper": 48,
+          "grapheme": 69
+        }
+      }
+    }
+  },
+  "sparse_error": {
+    "total": 24,
+    "twice_wrong": 24,
+    "same_wrong": 4,
+    "twice_correct": 0,
+    "flagged": 13,
+    "donor_recognized": 0,
+    "word_total": 140,
+    "variants": {
+      "baseline": {
+        "joint_words": 0,
+        "recovered": 0,
+        "recovered_same_wrong": 0,
+        "lost_correct": 0,
+        "gained_cases": [],
+        "lost_cases": [],
+        "changed": 0,
+        "both_exact_sentences": 0,
+        "word_errors": {
+          "whisper": 43,
+          "grapheme": 71
+        }
+      },
+      "first-word": {
+        "joint_words": 0,
+        "recovered": 0,
+        "recovered_same_wrong": 0,
+        "lost_correct": 0,
+        "gained_cases": [],
+        "lost_cases": [],
+        "changed": 24,
+        "both_exact_sentences": 0,
+        "word_errors": {
+          "whisper": 260,
+          "grapheme": 71
+        }
+      },
+      "ranked-word": {
+        "joint_words": 0,
+        "recovered": 0,
+        "recovered_same_wrong": 0,
+        "lost_correct": 0,
+        "gained_cases": [],
+        "lost_cases": [],
+        "changed": 24,
+        "both_exact_sentences": 0,
+        "word_errors": {
+          "whisper": 48,
+          "grapheme": 71
+        }
+      },
+      "gated-word": {
+        "joint_words": 0,
+        "recovered": 0,
+        "recovered_same_wrong": 0,
+        "lost_correct": 0,
+        "gained_cases": [],
+        "lost_cases": [],
+        "changed": 13,
+        "both_exact_sentences": 0,
+        "word_errors": {
+          "whisper": 47,
+          "grapheme": 73
+        }
+      },
+      "donor-checked-word": {
+        "joint_words": 0,
+        "recovered": 0,
+        "recovered_same_wrong": 0,
+        "lost_correct": 0,
+        "gained_cases": [],
+        "lost_cases": [],
+        "changed": 7,
+        "both_exact_sentences": 0,
+        "word_errors": {
+          "whisper": 46,
+          "grapheme": 71
+        }
+      },
+      "routed-phone": {
+        "joint_words": 0,
+        "recovered": 0,
+        "recovered_same_wrong": 0,
+        "lost_correct": 0,
+        "gained_cases": [],
+        "lost_cases": [],
+        "changed": 13,
+        "both_exact_sentences": 0,
+        "word_errors": {
+          "whisper": 43,
+          "grapheme": 73
+        }
+      },
+      "accepted-word": {
+        "joint_words": 0,
+        "recovered": 0,
+        "recovered_same_wrong": 0,
+        "lost_correct": 0,
+        "gained_cases": [],
+        "lost_cases": [],
+        "changed": 2,
+        "both_exact_sentences": 0,
+        "word_errors": {
+          "whisper": 43,
+          "grapheme": 71
+        }
+      },
+      "accepted-phone": {
+        "joint_words": 0,
+        "recovered": 0,
+        "recovered_same_wrong": 0,
+        "lost_correct": 0,
+        "gained_cases": [],
+        "lost_cases": [],
+        "changed": 3,
+        "both_exact_sentences": 0,
+        "word_errors": {
+          "whisper": 43,
+          "grapheme": 72
+        }
+      }
+    }
+  },
+  "correct_control": {
+    "total": 24,
+    "twice_wrong": 0,
+    "same_wrong": 0,
+    "twice_correct": 24,
+    "flagged": 1,
+    "donor_recognized": 19,
+    "word_total": 181,
+    "variants": {
+      "baseline": {
+        "joint_words": 24,
+        "recovered": 0,
+        "recovered_same_wrong": 0,
+        "lost_correct": 0,
+        "gained_cases": [],
+        "lost_cases": [],
+        "changed": 0,
+        "both_exact_sentences": 4,
+        "word_errors": {
+          "whisper": 14,
+          "grapheme": 44
+        }
+      },
+      "first-word": {
+        "joint_words": 16,
+        "recovered": 0,
+        "recovered_same_wrong": 0,
+        "lost_correct": 8,
+        "gained_cases": [],
+        "lost_cases": [
+          "standalone-context-generalization-1-put-09-2-question-8",
+          "standalone-context-generalization-1-action-05-1-question-7",
+          "standalone-context-generalization-1-put-06-3-question-4",
+          "standalone-context-generalization-1-put-08-3-question-8",
+          "standalone-context-generalization-1-put-07-2-statement-8",
+          "standalone-exposure-scale-1-scale-pet-3-4",
+          "standalone-context-generalization-1-put-07-2-question-5",
+          "standalone-exposure-scale-1-scale-sand-3-4"
+        ],
+        "changed": 24,
+        "both_exact_sentences": 2,
+        "word_errors": {
+          "whisper": 20,
+          "grapheme": 53
+        }
+      },
+      "ranked-word": {
+        "joint_words": 20,
+        "recovered": 0,
+        "recovered_same_wrong": 0,
+        "lost_correct": 4,
+        "gained_cases": [],
+        "lost_cases": [
+          "standalone-context-generalization-1-put-09-2-question-8",
+          "standalone-context-generalization-1-put-07-2-statement-8",
+          "standalone-exposure-scale-1-scale-pet-3-4",
+          "standalone-exposure-scale-1-scale-jeep-3-2"
+        ],
+        "changed": 24,
+        "both_exact_sentences": 2,
+        "word_errors": {
+          "whisper": 18,
+          "grapheme": 53
+        }
+      },
+      "gated-word": {
+        "joint_words": 24,
+        "recovered": 0,
+        "recovered_same_wrong": 0,
+        "lost_correct": 0,
+        "gained_cases": [],
+        "lost_cases": [],
+        "changed": 1,
+        "both_exact_sentences": 4,
+        "word_errors": {
+          "whisper": 14,
+          "grapheme": 44
+        }
+      },
+      "donor-checked-word": {
+        "joint_words": 24,
+        "recovered": 0,
+        "recovered_same_wrong": 0,
+        "lost_correct": 0,
+        "gained_cases": [],
+        "lost_cases": [],
+        "changed": 1,
+        "both_exact_sentences": 4,
+        "word_errors": {
+          "whisper": 14,
+          "grapheme": 44
+        }
+      },
+      "routed-phone": {
+        "joint_words": 24,
+        "recovered": 0,
+        "recovered_same_wrong": 0,
+        "lost_correct": 0,
+        "gained_cases": [],
+        "lost_cases": [],
+        "changed": 1,
+        "both_exact_sentences": 4,
+        "word_errors": {
+          "whisper": 14,
+          "grapheme": 44
+        }
+      },
+      "accepted-word": {
+        "joint_words": 24,
+        "recovered": 0,
+        "recovered_same_wrong": 0,
+        "lost_correct": 0,
+        "gained_cases": [],
+        "lost_cases": [],
+        "changed": 1,
+        "both_exact_sentences": 4,
+        "word_errors": {
+          "whisper": 14,
+          "grapheme": 44
+        }
+      },
+      "accepted-phone": {
+        "joint_words": 24,
+        "recovered": 0,
+        "recovered_same_wrong": 0,
+        "lost_correct": 0,
+        "gained_cases": [],
+        "lost_cases": [],
+        "changed": 0,
+        "both_exact_sentences": 4,
+        "word_errors": {
+          "whisper": 14,
+          "grapheme": 44
+        }
+      }
+    }
+  }
+}

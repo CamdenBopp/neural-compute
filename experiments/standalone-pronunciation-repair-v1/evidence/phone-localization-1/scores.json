@@ -1,0 +1,366 @@
+{
+  "isolated": {
+    "threshold": 7.1991095542907715,
+    "calibration_negatives": 48,
+    "panel": {
+      "calibration": {
+        "clean": {
+          "total": 24,
+          "flagged": 0,
+          "flagged_slot": 0,
+          "flagged_exact_edit": 0,
+          "flagged_slot_in_edited_region": null,
+          "paired_prefers_alternate": 4,
+          "known_slot_top_three": 13,
+          "flagged_slot_top_three": 0
+        },
+        "native-alternate": {
+          "total": 24,
+          "flagged": 5,
+          "flagged_slot": 5,
+          "flagged_exact_edit": 2,
+          "flagged_slot_in_edited_region": null,
+          "paired_prefers_alternate": 20,
+          "known_slot_top_three": 20,
+          "flagged_slot_top_three": 4
+        },
+        "local-swap": {
+          "total": 24,
+          "flagged": 4,
+          "flagged_slot": 4,
+          "flagged_exact_edit": 1,
+          "flagged_slot_in_edited_region": 4,
+          "paired_prefers_alternate": 18,
+          "known_slot_top_three": 17,
+          "flagged_slot_top_three": 3
+        },
+        "local-mute": {
+          "total": 24,
+          "flagged": 7,
+          "flagged_slot": 5,
+          "flagged_exact_edit": 2,
+          "flagged_slot_in_edited_region": 2,
+          "paired_prefers_alternate": 8,
+          "known_slot_top_three": 24,
+          "flagged_slot_top_three": 5
+        },
+        "lowpass": {
+          "total": 24,
+          "flagged": 4,
+          "flagged_slot": 1,
+          "flagged_exact_edit": 0,
+          "flagged_slot_in_edited_region": null,
+          "paired_prefers_alternate": 5,
+          "known_slot_top_three": 9,
+          "flagged_slot_top_three": 0
+        }
+      },
+      "test": {
+        "clean": {
+          "total": 48,
+          "flagged": 5,
+          "flagged_slot": 1,
+          "flagged_exact_edit": 0,
+          "flagged_slot_in_edited_region": null,
+          "paired_prefers_alternate": 16,
+          "known_slot_top_three": 17,
+          "flagged_slot_top_three": 0,
+          "whisper_expected": 23,
+          "whisper_alternate": 3
+        },
+        "native-alternate": {
+          "total": 48,
+          "flagged": 8,
+          "flagged_slot": 4,
+          "flagged_exact_edit": 0,
+          "flagged_slot_in_edited_region": null,
+          "paired_prefers_alternate": 32,
+          "known_slot_top_three": 26,
+          "flagged_slot_top_three": 0,
+          "whisper_expected": 3,
+          "whisper_alternate": 23
+        },
+        "local-swap": {
+          "total": 48,
+          "flagged": 13,
+          "flagged_slot": 7,
+          "flagged_exact_edit": 0,
+          "flagged_slot_in_edited_region": 7,
+          "paired_prefers_alternate": 35,
+          "known_slot_top_three": 24,
+          "flagged_slot_top_three": 1,
+          "whisper_expected": 5,
+          "whisper_alternate": 15
+        },
+        "local-mute": {
+          "total": 48,
+          "flagged": 22,
+          "flagged_slot": 11,
+          "flagged_exact_edit": 4,
+          "flagged_slot_in_edited_region": 4,
+          "paired_prefers_alternate": 22,
+          "known_slot_top_three": 43,
+          "flagged_slot_top_three": 10,
+          "whisper_expected": 7,
+          "whisper_alternate": 3
+        },
+        "lowpass": {
+          "total": 48,
+          "flagged": 9,
+          "flagged_slot": 1,
+          "flagged_exact_edit": 0,
+          "flagged_slot_in_edited_region": null,
+          "paired_prefers_alternate": 14,
+          "known_slot_top_three": 14,
+          "flagged_slot_top_three": 0,
+          "whisper_expected": 12,
+          "whisper_alternate": 2
+        }
+      },
+      "test_held_pairs": {
+        "clean": {
+          "total": 24,
+          "flagged": 2,
+          "flagged_slot": 1,
+          "flagged_exact_edit": 0,
+          "flagged_slot_in_edited_region": null,
+          "paired_prefers_alternate": 8,
+          "known_slot_top_three": 9,
+          "flagged_slot_top_three": 0,
+          "whisper_expected": 14,
+          "whisper_alternate": 2
+        },
+        "native-alternate": {
+          "total": 24,
+          "flagged": 4,
+          "flagged_slot": 3,
+          "flagged_exact_edit": 0,
+          "flagged_slot_in_edited_region": null,
+          "paired_prefers_alternate": 16,
+          "known_slot_top_three": 11,
+          "flagged_slot_top_three": 0,
+          "whisper_expected": 2,
+          "whisper_alternate": 14
+        },
+        "local-swap": {
+          "total": 24,
+          "flagged": 5,
+          "flagged_slot": 4,
+          "flagged_exact_edit": 0,
+          "flagged_slot_in_edited_region": 4,
+          "paired_prefers_alternate": 17,
+          "known_slot_top_three": 11,
+          "flagged_slot_top_three": 0,
+          "whisper_expected": 3,
+          "whisper_alternate": 10
+        },
+        "local-mute": {
+          "total": 24,
+          "flagged": 10,
+          "flagged_slot": 6,
+          "flagged_exact_edit": 1,
+          "flagged_slot_in_edited_region": 1,
+          "paired_prefers_alternate": 12,
+          "known_slot_top_three": 20,
+          "flagged_slot_top_three": 5,
+          "whisper_expected": 6,
+          "whisper_alternate": 2
+        },
+        "lowpass": {
+          "total": 24,
+          "flagged": 4,
+          "flagged_slot": 1,
+          "flagged_exact_edit": 0,
+          "flagged_slot_in_edited_region": null,
+          "paired_prefers_alternate": 7,
+          "known_slot_top_three": 8,
+          "flagged_slot_top_three": 0,
+          "whisper_expected": 9,
+          "whisper_alternate": 1
+        }
+      }
+    }
+  },
+  "connected": {
+    "threshold": 5.786654949188232,
+    "calibration_negatives": 48,
+    "panel": {
+      "calibration": {
+        "clean": {
+          "total": 24,
+          "flagged": 1,
+          "flagged_slot": 1,
+          "flagged_exact_edit": 1,
+          "flagged_slot_in_edited_region": null,
+          "paired_prefers_alternate": 2,
+          "known_slot_top_three": 14,
+          "flagged_slot_top_three": 1
+        },
+        "native-alternate": {
+          "total": 24,
+          "flagged": 11,
+          "flagged_slot": 11,
+          "flagged_exact_edit": 9,
+          "flagged_slot_in_edited_region": null,
+          "paired_prefers_alternate": 22,
+          "known_slot_top_three": 23,
+          "flagged_slot_top_three": 11
+        },
+        "local-swap": {
+          "total": 24,
+          "flagged": 8,
+          "flagged_slot": 8,
+          "flagged_exact_edit": 6,
+          "flagged_slot_in_edited_region": 8,
+          "paired_prefers_alternate": 16,
+          "known_slot_top_three": 20,
+          "flagged_slot_top_three": 7
+        },
+        "local-mute": {
+          "total": 24,
+          "flagged": 5,
+          "flagged_slot": 5,
+          "flagged_exact_edit": 5,
+          "flagged_slot_in_edited_region": 5,
+          "paired_prefers_alternate": 6,
+          "known_slot_top_three": 20,
+          "flagged_slot_top_three": 5
+        },
+        "lowpass": {
+          "total": 24,
+          "flagged": 3,
+          "flagged_slot": 0,
+          "flagged_exact_edit": 0,
+          "flagged_slot_in_edited_region": null,
+          "paired_prefers_alternate": 4,
+          "known_slot_top_three": 10,
+          "flagged_slot_top_three": 0
+        }
+      },
+      "test": {
+        "clean": {
+          "total": 48,
+          "flagged": 5,
+          "flagged_slot": 3,
+          "flagged_exact_edit": 0,
+          "flagged_slot_in_edited_region": null,
+          "paired_prefers_alternate": 8,
+          "known_slot_top_three": 26,
+          "flagged_slot_top_three": 0,
+          "whisper_expected": 23,
+          "whisper_alternate": 3
+        },
+        "native-alternate": {
+          "total": 48,
+          "flagged": 21,
+          "flagged_slot": 19,
+          "flagged_exact_edit": 13,
+          "flagged_slot_in_edited_region": null,
+          "paired_prefers_alternate": 40,
+          "known_slot_top_three": 39,
+          "flagged_slot_top_three": 16,
+          "whisper_expected": 3,
+          "whisper_alternate": 23
+        },
+        "local-swap": {
+          "total": 48,
+          "flagged": 16,
+          "flagged_slot": 13,
+          "flagged_exact_edit": 6,
+          "flagged_slot_in_edited_region": 13,
+          "paired_prefers_alternate": 29,
+          "known_slot_top_three": 36,
+          "flagged_slot_top_three": 10,
+          "whisper_expected": 5,
+          "whisper_alternate": 15
+        },
+        "local-mute": {
+          "total": 48,
+          "flagged": 15,
+          "flagged_slot": 11,
+          "flagged_exact_edit": 8,
+          "flagged_slot_in_edited_region": 10,
+          "paired_prefers_alternate": 17,
+          "known_slot_top_three": 34,
+          "flagged_slot_top_three": 9,
+          "whisper_expected": 7,
+          "whisper_alternate": 3
+        },
+        "lowpass": {
+          "total": 48,
+          "flagged": 8,
+          "flagged_slot": 3,
+          "flagged_exact_edit": 0,
+          "flagged_slot_in_edited_region": null,
+          "paired_prefers_alternate": 11,
+          "known_slot_top_three": 18,
+          "flagged_slot_top_three": 0,
+          "whisper_expected": 12,
+          "whisper_alternate": 2
+        }
+      },
+      "test_held_pairs": {
+        "clean": {
+          "total": 24,
+          "flagged": 4,
+          "flagged_slot": 2,
+          "flagged_exact_edit": 0,
+          "flagged_slot_in_edited_region": null,
+          "paired_prefers_alternate": 3,
+          "known_slot_top_three": 15,
+          "flagged_slot_top_three": 0,
+          "whisper_expected": 14,
+          "whisper_alternate": 2
+        },
+        "native-alternate": {
+          "total": 24,
+          "flagged": 13,
+          "flagged_slot": 11,
+          "flagged_exact_edit": 8,
+          "flagged_slot_in_edited_region": null,
+          "paired_prefers_alternate": 21,
+          "known_slot_top_three": 18,
+          "flagged_slot_top_three": 8,
+          "whisper_expected": 2,
+          "whisper_alternate": 14
+        },
+        "local-swap": {
+          "total": 24,
+          "flagged": 9,
+          "flagged_slot": 6,
+          "flagged_exact_edit": 4,
+          "flagged_slot_in_edited_region": 6,
+          "paired_prefers_alternate": 16,
+          "known_slot_top_three": 18,
+          "flagged_slot_top_three": 5,
+          "whisper_expected": 3,
+          "whisper_alternate": 10
+        },
+        "local-mute": {
+          "total": 24,
+          "flagged": 9,
+          "flagged_slot": 5,
+          "flagged_exact_edit": 3,
+          "flagged_slot_in_edited_region": 4,
+          "paired_prefers_alternate": 10,
+          "known_slot_top_three": 21,
+          "flagged_slot_top_three": 4,
+          "whisper_expected": 6,
+          "whisper_alternate": 2
+        },
+        "lowpass": {
+          "total": 24,
+          "flagged": 6,
+          "flagged_slot": 2,
+          "flagged_exact_edit": 0,
+          "flagged_slot_in_edited_region": null,
+          "paired_prefers_alternate": 5,
+          "known_slot_top_three": 9,
+          "flagged_slot_top_three": 0,
+          "whisper_expected": 9,
+          "whisper_alternate": 1
+        }
+      }
+    }
+  }
+}
